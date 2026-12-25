@@ -1,0 +1,140 @@
+{
+  "game_id": "ext_js_triqui_engine",
+  "upstream_repo": "https://github.com/triqui/triqui-engine",
+  "commit_sha": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+  "upstream_license": "MIT",
+  "tick_rate_hz": 120,
+  "verified_at": "2026-12-25T16:44:17Z",
+  "rooms": {
+    "minimal": {
+      "source": "examples/minimal.js",
+      "baseline": {
+        "file": "ext_js_triqui_engine_minimal_baseline_scripted_seed42.json",
+        "cleared": false,
+        "ticks": 900,
+        "seconds": 7.5,
+        "deaths": 0,
+        "determinism_hash": "sha256:147485f8b4548f706fb3e501d7a19fdd073b615a9b8501d22525623707c7f478",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_triqui_engine_minimal_tas_beam_astar_seed42.json",
+        "cleared": true,
+        "ticks": 299,
+        "raw_beam_ticks": 303,
+        "seconds": 2.492,
+        "deaths": 0,
+        "evals": 705373,
+        "search_elapsed_sec": 0.972,
+        "determinism_hash": "sha256:af4b739dba9822b849eadf525c63ab7a75fbf5ee574108f5ec824224d7a78a06",
+        "actions_sha256": "sha256:efdea25e4fbeac627f86f982fa1c244555fb555aa0d91eaedab565ce501ba271",
+        "verified_double_run": true,
+        "tick_delta_vs_baseline": null
+      }
+    },
+    "dash": {
+      "source": "examples/dash.js",
+      "baseline": {
+        "file": "ext_js_triqui_engine_dash_baseline_scripted_seed42.json",
+        "cleared": false,
+        "ticks": 1000,
+        "seconds": 8.333,
+        "deaths": 0,
+        "determinism_hash": "sha256:ec16dfe8b305acde7329bcbc84af0c93421024240ba41b5b7ef67417a8c8060f",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_triqui_engine_dash_tas_beam_astar_seed42.json",
+        "cleared": true,
+        "ticks": 270,
+        "raw_beam_ticks": 378,
+        "seconds": 2.25,
+        "deaths": 0,
+        "evals": 2357850,
+        "search_elapsed_sec": 2.8433,
+        "determinism_hash": "sha256:79160da6ce268ea6e82f6b285b781d5d49f1efb1c2805d9ff8de90af7e3868c5",
+        "actions_sha256": "sha256:8e92054e7cc938729886e114dab6316a40c434811f365d7da0a3a4a31354cde1",
+        "verified_double_run": true,
+        "tick_delta_vs_baseline": null
+      }
+    },
+    "walljump": {
+      "source": "examples/walljump.js",
+      "baseline": {
+        "file": "ext_js_triqui_engine_walljump_baseline_scripted_seed42.json",
+        "cleared": false,
+        "ticks": 800,
+        "seconds": 6.667,
+        "deaths": 0,
+        "determinism_hash": "sha256:ea18e5f51e35ce603fbc12468a882a7b8282c3c22621fe7c5e39e2f014cddeba",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_triqui_engine_walljump_tas_beam_astar_seed42.json",
+        "cleared": true,
+        "ticks": 305,
+        "raw_beam_ticks": 313,
+        "seconds": 2.542,
+        "deaths": 0,
+        "evals": 880159,
+        "search_elapsed_sec": 1.188,
+        "determinism_hash": "sha256:15ef793c78837d660da82286a2a041a6afb2d8b09afe5853c6a143d254bd7961",
+        "actions_sha256": "sha256:ff77a44bf37581b9199d69456b3c9526e184316b0ba324111686d0ac39bea5f3",
+        "verified_double_run": true,
+        "tick_delta_vs_baseline": null
+      }
+    },
+    "airjump": {
+      "source": "examples/airjump.js",
+      "baseline": {
+        "file": "ext_js_triqui_engine_airjump_baseline_scripted_seed42.json",
+        "cleared": false,
+        "ticks": 900,
+        "seconds": 7.5,
+        "deaths": 0,
+        "determinism_hash": "sha256:70e8faf0e7ff5c7f4b54bccc8165b5048c0fd118112f40b5d6429bcb72cc9d74",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_triqui_engine_airjump_tas_beam_astar_seed42.json",
+        "cleared": true,
+        "ticks": 343,
+        "raw_beam_ticks": 349,
+        "seconds": 2.858,
+        "deaths": 0,
+        "evals": 2226350,
+        "search_elapsed_sec": 3.1122,
+        "determinism_hash": "sha256:8da92cd3f12f8449aeb66b7768851ef334d298c07459e1140bca028470628079",
+        "actions_sha256": "sha256:882d7f505fccd7d90b71a6286b83aef6f31f1a4b4bf8fb5ee9d4d18e8c7a988e",
+        "verified_double_run": true,
+        "tick_delta_vs_baseline": null
+      }
+    },
+    "oneway": {
+      "source": "examples/oneway.js",
+      "baseline": {
+        "file": "ext_js_triqui_engine_oneway_baseline_scripted_seed42.json",
+        "cleared": true,
+        "ticks": 267,
+        "seconds": 2.225,
+        "deaths": 0,
+        "determinism_hash": "sha256:18dac7b06ebbeaaea135bd9148f7a6d84a9d1a1b5dd498dc49b15426b14b01f7",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_triqui_engine_oneway_tas_beam_astar_seed42.json",
+        "cleared": true,
+        "ticks": 241,
+        "raw_beam_ticks": 265,
+        "seconds": 2.008,
+        "deaths": 0,
+        "evals": 588982,
+        "search_elapsed_sec": 0.7884,
+        "determinism_hash": "sha256:e1b23797564feb96eeac43a201b0b41e03e30ee7069768720858a46204a78414",
+        "actions_sha256": "sha256:85485d97d36696083e78da208bcb96ba0b85e86aa288e54f1659814033557ec9",
+        "verified_double_run": true,
+        "tick_delta_vs_baseline": -26
+      }
+    }
+  }
+}

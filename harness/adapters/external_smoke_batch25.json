@@ -1,0 +1,240 @@
+{
+  "generated_at": "2026-12-25T08:52:00-08:00",
+  "batch": 25,
+  "category": "pure_true_tas",
+  "clone_root": "pro5kvrdma2:/tmp/open-tas-ext-batch25",
+  "host": {
+    "hostname": "pro5kvrdma2",
+    "os": "Linux x86_64",
+    "mac_cpu_load": "zero (all fetches, syntax checks, unit tests, and smoke checks ran on pro5kvrdma2 with nice -n 10)",
+    "tools": {
+      "node": "v22.24.0 (/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node)",
+      "python3": "3.10.12",
+      "fetch_method": "codeload.github.com tarball via curl + exact 40-char HEAD SHA extracted from tar pax_headers.comment (GitHub REST core API was 0/60 from shared egress IP; search API used for metadata discovery; zero git clone)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15",
+    "batch16",
+    "batch17",
+    "batch18",
+    "batch19",
+    "batch20",
+    "batch21",
+    "batch22",
+    "batch23",
+    "batch24"
+  ],
+  "dedup_audit": {
+    "known_repo_slugs_checked": 353,
+    "sources": [
+      "data/*.json",
+      "harness/adapters/external_smoke*.json (batches 2-23)",
+      "pro5kvrdma2:/tmp/open-tas-ext-batch24/candidates.json"
+    ],
+    "collisions_found": 0
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "JohannesRabauer/time-loan",
+      "branch": "main",
+      "sha": "84b152ed7fd6def72fda3082a918a3dc43367943",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "bullet_hell_time_dilation",
+      "language": "JavaScript (ESM)",
+      "tarball_bytes": 529748,
+      "loc": 2922,
+      "runtime_deps": [],
+      "syntax_check": "23/23 JS pass (0 fail)",
+      "unit_tests": "38/38 node --test pass (0 fail, 7.3s, zero npm install)",
+      "determinism_smoke": {
+        "method": "Double headless run of public/js/rules.js createGame + 180 step() calls with arena=portrait, seed=42",
+        "byte_identical": true,
+        "state_bytes": 3336
+      },
+      "rng_clock_audit": {
+        "Math.random": 22,
+        "Date.now": 9,
+        "performance.now": 8,
+        "requestAnimationFrame": 3,
+        "seeded_rng_refs": 78,
+        "fixed_dt_refs": 2,
+        "notes": "Core rules engine (public/js/rules.js) is fully decoupled from DOM/Audio/rAF with explicit TICK constant and seeded runs."
+      },
+      "verdict": "Top pick. Zero-dep ES module rules engine, 38/38 tests pass out of the box, byte-identical 180-tick replay verified."
+    },
+    {
+      "rank": 2,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "Cliftan/bias-beat",
+      "branch": "main",
+      "sha": "55dbc58f1b445182fcd3782d0f2e3ec323d0a9dd",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "rhythm_vsrg_4k_7k",
+      "language": "JavaScript",
+      "tarball_bytes": 383216,
+      "loc": 10067,
+      "runtime_deps": [
+        "electron-updater",
+        "fflate (desktop wrapper only; core is zero-dep Node)"
+      ],
+      "syntax_check": "29/29 JS pass (0 fail)",
+      "unit_tests": "51/51 node --test pass (logic, parsers-editor, tutorials, skin, dataStore) in 414ms, zero npm install",
+      "determinism_smoke": {
+        "method": "Pure Node execution of 5 core test suites without Electron",
+        "byte_identical": true,
+        "notes": "src/core/logic.js, parsers.js, tracks.js, tutorials.js run cleanly without DOM or Electron."
+      },
+      "rng_clock_audit": {
+        "Math.random": 6,
+        "Date.now": 7,
+        "performance.now": 33,
+        "requestAnimationFrame": 4,
+        "AudioContext": 3,
+        "seeded_rng_refs": 15,
+        "fixed_dt_refs": 2
+      },
+      "verdict": "Top pick for VSRG rhythm timing. 4K/7K Quaver/osu!mania-style scoring & parsers already pass 51/51 headless Node tests."
+    },
+    {
+      "rank": 3,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "qn5530/phoenix-infinity",
+      "branch": "main",
+      "sha": "6281cb7151554383d9937f828d4324df8c566297",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "retro_arcade_shmup",
+      "language": "JavaScript",
+      "tarball_bytes": 54185,
+      "loc": 1747,
+      "runtime_deps": [],
+      "syntax_check": "3/3 JS pass (0 fail)",
+      "unit_tests": "none bundled",
+      "determinism_smoke": {
+        "method": "Static audit of game.js lines 8-9, 687-798, 1004, 1319-1495",
+        "gameplay_rng": "mulberry32 rnd() seeded via integer seed (default seed=1; trailer mode seed=7)",
+        "math_random_scope": "All 17 Math.random() calls are cosmetic stars, nebulas, math symbols, or Web Audio noise buffers only"
+      },
+      "rng_clock_audit": {
+        "Math.random": 17,
+        "performance.now": 1,
+        "requestAnimationFrame": 2,
+        "AudioContext": 2,
+        "seeded_rng_refs": 5,
+        "fixed_dt_refs": 1
+      },
+      "verdict": "Very compact (1,747 LOC) retro TI-83 Phoenix evolving shmup. Gameplay PRNG is already mulberry32; minor canvas/audio stub needed for headless replay."
+    },
+    {
+      "rank": 4,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "JohannesRabauer/twang",
+      "branch": "main",
+      "sha": "5d8f7f953c0f986bba9fc54540dd275bcd263be0",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "physics_timing_arcade",
+      "language": "JavaScript (ESM)",
+      "tarball_bytes": 386213,
+      "loc": 2032,
+      "runtime_deps": [],
+      "syntax_check": "18/18 JS pass (0 fail)",
+      "unit_tests": "33/33 node --test pass (0 fail, 6.6s, zero npm install)",
+      "determinism_smoke": {
+        "method": "Pure Node ES module import of public/js/rules.js + 33/33 bundled tests",
+        "notes": "Exposes DT, BEATS, DUEL_CLOCK, GROOVE, and includes tools/bots-report.mjs."
+      },
+      "rng_clock_audit": {
+        "Math.random": 6,
+        "performance.now": 8,
+        "requestAnimationFrame": 2,
+        "AudioContext": 2,
+        "seeded_rng_refs": 12,
+        "fixed_dt_refs": 3
+      },
+      "verdict": "Strong immediate candidate. Zero-dep ES module architecture with built-in bot report tooling and 33/33 passing tests."
+    },
+    {
+      "rank": 5,
+      "tier": "ENGINE_WRAPPER_NEEDED",
+      "repo": "theRenard/bulletml-ts",
+      "branch": "main",
+      "sha": "f7fd7aa108e385d476017115cfd92f8241b30ce3",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "danmaku_pattern_engine",
+      "language": "TypeScript",
+      "tarball_bytes": 179429,
+      "loc": 4430,
+      "runtime_deps": [],
+      "syntax_check": "2/2 JS pass (TS source not compiled without devDeps)",
+      "unit_tests": "bundled scripts (requires TS toolchain / npm install)",
+      "rng_clock_audit": {
+        "Math.random": 0,
+        "Date.now": 0,
+        "performance.now": 3,
+        "requestAnimationFrame": 2,
+        "seeded_rng_refs": 40
+      },
+      "verdict": "Pristine zero-Math.random, zero-Date.now BulletML danmaku runner; needs a thin player ship/hitbox wrapper and TS build to become a standalone TAS task."
+    },
+    {
+      "rank": 6,
+      "tier": "NEEDS_RNG_INJECTION",
+      "repo": "virtuanista/retro-fantasy-shooter",
+      "branch": "main",
+      "sha": "0ebfd9bd3ddaacca89e5d3d3ea82da88b04891df",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "retro_horizontal_shmup",
+      "language": "JavaScript",
+      "tarball_bytes": 227973,
+      "loc": 3280,
+      "runtime_deps": [],
+      "syntax_check": "15/15 JS pass (0 fail)",
+      "unit_tests": "none bundled",
+      "rng_clock_audit": {
+        "Math.random": 32,
+        "performance.now": 1,
+        "requestAnimationFrame": 2,
+        "setTimeout_Interval": 3,
+        "AudioContext": 5,
+        "seeded_rng_refs": 24,
+        "fixed_dt_refs": 1
+      },
+      "verdict": "Clean modular Fantasy Zone-inspired shmup (bosses/enemies/projectiles/economy split), but requires stubbing Math.random and DOM/canvas for headless stepping."
+    }
+  ],
+  "bonus_inspected": [
+    {
+      "repo": "vihithr/JSIdleShmup",
+      "branch": "main",
+      "sha": "8b13939444c24f8fbad06d2426a25c8cb151c966",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "bullet_hell_rl_testbed",
+      "syntax_check": "20/20 JS pass (0 fail)",
+      "loc": 31428,
+      "notes": "Excluded from top 6 due to large footprint (31.4k LOC) and @tensorflow/tfjs dependency."
+    }
+  ]
+}
