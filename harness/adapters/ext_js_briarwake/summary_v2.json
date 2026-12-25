@@ -1,0 +1,149 @@
+{
+  "game_id": "ext_js_briarwake",
+  "upstream_repo": "forbiddenlink/briarwake",
+  "commit_sha": "c47bf1cc",
+  "level_id": "classic_3waves_0death_fast",
+  "tick_rate_hz": 60,
+  "target_waves": 3,
+  "generated_at": "2026-12-25T21:12:00.627422Z",
+  "runs": [
+    {
+      "seed": 42,
+      "v1": {
+        "file": "ext_js_briarwake_tas_optimal_seed42.json",
+        "frames_or_moves": 3788,
+        "score": 7422,
+        "deaths": 0,
+        "waves_cleared": 3,
+        "wave_clear_ticks": {
+          "1": 1605,
+          "2": 2616,
+          "3": 3788
+        },
+        "determinism_hash": "sha256:f7a99ed06f56d25f1848abccd5801acf64b6a2dbc2069aeb5b4a2c38757dffca",
+        "actions_sha256": "sha256:8f2e7d8ca88b5690892279804fa0ec253860cff822425bb1fd520aa37ba25be4"
+      },
+      "v2_runs": [
+        {
+          "agent_id": "tas_v2_fast",
+          "file": "ext_js_briarwake_tas_v2_fast_seed42.json",
+          "waves_cleared": 3,
+          "deaths": 0,
+          "lives_remaining": 5,
+          "frames_or_moves": 2093,
+          "final_score": 56543,
+          "shots_fired": 215,
+          "powerups_collected": 2,
+          "wave_clear_ticks": {
+            "1": 1012,
+            "2": 1821,
+            "3": 2093
+          },
+          "determinism_hash": "sha256:23a438035449f978485d2d81f5c0f210cd981157d157d46dbba8843c5dbaa38c",
+          "actions_sha256": "sha256:2d42786edf3258b239b584fd308f57784c4c1225de348d18e139c414fdcfd1ae",
+          "verified_double_run": true,
+          "delta_vs_v1": {
+            "frames_or_moves": -1695,
+            "score": 49121,
+            "deaths": 0,
+            "waves_cleared": 0
+          }
+        },
+        {
+          "agent_id": "tas_v2_score",
+          "file": "ext_js_briarwake_tas_v2_score_seed42.json",
+          "waves_cleared": 3,
+          "deaths": 0,
+          "lives_remaining": 8,
+          "frames_or_moves": 3221,
+          "final_score": 111155,
+          "shots_fired": 162,
+          "powerups_collected": 0,
+          "wave_clear_ticks": {
+            "1": 1186,
+            "2": 2218,
+            "3": 3221
+          },
+          "determinism_hash": "sha256:a5e21c63a52162a91d4830a7d59486bd563175e587e5a54b0536636187c72e3e",
+          "actions_sha256": "sha256:7a1d3ca1abe617ba7a9a719e345d1ec9cb56939a04648f77bb378f8a56b64312",
+          "verified_double_run": true,
+          "delta_vs_v1": {
+            "frames_or_moves": -567,
+            "score": 103733,
+            "deaths": 0,
+            "waves_cleared": 0
+          }
+        }
+      ]
+    },
+    {
+      "seed": 99,
+      "v1": {
+        "file": "ext_js_briarwake_tas_optimal_seed99.json",
+        "frames_or_moves": 3225,
+        "score": 12598,
+        "deaths": 0,
+        "waves_cleared": 3,
+        "wave_clear_ticks": {
+          "1": 1120,
+          "2": 2198,
+          "3": 3225
+        },
+        "determinism_hash": "sha256:4e2dc98c519a4204259aadaa8a0f35cf6a2557f9e7343fbd51b93fc664764291",
+        "actions_sha256": "sha256:95a2756b4dea6974aef6ff3e0d526e5b841effc25ed67faace9648f7273eb0fe"
+      },
+      "v2_runs": [
+        {
+          "agent_id": "tas_v2_fast",
+          "file": "ext_js_briarwake_tas_v2_fast_seed99.json",
+          "waves_cleared": 3,
+          "deaths": 0,
+          "lives_remaining": 3,
+          "frames_or_moves": 2327,
+          "final_score": 15639,
+          "shots_fired": 125,
+          "powerups_collected": 0,
+          "wave_clear_ticks": {
+            "1": 800,
+            "2": 1657,
+            "3": 2327
+          },
+          "determinism_hash": "sha256:889690fcb9ab9bb20da320b5525f8e52b7ef27423b58bc724a3610c4806e6a74",
+          "actions_sha256": "sha256:e951f3ced3b2d88f63ce0b3643f30999e50a408c762e4a92331059aa52917b2a",
+          "verified_double_run": true,
+          "delta_vs_v1": {
+            "frames_or_moves": -898,
+            "score": 3041,
+            "deaths": 0,
+            "waves_cleared": 0
+          }
+        },
+        {
+          "agent_id": "tas_v2_score",
+          "file": "ext_js_briarwake_tas_v2_score_seed99.json",
+          "waves_cleared": 3,
+          "deaths": 0,
+          "lives_remaining": 8,
+          "frames_or_moves": 3430,
+          "final_score": 100408,
+          "shots_fired": 237,
+          "powerups_collected": 1,
+          "wave_clear_ticks": {
+            "1": 1172,
+            "2": 2381,
+            "3": 3430
+          },
+          "determinism_hash": "sha256:9852ae021ec8150f88166d7932e900515ee74b7581829fe21ccf453cc6ec0f2a",
+          "actions_sha256": "sha256:a1a48379f698b6a9f19fa8a8b72ca1cdfaf068b9a09506fdd588080aa9c743be",
+          "verified_double_run": true,
+          "delta_vs_v1": {
+            "frames_or_moves": 205,
+            "score": 87810,
+            "deaths": 0,
+            "waves_cleared": 0
+          }
+        }
+      ]
+    }
+  ]
+}

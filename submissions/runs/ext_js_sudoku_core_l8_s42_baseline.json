@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_sudoku_core",
+  "commit_sha": "7fe225d076f2fa8c5b019362aa7e91e318d114fe",
+  "level_id": "l8_s42_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "cell": 54,
+      "r": 6,
+      "c": 0,
+      "value": 2,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 1,
+      "cell": 40,
+      "r": 4,
+      "c": 4,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 2,
+      "cell": 78,
+      "r": 8,
+      "c": 6,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 3,
+      "cell": 30,
+      "r": 3,
+      "c": 3,
+      "value": 7,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 4,
+      "cell": 76,
+      "r": 8,
+      "c": 4,
+      "value": 7,
+      "strategy": "Hidden Single"
+    }
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d16e048b1fb2d0b35a99826872abcf107ca41c42cd9f0eeaec735583d0a2d88c",
+  "agent_id": "baseline_greedy_singles",
+  "verified_at": "2026-12-25T21:08:54.237Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "L8 (master) seed=42 baseline. Double-run & Sudoku invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "komeilmehranfar/sudoku-core",
+    "upstream_version": "4.1.1",
+    "license": "MIT",
+    "difficulty_target": "L8",
+    "difficulty_label": "master",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "solution_valid": false,
+    "matches_unique_solution": false,
+    "puzzle_has_unique_solution": true,
+    "puzzle_givens": 24,
+    "empty_cells": 57,
+    "cells_placed": 5,
+    "cells_remaining": 52,
+    "backtracks": 0,
+    "optimal_move_count": 57,
+    "termination_reason": "stalled_no_naked_or_hidden_singles",
+    "elimination_steps": 0,
+    "total_logic_steps": 5,
+    "puzzle_board": ".........7..9....8....372.4.1..4...95.2.....79..68..3......9.431.........68....5.",
+    "final_board": ".........7..9....8....372.4.1.74...95.2.9...79..68..3.2....9.431.........68.7.95.",
+    "actions_sha256": "sha256:248a49a4a0b4edf27ea18e2ce2a40e31d178a6fe5e7c09ec0bd035ecedad6ebd",
+    "run1_elapsed_ms": 727,
+    "double_run_elapsed_ms": 1456,
+    "solver_rating": null,
+    "solver_score": null,
+    "hardest_technique": null,
+    "hardest_rank": null,
+    "used_strategies": null
+  }
+}

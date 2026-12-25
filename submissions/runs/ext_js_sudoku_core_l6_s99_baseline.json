@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_sudoku_core",
+  "commit_sha": "7fe225d076f2fa8c5b019362aa7e91e318d114fe",
+  "level_id": "l6_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "cell": 36,
+      "r": 4,
+      "c": 0,
+      "value": 1,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 1,
+      "cell": 37,
+      "r": 4,
+      "c": 1,
+      "value": 3,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 2,
+      "cell": 19,
+      "r": 2,
+      "c": 1,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 3,
+      "cell": 54,
+      "r": 6,
+      "c": 0,
+      "value": 7,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 4,
+      "cell": 56,
+      "r": 6,
+      "c": 2,
+      "value": 8,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 5,
+      "cell": 74,
+      "r": 8,
+      "c": 2,
+      "value": 1,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 6,
+      "cell": 65,
+      "r": 7,
+      "c": 2,
+      "value": 2,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 7,
+      "cell": 10,
+      "r": 1,
+      "c": 1,
+      "value": 1,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 8,
+      "cell": 62,
+      "r": 6,
+      "c": 8,
+      "value": 3,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 9,
+      "cell": 58,
+      "r": 6,
+      "c": 4,
+      "value": 1,
+      "strategy": "Naked Single"
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 10,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ae01de1b225b43b6bc83223537c024ce82041839d841ba4d447fba1654d57e74",
+  "agent_id": "baseline_greedy_singles",
+  "verified_at": "2026-12-25T21:08:48.198Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "L6 (hard) seed=99 baseline. Double-run & Sudoku invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "komeilmehranfar/sudoku-core",
+    "upstream_version": "4.1.1",
+    "license": "MIT",
+    "difficulty_target": "L6",
+    "difficulty_label": "hard",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "solution_valid": false,
+    "matches_unique_solution": false,
+    "puzzle_has_unique_solution": true,
+    "puzzle_givens": 26,
+    "empty_cells": 55,
+    "cells_placed": 10,
+    "cells_remaining": 45,
+    "backtracks": 0,
+    "optimal_move_count": 55,
+    "termination_reason": "stalled_no_naked_or_hidden_singles",
+    "elimination_steps": 0,
+    "total_logic_steps": 10,
+    "puzzle_board": "...7.19..6...9..3.4...5.....7..2.3....9..52.8..........5....46.34.8....996.5....2",
+    "final_board": "...7.19..61..9..3.49..5.....7..2.3..139..52.8.........758.1.4633428....99615....2",
+    "actions_sha256": "sha256:f2cf2701b89ff70410a8653413f81c34440d23fd7d2b90c5c46e0b316cfcc4f5",
+    "run1_elapsed_ms": 779,
+    "double_run_elapsed_ms": 1557,
+    "solver_rating": null,
+    "solver_score": null,
+    "hardest_technique": null,
+    "hardest_rank": null,
+    "used_strategies": null
+  }
+}

@@ -119,12 +119,18 @@ function synthesizeEditCandidates(state) {
         addCand(cell.address, "-");
       }
     }
+    // Generic directional steering literals for movement rule cells
+    if ((cell.name && cell.name.startsWith("MOVE_")) || (cell.raw && /\bTOWARD\s*\(/i.test(cell.raw))) {
+      for (const { dir } of DIRS) {
+        addCand(cell.address, dir);
+      }
+    }
   }
 
-  // Inspect formulas for multiplicative targets like IF(KEY=1337, ".", "#")
+  // Inspect formulas for equality/inequality targets like IF(KEY=1337, ".", "#")
   const eqMatches = [];
   for (const f of allFormulas) {
-    const re = /\b([A-Z][A-Z0-9_]*)\s*=\s*(\d+)/g;
+    const re = /\b([A-Z][A-Z0-9_]*)\s*=\s*(-?\d+)/g;
     let m;
     while ((m = re.exec(f.raw)) !== null) {
       eqMatches.push({ name: m[1], target: Number.parseInt(m[2], 10) });
@@ -160,7 +166,6 @@ function synthesizeEditCandidates(state) {
       for (let r = rMin; r <= rMax; r++) {
         for (let c = cMin; c <= cMax; c++) {
           const addr = `${COLS[c]}${r}`;
-          const raw = cellRawText(state, addr);
           const locked = isCellLocked(state, addr) === true;
           const val = cellValue(state, addr);
           const num = val && val.kind === "number" ? val.value : 0;
@@ -180,18 +185,44 @@ function synthesizeEditCandidates(state) {
     if (!targetCell.locked) {
       addCand(targetCell.address, String(target));
     }
-    // Check if targetCell is a product of two named operands: =A*B
-    const prod = /^=\s*([A-Z][A-Z0-9_]*)\s*\*\s*([A-Z][A-Z0-9_]*)\s*$/.exec(targetCell.raw);
-    if (prod) {
-      const a = nameToCell.get(prod[1]);
-      const b = nameToCell.get(prod[2]);
-      if (a && b && !a.locked && !b.locked) {
-        const pairs = factorPairs(target);
-        for (const [p, q] of pairs) {
-          addCand(a.address, String(p));
-          addCand(b.address, String(q));
-          addCand(a.address, String(q));
-          addCand(b.address, String(p));
+    // Check if targetCell is a binary formula of two named operands: =A op B
+    const bin = /^=\s*([A-Z][A-Z0-9_]*)\s*([*+\-/])\s*([A-Z][A-Z0-9_]*)\s*$/.exec(targetCell.raw);
+    if (bin) {
+      const a = nameToCell.get(bin[1]);
+      const op = bin[2];
+      const b = nameToCell.get(bin[3]);
+      // Generic single-edit symbolic formula inversion (saves 1 ink + 1 turn over dual-literal edits)
+      if (op === "*") {
+        if (a && b) {
+          if (!a.locked && b.value?.kind === "number" && b.value.value !== 0) {
+            addCand(a.address, `=${target}/${b.name}`);
+          }
+          if (!b.locked && a.value?.kind === "number" && a.value.value !== 0) {
+            addCand(b.address, `=${target}/${a.name}`);
+          }
+          if (!a.locked && !b.locked) {
+            for (const [p, q] of factorPairs(target)) {
+              addCand(a.address, String(p));
+              addCand(b.address, String(q));
+              addCand(a.address, String(q));
+              addCand(b.address, String(p));
+            }
+          }
+        }
+      } else if (op === "+") {
+        if (a && b) {
+          if (!a.locked) addCand(a.address, `=${target}-${b.name}`);
+          if (!b.locked) addCand(b.address, `=${target}-${a.name}`);
+        }
+      } else if (op === "-") {
+        if (a && b) {
+          if (!a.locked) addCand(a.address, `=${target}+${b.name}`);
+          if (!b.locked) addCand(b.address, `=${a.name}-${target}`);
+        }
+      } else if (op === "/") {
+        if (a && b) {
+          if (!a.locked) addCand(a.address, `=${target}*${b.name}`);
+          if (!b.locked && target !== 0) addCand(b.address, `=${a.name}/${target}`);
         }
       }
     }
@@ -297,7 +328,7 @@ function heuristic(state, damage, potentialExits) {
   return exitBonus + reachBonus + Math.max(0, state.hp) * 50 + state.ink * 30 - hDist * 14 - state.turn * 5 - damage * 20;
 }
 
-function levelTasBeam(levelId, rngSeed, { beamWidth = 120, maxTurns = 30 } = {}) {
+function levelTasBeam(levelId, rngSeed, { beamWidth = 200, maxTurns = 30 } = {}) {
   const start = startLevelWithSeed(levelId, rngSeed);
   const editCandidates = synthesizeEditCandidates(start);
   const potentialExits = findPotentialExits(start);
@@ -335,7 +366,8 @@ function levelTasBeam(levelId, rngSeed, { beamWidth = 120, maxTurns = 30 } = {})
             !bestWin ||
             cand.score > bestWin.score ||
             (cand.score === bestWin.score && cand.state.turn < bestWin.state.turn) ||
-            (cand.score === bestWin.score && cand.state.turn === bestWin.state.turn && cand.damage < bestWin.damage)
+            (cand.score === bestWin.score && cand.state.turn === bestWin.state.turn && cand.state.ink > bestWin.state.ink) ||
+            (cand.score === bestWin.score && cand.state.turn === bestWin.state.turn && cand.state.ink === bestWin.state.ink && cand.damage < bestWin.damage)
           ) {
             bestWin = cand;
           }
@@ -346,7 +378,8 @@ function levelTasBeam(levelId, rngSeed, { beamWidth = 120, maxTurns = 30 } = {})
         // Upper-bound prune if a win is already found and no future win can beat it
         if (bestWin) {
           const optimisticScore = 1000 + st.hp * 50 + st.ink * 30 - (st.turn + 1) * 5 - totalDmg * 20;
-          if (optimisticScore <= bestWin.score) continue;
+          if (optimisticScore < bestWin.score) continue;
+          if (optimisticScore === bestWin.score && st.turn + 1 >= bestWin.state.turn) continue;
         }
 
         const key = stateKey(st);

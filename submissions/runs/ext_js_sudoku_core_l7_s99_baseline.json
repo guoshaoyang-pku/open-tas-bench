@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_sudoku_core",
+  "commit_sha": "7fe225d076f2fa8c5b019362aa7e91e318d114fe",
+  "level_id": "l7_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "cell": 18,
+      "r": 2,
+      "c": 0,
+      "value": 2,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 1,
+      "cell": 14,
+      "r": 1,
+      "c": 5,
+      "value": 2,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 2,
+      "cell": 32,
+      "r": 3,
+      "c": 5,
+      "value": 5,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 3,
+      "cell": 57,
+      "r": 6,
+      "c": 3,
+      "value": 2,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 4,
+      "cell": 75,
+      "r": 8,
+      "c": 3,
+      "value": 8,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 5,
+      "cell": 67,
+      "r": 7,
+      "c": 4,
+      "value": 1,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 6,
+      "cell": 68,
+      "r": 7,
+      "c": 5,
+      "value": 7,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 7,
+      "cell": 28,
+      "r": 3,
+      "c": 1,
+      "value": 1,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 8,
+      "cell": 33,
+      "r": 3,
+      "c": 6,
+      "value": 7,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 9,
+      "cell": 29,
+      "r": 3,
+      "c": 2,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 10,
+      "cell": 50,
+      "r": 5,
+      "c": 5,
+      "value": 1,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 11,
+      "cell": 53,
+      "r": 5,
+      "c": 8,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 12,
+      "cell": 41,
+      "r": 4,
+      "c": 5,
+      "value": 9,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 13,
+      "cell": 62,
+      "r": 6,
+      "c": 8,
+      "value": 7,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 14,
+      "cell": 4,
+      "r": 0,
+      "c": 4,
+      "value": 6,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 15,
+      "cell": 58,
+      "r": 6,
+      "c": 4,
+      "value": 4,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 16,
+      "cell": 77,
+      "r": 8,
+      "c": 5,
+      "value": 3,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 17,
+      "cell": 5,
+      "r": 0,
+      "c": 5,
+      "value": 4,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 18,
+      "cell": 78,
+      "r": 8,
+      "c": 6,
+      "value": 9,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 19,
+      "cell": 69,
+      "r": 7,
+      "c": 6,
+      "value": 2,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 20,
+      "cell": 79,
+      "r": 8,
+      "c": 7,
+      "value": 4,
+      "strategy": "Hidden Single"
+    }
+  ],
+  "final_score": 21,
+  "frames_or_moves": 21,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d1bacbdf5c0bfe3661070a4577a1925a3caa3c0990281555023ae57998816bc7",
+  "agent_id": "baseline_greedy_singles",
+  "verified_at": "2026-12-25T21:08:51.555Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "L7 (expert) seed=99 baseline. Double-run & Sudoku invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "komeilmehranfar/sudoku-core",
+    "upstream_version": "4.1.1",
+    "license": "MIT",
+    "difficulty_target": "L7",
+    "difficulty_label": "expert",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "solution_valid": false,
+    "matches_unique_solution": false,
+    "puzzle_has_unique_solution": true,
+    "puzzle_givens": 25,
+    "empty_cells": 56,
+    "cells_placed": 21,
+    "cells_remaining": 35,
+    "backtracks": 0,
+    "optimal_move_count": 56,
+    "termination_reason": "stalled_no_naked_or_hidden_singles",
+    "elimination_steps": 0,
+    "total_logic_steps": 21,
+    "puzzle_board": "........2..159..7.....7869.4..6....8...4..15.5..7..4.......6...3.49......27.5....",
+    "final_board": "....64..2..1592.7.2...7869.4196.57.8...4.915.5..7.14.9...246..73.49172...2785394.",
+    "actions_sha256": "sha256:bdcfacf9978f50a839252b085399dfc1b45794ec78590375abcdd640e41f3c9a",
+    "run1_elapsed_ms": 612,
+    "double_run_elapsed_ms": 1224,
+    "solver_rating": null,
+    "solver_score": null,
+    "hardest_technique": null,
+    "hardest_rank": null,
+    "used_strategies": null
+  }
+}

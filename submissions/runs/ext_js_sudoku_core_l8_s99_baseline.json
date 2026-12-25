@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_sudoku_core",
+  "commit_sha": "7fe225d076f2fa8c5b019362aa7e91e318d114fe",
+  "level_id": "l8_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "cell": 4,
+      "r": 0,
+      "c": 4,
+      "value": 8,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 1,
+      "cell": 31,
+      "r": 3,
+      "c": 4,
+      "value": 9,
+      "strategy": "Naked Single"
+    },
+    {
+      "i": 2,
+      "cell": 29,
+      "r": 3,
+      "c": 2,
+      "value": 6,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 3,
+      "cell": 56,
+      "r": 6,
+      "c": 2,
+      "value": 3,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 4,
+      "cell": 71,
+      "r": 7,
+      "c": 8,
+      "value": 1,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 5,
+      "cell": 58,
+      "r": 6,
+      "c": 4,
+      "value": 1,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 6,
+      "cell": 36,
+      "r": 4,
+      "c": 0,
+      "value": 7,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 7,
+      "cell": 49,
+      "r": 5,
+      "c": 4,
+      "value": 2,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 8,
+      "cell": 53,
+      "r": 5,
+      "c": 8,
+      "value": 4,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 9,
+      "cell": 79,
+      "r": 8,
+      "c": 7,
+      "value": 6,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 10,
+      "cell": 66,
+      "r": 7,
+      "c": 3,
+      "value": 6,
+      "strategy": "Hidden Single"
+    },
+    {
+      "i": 11,
+      "cell": 65,
+      "r": 7,
+      "c": 2,
+      "value": 4,
+      "strategy": "Hidden Single"
+    }
+  ],
+  "final_score": 12,
+  "frames_or_moves": 12,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1232461d1d51b1951594cfb307a35209d040f270730333133145e45ed6e86e1a",
+  "agent_id": "baseline_greedy_singles",
+  "verified_at": "2026-12-25T21:08:55.790Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "L8 (master) seed=99 baseline. Double-run & Sudoku invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "komeilmehranfar/sudoku-core",
+    "upstream_version": "4.1.1",
+    "license": "MIT",
+    "difficulty_target": "L8",
+    "difficulty_label": "master",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "solution_valid": false,
+    "matches_unique_solution": false,
+    "puzzle_has_unique_solution": true,
+    "puzzle_givens": 25,
+    "empty_cells": 56,
+    "cells_placed": 12,
+    "cells_remaining": 44,
+    "backtracks": 0,
+    "optimal_move_count": 56,
+    "termination_reason": "stalled_no_naked_or_hidden_singles",
+    "elimination_steps": 0,
+    "total_logic_steps": 12,
+    "puzzle_board": "..71...43...9..18......2..64....1.2.....6.......8.76..96........7..5..3.5.1.3.4..",
+    "final_board": "..718..43...9..18......2..64.6.91.2.7...6.......8276.4963.1.....7465..315.1.3.46.",
+    "actions_sha256": "sha256:6c3a76a3667a3d5c8ef51c82a5533ac8e50b3e41dda95fcc3fa6deea521fbc75",
+    "run1_elapsed_ms": 42,
+    "double_run_elapsed_ms": 86,
+    "solver_rating": null,
+    "solver_score": null,
+    "hardest_technique": null,
+    "hardest_rank": null,
+    "used_strategies": null
+  }
+}
