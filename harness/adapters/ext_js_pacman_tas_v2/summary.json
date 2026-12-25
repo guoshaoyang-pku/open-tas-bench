@@ -1,0 +1,86 @@
+{
+  "game_id": "ext_js_pacman",
+  "adapter_variant": "ext_js_pacman_tas_v2",
+  "level_file": "res/levels/level3.txt",
+  "level_id": "level3_6ghosts_full_clear_0death",
+  "solver_config": {
+    "tour": "12->1->7->1",
+    "pickupRadiusPx": 23.75,
+    "corridorClearancePx": 4,
+    "pad": 2,
+    "scaredBuffer": 15,
+    "lookAhead": 10,
+    "horizon": 30,
+    "beamWidth": 80,
+    "rowRealignPx": 21
+  },
+  "seed_divergence_verified": true,
+  "baseline_comparison": {
+    "prior_agent": "bfs_rollout_tas",
+    "seed42": {
+      "dots_eaten": 55,
+      "dots_total": 69,
+      "death_tick": null,
+      "frames_or_moves": 1400,
+      "score": 6100,
+      "solved": false
+    },
+    "seed99": {
+      "dots_eaten": 56,
+      "dots_total": 69,
+      "death_tick": null,
+      "frames_or_moves": 1400,
+      "score": 7000,
+      "solved": false
+    }
+  },
+  "generated_at": "2026-12-25T16:31:30.025Z",
+  "runs": [
+    {
+      "name": "subtile_tour_beam_v2_seed42",
+      "agent_id": "subtile_tour_beam_v2",
+      "rng_seed": 42,
+      "replay_file": "submissions/runs/ext_js_pacman_tas_v2_subtile_tour_beam_v2_seed42.json",
+      "solved": true,
+      "end_reason": "maze_cleared",
+      "death_tick": null,
+      "frames_or_moves": 1378,
+      "final_score": 6900,
+      "dead": false,
+      "won": true,
+      "dots_total": 69,
+      "dots_eaten": 69,
+      "dots_remaining": 0,
+      "pellets_eaten": 2,
+      "ghosts_eaten": 0,
+      "lives_remaining": 2,
+      "actions_sha256": "sha256:85156422cf31c905fb0abb5b7198703c15c686142cf04464dfc77363a906c600",
+      "determinism_hash": "sha256:cef9fd90e2366bb6689623ef356ec0ed683646c725a4c68e23bbba9794e8fad4",
+      "verified_double_run": true,
+      "elapsed_sec": 0.109
+    },
+    {
+      "name": "subtile_tour_beam_v2_seed99",
+      "agent_id": "subtile_tour_beam_v2",
+      "rng_seed": 99,
+      "replay_file": "submissions/runs/ext_js_pacman_tas_v2_subtile_tour_beam_v2_seed99.json",
+      "solved": true,
+      "end_reason": "maze_cleared",
+      "death_tick": null,
+      "frames_or_moves": 1397,
+      "final_score": 7100,
+      "dead": false,
+      "won": true,
+      "dots_total": 69,
+      "dots_eaten": 69,
+      "dots_remaining": 0,
+      "pellets_eaten": 2,
+      "ghosts_eaten": 1,
+      "lives_remaining": 2,
+      "actions_sha256": "sha256:fc657cdb0928bed539ea8b5165d10f0db6e30020fb21986ea0b8ed72ce976ce6",
+      "determinism_hash": "sha256:b441f2578e1be7edabb4e4408cca8c99bc2d6e9e7fd1119a3517a18d4e410d1b",
+      "verified_double_run": true,
+      "elapsed_sec": 0.129
+    }
+  ]
+}

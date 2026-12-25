@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_night_rally",
+  "commit_sha": "53938e3e8af0fa0f9cc7a5b9d014ea293bc2288d",
+  "level_id": "stage_seed_42",
+  "rng_seed": 42,
+  "tick_rate_hz": 120,
+  "actions": [
+    [
+      1179,
+      127,
+      0,
+      0,
+      0
+    ]
+  ],
+  "final_score": 171.3481,
+  "frames_or_moves": 1179,
+  "metric_label": "progress_meters",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:287eb834010692aa102dec021457eaa30034f32179b074188cf7aee94d70c4ef",
+  "agent_id": "full_throttle_baseline",
+  "verified_at": "2026-12-25T16:31:31.735Z",
+  "verified_double_run": true,
+  "notes": "RLE-encoded quantized inputs [ticks, throttle_q127, brake_q127, steer_q127, handbrake]. Double-run verified via upstream playBack().",
+  "extra": {
+    "finished": false,
+    "needs_restart": true,
+    "stage_time_s": 8.183333,
+    "start_step": 197,
+    "finish_step": -1,
+    "progress_m": 171.3481,
+    "lateral_m": 28.6972,
+    "upright": 0.999845,
+    "tree_hits": 2,
+    "max_tree_hit_speed_mps": 32.3804,
+    "max_off_road_m": 25.0972,
+    "max_speed_mps": 36.197,
+    "rle_segments": 1,
+    "preset": "Grippy"
+  }
+}

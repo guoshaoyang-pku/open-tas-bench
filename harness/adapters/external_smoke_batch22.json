@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-12-25T08:32:00-08:00",
+  "batch": 22,
+  "category": "pure_true_tas",
+  "clone_root": "pro5kvrdma2:/tmp/open-tas-ext-batch22",
+  "host": {
+    "hostname": "pro5kvrdma2 (VM-16-14-ubuntu)",
+    "os": "Linux x86_64",
+    "mac_cpu_load": "zero (all downloads, syntax checks, and smoke tests ran on pro5kvrdma2 with nice -n 10)",
+    "tools": {
+      "node": "v22.24.0 (/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node)",
+      "gcc": "11.4.0",
+      "python3": "3.10.12",
+      "make": "/usr/bin/make",
+      "fetch_method": "GitHub API HEAD SHA + codeload tarball via curl (git gnutls handshake hit local proxy TLS issue)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15",
+    "batch16",
+    "batch17",
+    "batch18",
+    "batch19",
+    "batch20",
+    "batch21"
+  ],
+  "dedup_audit": {
+    "known_repo_slugs_checked": 332,
+    "sources": [
+      "data/*.json",
+      "harness/adapters/external_smoke*.json (including batch21)"
+    ],
+    "duplicates_found": 0
+  },
+  "repos": [
+    {
+      "repo": "idocohenman-del/driftlight",
+      "url": "https://github.com/idocohenman-del/driftlight",
+      "language": "JavaScript",
+      "genre": "2D Precision Platformer (Wall Jumps, 8-Way Dash, Coyote Time, Springs, Moving Platforms, 9 Solver-Verified Levels)",
+      "commit_sha": "01b4e8ed3918797b2dc90cc67e5f35b9c6d12e4e",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed 7/7 JS files (src/game.js, src/sim.js, tests/*.js)",
+        "rng_clock_scan": "src/sim.js has 0 RNG/clock calls (line 667 only checks truthiness of Math.random); all particles/rAF/performance.now isolated in src/game.js",
+        "headless_replay": "node tests/autoplay-node.js cleared 9/9 levels with 0 deaths (steps: 401, 420, 373, 594, 364, 516, 219, 422, 548)",
+        "run1_stdout_sha256": "c8a5484775bf958de1848b9d468f8a5b706e3ad9b2ad24d67c423c3c228c4c32",
+        "run2_stdout_sha256": "c8a5484775bf958de1848b9d468f8a5b706e3ad9b2ad24d67c423c3c228c4c32",
+        "deterministic_double_run": true,
+        "true_tas_fit": "excellent"
+      }
+    },
+    {
+      "repo": "Borealiscodes/Mitakihara-Labyrinth-Arcade",
+      "url": "https://github.com/Borealiscodes/Mitakihara-Labyrinth-Arcade",
+      "language": "JavaScript",
+      "genre": "Zero-Float Q16.16 60 Hz Bullet-Hell Shmup (5 Playable Characters, 3 Boss Witches, 4 Difficulty Tiers)",
+      "commit_sha": "7920301a7803f8be594c490fae71363aeb954752",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed 8/8 JS/MJS files",
+        "unit_tests": "node --test test/arcade-physics.test.mjs passed 5/5 in 87.3ms",
+        "rng_clock_scan": "0 RNG/clock calls in src/core.js, src/arcade-physics.js, and src/arcade-entities.js; spawnFamiliar accepts explicit rngNext injector",
+        "headless_determinism_test": "180-frame immutable Q16.16 driver calling velocityFromInputQ16, stepPositionQ16, clampQ16, spawnPlayerShots, spawnBossProjectiles, checkCircleCollisionQ16; hashed every 30 frames",
+        "run1_trace_a_sha256": "73eae7b9491ad7f1da029aafc0c5bacfefd8152b153ff24fb4a126256d2f2887",
+        "run2_trace_a_sha256": "73eae7b9491ad7f1da029aafc0c5bacfefd8152b153ff24fb4a126256d2f2887",
+        "run3_trace_b_sha256": "4c8542e7da9ccb6150ed72295f57c322d8e4abf1762c4d597a5c760be98ad5fc",
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "true_tas_fit": "excellent"
+      }
+    },
+    {
+      "repo": "mxthevs/chartbuster",
+      "url": "https://github.com/mxthevs/chartbuster",
+      "language": "JavaScript",
+      "genre": "Rhythm / Timing Game (Songs Written in Code, Decoupled Rules/Run/Scoring, Audio Clock)",
+      "commit_sha": "c79b8b3ffefe6ecc4c18924a55e142c7e9551686",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [
+        "optional pnpm/npm devDependencies for lint/browser tests"
+      ],
+      "smoke_status": "pass_static_core_clean",
+      "smoke_details": {
+        "syntax_check": "node --check passed 88/88 JS files",
+        "rng_clock_scan": "0 RNG/clock calls in src/game/ (rules.js, run.js, scoring.js); Math.random isolated in src/render/effects.js; performance.now/rAF isolated in src/screens/",
+        "headless_determinism_feasibility": "High: pass synthetic monotonic song clock (seconds) into src/game/run.js + scoring.js without WebAudio/DOM",
+        "true_tas_fit": "very_good"
+      }
+    },
+    {
+      "repo": "zynthlabsio/apex-ascent",
+      "url": "https://github.com/zynthlabsio/apex-ascent",
+      "language": "JavaScript",
+      "genre": "One-Screen Precision Platformer (12 Machine-Verified Stages + Endless Climb Mode)",
+      "commit_sha": "01b2662f0dc8c484d994e174fb2824b80169e01b",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_static_core_clean",
+      "smoke_details": {
+        "syntax_check": "node --check passed 3/3 JS files (game.js, levels.js, physics.js)",
+        "rng_clock_scan": "0 RNG/clock calls in physics.js and levels.js; Math.random/Date.now/performance.now/rAF isolated in game.js (particles, music, endless seed)",
+        "headless_determinism_feasibility": "High: tiny 3-file codebase with clean physics.js + levels.js separation for 12 fixed stages",
+        "true_tas_fit": "very_good"
+      }
+    },
+    {
+      "repo": "gcgarriga/apollo-docking-game",
+      "url": "https://github.com/gcgarriga/apollo-docking-game",
+      "language": "JavaScript",
+      "genre": "Physics Spacecraft Docking / Lander (Gravity, Inertia, Thrust Vectors)",
+      "commit_sha": "c356dbf9397c27a2df1fac8e21357f75f788316d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [
+        "npm packages for vitest suite"
+      ],
+      "smoke_status": "pass_syntax_needs_shim",
+      "smoke_details": {
+        "syntax_check": "node --check passed 6/6 JS files (game.js, vitest.config.js, tests/**/*.js)",
+        "rng_clock_scan": "game.js uses Date.now() for timers/achievements and Math.random() for particles, stars, and initial x when initialState.x is omitted",
+        "headless_determinism_feasibility": "Moderate: requires passing explicit initialState plus shimming Date.now() and Math.random()",
+        "true_tas_fit": "good"
+      }
+    },
+    {
+      "repo": "dprevoznik/splitshift",
+      "url": "https://github.com/dprevoznik/splitshift",
+      "language": "C (GBDK Game Boy Color)",
+      "genre": "Real-Time Arena-Cutting Arcade Game (Cut Arena, Dodge Asteroids)",
+      "commit_sha": "17197c0565ab0afecc07a323e781f729b5364c02",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "gcc 11.4.0"
+      ],
+      "host_deps_missing": [
+        "gbdk (gb/gb.h, gb/cgb.h)"
+      ],
+      "smoke_status": "blocked_missing_gbdk_dep",
+      "smoke_details": {
+        "syntax_check": "gcc -fsyntax-only failed 0/13 C files under plugins/orbit/engine/src/ due to missing gb/gb.h and gb/cgb.h",
+        "rng_clock_scan": "No POSIX rand/srand/clock_gettime/time calls found in src",
+        "headless_determinism_feasibility": "Blocked on host until GBDK or a Game Boy emulator runner is installed",
+        "true_tas_fit": "deferred_missing_dep"
+      }
+    }
+  ],
+  "top_immediate_candidates": [
+    "Borealiscodes/Mitakihara-Labyrinth-Arcade",
+    "idocohenman-del/driftlight",
+    "mxthevs/chartbuster",
+    "zynthlabsio/apex-ascent"
+  ]
+}
