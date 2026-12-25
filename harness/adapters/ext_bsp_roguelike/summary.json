@@ -1,0 +1,74 @@
+{
+  "game_id": "ext_bsp_roguelike",
+  "commit_sha": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+  "level_id": "floor5_kills15_lat180",
+  "max_ticks": 1500,
+  "target": {
+    "level_min": 5,
+    "kills_min": 15,
+    "latency_max": 180
+  },
+  "seed_divergence_check": {
+    "seed_a": 42,
+    "seed_b": 99,
+    "diverged": true,
+    "hash_a": "sha256:dc086bc9dd7577d1f274a56b2997268a8399e7705c8e9c8c081a20cae82d5615",
+    "hash_b": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98"
+  },
+  "runs": [
+    {
+      "agent_id": "baseline_noop",
+      "seed": 42,
+      "solved": false,
+      "end_reason": "max_ticks",
+      "frames_or_moves": 1500,
+      "final_score": 0,
+      "max_level": 1,
+      "final_latency": 80,
+      "peak_latency": 80,
+      "enemies_slain": 0,
+      "items_collected": 0,
+      "version": 1,
+      "programs_installed": [],
+      "determinism_hash": "sha256:17834beab3cab4f5c6f9f18d94a2593806a000382c8456433b5269e992a95764",
+      "verified_double_run": true
+    },
+    {
+      "agent_id": "scripted_bsp_explorer",
+      "seed": 42,
+      "solved": false,
+      "end_reason": "death",
+      "frames_or_moves": 418,
+      "final_score": 70,
+      "max_level": 1,
+      "final_latency": 410,
+      "peak_latency": 410,
+      "enemies_slain": 7,
+      "items_collected": 0,
+      "version": 1,
+      "programs_installed": [],
+      "determinism_hash": "sha256:dc086bc9dd7577d1f274a56b2997268a8399e7705c8e9c8c081a20cae82d5615",
+      "verified_double_run": true
+    },
+    {
+      "agent_id": "scripted_bsp_explorer",
+      "seed": 99,
+      "solved": false,
+      "end_reason": "max_ticks",
+      "frames_or_moves": 1500,
+      "final_score": 130,
+      "max_level": 2,
+      "final_latency": 248,
+      "peak_latency": 248,
+      "enemies_slain": 3,
+      "items_collected": 6,
+      "version": 1,
+      "programs_installed": [
+        "Multithread",
+        "Denial_Of_Service"
+      ],
+      "determinism_hash": "sha256:c810e442412f5c8e34f08963cfdc6477e38ebcf3b4ac79094e66901a9cd88e98",
+      "verified_double_run": true
+    }
+  ]
+}

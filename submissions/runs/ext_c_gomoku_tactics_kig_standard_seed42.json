@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_gomoku",
+  "commit_sha": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+  "level_id": "hard-tactical-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "p1_broken_four_win:7,7:ok=1",
+    "p2_block_broken_four:7,7:ok=1",
+    "p3_double_three_fork:7,10:ok=0",
+    "p4_four_three_vcf:7,8:ok=1",
+    "p5_block_four_three_trap:8,4:ok=0",
+    "p6_overline_trap_exact5:7,3:ok=1"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 6,
+  "metric_label": "tactics_solved_of_6",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1a879aa3d9d1f7522a7163e142ad04264fe98cdc0c13091c2c94ea6e0574c841",
+  "agent_id": "kig_standard_c",
+  "verified_at": "2026-12-25T10:08:07Z",
+  "verified_double_run": true,
+  "notes": "Unmodified kigster/gomoku-ansi-c (MIT, 8c72aa931c51) Gomocup engine on 6 Standard Gomoku tactical positions.",
+  "extra": {
+    "upstream_repo": "https://github.com/kigster/gomoku-ansi-c",
+    "license": "MIT",
+    "board_size": 15,
+    "ruleset": "standard_exact_5",
+    "timeout_turn_ms": 5000,
+    "double_run_match": true,
+    "run2_hash": "sha256:1a879aa3d9d1f7522a7163e142ad04264fe98cdc0c13091c2c94ea6e0574c841",
+    "positions": [
+      {
+        "id": "p1_broken_four_win",
+        "kind": "gapped_four_immediate_win",
+        "move": [
+          7,
+          7
+        ],
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "solved": true
+      },
+      {
+        "id": "p2_block_broken_four",
+        "kind": "diagonal_gapped_four_block",
+        "move": [
+          7,
+          7
+        ],
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "solved": true
+      },
+      {
+        "id": "p3_double_three_fork",
+        "kind": "double_open_three_fork",
+        "move": [
+          7,
+          10
+        ],
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "solved": false
+      },
+      {
+        "id": "p4_four_three_vcf",
+        "kind": "four_three_vcf_win",
+        "move": [
+          7,
+          8
+        ],
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "solved": true
+      },
+      {
+        "id": "p5_block_four_three_trap",
+        "kind": "anti_four_three_block",
+        "move": [
+          8,
+          4
+        ],
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "solved": false
+      },
+      {
+        "id": "p6_overline_trap_exact5",
+        "kind": "overline_rule_exact5_trap",
+        "move": [
+          7,
+          3
+        ],
+        "targets": [
+          [
+            7,
+            3
+          ]
+        ],
+        "solved": true
+      }
+    ]
+  }
+}

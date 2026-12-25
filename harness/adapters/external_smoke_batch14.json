@@ -1,0 +1,311 @@
+{
+  "generated_at": "2026-12-25T02:09:00-08:00",
+  "batch": 14,
+  "clone_root": "/tmp/open-tas-ext-batch14",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang (/usr/bin/clang)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13"
+  ],
+  "dropped_candidates": [
+    {
+      "repo": "aftongauntlett/js13k-demo",
+      "reason": "No LICENSE file in repository root"
+    },
+    {
+      "repo": "jakesgordon/javascript-boulderdash",
+      "reason": "No LICENSE file in repository root"
+    },
+    {
+      "repo": "danjdewhurst/tower-def-js",
+      "reason": "No LICENSE file in repository root"
+    },
+    {
+      "repo": "juliensimon/browser-games",
+      "reason": "No LICENSE file in repository root"
+    }
+  ],
+  "repos": [
+    {
+      "repo": "jonicho/chess",
+      "url": "https://github.com/jonicho/chess",
+      "language": "C",
+      "genre": "UCI Chess Engine (Zobrist + PCG + Perft)",
+      "commit_sha": "0ddc7a2a4c16b64e65011333734a488ed43e5825",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 -I src -I src/pcg passed on 14/14 .c files",
+        "build_check": "clang -O2 -std=c11 -Wno-everything -I chess/src -I chess/src/pcg chess/src/*.c chess/src/pcg/*.c -o /tmp/open-tas-ext-batch14/_chess_bin succeeded (71608 bytes)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "pcg": 31,
+          "time": 3,
+          "gettimeofday": 4,
+          "clock": 0,
+          "sleep_usleep": 2,
+          "getch": 0
+        },
+        "headless_determinism_test": "Passed via CLI perft 4 (startpos x2), perft 3 (Kiwipete), and built-in test suite",
+        "run1_startpos_perft4": {
+          "nodes": 197281,
+          "rc": 0,
+          "sha256": "2443512126a979934c5b35b557d6a9a4bd6028f74f34e48b19c6d50dc52d4496"
+        },
+        "run2_startpos_perft4": {
+          "nodes": 197281,
+          "rc": 0,
+          "sha256": "2443512126a979934c5b35b557d6a9a4bd6028f74f34e48b19c6d50dc52d4496"
+        },
+        "run3_kiwipete_perft3": {
+          "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+          "nodes": 97862,
+          "rc": 0,
+          "sha256": "9e62faff9176abea6dfe5d49ee9cb349ea95c4030f9596341ef01243b31245d1"
+        },
+        "builtin_test": {
+          "result": "test: 110 out of 110 tests passed (100.00%)",
+          "rc": 0,
+          "sha256": "b67525188a3fda33c03530b67dee2cc0db545f4c0b2253c59ed5f820998e1772"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true,
+        "notes": "Uses bundled pcg_basic RNG for Zobrist hashing; perft and test modes are fully deterministic and pass canonical counts."
+      }
+    },
+    {
+      "repo": "gregfrazier/gakaga",
+      "url": "https://github.com/gregfrazier/gakaga",
+      "language": "JavaScript",
+      "genre": "Galaga-style Arcade Shmup (2D Canvas)",
+      "commit_sha": "3758225c7d6f31203f3baee3e5ed0c0cf3ca892d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Image stubs for headless loop"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (gakaga.js)",
+        "rng_clock_scan": {
+          "math_random": 3,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed 240-frame full updateFrame+renderFrame loop in Node VM with seeded LCG Math.random, deterministic input schedule, and Canvas/DOM/Image stubs",
+        "run1_seed42": {
+          "frames": 240,
+          "rng_calls": 30,
+          "draw_calls": 6306,
+          "score": 100,
+          "health": 90,
+          "enemies_left": 8,
+          "bullets_left": 22,
+          "sha256": "7d0ff7805c77cdcaf3d2e7ed9fd885083705db8d441980a5908e0447ba2e7106"
+        },
+        "run2_seed42": {
+          "frames": 240,
+          "rng_calls": 30,
+          "draw_calls": 6306,
+          "score": 100,
+          "health": 90,
+          "enemies_left": 8,
+          "bullets_left": 22,
+          "sha256": "7d0ff7805c77cdcaf3d2e7ed9fd885083705db8d441980a5908e0447ba2e7106"
+        },
+        "run3_seed99": {
+          "frames": 240,
+          "rng_calls": 30,
+          "draw_calls": 5609,
+          "score": 150,
+          "health": 90,
+          "enemies_left": 7,
+          "bullets_left": 17,
+          "sha256": "c5309ac94e1d61332758fe6aaac474ac258c1fb49295b762a3b604ab3b44dc22"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "roscalabrin/bomberman",
+      "url": "https://github.com/roscalabrin/bomberman",
+      "language": "JavaScript",
+      "genre": "Bomberman Arcade / Tactical Maze (HTML5 Canvas)",
+      "commit_sha": "c0718cc7aaefb34ec62a83a93d2de2f258a2034c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM for full render loop"
+      ],
+      "smoke_status": "pass_headless_module_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 32/32 .js files (excluding node_modules)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 11,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 63
+        },
+        "headless_module_test": "Passed in Node exercising lib/defaultMap.js + lib/player.js + CollisionEngine across 10-step input traces",
+        "run1_trace_a": {
+          "map_speed": 3,
+          "final_pos": [79, 79],
+          "steps": 10,
+          "sha256": "4bd48e4a566a6b64c0d0ba9185e168f024d8f7cf3bf343998d86eb1d7386dbed"
+        },
+        "run2_trace_a": {
+          "map_speed": 3,
+          "final_pos": [79, 79],
+          "steps": 10,
+          "sha256": "4bd48e4a566a6b64c0d0ba9185e168f024d8f7cf3bf343998d86eb1d7386dbed"
+        },
+        "run3_trace_b": {
+          "map_speed": 3,
+          "final_pos": [79, 79],
+          "steps": 10,
+          "sha256": "ee860bc8233071d1c4fa08e213822e28e7e2f2daa5e2ec6b996ec667a9d06106"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true
+      }
+    },
+    {
+      "repo": "paulpekkarinen/Agduria",
+      "url": "https://github.com/paulpekkarinen/Agduria",
+      "language": "C++",
+      "genre": "ASCII Curses Roguelike",
+      "commit_sha": "92c20b10724dcd7ba6ca3ccbf794600d8df01b7c",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang++"
+      ],
+      "host_deps_missing": [
+        "C++20 std::format (enabled via -std=c++20)"
+      ],
+      "smoke_status": "pass_clang_syntax_cpp20",
+      "smoke_details": {
+        "syntax_check": "50/54 .cpp files pass clang++ -fsyntax-only -std=c++17; 54/54 pass with -std=c++20 (debug.cpp, display.cpp, gameview.cpp, test.cpp require std::format)",
+        "rng_clock_scan": {
+          "rand": 1,
+          "srand": 0,
+          "random": 0,
+          "pcg": 0,
+          "time": 0,
+          "gettimeofday": 0,
+          "clock": 0,
+          "sleep_usleep": 0,
+          "getch": 5
+        }
+      }
+    },
+    {
+      "repo": "xc2f/PuzzleLite",
+      "url": "https://github.com/xc2f/PuzzleLite",
+      "language": "JavaScript",
+      "genre": "HTML5 Canvas Jigsaw / Drag-and-Drop Puzzle",
+      "commit_sha": "055e0d144e58329a5cd5d13cf987a096dd507735",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser DOM / Canvas / Drag&Drop API"
+      ],
+      "smoke_status": "pass_syntax_requires_browser_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 5/5 .js files (src/ + webpack/postcss configs)",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 8,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 4
+        }
+      }
+    },
+    {
+      "repo": "im0qianqian/Reversi",
+      "url": "https://github.com/im0qianqian/Reversi",
+      "language": "C++",
+      "genre": "Reversi / Othello Board Game with Minimax AI",
+      "commit_sha": "eb034cf2b14fe1bf197cd56b01414554354b0fd3",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang++"
+      ],
+      "host_deps_missing": [
+        "Windows EasyX graphics.h"
+      ],
+      "smoke_status": "fail_missing_windows_easyx",
+      "smoke_details": {
+        "syntax_check": "0/1 .cpp file passed clang++ -fsyntax-only -std=c++17 (fatal error: 'graphics.h' file not found in rusi/main.cpp)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "pcg": 0,
+          "time": 0,
+          "gettimeofday": 0,
+          "clock": 0,
+          "sleep_usleep": 0,
+          "getch": 0
+        }
+      }
+    }
+  ]
+}

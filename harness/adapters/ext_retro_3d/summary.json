@@ -1,0 +1,52 @@
+{
+  "game_id": "ext_retro_3d",
+  "commit_sha": "42542436a6e7a135725e159adb4c6e6032dce976",
+  "level_id": "retro3d_tower_full_clear_10coins_no_fall",
+  "tick_rate_hz": 60,
+  "max_ticks": 900,
+  "target_coins": 10,
+  "total_coins": 12,
+  "seed_divergence_check": {
+    "seed_a": 42,
+    "seed_b": 99,
+    "hash_a": "sha256:493eff19148a2a85eb7ed364a73a5adff998aaf76ee360e7eaccea8646885373",
+    "hash_b": "sha256:16d0df96aa124e51dd3553a7e61433b330cb50de30c9201131905bba67d9e416",
+    "spawn_a": {
+      "x": 4.25,
+      "y": 14,
+      "z": 1.25
+    },
+    "spawn_b": {
+      "x": 3,
+      "y": 14,
+      "z": 2.25
+    },
+    "coins_a": 6,
+    "coins_b": 7,
+    "diverged": true
+  },
+  "runs": {
+    "baseline_noop_seed42": {
+      "file": "submissions/runs/ext_retro_3d_baseline_noop_seed42.json",
+      "solved": false,
+      "final_score": 0,
+      "coins_collected": 0,
+      "reached_goal": false,
+      "ticks": 900,
+      "determinism_hash": "sha256:7043aa68e43c7c01a1bc345e62afaeea44530492ad0303858fa593f267f94642",
+      "double_run_verified": true
+    },
+    "scripted_jump_run_seed42": {
+      "file": "submissions/runs/ext_retro_3d_scripted_jump_run_seed42.json",
+      "solved": false,
+      "final_score": 1100,
+      "coins_collected": 6,
+      "reached_goal": true,
+      "first_goal_tick": 196,
+      "max_altitude_y": 6.25,
+      "ticks": 900,
+      "determinism_hash": "sha256:493eff19148a2a85eb7ed364a73a5adff998aaf76ee360e7eaccea8646885373",
+      "double_run_verified": true
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_gomoku",
+  "commit_sha": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+  "level_id": "match-vs-naive-black-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "1:engine:7,7",
+    "2:naive:6,6",
+    "3:engine:8,6",
+    "4:naive:7,5",
+    "5:engine:8,4",
+    "6:naive:7,3",
+    "7:engine:8,7",
+    "8:naive:7,6",
+    "9:engine:8,5",
+    "10:naive:7,4",
+    "11:engine:8,3"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 11,
+  "metric_label": "engine_win",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+  "agent_id": "kig_standard_c",
+  "verified_at": "2026-12-25T10:08:24Z",
+  "verified_double_run": true,
+  "notes": "Full 15x15 Standard Gomoku match: kig-standard C engine (Black) vs naive_adjacent baseline (White).",
+  "extra": {
+    "upstream_repo": "https://github.com/kigster/gomoku-ansi-c",
+    "license": "MIT",
+    "board_size": 15,
+    "ruleset": "standard_exact_5",
+    "timeout_turn_ms": 5000,
+    "double_run_match": true,
+    "run2_hash": "sha256:2adc6451ad7977aeb2163f362095edc2c9594b8e036f491aa481d1acf16cdcdd",
+    "winner": "engine",
+    "engine_color": "black"
+  }
+}

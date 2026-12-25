@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext-ps-hard-v5-push",
+  "commit_sha": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "level_id": "level-1",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    0,
+    0,
+    3,
+    0
+  ],
+  "final_score": 1,
+  "frames_or_moves": 4,
+  "metric_label": "moves (lower is better; solved=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ae8a9b9fe93992eabe3c0c8102f76a9801b44f9881038c3ee568d3cbf7bf9738",
+  "agent_id": "bfs-budgeted-35k",
+  "verified_at": "2026-12-25T10:09:40.225Z",
+  "verified_double_run": true,
+  "notes": "Exact BFS solution within strict 35000-node budget on unmodified src/demo/push.txt level 1 (expanded 14 nodes, visited 23 states in 4.968ms).",
+  "extra": {
+    "suite": "ext_puzzlescript_hard_v5",
+    "upstream_repo": "increpare/PuzzleScript",
+    "upstream_url": "https://github.com/increpare/PuzzleScript",
+    "upstream_license": "MIT",
+    "upstream_demo_file": "src/demo/push.txt",
+    "game_name": "PUSH (stage 2, push.txt)",
+    "game_author": "lonebot - demake by rmmh",
+    "level_index": 1,
+    "win_condition": "no Idol",
+    "grid_size": "11x11",
+    "solved": true,
+    "action_encoding": {
+      "0": "up",
+      "1": "left",
+      "2": "down",
+      "3": "right",
+      "4": "action"
+    },
+    "final_state_hash": "sha256:5f0f678832b9ed4a4b60d4f2b1587c0ab05a74e1f9fbae56f6e24107cb83cf0d",
+    "run1_ms": 2.658,
+    "policy": "bfs_budgeted",
+    "status": "solved",
+    "termination_reason": "win_condition_met",
+    "budget_max_nodes": 35000,
+    "budget_max_depth": 150,
+    "solver_expanded_nodes": 14,
+    "solver_visited_states": 23,
+    "solver_elapsed_ms": 4.968,
+    "action_names": [
+      "up",
+      "up",
+      "right",
+      "up"
+    ]
+  }
+}

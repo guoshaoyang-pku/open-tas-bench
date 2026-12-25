@@ -1,0 +1,187 @@
+{
+  "game_id": "ext_mini_rts_rush",
+  "base_adapter": "harness/adapters/ext_mini_rts/adapter.js",
+  "commit_sha": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+  "level_id": "seat0_vs_3bots_full_victory",
+  "tick_rate_hz": 60,
+  "max_ticks": 36000,
+  "policy_config": {
+    "cadenceTicks": 15,
+    "maxWorkers": 10,
+    "preBarracksWorkers": 5,
+    "maxBuilders": 2,
+    "maxBarracks": 2,
+    "barracks2MinWorkers": 7,
+    "barracks2MinArmy": 4,
+    "maxTowers": 1,
+    "towerMinArmy": 3,
+    "waveSize": 6,
+    "reinforceMinArmy": 2,
+    "reinforceNearTarget": 4,
+    "minAttackTimeS": 90,
+    "homeDefenseRadius": 420
+  },
+  "seed_divergence": {
+    "seed_a": 42,
+    "seed_b": 99,
+    "diverged": true,
+    "hash_a": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+    "hash_b": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf"
+  },
+  "baseline_comparison": {
+    "baseline_agent": "ext_mini_rts/scripted_econ_attack",
+    "seed_42": {
+      "baseline_score": 3073,
+      "rush_score": 3965,
+      "delta_score": 892,
+      "baseline_kills": 18,
+      "rush_kills": 21,
+      "baseline_enemy_bases_left": 3,
+      "rush_enemy_bases_left": 2,
+      "baseline_enemy_hall_damage": 1273,
+      "rush_enemy_hall_damage": 1865
+    },
+    "seed_99": {
+      "baseline_score": 3400,
+      "rush_score": 3700,
+      "delta_score": 300,
+      "baseline_kills": 19,
+      "rush_kills": 22,
+      "baseline_enemy_bases_left": 2,
+      "rush_enemy_bases_left": 2,
+      "baseline_enemy_hall_damage": 1500,
+      "rush_enemy_hall_damage": 1500
+    }
+  },
+  "runs": [
+    {
+      "agent_id": "econ_wave_push",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_mini_rts_rush_econ_wave_seed42.json",
+      "determinism_hash": "sha256:84fff1db88796a7f0e9800e6743f9df3c3f8021a5ec85f0f1c38fb2f5bd5c427",
+      "trace_sha256": "sha256:42ff36aa08acd3b21bb57bc8626fda36eec35612e2ff8b49ee01dd0f36d916ac",
+      "verified_double_run": true,
+      "action_count": 88,
+      "final_state": {
+        "tick": 35999,
+        "time_s": 599.98,
+        "match_phase": "over",
+        "winner": 1,
+        "player_seat": 0,
+        "alive_seats": [
+          0,
+          1,
+          3
+        ],
+        "enemy_bases_left": 2,
+        "player_hall_hp": 1500,
+        "enemy_halls_hp": 2635,
+        "enemy_hall_damage": 1865,
+        "enemy_halls": [
+          {
+            "seat": 1,
+            "hp": 1500,
+            "x": 1260,
+            "y": 1260,
+            "out": false
+          },
+          {
+            "seat": 2,
+            "hp": 0,
+            "x": 1260,
+            "y": 240,
+            "out": true
+          },
+          {
+            "seat": 3,
+            "hp": 1135,
+            "x": 240,
+            "y": 1260,
+            "out": false
+          }
+        ],
+        "gold": 69,
+        "wood": 208,
+        "kills": 21,
+        "units_total": 14,
+        "workers": 10,
+        "army": 4,
+        "spearmen": 0,
+        "archers": 3,
+        "riders": 1,
+        "buildings_total": 3,
+        "barracks": 1,
+        "towers": 1,
+        "enemy_units": 21,
+        "enemy_buildings": 7,
+        "solved": false,
+        "end_reason": "time_limit_loss",
+        "score": 3965
+      }
+    },
+    {
+      "agent_id": "econ_wave_push",
+      "seed": 99,
+      "replay_file": "submissions/runs/ext_mini_rts_rush_econ_wave_seed99.json",
+      "determinism_hash": "sha256:c2d8041ac0c34183e05649aeed424d5d5d5781db1d2e7951c91d953cd9d46aaf",
+      "trace_sha256": "sha256:1f075eb72ab5dd8b99e5de1be99977794c5da59c42a370b0d61501a7878c97b7",
+      "verified_double_run": true,
+      "action_count": 175,
+      "final_state": {
+        "tick": 18631,
+        "time_s": 310.52,
+        "match_phase": "play",
+        "winner": -1,
+        "player_seat": 0,
+        "alive_seats": [
+          1,
+          3
+        ],
+        "enemy_bases_left": 2,
+        "player_hall_hp": 0,
+        "enemy_halls_hp": 3000,
+        "enemy_hall_damage": 1500,
+        "enemy_halls": [
+          {
+            "seat": 1,
+            "hp": 1500,
+            "x": 1260,
+            "y": 1260,
+            "out": false
+          },
+          {
+            "seat": 2,
+            "hp": 0,
+            "x": 1260,
+            "y": 240,
+            "out": true
+          },
+          {
+            "seat": 3,
+            "hp": 1500,
+            "x": 240,
+            "y": 1260,
+            "out": false
+          }
+        ],
+        "gold": 31,
+        "wood": 208,
+        "kills": 22,
+        "units_total": 0,
+        "workers": 0,
+        "army": 0,
+        "spearmen": 0,
+        "archers": 0,
+        "riders": 0,
+        "buildings_total": 0,
+        "barracks": 0,
+        "towers": 0,
+        "enemy_units": 32,
+        "enemy_buildings": 10,
+        "solved": false,
+        "end_reason": "player_base_destroyed",
+        "score": 3700
+      }
+    }
+  ]
+}
