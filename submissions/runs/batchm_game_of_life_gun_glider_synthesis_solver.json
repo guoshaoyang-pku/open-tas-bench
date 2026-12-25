@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "game_id": "game_of_life_gun",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "target-glider-24x24",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "place",
+      6,
+      7
+    ],
+    [
+      "place",
+      7,
+      8
+    ],
+    [
+      "place",
+      8,
+      6
+    ],
+    [
+      "place",
+      8,
+      7
+    ],
+    [
+      "place",
+      8,
+      8
+    ],
+    [
+      "start"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ]
+  ],
+  "final_score": 68.0,
+  "frames_or_moves": 46,
+  "metric_label": "target_cell_hits",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:63bd3837e5f9ea71fef8eef4ed4bb9b4fad1eb328a6cbc412b5edc821272eb1c",
+  "agent_id": "glider_synthesis_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T08:00:25+00:00",
+  "verified_double_run": true,
+  "notes": "Twin-glider synthesis + local hill-climb optimizing target-zone cell hits within K=12 cells.",
+  "extra": {
+    "level_id": "target-glider-24x24",
+    "phase": "run",
+    "seed_cells_placed": 5,
+    "ticks": 40,
+    "target_cell_hits": 68,
+    "peak_target_live": 5,
+    "cumulative_live_all": 200,
+    "first_hit_tick": 24,
+    "reached_target": true,
+    "final_live": 5,
+    "policy": "twin_glider_synthesis_hillclimb",
+    "seed_cell_count": 5
+  }
+}

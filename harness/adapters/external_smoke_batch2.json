@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-25T16:05:00+08:00",
+  "batch": 2,
+  "clone_root": "/tmp/open-tas-ext-batch2",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git (2.39.3)",
+      "python3": "3.14.7 (/opt/homebrew/bin/python3)",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "npm": "11.16.0",
+      "clang": "Apple clang 15.0.0",
+      "make": "/usr/bin/make",
+      "sdl2-config": "/opt/homebrew/bin/sdl2-config",
+      "sdl-config": null,
+      "cmake": null,
+      "pkg-config": null,
+      "cargo": null,
+      "rustc": null,
+      "go": null
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "replacement_note": "cubeww/imjtool-cpp was attempted first but its shallow clone stalled repeatedly without resolving HEAD; replaced with godfryd/noiz2sa (BSD-2-Clause, C++, from data/games.json).",
+  "repos": [
+    {
+      "repo": "gabrielecirulli/2048",
+      "url": "https://github.com/gabrielecirulli/2048",
+      "language": "JavaScript",
+      "commit_sha": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": ["node v26.3.0"],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 10/10 files in js/",
+        "headless_vm_test": "Passed using GameManager/Grid/Tile with stubbed Input/Actuator/Storage and seeded LCG",
+        "run1_seed42": {"score": 80, "over": false, "won": false, "sha256": "babad7134942b0038ea21a3912538194c41db4d5327a48485a35275e543c3c2e"},
+        "run2_seed42": {"score": 80, "over": false, "won": false, "sha256": "babad7134942b0038ea21a3912538194c41db4d5327a48485a35275e543c3c2e"},
+        "run3_seed99": {"score": 76, "over": false, "won": false, "sha256": "b92057d0ec0bc99bf23ac480eadc5689d8275ec12494a3933a3efdc5be2c0747"}
+      },
+      "determinism_notes": "Strictly deterministic when Math.random is replaced by a seeded PRNG; core logic has zero DOM/RAF/clock dependencies.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "increpare/PuzzleScript",
+      "url": "https://github.com/increpare/PuzzleScript",
+      "language": "JavaScript",
+      "commit_sha": "8abf7da0ba8a5d183751933387fb23f2be890999",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": ["node v26.3.0"],
+      "host_deps_missing": ["node_modules (only needed for npm run build bundling)"],
+      "smoke_status": "pass_upstream_test_suite",
+      "smoke_details": {
+        "syntax_check": "node --check passed on compile.js and 33/33 files in src/js/",
+        "test_command": "node src/tests/run_tests_node.js",
+        "tests_passed": 900,
+        "tests_failed": 0,
+        "tests_errors": 0,
+        "game_sim_tests": 530,
+        "runtime_seconds": 5.94
+      },
+      "determinism_notes": "Includes dedicated seeded PRNG src/js/rng.js (new RNG(seed)); pass explicit seed to avoid Math.random() + Date.now() default at line 92.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "wayou/t-rex-runner",
+      "url": "https://github.com/wayou/t-rex-runner",
+      "language": "JavaScript",
+      "commit_sha": "5455bfa408ec6b707c7300ff194b7390733a766d",
+      "license_file": "LICENSE",
+      "license": "BSD-3-Clause",
+      "license_verified": true,
+      "host_deps_available": ["node v26.3.0"],
+      "host_deps_missing": ["DOM/canvas stubs (or headless Chromium)"],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check index.js passed (exit 0)",
+        "entrypoints_found": ["requestAnimationFrame at line 765", "performance.now()/Date.now() at line 1028", "Math.random() at lines 971, 1358, 1762, 2461, 2621"]
+      },
+      "determinism_notes": "Needs stubbed RAF (fixed 16.666 ms step), virtualized performance.now()/Date.now(), and seeded Math.random() in a Node VM harness.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "mpSchrader/gym-sokoban",
+      "url": "https://github.com/mpSchrader/gym-sokoban",
+      "language": "Python",
+      "commit_sha": "8e06e44e8bf3bb8bc73eeb1e7f0354508ce3fc89",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": ["python3 3.14.7"],
+      "host_deps_missing": ["gym", "gymnasium", "numpy", "PIL", "scipy", "skimage", "tqdm", "imageio", "requests"],
+      "smoke_status": "ast_ok_blocked_missing_python_deps",
+      "smoke_details": {
+        "ast_parse": "14/14 Python files passed ast.parse",
+        "setup_install_requires": ["gym>=0.2.3", "numpy>=1.14.1", "tqdm>=4.32.1", "imageio>=2.3.0", "requests>=2.22.0"]
+      },
+      "determinism_notes": "Uses legacy gym.utils.seeding.np_random(seed) in sokoban_env.py; requires Python venv or gymnasium compatibility shim.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "mgerdes/Open-Golf",
+      "url": "https://github.com/mgerdes/Open-Golf",
+      "language": "C",
+      "commit_sha": "b9029f1e80c3110ae3d4fc9300854bdaeef96508",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": ["Apple clang 15.0.0", "make", "vendored src/3rd_party/"],
+      "host_deps_missing": ["cmake (>=3.12)"],
+      "smoke_status": "core_c_syntax_ok_blocked_no_cmake",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -Isrc -isystem src/3rd_party -DGOLF_PLATFORM_LINUX passed on 8/8 core logic files (maths.c, bvh.c, json.c, base64.c, vec.c, map.c, golf.c, game.c)",
+        "data_levels_present": true
+      },
+      "determinism_notes": "Only 1 rand() call found in src/common/maths.c:34 across src/common/ and src/golf/; clean C99 physics core ready for headless wrapper.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "godfryd/noiz2sa",
+      "url": "https://github.com/godfryd/noiz2sa",
+      "language": "C++",
+      "commit_sha": "56488e754835bf7f22b4833f5a40c598d1e49360",
+      "license_file": "LICENSE",
+      "license": "BSD-2-Clause",
+      "license_verified": true,
+      "host_deps_available": ["Apple clang 15.0.0", "make", "sdl2-config", "vendored src/bulletml/ and src/bulletml/boost/"],
+      "host_deps_missing": ["sdl-config (SDL1)", "SDL_mixer", "GLUT", "pkg-config"],
+      "smoke_status": "partial_syntax_ok_blocked_no_sdl1",
+      "smoke_details": {
+        "syntax_check_passed": ["src/rand.c", "src/vector.c", "src/degutil.c"],
+        "syntax_check_failed": {"src/clrtbl.c": "fatal error: 'SDL.h' file not found"}
+      },
+      "determinism_notes": "Built-in deterministic 32-bit LCG in src/rand.c: nextRandInt(v) => *v = *v * 8513 + 179.",
+      "integration_effort": "medium"
+    }
+  ]
+}

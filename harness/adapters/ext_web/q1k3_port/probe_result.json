@@ -1,0 +1,115 @@
+{
+  "schema": "open-tas-bench/q1k3-headless-probe/1.0",
+  "checked_at": "2026-12-25T08:00:54.110Z",
+  "repo_dir": "/tmp/open-tas-external-check/q1k3",
+  "build_dir": "/tmp/q1k3-ext-smoke-build",
+  "rng_seed": 1362185011,
+  "puppeteer_resolved": "/Users/guoshaoyang/.npm/_npx/4b4c857f6efdfb61/node_modules/puppeteer/lib/puppeteer/puppeteer.js",
+  "http_4xx_5xx": [
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:58548/favicon.ico"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:58548/favicon.ico"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "title_screen": {
+    "state": {
+      "map_count": 2,
+      "model_count": 8,
+      "model_byte_sizes": [
+        48,
+        855,
+        81,
+        147,
+        195,
+        57,
+        120,
+        96
+      ],
+      "raf_count": 32,
+      "rng_calls": 174587,
+      "has_g_onclick": true
+    },
+    "pixels": {
+      "has_canvas": true,
+      "width": 320,
+      "height": 180,
+      "has_gl": true,
+      "gl_error": 0,
+      "renderer": "WebKit WebGL",
+      "sampled_pixels": 2058,
+      "non_black_sampled": 52,
+      "unique_colors_capped_64": 36,
+      "avg_rgb": [
+        4.58,
+        3.14,
+        3.87
+      ]
+    }
+  },
+  "gameplay": {
+    "start_outcome": {
+      "triggered": true,
+      "method": "g.onclick()",
+      "error": null
+    },
+    "initial_state": {
+      "map_index": 0,
+      "game_time": 0.1492,
+      "game_tick": 0.016599999999999948,
+      "entity_count": 91,
+      "enemy_count": 40,
+      "player_pos": [
+        1088,
+        712.3506480000001,
+        96
+      ],
+      "player_health": 100,
+      "run_frame_is_game_run": true,
+      "raf_count": 49,
+      "rng_calls": 385508
+    },
+    "after_key_w_state": {
+      "game_time": 0.23250000000000037,
+      "game_tick": 0.016500000000000625,
+      "player_pos": [
+        1088,
+        712.0159800000001,
+        106.04214854221708
+      ],
+      "raf_count": 59,
+      "rng_calls": 385673
+    },
+    "player_pos_delta": [
+      0,
+      -0.335,
+      10.042
+    ],
+    "pixels": {
+      "has_canvas": true,
+      "width": 320,
+      "height": 180,
+      "has_gl": true,
+      "gl_error": 0,
+      "renderer": "WebKit WebGL",
+      "sampled_pixels": 2058,
+      "non_black_sampled": 2058,
+      "unique_colors_capped_64": 64,
+      "avg_rgb": [
+        68.4,
+        24.2,
+        5.82
+      ]
+    }
+  },
+  "pass": true,
+  "notes": []
+}

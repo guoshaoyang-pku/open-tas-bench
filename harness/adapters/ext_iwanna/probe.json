@@ -1,0 +1,99 @@
+{
+  "probe_name": "ext_iwanna_js_ts_web_engines",
+  "probed_at": "2026-12-25T08:01:00Z",
+  "host": "Mac.lan",
+  "host_toolchain": {
+    "node": "v26.3.0",
+    "npm": "11.16.0",
+    "cargo_rustc": false,
+    "godot": false
+  },
+  "clone_dir": "/tmp/open-tas-iwanna-ext/",
+  "candidates": [
+    {
+      "repo": "omicronrex/aiwana.html",
+      "url": "https://github.com/omicronrex/aiwana.html",
+      "commit_sha": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+      "commit_date": "2024-11-04T13:06:41-03:00",
+      "license_spdx": "NOASSERTION",
+      "license_text_summary": "Renex Engine License (copyright 2021 renex): custom permissive-with-conditions license; allows redistribution under same/stricter license and making/selling games; disallows claiming authorship, selling unmodified engine/pieces, or blaming author.",
+      "language": "HTML / JavaScript (single-file)",
+      "build_required": false,
+      "node_parse_status": "PASS (inline <script> extracts and compiles cleanly via node:vm Script)",
+      "headless_physics_coupling": "DECOUPLED_VIA_VM_STUBS",
+      "tick_rate_hz": 50,
+      "timestep_model": "fixed (interval = 20ms, direct synchronous call to systemUpdate() once setTimeout is stubbed)",
+      "rng_usage": "Math.random() used only for cosmetic Blood particle spawn/frame/gravity; deterministically overridden with Mulberry32 PRNG in Node VM.",
+      "assets_model": "Self-contained inline base64 data URIs (zero external file fetches).",
+      "status": "ADAPTED_AND_VERIFIED",
+      "adapter_path": "harness/adapters/ext_iwanna/aiwana_adapter.mjs",
+      "driver_path": "harness/adapters/ext_iwanna/run_aiwana.mjs",
+      "verified_replays": [
+        {
+          "path": "submissions/runs/ext_iwanna_aiwana_level1_baseline.json",
+          "agent_id": "baseline_hold_right",
+          "ticks": 200,
+          "final_score": 133,
+          "deaths": 0,
+          "cleared": false,
+          "player_xy": [213, 139],
+          "determinism_hash": "sha256:43540acd17f5204c0816db801419d8fc7cc7f9e8e3a80cbcac3a9d75d48d35d1",
+          "verified_double_run": true
+        },
+        {
+          "path": "submissions/runs/ext_iwanna_aiwana_level1_reactive_agent.json",
+          "agent_id": "reactive_jump_agent",
+          "ticks": 250,
+          "final_score": 110,
+          "deaths": 1,
+          "cleared": false,
+          "player_xy": [290, 88.00000000000009],
+          "determinism_hash": "sha256:9e18dfce8724c3768597f7488fd58f9b31757c4b90b4641dd71bf0092af8f76a",
+          "verified_double_run": true
+        }
+      ],
+      "blockers": []
+    },
+    {
+      "repo": "PGgamer2/IWBTG.ts",
+      "url": "https://github.com/PGgamer2/IWBTG.ts",
+      "commit_sha": "79859181eca72d7f2c40ab1872a2d13c40374147",
+      "commit_date": "2026-11-23T21:05:42+01:00",
+      "license_spdx": "CC-BY-NC-4.0",
+      "license_text_summary": "Creative Commons Attribution-NonCommercial 4.0 International (LICENSE file present; GitHub API previously reported NOASSERTION).",
+      "language": "TypeScript / Webpack (prebuilt src-js/bundle.js present)",
+      "build_required": false,
+      "node_parse_status": "PASS (node --check src-js/bundle.js succeeded)",
+      "headless_physics_coupling": "TIGHTLY_COUPLED_TO_DOM_AND_RAF",
+      "tick_rate_hz": null,
+      "timestep_model": "variable dt via requestAnimationFrame((timestamp - lastTimestamp) / 1000)",
+      "status": "BLOCKED_NOT_ADAPTED",
+      "blockers": [
+        "Incomplete game: README explicitly states only move/jump/shoot/die are implemented; Game.loadSave() hardcodes new TestLevel() //TODO with no multi-level clear/goal condition.",
+        "Game.update() is tightly coupled to DOM layout and canvas APIs (document.body.offsetWidth, document.body.offsetHeight, document.getElementById('discrete-scale-checkbox').checked, canvas.getContext('2d', ...)).",
+        "Variable-timestep loop driven by requestAnimationFrame and performance.now().",
+        "Non-commercial license (CC-BY-NC-4.0) restricts commercial redistribution/use compared to permissive engines."
+      ]
+    },
+    {
+      "repo": "horizonzzzz/iwanna-gm8-web-engine",
+      "url": "https://github.com/horizonzzzz/iwanna-gm8-web-engine",
+      "commit_sha": "7b73aaa609afb82ff6dc530504b12fcf3d5e7597",
+      "commit_date": "2026-09-11T23:37:10+08:00",
+      "license_spdx": "MIT",
+      "license_text_summary": "MIT License (copyright 2026 iwanna-gm8-web-engine contributors).",
+      "language": "Rust / WebAssembly + React/Vite TypeScript shell",
+      "build_required": true,
+      "node_parse_status": "N/A (no prebuilt .wasm artifact in repo; runtime/scripts/sync-wasm.mjs expects target/wasm32-unknown-unknown/release/iwm_runtime_web.wasm)",
+      "headless_physics_coupling": "RUST_WASM_RUNTIME_UNBUILT",
+      "tick_rate_hz": null,
+      "timestep_model": "Rust iwm-runtime-core / iwm-runtime-web compiled to wasm32-unknown-unknown (not buildable on this host without rustc/cargo).",
+      "status": "BLOCKED_MISSING_TOOLCHAIN",
+      "blockers": [
+        "Host lacks rustc and cargo toolchain required to compile crates/iwm-runtime-web to target/wasm32-unknown-unknown/release/iwm_runtime_web.wasm.",
+        "No prebuilt .wasm or game packages are committed in runtime/public/wasm/ or runtime/public/packages/ (both contain only .gitkeep).",
+        "Requires user-uploaded GM8 .exe/.zip packages parsed by the Rust backend (iwm-detector / iwm-parser) to produce runtime-v1 packages."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "game_id": "game_of_life_gun",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "target-glider-24x24",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "place",
+      2,
+      2
+    ],
+    [
+      "place",
+      2,
+      3
+    ],
+    [
+      "place",
+      3,
+      2
+    ],
+    [
+      "place",
+      3,
+      3
+    ],
+    [
+      "place",
+      5,
+      5
+    ],
+    [
+      "place",
+      5,
+      6
+    ],
+    [
+      "place",
+      6,
+      5
+    ],
+    [
+      "place",
+      6,
+      6
+    ],
+    [
+      "start"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ],
+    [
+      "tick"
+    ]
+  ],
+  "final_score": 0.0,
+  "frames_or_moves": 49,
+  "metric_label": "target_cell_hits",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c863682cfef86d5cb66d5e0b8ef1aaf6d5639b4a7e551714c7595deccedcf151",
+  "agent_id": "static_blocks_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T08:00:25+00:00",
+  "verified_double_run": true,
+  "notes": "Two static 2x2 blocks inside launch zone [1..8]x[1..8] never reaching target zone [14..22]x[14..22].",
+  "extra": {
+    "level_id": "target-glider-24x24",
+    "phase": "run",
+    "seed_cells_placed": 8,
+    "ticks": 40,
+    "target_cell_hits": 0,
+    "peak_target_live": 0,
+    "cumulative_live_all": 320,
+    "first_hit_tick": null,
+    "reached_target": false,
+    "final_live": 8,
+    "policy": "static_blocks_baseline"
+  }
+}

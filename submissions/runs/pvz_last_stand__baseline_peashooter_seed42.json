@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_micro",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "last_stand",
+  "rng_seed": 42,
+  "tick_rate_hz": 10,
+  "actions": [
+    {
+      "tick": 10,
+      "plant": "peashooter",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "tick": 40,
+      "plant": "peashooter",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "tick": 70,
+      "plant": "peashooter",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "tick": 100,
+      "plant": "peashooter",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "tick": 130,
+      "plant": "peashooter",
+      "row": 4,
+      "col": 1
+    }
+  ],
+  "final_score": 520.0,
+  "frames_or_moves": 495,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:6b8339d323701305fa0f76fcb91198bdbe14e247b1e20ad04b6c036c25629230",
+  "agent_id": "baseline_peashooter",
+  "verified_at": "2026-12-25T08:03:33.802503Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_micro run (last_stand, baseline_peashooter).",
+  "extra": {
+    "level_id": "last_stand",
+    "won": false,
+    "tick": 495,
+    "kills": 13,
+    "total_zombies": 22,
+    "sun_remaining": 2500,
+    "sun_spent": 500,
+    "plants_lost": 0,
+    "score": 520
+  }
+}

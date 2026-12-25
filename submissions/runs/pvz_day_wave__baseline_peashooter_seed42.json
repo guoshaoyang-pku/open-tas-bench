@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_micro",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "day_wave",
+  "rng_seed": 42,
+  "tick_rate_hz": 10,
+  "actions": [
+    {
+      "tick": 10,
+      "plant": "peashooter",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "tick": 121,
+      "plant": "peashooter",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "tick": 361,
+      "plant": "peashooter",
+      "row": 1,
+      "col": 1
+    }
+  ],
+  "final_score": 120.0,
+  "frames_or_moves": 399,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0387f3f8a6b4d16bb20698853055ccba38d791db1de805ecb8db51f16c25be95",
+  "agent_id": "baseline_peashooter",
+  "verified_at": "2026-12-25T08:03:33.791572Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_micro run (day_wave, baseline_peashooter).",
+  "extra": {
+    "level_id": "day_wave",
+    "won": false,
+    "tick": 399,
+    "kills": 3,
+    "total_zombies": 13,
+    "sun_remaining": 0,
+    "sun_spent": 300,
+    "plants_lost": 0,
+    "score": 120
+  }
+}
