@@ -1,0 +1,97 @@
+// apps/breakout/src/logic/constants.ts
+var FIELD_W = 480;
+var FIELD_H = 360;
+var STEP_MS = 1e3 / 120;
+var MAX_SUBSTEP_PX = 2;
+var MAX_FRAME_MS = 50;
+var COLS = 12;
+var MAX_ROWS = 9;
+var BRICK_W = 38;
+var BRICK_H = 14;
+var BRICK_LEFT = (FIELD_W - COLS * BRICK_W) / 2;
+var BRICK_TOP = 44;
+var PADDLE_Y = 334;
+var PADDLE_H = 10;
+var PADDLE_W = 68;
+var PADDLE_WIDE_W = 104;
+var PADDLE_KEY_SPEED = 470;
+var PADDLE_POINTER_SPEED = 2400;
+var BALL_R = 4;
+var BASE_SPEED = 230;
+var SPEED_PER_LEVEL = 18;
+var MAX_LEVEL_SPEED = 410;
+var PADDLE_SPEEDUP = 1.015;
+var MAX_SPEEDUP = 1.25;
+var MAX_BOUNCE_ANGLE = 60 * Math.PI / 180;
+var SLOW_FACTOR = 0.7;
+var MAX_BALLS = 8;
+var DROP_CHANCE = 0.14;
+var DROP_SPEED = 95;
+var DROP_W = 22;
+var DROP_H = 10;
+var MAX_DROPS = 3;
+var WIDE_MS = 15e3;
+var SLOW_MS = 12e3;
+var CATCH_MS = 15e3;
+var CATCH_HOLD_MS = 2500;
+var POWERUP_WEIGHTS = [
+  ["wide", 30],
+  ["multi", 25],
+  ["slow", 20],
+  ["catch", 15],
+  ["life", 10]
+];
+var START_LIVES = 3;
+var MAX_LIVES = 6;
+var BANNER_MS = 1600;
+var ROW_POINTS = [80, 70, 60, 50, 40, 30, 20, 10, 10];
+var POWERUP_POINTS = 50;
+var LEVEL_CLEAR_BONUS = 500;
+var levelSpeed = (level) => Math.min(MAX_LEVEL_SPEED, BASE_SPEED + (Math.max(1, level) - 1) * SPEED_PER_LEVEL);
+var paddleWidth = (wideMs) => wideMs > 0 ? PADDLE_WIDE_W : PADDLE_W;
+export {
+  BALL_R,
+  BANNER_MS,
+  BASE_SPEED,
+  BRICK_H,
+  BRICK_LEFT,
+  BRICK_TOP,
+  BRICK_W,
+  CATCH_HOLD_MS,
+  CATCH_MS,
+  COLS,
+  DROP_CHANCE,
+  DROP_H,
+  DROP_SPEED,
+  DROP_W,
+  FIELD_H,
+  FIELD_W,
+  LEVEL_CLEAR_BONUS,
+  MAX_BALLS,
+  MAX_BOUNCE_ANGLE,
+  MAX_DROPS,
+  MAX_FRAME_MS,
+  MAX_LEVEL_SPEED,
+  MAX_LIVES,
+  MAX_ROWS,
+  MAX_SPEEDUP,
+  MAX_SUBSTEP_PX,
+  PADDLE_H,
+  PADDLE_KEY_SPEED,
+  PADDLE_POINTER_SPEED,
+  PADDLE_SPEEDUP,
+  PADDLE_W,
+  PADDLE_WIDE_W,
+  PADDLE_Y,
+  POWERUP_POINTS,
+  POWERUP_WEIGHTS,
+  ROW_POINTS,
+  SLOW_FACTOR,
+  SLOW_MS,
+  SPEED_PER_LEVEL,
+  START_LIVES,
+  STEP_MS,
+  WIDE_MS,
+  levelSpeed,
+  paddleWidth
+};

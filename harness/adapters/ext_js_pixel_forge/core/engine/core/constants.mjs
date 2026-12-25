@@ -1,0 +1,17 @@
+import { TILE, TILE_PX, fromTiles } from "../math/fixed.mjs";
+export const TICK_HZ = 60;
+export const SECONDS_PER_TICK = 1 / TICK_HZ;
+export { TILE, TILE_PX };
+export const LOGICAL_W = 384;
+export const LOGICAL_H = 216;
+export const VIEW_TILES_X = LOGICAL_W / TILE_PX;
+export const VIEW_TILES_Y = LOGICAL_H / TILE_PX;
+export const AREA_MAX_W = 240;
+export const AREA_H = 27;
+export const AREA_VERT_W = 48;
+export const AREA_VERT_MAX_H = 168;
+export const AREA_AXIS_LIMIT = 256;
+export const MAX_ENTITIES = 512;
+export const SCRATCH_SLOTS = 8;
+export const DESPAWN_MARGIN_TILES = 4;
+export const DESPAWN_MARGIN = fromTiles(DESPAWN_MARGIN_TILES);

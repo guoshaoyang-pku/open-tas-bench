@@ -1,0 +1,93 @@
+{
+  "game_id": "ext_js_redux_tetris",
+  "upstream_repo": "https://github.com/davidgtonge/redux-tetris",
+  "commit_sha": "c55c6c84",
+  "level_id": "marathon_500p",
+  "piece_horizon": 500,
+  "runs": [
+    {
+      "file": "ext_js_redux_tetris_baseline_greedy_1ply_seed42.json",
+      "seed": 42,
+      "agent_id": "baseline_greedy_1ply",
+      "final_score": 6065,
+      "lines_cleared": 69,
+      "line_clear_hist": {
+        "1": 55,
+        "2": 7,
+        "3": 0,
+        "4": 0
+      },
+      "pieces_placed": 252,
+      "gameover": true,
+      "frames_or_moves": 7825,
+      "counter_ticks": 3792,
+      "actions_sha256": "sha256:3571d9ecda3ea63ed54e774e5573e6600761dc996973f59c147602fb419ec200",
+      "determinism_hash": "sha256:95d03abee9399299d83f052dd8a969e91d751b88e219bbd2137da08eb8619853",
+      "verified_double_run": true,
+      "elapsed_ms": 116
+    },
+    {
+      "file": "ext_js_redux_tetris_tas_beam32_well_seed42.json",
+      "seed": 42,
+      "agent_id": "tas_beam32_well",
+      "final_score": 14096349,
+      "lines_cleared": 163,
+      "line_clear_hist": {
+        "1": 7,
+        "2": 3,
+        "3": 2,
+        "4": 36
+      },
+      "pieces_placed": 500,
+      "gameover": false,
+      "frames_or_moves": 15257,
+      "counter_ticks": 6588,
+      "actions_sha256": "sha256:15c74a51c3cfbc757a61ff1b71cd6e0d0fb766ee280ac3087b80a1dd575a7679",
+      "determinism_hash": "sha256:b75a848cf32ab24f3ebd1a3373c6152f28048e83eafed610be45dc2c07870499",
+      "verified_double_run": true,
+      "elapsed_ms": 1027
+    },
+    {
+      "file": "ext_js_redux_tetris_baseline_greedy_1ply_seed99.json",
+      "seed": 99,
+      "agent_id": "baseline_greedy_1ply",
+      "final_score": 838585,
+      "lines_cleared": 157,
+      "line_clear_hist": {
+        "1": 118,
+        "2": 11,
+        "3": 3,
+        "4": 2
+      },
+      "pieces_placed": 500,
+      "gameover": false,
+      "frames_or_moves": 15538,
+      "counter_ticks": 7620,
+      "actions_sha256": "sha256:9cb013502ae8cf6982df39a58f40943045b5365b19917ac8869a6248c9cc0396",
+      "determinism_hash": "sha256:041a7951c1e9a39b11c32ae78076e4fc06dcec956e0fec73d41527599c7bd05b",
+      "verified_double_run": true,
+      "elapsed_ms": 178
+    },
+    {
+      "file": "ext_js_redux_tetris_tas_beam32_well_seed99.json",
+      "seed": 99,
+      "agent_id": "tas_beam32_well",
+      "final_score": 13691975,
+      "lines_cleared": 162,
+      "line_clear_hist": {
+        "1": 7,
+        "2": 6,
+        "3": 1,
+        "4": 35
+      },
+      "pieces_placed": 500,
+      "gameover": false,
+      "frames_or_moves": 15336,
+      "counter_ticks": 6600,
+      "actions_sha256": "sha256:fc20e9371bf1f8e5bfff63f97c4ec65e0da12b004cf54f95cf00d4826bda1a80",
+      "determinism_hash": "sha256:27a376f66a8ecaf36beb354041b8b092aa6003a79c96895d78f0a3632884900d",
+      "verified_double_run": true,
+      "elapsed_ms": 1191
+    }
+  ]
+}
