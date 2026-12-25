@@ -1,0 +1,34 @@
+{
+  "game_id": "ext_js_canvas_sidescroller",
+  "upstream_repo": "https://github.com/m2-md/canvas-side-scroller-from-scratch",
+  "upstream_license": "MIT",
+  "commit_sha": "2186b9f4a02c",
+  "tick_rate_hz": 60,
+  "level_id": "breakfast_table",
+  "baseline": {
+    "run_file": "ext_js_canvas_sidescroller_baseline_breakfast_table.json",
+    "agent_id": "baseline_right_jump",
+    "cleared": false,
+    "ticks": 204,
+    "seconds": 3.4,
+    "deaths": 1,
+    "determinism_hash": "sha256:f8c4abd367d1e1f8dfdbba45c3888748e61e973540b3d13d4eb4c019b90ca905",
+    "double_run_verified": true,
+    "actions_rle": "R47 RJ34 R33 RJ34 R56",
+    "elapsed_ms": 2
+  },
+  "tas": {
+    "run_file": "ext_js_canvas_sidescroller_tas_breakfast_table.json",
+    "agent_id": "tas_beam_speedrun_v1",
+    "cleared": true,
+    "ticks": 457,
+    "seconds": 7.6167,
+    "deaths": 0,
+    "determinism_hash": "sha256:1f661c95b1631edac13ab5c7857f83a00beb03bba96a43d5fb0cf4e8e160e406",
+    "double_run_verified": true,
+    "beam_width": 2400,
+    "expanded_nodes": 6397476,
+    "actions_rle": "R58 RJ1 R18 RJ14 R1 RJ1 R1 RJ1 R35 RJ34 R31 RJ12 R1 RJ1 R1 RJ1 R29 RJ8 R1 RJ1 R1 RJ1 R8 RJ20 R1 RJ1 R1 RJ1 R35 RJ1 R1 RJ1 R2 RJ1 R16 RJ27 R39 RJ1 R4 RJ1 R1 RJ1 R42",
+    "elapsed_ms": 11962
+  }
+}

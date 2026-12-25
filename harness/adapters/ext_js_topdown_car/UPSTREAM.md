@@ -1,0 +1,23 @@
+# ext_js_topdown_car
+
+- **Upstream repo**: `ishanmanjrekar/topdown-2d-car-engine`
+- **License**: MIT
+- **Pinned commit SHA**: `6e0abd3895b7`
+- **Source files driven directly** (bundled via upstream `esbuild`, zero physics port):
+  - `src/engine/CarPhysics.ts`
+  - `src/engine/Track.ts`
+  - `src/demo/track/DemoTrack.ts`
+  - `src/stores/useCarConfigStore.ts`
+  - `src/demo/carPresets.ts`
+- **Upstream test suite**: 15/15 passing (`vitest run`)
+- **Fixed timestep**: `60 Hz` (`FIXED_DT = 1 / 60`)
+- **Surface physics**: Mirrors `src/components/game/CarCanvas.tsx` lines 252–267:
+  - `driftFactor = max(0.70, config.driftFactor * surface.gripMultiplier)`
+  - `naturalDrag = Math.pow(config.naturalDrag, surface.dragMultiplier)`
+- **Determinism**:
+  - `Math.random` is wrapped with a seeded `mulberry32` PRNG during `step()` so even off-line `DemoTrack` collision particle/spin paths are 100% deterministic.
+  - All final replays are double-run verified with SHA-256 over the full action sequence and final floating-point state.
+- **Tracks**:
+  - `demo_gp_circuit` (`DemoTrack`, `apex-gt` preset): Motorsport Proving Ground GP loop, standing start at Grid Slot 1 `(-32, 290)` facing North, 3 ordered sectors, avoiding pit wall (`x=-135`), infield trees, autocross cones (`x<=772`), and off-track grass.
+  - `arena_oval_circuit` (`Track`, `apex-gt` preset): Rectangular bounding arena `[-1200, 1200]^2`, standing start at `(-650, 250)` facing North, 3 ordered sectors, 0 wall hits.
+- **Action encoding**: `throttle:steer` string (e.g. `1:0.00`), throttle in `[-1, 1]`, steer quantized to `0.05` steps in `[-1, 1]`.

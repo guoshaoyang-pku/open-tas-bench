@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_arkanoid_mp",
+  "commit_sha": "d10b0dee708a",
+  "level_id": "round_001",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    "0:0:1:0",
+    "1:0:0:0"
+  ],
+  "final_score": 450,
+  "frames_or_moves": 18000,
+  "metric_label": "stage_clear_score_and_ticks",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:929b6d294897beb50dcd7ca67a59fffccc2c52594277031d20de934a0eab75d9",
+  "agent_id": "baseline_center_track_60hz",
+  "verified_at": "2026-12-25T17:41:00.536Z",
+  "verified_double_run": true,
+  "notes": "Guisardo/arkanoid-multiplayer (MIT) Round 1 (Opening Colored) [baseline]: cleared=false, score=450, ticks=18000 (300.00s), misses=0, lives=3/3, rle_actions=2",
+  "extra": {
+    "repo": "Guisardo/arkanoid-multiplayer",
+    "license": "MIT",
+    "stage_title": "Round 1 (Opening Colored)",
+    "round": 1,
+    "cleared": false,
+    "phase": "play",
+    "misses": 0,
+    "lives_remaining": 3,
+    "initial_lives": 3,
+    "initial_destructible": 55,
+    "remaining_destructible": 49,
+    "bricks_broken": 6,
+    "capsules_caught": 0,
+    "boss_hp_remaining": null,
+    "boss_hits": 0,
+    "rle_action_count": 2,
+    "upstream_sim_hashes": {
+      "src/sim/roundSim.ts": "f48dfb8b5a82",
+      "src/sim/collision.ts": "00815f133b24",
+      "src/sim/boss.ts": "f7f93100577b",
+      "src/sim/constants.ts": "ab7c36125340",
+      "src/sim/capsules.ts": "116d0c332328",
+      "src/sim/ballSpeed.ts": "6e321fa0d35f",
+      "src/sim/bolts.ts": "c6e1b268b537"
+    },
+    "zero_miss": true,
+    "replay_verified_double_run": true,
+    "wall_ms": 260
+  }
+}

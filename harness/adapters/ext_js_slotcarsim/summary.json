@@ -1,0 +1,184 @@
+{
+  "game_id": "ext_js_slotcarsim",
+  "repo_url": "https://github.com/cschweda/slotcarsim",
+  "commit_sha": "a92a13b837835f26bb9b06623c7a4cb1b0f93dcd",
+  "license": "MIT",
+  "tick_rate_hz": 120,
+  "seed": 1,
+  "stickiness": "authentic",
+  "target_laps": 3,
+  "generated_at": "2026-12-25T17:38:42Z",
+  "tracks": [
+    {
+      "track": "oval",
+      "display_name": "Classic Oval",
+      "lane_length_m": 2.840641,
+      "baseline": {
+        "file": "ext_js_slotcarsim_oval_ai_d1_baseline.json",
+        "total_ticks": 635,
+        "total_time_sec": 5.291667,
+        "lap_durations_ticks": [
+          215,
+          210,
+          210
+        ],
+        "lap_times_sec": [
+          1.782201,
+          1.748975,
+          1.745561
+        ],
+        "best_lap_ticks": 210,
+        "best_lap_sec": 1.745561,
+        "deslots": 0,
+        "avg_speed_mps": 1.6123,
+        "max_speed_mps": 2.4546,
+        "max_hard_ticks": 0,
+        "determinism_hash": "sha256:dd602a606878d14e70b6d59e1fc4fcc616a5118359148da807fdf2140efe1f42",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_slotcarsim_oval_mpc_beam_tas.json",
+        "solver_source": "mpc_beam_polish_wide_beam_w48",
+        "stage1_mpc_ticks": 543,
+        "stage1_beam_ticks": 542,
+        "total_ticks": 541,
+        "total_time_sec": 4.508333,
+        "lap_durations_ticks": [
+          188,
+          177,
+          176
+        ],
+        "lap_times_sec": [
+          1.555648,
+          1.4724,
+          1.468024
+        ],
+        "best_lap_ticks": 176,
+        "best_lap_sec": 1.468024,
+        "deslots": 0,
+        "avg_speed_mps": 1.8918,
+        "max_speed_mps": 2.8037,
+        "max_hard_ticks": 4,
+        "determinism_hash": "sha256:327c695db1ee54c8b3584b9c1fde35b946d43e5ae6790c578c0dbfb6b44dcdff",
+        "verified_double_run": true
+      },
+      "delta_ticks": -94,
+      "delta_best_lap_ticks": -34,
+      "pct_faster": 14.803
+    },
+    {
+      "track": "figure8",
+      "display_name": "Figure Eight",
+      "lane_length_m": 3.068904,
+      "baseline": {
+        "file": "ext_js_slotcarsim_figure8_ai_d1_baseline.json",
+        "total_ticks": 709,
+        "total_time_sec": 5.908333,
+        "lap_durations_ticks": [
+          242,
+          234,
+          233
+        ],
+        "lap_times_sec": [
+          2.001078,
+          1.949138,
+          1.943834
+        ],
+        "best_lap_ticks": 233,
+        "best_lap_sec": 1.943834,
+        "deslots": 0,
+        "avg_speed_mps": 1.5599,
+        "max_speed_mps": 2.0844,
+        "max_hard_ticks": 0,
+        "determinism_hash": "sha256:a486b666e63866ec74a03e242d61473a9caf2b0a98d4fac107465c177307c8c0",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_slotcarsim_figure8_mpc_beam_tas.json",
+        "solver_source": "mpc_beam_polish_mpc_greedy",
+        "stage1_mpc_ticks": 639,
+        "stage1_beam_ticks": 640,
+        "total_ticks": 637,
+        "total_time_sec": 5.308333,
+        "lap_durations_ticks": [
+          221,
+          209,
+          207
+        ],
+        "lap_times_sec": [
+          1.829015,
+          1.744711,
+          1.72618
+        ],
+        "best_lap_ticks": 207,
+        "best_lap_sec": 1.72618,
+        "deslots": 0,
+        "avg_speed_mps": 1.7344,
+        "max_speed_mps": 2.6329,
+        "max_hard_ticks": 4,
+        "determinism_hash": "sha256:2a52607fbba420fae2fc3b027050a7254864a027b34d6e9d9d5be22af766c870",
+        "verified_double_run": true
+      },
+      "delta_ticks": -72,
+      "delta_best_lap_ticks": -26,
+      "pct_faster": 10.155
+    },
+    {
+      "track": "daytonaSweep",
+      "display_name": "Daytona Sweep",
+      "lane_length_m": 3.755041,
+      "baseline": {
+        "file": "ext_js_slotcarsim_daytonaSweep_ai_d1_baseline.json",
+        "total_ticks": 641,
+        "total_time_sec": 5.341667,
+        "lap_durations_ticks": [
+          220,
+          211,
+          210
+        ],
+        "lap_times_sec": [
+          1.819841,
+          1.758203,
+          1.754194
+        ],
+        "best_lap_ticks": 210,
+        "best_lap_sec": 1.754194,
+        "deslots": 0,
+        "avg_speed_mps": 2.1093,
+        "max_speed_mps": 2.8146,
+        "max_hard_ticks": 0,
+        "determinism_hash": "sha256:ca1d01f47be40e9cd10ed0728c0d18acbf8cd82ef1f587afe7ff9a77f702ef20",
+        "verified_double_run": true
+      },
+      "tas": {
+        "file": "ext_js_slotcarsim_daytonaSweep_mpc_beam_tas.json",
+        "solver_source": "mpc_beam_polish_wide_beam_w48",
+        "stage1_mpc_ticks": 576,
+        "stage1_beam_ticks": 575,
+        "total_ticks": 575,
+        "total_time_sec": 4.791667,
+        "lap_durations_ticks": [
+          200,
+          188,
+          187
+        ],
+        "lap_times_sec": [
+          1.655813,
+          1.561234,
+          1.560324
+        ],
+        "best_lap_ticks": 187,
+        "best_lap_sec": 1.560324,
+        "deslots": 0,
+        "avg_speed_mps": 2.3532,
+        "max_speed_mps": 2.9884,
+        "max_hard_ticks": 4,
+        "determinism_hash": "sha256:2a0e2cd9c8b8f439b74e1ad4ef8a557b79fe100d0b414929ce15e5523c4c7346",
+        "verified_double_run": true
+      },
+      "delta_ticks": -66,
+      "delta_best_lap_ticks": -23,
+      "pct_faster": 10.296
+    }
+  ]
+}

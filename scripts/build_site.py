@@ -82,6 +82,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         "zero_loss",
         "zero_death_clear",
         "completed_lap",
+        "lap_completed",
         "level_cleared",
         "level_completed",
         "solved_by_search",
@@ -111,7 +112,16 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         return True
     if outcome == "landed_cool_spot" and extra.get("landed") is True:
         return True
+    if str(extra.get("final_state") or "").lower() == "win":
+        return True
     if str(extra.get("over") or "").lower() == "done":
+        return True
+    if (
+        isinstance(extra.get("lap_times_sec"), list)
+        and isinstance(extra.get("laps"), (int, float))
+        and extra["laps"] > 0
+        and len(extra["lap_times_sec"]) >= extra["laps"]
+    ):
         return True
 
     # Full-campaign numeric clear counters (honest: require cleared >= total when total is known)

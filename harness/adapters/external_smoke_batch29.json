@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-25T17:30:30Z",
+  "batch": 29,
+  "clone_root": "/tmp/open-tas-ext-batch29",
+  "host": "pro5kvrdma2",
+  "host_smoke_executed": true,
+  "node_version_path": "/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node",
+  "excluded_previous_batches": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28],
+  "dedup_baseline": {
+    "games_json_count": 254,
+    "seen_entries_count": 666
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "cschweda/slotcarsim",
+      "url": "https://github.com/cschweda/slotcarsim",
+      "language": "TypeScript",
+      "genre": "racing/slot-car (120 Hz fixed-dt)",
+      "commit_sha": "a92a13b837835f26bb9b06623c7a4cb1b0f93dcd",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/sim/", "src/sim/world.ts", "src/sim/car/", "src/sim/track/", "src/sim/rng.ts", "src/game/replay.ts"],
+      "rng_clock_coupling": "CLEAN in src/sim/ and src/game/ (enforced by src/sim/purity.test.ts; Math.random only in src/render/environment.ts wood texture)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK; vitest run 40/40 files, 549/549 tests passed (1.45s); build OK; includes determinism.test.ts, purity.test.ts, and headless track tests (Daytona, Figure-8)."
+    },
+    {
+      "rank": 2,
+      "repo": "Guisardo/arkanoid-multiplayer",
+      "url": "https://github.com/Guisardo/arkanoid-multiplayer",
+      "language": "TypeScript",
+      "genre": "physics/timing arcade (Arkanoid brick-breaker, 60 Hz)",
+      "commit_sha": "d10b0dee708ae97d965526e011545ac12d67b3ab",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/sim/", "src/sim/roundSim.ts", "src/sim/collision.ts", "src/sim/ballSpeed.ts", "src/sim/boss.ts", "src/sim/capsules.ts"],
+      "rng_clock_coupling": "CLEAN in src/sim/ (zero Math.random/Date.now/performance.now; uses seeded LCG in bot.ts and attack.ts)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK; vitest run 148/148 files, 2024/2024 tests passed (46.36s). Pure snapshot renderers decoupled from 60 Hz headless sim."
+    },
+    {
+      "rank": 3,
+      "repo": "ZoliQua/Space-Invaders-Game",
+      "url": "https://github.com/ZoliQua/Space-Invaders-Game",
+      "language": "TypeScript",
+      "genre": "shmup / pixel-exact arcade (60 Hz fixed-dt)",
+      "commit_sha": "747c273593801ff0393aa41c9cf1af5a383500ab",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/logic/", "src/logic/game.ts", "src/logic/rng.ts", "src/logic/bunkers.ts", "src/logic/formation.ts", "src/logic/sprites.ts", "src/logic/autopilot.ts"],
+      "rng_clock_coupling": "CLEAN in src/logic/ (zero Math.random/Date.now/performance.now; Date.now only in src/arcade/ stats/session wrappers)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK; vitest run 12/12 files, 87/87 tests passed (2.49s); build OK. Pure step(state, dtMs, input) with 1-bit pixel masks and seeded RNG."
+    },
+    {
+      "rank": 4,
+      "repo": "fazal305/raceforge",
+      "url": "https://github.com/fazal305/raceforge",
+      "language": "JavaScript",
+      "genre": "racing/drift arcade (fixed-dt accumulator)",
+      "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/physics/physics.js", "src/game/collision/collision.js", "src/game/ai/opponentAI.js", "src/game/engine/raceProgress.js", "src/game/tracks/trackGenerator.js"],
+      "rng_clock_coupling": "CLEAN in src/game/ (zero Math.random/Date.now/performance.now)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK; vitest run 7/7 files, 44/44 tests passed (0.79s); build OK."
+    },
+    {
+      "rank": 5,
+      "repo": "m2-md/canvas-side-scroller-from-scratch",
+      "url": "https://github.com/m2-md/canvas-side-scroller-from-scratch",
+      "language": "TypeScript",
+      "genre": "precision platformer / 2D side-scroller",
+      "commit_sha": "2186b9f4a02c4d55e26575d3366a49ad2f0f6110",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/logic.ts", "src/engine/body.ts", "src/engine/collide.ts", "src/engine/vec.ts", "src/engine/world.ts"],
+      "rng_clock_coupling": "CLEAN in src/logic.ts and src/engine/ (performance.now only in src/main.ts render loop)",
+      "smoke_status": "PASS",
+      "smoke_details": "Zero runtime dependencies. npm ci --ignore-scripts OK; vitest run 2/2 files, 18/18 tests passed (1.16s); build OK."
+    },
+    {
+      "rank": 6,
+      "repo": "ishanmanjrekar/topdown-2d-car-engine",
+      "url": "https://github.com/ishanmanjrekar/topdown-2d-car-engine",
+      "language": "TypeScript",
+      "genre": "racing/drift 2D vehicle physics",
+      "commit_sha": "6e0abd3895b7fdbf6dc295a6ed8e7fe1ef6cecb2",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/engine/CarPhysics.ts", "src/engine/Track.ts", "src/engine/RearTouchController.ts", "src/engine/Camera.ts"],
+      "rng_clock_coupling": "CLEAN in CarPhysics.ts/Track.ts/RearTouchController.ts/Camera.ts (Math.random only in ParticleSystem.ts FX)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK; tsc --noEmit OK; vitest run 3/3 files, 15/15 tests passed (0.22s); build OK."
+    }
+  ],
+  "rejected_or_skipped": [
+    {
+      "repo": "moinsen-dev/blockris",
+      "commit_sha": "a0b0de8b6a4481805b57e959bab6dc67df826fbb",
+      "reason": "No LICENSE file / lic=NONE on GitHub API"
+    },
+    {
+      "repo": "manuel-palacio/brickstorm",
+      "commit_sha": "90673e14473430ef16a3b163431dc03d6adc6fd0",
+      "reason": "No LICENSE file / lic=NONE on GitHub API"
+    },
+    {
+      "repo": "NyuxRGB/Touhou-Tales-of-Danmaku",
+      "commit_sha": "166d57edb42e7bf1ec4a6b70bc62e51ae733ce9c",
+      "reason": "MIT verified, but codeload tarball download timed out (curl exit 28) due to large assets"
+    },
+    {
+      "repo": "Minjia-Hu/retro-arcade",
+      "commit_sha": "48894f3846a0627e501eb9c7e7488094170d728a",
+      "reason": "MIT verified, initial tarball truncated; retry skipped due to tool URL policy block"
+    }
+  ]
+}

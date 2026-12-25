@@ -1,0 +1,142 @@
+{
+  "game_id": "ext_js_raceforge",
+  "upstream_repo": "https://github.com/fazal305/raceforge",
+  "commit_sha": "6a8a74989115bcafb1d14ca0e8e03a27d5dc4605",
+  "upstream_license": "MIT",
+  "car_id": "balanced",
+  "tick_rate_hz": 60,
+  "fixed_dt": 0.016666666666666666,
+  "tracks": [
+    {
+      "track_id": "harborline",
+      "difficulty": "Easy",
+      "laps": 3,
+      "track_length": 2625.97,
+      "obstacles": 0,
+      "baseline_ticks": 2080,
+      "baseline_time_sec": 34.6667,
+      "baseline_lap_times_sec": [
+        11.0167,
+        11.8167,
+        11.8333
+      ],
+      "baseline_collisions": 0,
+      "baseline_off_road_ticks": 0,
+      "baseline_max_speed": 215.5,
+      "baseline_avg_speed": 209.46,
+      "baseline_hash": "sha256:069c70b273cb433d79db6cd97ee88c3b11f89b15dd0e9041e2273352c84ac034",
+      "baseline_actions_hash": "sha256:57bda7b165a5e62f59b4aa962b311960e14da4e3ab5d00a3acd61e15b348b5ec",
+      "tas_ticks": 1818,
+      "tas_time_sec": 30.3,
+      "tas_lap_times_sec": [
+        9.8667,
+        10.2667,
+        10.1667
+      ],
+      "tas_collisions": 0,
+      "tas_off_road_ticks": 0,
+      "tas_max_speed": 222.16,
+      "tas_avg_speed": 215.04,
+      "tas_hash": "sha256:539442eca7607e0b571d342af94c59746c8da7a5044aa9304071795f94fcc465",
+      "tas_actions_hash": "sha256:c60e4bfd54eef7004a3b8b224bbacb5a40ec2fb86aa769e9ee1ff9210a01bf16",
+      "time_delta_sec": -4.3667,
+      "tick_delta": -262,
+      "speedup_pct": 12.6,
+      "search_elapsed_sec": 0.585,
+      "nodes_expanded": 284956,
+      "double_run_verified": true,
+      "files": [
+        "ext_js_raceforge_harborline_baseline_ai_vector_seed42.json",
+        "ext_js_raceforge_harborline_tas_mpc_beam_seed42.json"
+      ]
+    },
+    {
+      "track_id": "switchback",
+      "difficulty": "Medium",
+      "laps": 3,
+      "track_length": 2916.15,
+      "obstacles": 1,
+      "baseline_ticks": 2705,
+      "baseline_time_sec": 45.0833,
+      "baseline_lap_times_sec": [
+        14.5167,
+        15.2833,
+        15.2833
+      ],
+      "baseline_collisions": 0,
+      "baseline_off_road_ticks": 288,
+      "baseline_max_speed": 215.43,
+      "baseline_avg_speed": 184.51,
+      "baseline_hash": "sha256:df51d1e803b41bef591b0df88cf482142c777d2eb16f69a005904ecb69d2e037",
+      "baseline_actions_hash": "sha256:da03123d381baef9bdf91c30851ae8daf6a90162acfcaf14e3e3a4b25826dea0",
+      "tas_ticks": 2108,
+      "tas_time_sec": 35.1333,
+      "tas_lap_times_sec": [
+        11.2333,
+        11.8667,
+        12.0333
+      ],
+      "tas_collisions": 0,
+      "tas_off_road_ticks": 0,
+      "tas_max_speed": 222.16,
+      "tas_avg_speed": 215.6,
+      "tas_hash": "sha256:92bffaad6783cccc5d5b279e30c43fd0b231b5475983eb634130d95d91d3df60",
+      "tas_actions_hash": "sha256:7d0d6e62a95185a55819f821d80e7e896c7cfe62184c25d29ec0a36fffb40e4a",
+      "time_delta_sec": -9.95,
+      "tick_delta": -597,
+      "speedup_pct": 22.07,
+      "search_elapsed_sec": 0.718,
+      "nodes_expanded": 337064,
+      "double_run_verified": true,
+      "files": [
+        "ext_js_raceforge_switchback_baseline_ai_vector_seed42.json",
+        "ext_js_raceforge_switchback_tas_mpc_beam_seed42.json"
+      ]
+    },
+    {
+      "track_id": "ironvale",
+      "difficulty": "Hard",
+      "laps": 4,
+      "track_length": 3851.19,
+      "obstacles": 1,
+      "baseline_ticks": 4858,
+      "baseline_time_sec": 80.9667,
+      "baseline_lap_times_sec": [
+        19.1167,
+        20.6167,
+        20.6167,
+        20.6167
+      ],
+      "baseline_collisions": 0,
+      "baseline_off_road_ticks": 981,
+      "baseline_max_speed": 215.24,
+      "baseline_avg_speed": 167.59,
+      "baseline_hash": "sha256:d6dfd3c451dee0fd2d080460676b502d41913ba3ca02f9e4db55b04f55ea8527",
+      "baseline_actions_hash": "sha256:4ca13717f1c083b4e1d70a27b895a5bf9fb11614eb1bf1cbc3ba26d207ab663b",
+      "tas_ticks": 3755,
+      "tas_time_sec": 62.5833,
+      "tas_lap_times_sec": [
+        14.6833,
+        16.05,
+        16.0167,
+        15.8333
+      ],
+      "tas_collisions": 0,
+      "tas_off_road_ticks": 0,
+      "tas_max_speed": 222.16,
+      "tas_avg_speed": 217.51,
+      "tas_hash": "sha256:2889e3ed76dd64054420c1b488d9c9d900f1e5ad7fa5e0860277dbd27224d301",
+      "tas_actions_hash": "sha256:6799e45ffe33cb35a256db3d79bb8378e3fa57e79de77cf6b400eac1938846a2",
+      "time_delta_sec": -18.3833,
+      "tick_delta": -1103,
+      "speedup_pct": 22.7,
+      "search_elapsed_sec": 1.907,
+      "nodes_expanded": 816235,
+      "double_run_verified": true,
+      "files": [
+        "ext_js_raceforge_ironvale_baseline_ai_vector_seed42.json",
+        "ext_js_raceforge_ironvale_tas_mpc_beam_seed42.json"
+      ]
+    }
+  ]
+}
