@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_footballsim",
+  "commit_sha": "ea35bbd3",
+  "level_id": "full_match_20k_this_vs_that",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    "t=0:formation:4-2-4-narrow",
+    "t=0:swap:1:4",
+    "t=0:tempo:attack",
+    "t=8000:formation:4-4-2-low",
+    "t=10000:formation:2-4-4",
+    "t=15000:formation:5-4-1-compact",
+    "t=15000:tempo:defend"
+  ],
+  "final_score": 2,
+  "frames_or_moves": 20000,
+  "metric_label": "goal_diff",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8b96517cf8ea62090e5e72fb96d082cb280d73ae256fb00b6ec0ba2ca7134aab",
+  "agent_id": "tas_v2_deep_tactical_solver",
+  "verified_at": "2026-12-25T20:49:46.876Z",
+  "verified_double_run": true,
+  "notes": "TAS v2 deep tactical sweep (1239 unique candidates on pro5kvrdma2, 48w): v1_winner + swap(1,4)@0 + 4-4-2-low@8000. Delta vs v1: +1. Legal formations, tempo shouts, swaps, and <=3 baseline-skill bench subs only; zero stat/physics edits.",
+  "extra": {
+    "actions_sha256": "sha256:66e0e8af1133b5f1e82c08e7b0c526c04ba0ccb2e3861e387d2d10edadfa0ccf",
+    "ko_team": "ThisTeam",
+    "ht_score": [
+      1,
+      0
+    ],
+    "goals_for": 2,
+    "goals_against": 0,
+    "goal_diff": 2,
+    "result": "win",
+    "our_shots": {
+      "total": 22,
+      "on": 2,
+      "off": 20
+    },
+    "opp_shots": {
+      "total": 11,
+      "on": 2,
+      "off": 9
+    },
+    "our_corners": 0,
+    "opp_corners": 0,
+    "our_freekicks": 0,
+    "opp_freekicks": 0,
+    "our_penalties": 0,
+    "opp_penalties": 0,
+    "our_fouls": 0,
+    "opp_fouls": 0,
+    "subs_used": 0,
+    "applied_subs": [],
+    "avg_fitness_end": 28.35,
+    "half_ticks": 10000,
+    "total_ticks": 20000
+  }
+}
