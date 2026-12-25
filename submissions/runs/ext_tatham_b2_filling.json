@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-filling",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-13x9-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "s416614188181344664433888834661413141813331413144455537744339915511771419919133667715199997366744553177776644155331771"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7573c3ea1fc3c086ae72836b3df5fbe6f92717d2568fd159555e4b055dceaad3",
+  "agent_id": "tatham_native_c_solver:filling",
+  "verified_at": "2026-12-25T08:57:36Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against fillingsolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "filling",
+    "params": "13x9",
+    "generated_game_id": "13x9:010010100101004600000000000001413101813031010140005030000300010011001410910130060710100000306004503170000000100001001",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "4440be6816b99b81a404166190dead294bfe666e9f10cf6491be8755f2e6f406",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "f1bca73656555ef81312814d1f7fa9a411bf211e7b3291012a355ed3ec54237c",
+    "solver_stdout_sha256": "e934535de0f09d111d259112c6a4ade0a2ed6799785ed72c59e9601b027454d7",
+    "gen_time_ms": 345.09,
+    "gen_run2_time_ms": 6.46,
+    "solver_time_ms": 337.74,
+    "solver_run2_time_ms": 2.46,
+    "gen_binary_bytes": 58408,
+    "solver_binary_bytes": 58416
+  }
+}

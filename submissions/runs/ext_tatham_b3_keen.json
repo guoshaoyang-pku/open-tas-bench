@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-keen",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-6-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S641253154326536412213645462531325164"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:488415c4c56f15dcf91dfe1979b31bcd0070b37b791cbf06c22b277f13193b70",
+  "agent_id": "tatham_native_c_solver:keen",
+  "verified_at": "2026-12-25T09:01:08Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against keensolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "keen",
+    "params": "6",
+    "generated_game_id": "6:a4__aa__aa_a7_11a_3a_3aa_,s2a3m15m15s1m72d2d3d2d3s2s4a8a8m6a6s2",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "8608e972697408a7bc23c7f99c2725195ff388d5584e7940896ae5902e082c1d",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "4bf75900d374167a6c7c9470e1dabd247cf866f355bc7cf032b85e3c608d3c35",
+    "solver_stdout_sha256": "c4d8015ef0ab43d8065b9a2b266240496ccf6203cb7c49abfafe2532cbaef5a7",
+    "gen_time_ms": 332.13,
+    "gen_run2_time_ms": 3.25,
+    "solver_time_ms": 345.66,
+    "solver_run2_time_ms": 2.21,
+    "gen_binary_bytes": 93960,
+    "solver_binary_bytes": 94312
+  }
+}

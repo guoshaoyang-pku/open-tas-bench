@@ -1,0 +1,384 @@
+{
+  "generated_at": "2026-12-25T16:59:00+08:00",
+  "batch": 5,
+  "clone_root": "/tmp/open-tas-ext-batch5",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "3.14.7 (/opt/homebrew/bin/python3)",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "npm": "11.16.0",
+      "clang": "/usr/bin/clang",
+      "gcc": "/usr/bin/gcc",
+      "g++": "/usr/bin/g++",
+      "make": "/usr/bin/make",
+      "sdl2-config": "/opt/homebrew/bin/sdl2-config",
+      "dotnet": "/usr/bin/dotnet",
+      "java": "stub_only (/usr/bin/java - Unable to locate a Java Runtime)",
+      "javac": "stub_only (/usr/bin/javac - Unable to locate a Java Runtime)"
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "excluded_batch3_repos": [
+    "jakesgordon/javascript-racer",
+    "jakesgordon/javascript-tetris",
+    "phoboslab/underrun",
+    "dmcinnes/HTML5-Asteroids",
+    "Fragsurf/airaccel",
+    "nullpomino/nullpomino"
+  ],
+  "excluded_batch4_repos": [
+    "taniarascia/sokoban",
+    "jakesgordon/javascript-breakout",
+    "ghewgill/puzzles",
+    "patorjk/JavaScript-Snake",
+    "iamkun/tower_game",
+    "js13kGames/13th-floor"
+  ],
+  "repos": [
+    {
+      "repo": "js13kGames/xx142-b2exe",
+      "url": "https://github.com/js13kGames/xx142-b2exe",
+      "language": "JavaScript",
+      "genre": "js13k Sci-Fi Action Runner",
+      "stars_in_catalog": 2,
+      "commit_sha": "e85923f5728742cd462c958a7b25f72ec385d7ca",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0",
+        "npm 11.16.0"
+      ],
+      "host_deps_missing": [
+        "WebGL/Canvas Draw and Sounds stubs (or headless Chromium) for full rendering"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 26/26 .js files",
+        "rng_timer_scan_all": {
+          "math_random": 2,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 3,
+          "timers": 3
+        },
+        "rng_timer_scan_game_only": {
+          "math_random": 0,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 3,
+          "notes": "Zero Math.random/Date.now/performance.now in src/ (excluding jsfxr.min.js, scripts/, levels-compiler/)."
+        },
+        "headless_vm_test": "Passed in Node VM loading settings.js, math.js, vectors.js, collision.js, levels.js, level.js, player.js, ghost.js, game.js with noop Draw/Sounds/DOM stubs, stepping p.move(btn) for 120 ticks on levels[0]",
+        "run1_seqA": {
+          "ticks": 120,
+          "pos": {
+            "x": 501.9,
+            "y": 716
+          },
+          "last": [
+            119,
+            501.9,
+            716,
+            0,
+            0
+          ],
+          "sha256": "b4b4193c476fe54c735d1360a17a814b31dfba7d9583c75078204fabb1a4d6d8"
+        },
+        "run2_seqA": {
+          "ticks": 120,
+          "pos": {
+            "x": 501.9,
+            "y": 716
+          },
+          "last": [
+            119,
+            501.9,
+            716,
+            0,
+            0
+          ],
+          "sha256": "b4b4193c476fe54c735d1360a17a814b31dfba7d9583c75078204fabb1a4d6d8"
+        },
+        "run3_seqB": {
+          "ticks": 120,
+          "pos": {
+            "x": 501.9,
+            "y": 708.0471
+          },
+          "last": [
+            119,
+            501.9,
+            708.0471,
+            0,
+            0
+          ],
+          "sha256": "3fefe8f1e86e946d848b83c5b1dcd670727fb36bac0045e2ce8a43de080b6bdf"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Fixed-tick (settings_tps) simulation with built-in Ghost replay history (history[currentTick] = player.move(buttons)). Zero RNG or wall-clock calls in gameplay src/; ideal TAS action-runner adapter.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "giotiskl/Canvas-Bird",
+      "url": "https://github.com/giotiskl/Canvas-Bird",
+      "language": "JavaScript",
+      "genre": "Flappy-Bird Clone",
+      "stars_in_catalog": 6,
+      "commit_sha": "9337781a4d4f9da7aa9d6c652bd559f5df907a68",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "minimal DOM/Canvas/Image/Audio stubs for headless runs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (app.js, 315 lines)",
+        "rng_timer_scan_game_only": {
+          "math_random": 1,
+          "date_now": 4,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 0,
+          "notes": "Math.random at app.js:23; Date.now at app.js:85,88,109,149; rAF at app.js:208."
+        },
+        "headless_vm_test": "Passed in Node VM with stubbed Canvas/Image/Audio, seeded LCG Math.random, virtualized Date.now (+34ms/frame), manual rAF stepping for 90 frames",
+        "run1_seed42_seqA": {
+          "seed": 42,
+          "jump_frames": [
+            10,
+            30,
+            50,
+            70
+          ],
+          "frames": 90,
+          "player_y": -125.75,
+          "player_v": 3,
+          "sha256": "e48426f9aabfe5d555f206fe7d59443ff67e0843e3828f54798848ee91d4d7f1"
+        },
+        "run2_seed42_seqA": {
+          "seed": 42,
+          "jump_frames": [
+            10,
+            30,
+            50,
+            70
+          ],
+          "frames": 90,
+          "player_y": -125.75,
+          "player_v": 3,
+          "sha256": "e48426f9aabfe5d555f206fe7d59443ff67e0843e3828f54798848ee91d4d7f1"
+        },
+        "run3_seed99_seqB": {
+          "seed": 99,
+          "jump_frames": [
+            15,
+            45
+          ],
+          "frames": 90,
+          "player_y": -157,
+          "player_v": 0.75,
+          "sha256": "4677610abb764d9fb5bd7fb737e0744145808485bfff2fe4242a8079fa09495a"
+        },
+        "det_match_same_seed_input": true,
+        "diverged_diff_seed_input": true
+      },
+      "determinism_notes": "Self-contained 315-line single-file game. Deterministic with seeded Math.random and virtualized Date.now; one minor quirk is player object is implicitly global (no var).",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "ctbot000/rhythm-game",
+      "url": "https://github.com/ctbot000/rhythm-game",
+      "language": "JavaScript",
+      "genre": "Browser Lane Rhythm Game",
+      "stars_in_catalog": 1,
+      "commit_sha": "1a42d2e082cdf3890b4fca886484973db49df0e2",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Web Audio API and DOM stubs (or headless Chromium) for live audio/UI loop in js/audio.js and js/game.js"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 6/6 .js files",
+        "rng_timer_scan_game_only": {
+          "math_random": 8,
+          "date_now": 1,
+          "performance_now": 11,
+          "request_animation_frame": 2,
+          "timers": 3,
+          "notes": "js/chart.js and js/songs.js have 0 RNG/timer/clock calls; RNG is confined to js/audio.js (3) and js/game.js (5)."
+        },
+        "headless_vm_test": "Passed via native Node ES module import of js/songs.js (renderSong) and js/chart.js (buildChart, DIFFICULTIES, judgeFor, noteValue, gradeFor) across 4 built-in songs (cherry-byte, neon-drive, glass-rain, midnight-protocol)",
+        "run1_cherry_hard": {
+          "song_id": "cherry-byte",
+          "diff_id": "hard",
+          "bpm": 100,
+          "note_count": 432,
+          "sha256": "43d645d61b2bc6cbdc8758c587ec27cbc40f8fd6a845841f82b453f928711f82"
+        },
+        "run2_cherry_hard": {
+          "song_id": "cherry-byte",
+          "diff_id": "hard",
+          "bpm": 100,
+          "note_count": 432,
+          "sha256": "43d645d61b2bc6cbdc8758c587ec27cbc40f8fd6a845841f82b453f928711f82"
+        },
+        "run3_cherry_normal": {
+          "song_id": "cherry-byte",
+          "diff_id": "normal",
+          "bpm": 100,
+          "note_count": 243,
+          "sha256": "0bdcc290ef893b020390e8226a38a23bb2aa22e4134bff640010344649ad1487"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Pure ES module chart generation and scoring (judgeFor, comboMultiplier, noteValue, gradeFor) are 100% deterministic with zero external deps. Only the live play loop uses performance.now() and Web Audio.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "StrykerKKD/SpaceInvaders",
+      "url": "https://github.com/StrykerKKD/SpaceInvaders",
+      "language": "JavaScript",
+      "genre": "Classic Arcade Space Invaders",
+      "stars_in_catalog": 103,
+      "commit_sha": "6de3f7cfe5ec0cc07e8a437bd80af7b6246c3c1d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "headless Chromium or Phaser/DOM/Canvas/AMD shims to boot vendored phaser-no-physics.min.js"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 16/16 .js files",
+        "rng_timer_scan_all": {
+          "math_random": 22,
+          "date_now": 14,
+          "performance_now": 0,
+          "request_animation_frame": 20,
+          "timers": 14
+        },
+        "rng_timer_scan_game_only": {
+          "math_random": 0,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 0,
+          "notes": "All 22 Math.random, 14 Date.now, 20 rAF, and 14 timer hits are inside vendored phaser-no-physics.min.js / require.js / built bundles."
+        }
+      },
+      "determinism_notes": "Game logic modules (Aliens.js, Player.js, Bullets.js, Explosions.js, HUD.js, Level.js) contain zero direct RNG or clock calls, delegating loop/timing to vendored Phaser.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "js13kGames/radius-raid",
+      "url": "https://github.com/js13kGames/radius-raid",
+      "language": "JavaScript",
+      "genre": "High-Energy Radial Space Shooter",
+      "stars_in_catalog": 0,
+      "commit_sha": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "DOM/Canvas/Audio/localStorage stubs (or headless Chromium) for headless simulation"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 17/17 .js files",
+        "rng_timer_scan_all": {
+          "math_random": 8,
+          "date_now": 2,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 1
+        },
+        "rng_timer_scan_game_only": {
+          "math_random": 6,
+          "date_now": 2,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 1,
+          "notes": "Excluding vendored jsfxr.js. RNG via $.util.rand (js/util.js:14), definitions.js:345,441, game.js:926, particleemitter.js:10,11; Date.now at game.js:759,1069."
+        }
+      },
+      "determinism_notes": "Clean modular global-namespace ($) vanilla JS shmup with zero build step or npm deps. Very straightforward to wrap with seeded Math.random, virtualized Date.now, and stubbed Canvas.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "fabiottini/ricochet-robot",
+      "url": "https://github.com/fabiottini/ricochet-robot",
+      "language": "JavaScript",
+      "genre": "Sliding-Robot Board Puzzle",
+      "stars_in_catalog": 0,
+      "commit_sha": "345679d179020e06381f28c9a86580777d7656de",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "jQuery/DOM stubs (or headless Chromium) and decoupling from timerManager.js UI timers"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 12/12 .js files",
+        "rng_timer_scan_all": {
+          "math_random": 4,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 21
+        },
+        "rng_timer_scan_game_only": {
+          "math_random": 2,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 13,
+          "notes": "Excluding vendored jquery.js. Math.random at js/generic.js:197,207; 0 Date.now/performance.now/rAF; timers mainly in js/robotComunication.js (6+)."
+        }
+      },
+      "determinism_notes": "Turn-based sliding-robot puzzle with zero Date.now/performance.now calls. Board/robot logic lives in robotManager.js and tableManager.js, coupled to DOM via vendored jquery.js.",
+      "integration_effort": "medium"
+    }
+  ]
+}

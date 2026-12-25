@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-unruly",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-8x8-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S0011010111001010011001011001101010100101010110101010010101011010"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:89b8d03e222538ffdcfe9ac7235d9d05c5dde1f29a9598f39f981345b3904ea4",
+  "agent_id": "tatham_native_c_solver:unruly",
+  "verified_at": "2026-12-25T08:57:41Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against unrulysolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "unruly",
+    "params": "8x8",
+    "generated_game_id": "8x8:gBACgaCAHdCcDDbbAah",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "a3f67fe98ef492b6205fae870c0547079d77ea50d262b3ee6d889c3208674f80",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "fad0ae3bb8fac35a47fb50374d94ae7afc0ad29d8443276ea598bef85dd94edc",
+    "solver_stdout_sha256": "15229a2d88b04f63784564175f260d35446c8f32fe7a5a128007da1986cd04a1",
+    "gen_time_ms": 357.04,
+    "gen_run2_time_ms": 2.72,
+    "solver_time_ms": 339.73,
+    "solver_run2_time_ms": 2.52,
+    "gen_binary_bytes": 56104,
+    "solver_binary_bytes": 56560
+  }
+}

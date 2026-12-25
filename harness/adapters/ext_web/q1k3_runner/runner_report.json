@@ -1,0 +1,510 @@
+{
+  "schema": "open-tas-bench/q1k3-deterministic-runner/1.0",
+  "checked_at": "2026-12-25T08:58:23.219Z",
+  "upstream_repo": "phoboslab/q1k3",
+  "commit_sha": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "repo_dir": "/tmp/open-tas-external-check/q1k3",
+  "build_dir": "/tmp/q1k3-ext-smoke-build",
+  "rng_seed": 1362185011,
+  "tick_rate_hz": 60,
+  "horizon_frames": 240,
+  "puppeteer_resolved": "/Users/guoshaoyang/.npm/_npx/4b4c857f6efdfb61/node_modules/puppeteer/lib/puppeteer/puppeteer.js",
+  "emitted_files": [
+    "/Users/guoshaoyang/Desktop/workdir/open-tas-bench/submissions/runs/ext_q1k3_baseline_noop.json",
+    "/Users/guoshaoyang/Desktop/workdir/open-tas-bench/submissions/runs/ext_q1k3_scripted_advance_shoot.json"
+  ],
+  "tapes": {
+    "baseline_noop": {
+      "name": "baseline_noop",
+      "sim_verified_double_run": true,
+      "sim_final_match": true,
+      "sim_trajectory_match": true,
+      "first_sim_drift_frame": -1,
+      "rng_match": true,
+      "timers_match": true,
+      "pixel_verified_double_run": true,
+      "pixel_final_match": true,
+      "first_pixel_drift_frame": -1,
+      "pixel_checkpoints_run1": [
+        {
+          "frame": 1,
+          "sha256": "sha256:2a789807329594af15d278ce9f3a6a4f09dc2f5b8b099366d17a8b354f11df7a",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2053,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.91,
+            23.74,
+            4.59
+          ]
+        },
+        {
+          "frame": 60,
+          "sha256": "sha256:95fd5266310c7e557dc668128d6819087109059a7e6d8304fb4d0b79858d2f5e",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            72.3,
+            24.21,
+            4.77
+          ]
+        },
+        {
+          "frame": 120,
+          "sha256": "sha256:0228824f22df0b322c8d6bd61705e7d7c5edf5f14238c3b181ead45266260b1e",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2056,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.9,
+            23.35,
+            4.24
+          ]
+        },
+        {
+          "frame": 180,
+          "sha256": "sha256:8c2536cadf64a3074114d83853e5497c03131c5ab2a7d723fd021660875d5539",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            72.28,
+            24.19,
+            4.77
+          ]
+        },
+        {
+          "frame": 240,
+          "sha256": "sha256:1a0527bbd36fcb404520e2b4d1a649dafffc13fa26a639593b489f3574e56dab",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2056,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.9,
+            23.34,
+            4.24
+          ]
+        }
+      ],
+      "pixel_checkpoints_run2": [
+        {
+          "frame": 1,
+          "sha256": "sha256:2a789807329594af15d278ce9f3a6a4f09dc2f5b8b099366d17a8b354f11df7a",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2053,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.91,
+            23.74,
+            4.59
+          ]
+        },
+        {
+          "frame": 60,
+          "sha256": "sha256:95fd5266310c7e557dc668128d6819087109059a7e6d8304fb4d0b79858d2f5e",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            72.3,
+            24.21,
+            4.77
+          ]
+        },
+        {
+          "frame": 120,
+          "sha256": "sha256:0228824f22df0b322c8d6bd61705e7d7c5edf5f14238c3b181ead45266260b1e",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2056,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.9,
+            23.35,
+            4.24
+          ]
+        },
+        {
+          "frame": 180,
+          "sha256": "sha256:8c2536cadf64a3074114d83853e5497c03131c5ab2a7d723fd021660875d5539",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            72.28,
+            24.19,
+            4.77
+          ]
+        },
+        {
+          "frame": 240,
+          "sha256": "sha256:1a0527bbd36fcb404520e2b4d1a649dafffc13fa26a639593b489f3574e56dab",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2056,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.9,
+            23.34,
+            4.24
+          ]
+        }
+      ],
+      "run1": {
+        "wall_ms": 2216.9,
+        "fps": 108.26,
+        "frames": 240,
+        "page_errors": [],
+        "console_errors": [],
+        "http_errors": [],
+        "run_frame_is_game_run": true,
+        "asset_counts": {
+          "maps": 2,
+          "models": 8
+        },
+        "rng_after_start": 385439,
+        "rng_final": 393998,
+        "raf_executed": 242,
+        "timers_fired": 0,
+        "pending_timers": 0,
+        "shots_detected": 0,
+        "start_state_hash": "sha256:b496b83207d1b3d50111f7904ccc8d214d04b1ecc83d4729a389c9311e0bb2a4",
+        "sim_final_hash": "sha256:397476aea9ef143a637f04f60e47d3fce8cc4fb1110f1245bf91523a1438eb72",
+        "sim_trajectory_hash": "sha256:273c44b835c31ce977156515ad94be38b3dc3fe4102c1a26583c03d58a99578d",
+        "pixel_final_hash": "sha256:1a0527bbd36fcb404520e2b4d1a649dafffc13fa26a639593b489f3574e56dab",
+        "start_player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 720,
+          "z": 96,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": 0,
+          "az": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 0,
+          "can_jump": 0,
+          "can_shoot_at": 0,
+          "weapon_index": 0,
+          "bob": 0,
+          "stepped_up_at": 0
+        },
+        "final_player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 712,
+          "z": 96,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 0,
+          "weapon_index": 0,
+          "bob": 0,
+          "stepped_up_at": 0
+        },
+        "start_enemy_alive": 40,
+        "final_enemy_alive": 40,
+        "start_entity_count": 91,
+        "final_entity_count": 91,
+        "final_game_time": 3.9993333333333334,
+        "pos_delta": [
+          0,
+          -8,
+          0
+        ],
+        "dist_moved_xz": 0
+      },
+      "run2": {
+        "wall_ms": 2166.97,
+        "fps": 110.75,
+        "sim_final_hash": "sha256:397476aea9ef143a637f04f60e47d3fce8cc4fb1110f1245bf91523a1438eb72",
+        "sim_trajectory_hash": "sha256:273c44b835c31ce977156515ad94be38b3dc3fe4102c1a26583c03d58a99578d",
+        "pixel_final_hash": "sha256:1a0527bbd36fcb404520e2b4d1a649dafffc13fa26a639593b489f3574e56dab",
+        "rng_final": 393998,
+        "timers_fired": 0,
+        "shots_detected": 0,
+        "dist_moved_xz": 0,
+        "page_errors": [],
+        "console_errors": [],
+        "http_errors": []
+      }
+    },
+    "scripted_advance_shoot": {
+      "name": "scripted_advance_shoot",
+      "sim_verified_double_run": true,
+      "sim_final_match": true,
+      "sim_trajectory_match": true,
+      "first_sim_drift_frame": -1,
+      "rng_match": true,
+      "timers_match": true,
+      "pixel_verified_double_run": true,
+      "pixel_final_match": true,
+      "first_pixel_drift_frame": -1,
+      "pixel_checkpoints_run1": [
+        {
+          "frame": 1,
+          "sha256": "sha256:1dcf65c59fa4caf185b80d08cd488c539fc318698c2ce0efc966117efbf40411",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2053,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.89,
+            23.74,
+            4.59
+          ]
+        },
+        {
+          "frame": 60,
+          "sha256": "sha256:9112383012d448c5c3661a03a6a3f58c8dbdc8c24a7ba8a98fb8f2e6837652b1",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2052,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            95.67,
+            65.91,
+            28.07
+          ]
+        },
+        {
+          "frame": 120,
+          "sha256": "sha256:0a53771ede5ee5b908cb62d297985eb2af7b2343efc56c0069b631a5c0f937f2",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            67.46,
+            44.06,
+            18.64
+          ]
+        },
+        {
+          "frame": 180,
+          "sha256": "sha256:642e6923b5795bb9e87a3f41dc84770f42f321542fc48e91bbbcc2fee7582484",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2040,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            76.41,
+            48.97,
+            18.68
+          ]
+        },
+        {
+          "frame": 240,
+          "sha256": "sha256:8f1b4055ecaf23e2f8c4407eb41911e9ed567992ac6c8ccd3ab765f1885dec65",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2044,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            67.35,
+            42.36,
+            15.6
+          ]
+        }
+      ],
+      "pixel_checkpoints_run2": [
+        {
+          "frame": 1,
+          "sha256": "sha256:1dcf65c59fa4caf185b80d08cd488c539fc318698c2ce0efc966117efbf40411",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2053,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            70.89,
+            23.74,
+            4.59
+          ]
+        },
+        {
+          "frame": 60,
+          "sha256": "sha256:9112383012d448c5c3661a03a6a3f58c8dbdc8c24a7ba8a98fb8f2e6837652b1",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2052,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            95.67,
+            65.91,
+            28.07
+          ]
+        },
+        {
+          "frame": 120,
+          "sha256": "sha256:0a53771ede5ee5b908cb62d297985eb2af7b2343efc56c0069b631a5c0f937f2",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2057,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            67.46,
+            44.06,
+            18.64
+          ]
+        },
+        {
+          "frame": 180,
+          "sha256": "sha256:642e6923b5795bb9e87a3f41dc84770f42f321542fc48e91bbbcc2fee7582484",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2040,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            76.41,
+            48.97,
+            18.68
+          ]
+        },
+        {
+          "frame": 240,
+          "sha256": "sha256:8f1b4055ecaf23e2f8c4407eb41911e9ed567992ac6c8ccd3ab765f1885dec65",
+          "width": 320,
+          "height": 180,
+          "gl_error": 0,
+          "non_black_sampled": 2044,
+          "sampled_pixels": 2058,
+          "avg_rgb": [
+            67.35,
+            42.36,
+            15.6
+          ]
+        }
+      ],
+      "run1": {
+        "wall_ms": 2153.61,
+        "fps": 111.44,
+        "frames": 240,
+        "page_errors": [],
+        "console_errors": [],
+        "http_errors": [],
+        "run_frame_is_game_run": true,
+        "asset_counts": {
+          "maps": 2,
+          "models": 8
+        },
+        "rng_after_start": 385439,
+        "rng_final": 394360,
+        "raf_executed": 242,
+        "timers_fired": 8,
+        "pending_timers": 0,
+        "shots_detected": 4,
+        "start_state_hash": "sha256:b496b83207d1b3d50111f7904ccc8d214d04b1ecc83d4729a389c9311e0bb2a4",
+        "sim_final_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+        "sim_trajectory_hash": "sha256:e93e8614ac8e221759fa7888dea691d9ff3317c68fd631685be961ae2ef68cb1",
+        "pixel_final_hash": "sha256:8f1b4055ecaf23e2f8c4407eb41911e9ed567992ac6c8ccd3ab765f1885dec65",
+        "start_player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 720,
+          "z": 96,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": 0,
+          "az": 0,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 100,
+          "on_ground": 0,
+          "can_jump": 0,
+          "can_shoot_at": 0,
+          "weapon_index": 0,
+          "bob": 0,
+          "stepped_up_at": 0
+        },
+        "final_player": {
+          "dead": 0,
+          "x": 1088,
+          "y": 648.333333333333,
+          "z": 1139.6427674234649,
+          "vx": 0,
+          "vy": 0,
+          "vz": 0,
+          "ax": 0,
+          "ay": -1200,
+          "az": 3000,
+          "yaw": 0,
+          "pitch": 0,
+          "health": 96,
+          "on_ground": 1,
+          "can_jump": 1,
+          "can_shoot_at": 4.082666666666667,
+          "weapon_index": 0,
+          "bob": 70.3199999999997,
+          "stepped_up_at": 0
+        },
+        "start_enemy_alive": 40,
+        "final_enemy_alive": 40,
+        "start_entity_count": 91,
+        "final_entity_count": 96,
+        "final_game_time": 3.9993333333333334,
+        "pos_delta": [
+          0,
+          -71.6667,
+          1043.6428
+        ],
+        "dist_moved_xz": 1043.6428
+      },
+      "run2": {
+        "wall_ms": 2195.12,
+        "fps": 109.33,
+        "sim_final_hash": "sha256:8df0e008e5858d65ef053c8c00e49086e7877bb82090437addeb3510f7184ce7",
+        "sim_trajectory_hash": "sha256:e93e8614ac8e221759fa7888dea691d9ff3317c68fd631685be961ae2ef68cb1",
+        "pixel_final_hash": "sha256:8f1b4055ecaf23e2f8c4407eb41911e9ed567992ac6c8ccd3ab765f1885dec65",
+        "rng_final": 394360,
+        "timers_fired": 8,
+        "shots_detected": 4,
+        "dist_moved_xz": 1043.6428,
+        "page_errors": [],
+        "console_errors": [],
+        "http_errors": []
+      }
+    }
+  }
+}

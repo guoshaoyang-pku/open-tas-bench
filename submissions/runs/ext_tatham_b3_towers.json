@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-towers",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-5-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S5421343521321451543221354"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:75bf621f6fba12f3e4628f4371339d618901fb78957a2dc68faa777b37443c5c",
+  "agent_id": "tatham_native_c_solver:towers",
+  "verified_at": "2026-12-25T09:01:11Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against towerssolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "towers",
+    "params": "5",
+    "generated_game_id": "5:1/2/2/4/2/4/2/3/1/2/1/2/3/2/3/3/3/1/4/2",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "907e414f7883477aa78be43fdf40737cd57629ea6394f6a79c6a18239b9057d5",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "68702bef1c2d8092e74f41c40d0913ae6458847fa3e347e5c3d90c18d1f0ff97",
+    "solver_stdout_sha256": "201495f7ecd294dd52761bb75723bf415861bb38df01363ce1e20da8593bd002",
+    "gen_time_ms": 386.5,
+    "gen_run2_time_ms": 2.49,
+    "solver_time_ms": 332.53,
+    "solver_run2_time_ms": 2.27,
+    "gen_binary_bytes": 92536,
+    "solver_binary_bytes": 93040
+  }
+}
