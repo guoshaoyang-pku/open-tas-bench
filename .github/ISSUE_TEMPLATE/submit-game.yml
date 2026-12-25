@@ -1,0 +1,107 @@
+name: Submit a Game
+description: Nominate a new verified open-source game for open-tas-bench
+title: "[Game]: "
+labels: ["game-submission", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for nominating a game for **open-tas-bench**!
+        Only open-source games with publicly accessible source code are accepted.
+        Note: While this repository is **PRIVATE**, direct submission requires collaborator access.
+  - type: input
+    id: name
+    attributes:
+      label: Game Name
+      placeholder: "e.g. DDNet"
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      description: GitHub, GitLab, Codeberg, SourceForge, or Gitea URL
+      placeholder: "owner/repo or full HTTPS URL"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "Platformers / Climbers / Rage"
+        - "Racing / Time-Trial / Movement / Physics-Sport"
+        - "Puzzle / Sokoban / Logic / Combinatorial"
+        - "Action / Bullet-Hell / Boss-Rush / Roguelike"
+        - "Web / HTML5 / JS / TS / WASM"
+        - "Godot / LÖVE / Pygame / Rust"
+        - "Strategy / Factory / Tycoon / Tactics / 4X"
+        - "Rhythm / Arena-FPS / Sandbox / Arcade / RPG"
+    validations:
+      required: true
+  - type: dropdown
+    id: license_tier
+    attributes:
+      label: License Tier
+      options:
+        - permissive
+        - copyleft
+        - asset_restricted
+    validations:
+      required: true
+  - type: input
+    id: license_detail
+    attributes:
+      label: License & Asset Notes
+      placeholder: "e.g. MIT (code) / CC-BY-SA (assets)"
+    validations:
+      required: true
+  - type: input
+    id: language_engine
+    attributes:
+      label: Language / Engine
+      placeholder: "e.g. C++ / SDL2 / OpenGL"
+    validations:
+      required: true
+  - type: input
+    id: genre
+    attributes:
+      label: Genre
+      placeholder: "e.g. Precision 2D Platformer"
+    validations:
+      required: true
+  - type: textarea
+    id: optimization_objective
+    attributes:
+      label: Optimization Objective
+      placeholder: "e.g. Minimize map completion ticks (50 Hz)"
+    validations:
+      required: true
+  - type: textarea
+    id: tas_replay_support
+    attributes:
+      label: Replay / Headless / TAS Support
+      placeholder: "Built-in demo recorder, libTAS compatibility, headless CLI, etc."
+    validations:
+      required: true
+  - type: textarea
+    id: determinism_notes
+    attributes:
+      label: Determinism Notes
+      placeholder: "Fixed tick rate, RNG seeding, floating-point caveats..."
+    validations:
+      required: true
+  - type: dropdown
+    id: spectator_appeal
+    attributes:
+      label: Spectator Appeal (1-5)
+      options: ["1", "2", "3", "4", "5"]
+    validations:
+      required: true
+  - type: input
+    id: spectator_reason
+    attributes:
+      label: Why is it fun to watch?
+      placeholder: "Crisp movement, high-speed skips, emergent combos..."
+    validations:
+      required: true

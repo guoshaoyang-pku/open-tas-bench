@@ -1,0 +1,90 @@
+[
+  {
+    "name": "libTAS",
+    "host": "github",
+    "repo": "clementgallet/libTAS",
+    "repo_url": "https://github.com/clementgallet/libTAS",
+    "role": "Linux Native TAS Framework",
+    "license_tier": "copyleft",
+    "license_detail": "GPLv3+",
+    "language_engine": "C++ / LD_PRELOAD",
+    "summary": "Deterministic input injection, frame advance, savestates, and video capture for native Linux SDL/OpenGL games."
+  },
+  {
+    "name": "BizHawk",
+    "host": "github",
+    "repo": "TASEmulators/BizHawk",
+    "repo_url": "https://github.com/TASEmulators/BizHawk",
+    "role": "Multi-System Console TAS Emulator",
+    "license_tier": "permissive",
+    "license_detail": "MIT",
+    "language_engine": "C# / Lua",
+    "summary": "Industry-standard TAS platform supporting NES, SNES, N64, PSX, GBA, and Lua scripting with frame-exact TAStudio."
+  },
+  {
+    "name": "DDNet (+ ddnet-rs)",
+    "host": "github",
+    "repo": "ddnet/ddnet",
+    "repo_url": "https://github.com/ddnet/ddnet",
+    "role": "Built-in Replay & Physics Ecosystem",
+    "license_tier": "copyleft",
+    "license_detail": "zlib / MIT",
+    "language_engine": "C++ / Rust",
+    "summary": "Reference native game architecture with 50 Hz fixed tick, built-in demo recorder, ghost playback, and Rust rewrite."
+  },
+  {
+    "name": "RetroArch",
+    "host": "github",
+    "repo": "libretro/RetroArch",
+    "repo_url": "https://github.com/libretro/RetroArch",
+    "role": "Libretro Frontend & Headless Core Host",
+    "license_tier": "copyleft",
+    "license_detail": "GPLv3+",
+    "language_engine": "C",
+    "summary": "Unified multi-core emulator frontend supporting run-ahead, savestates, frame advance, and headless libretro stepping."
+  },
+  {
+    "name": "SourcePauseTool",
+    "host": "github",
+    "repo": "YaLTeR/SourcePauseTool",
+    "repo_url": "https://github.com/YaLTeR/SourcePauseTool",
+    "role": "Source Engine TAS & Automation Plugin",
+    "license_tier": "permissive",
+    "license_detail": "MIT",
+    "language_engine": "C++",
+    "summary": "Frame-perfect pausing, input injection, predictive trace rendering, and camera tools for Source-engine speedruns."
+  },
+  {
+    "name": "SpeedrunBench",
+    "host": "github",
+    "repo": "patronus-ai/speedrun_bench",
+    "repo_url": "https://github.com/patronus-ai/speedrun_bench",
+    "role": "AI Speedrun Evaluation Suite",
+    "license_tier": "permissive",
+    "license_detail": "Apache-2.0 / MIT",
+    "language_engine": "Python",
+    "summary": "Agent benchmark harness hosting reproducible speedrun tasks (including supertux-speedrun and tuxemon-speedrun)."
+  },
+  {
+    "name": "Stable-Retro",
+    "host": "github",
+    "repo": "Farama-Foundation/stable-retro",
+    "repo_url": "https://github.com/Farama-Foundation/stable-retro",
+    "role": "RL/TAS Gym Wrapper for Classic Consoles",
+    "license_tier": "permissive",
+    "license_detail": "MIT / C++",
+    "language_engine": "Python / C++",
+    "summary": "Maintained fork of OpenAI Gym Retro providing savestate loading, reward scripts, and vectorized stepping for RL and TAS."
+  },
+  {
+    "name": "TASVideos",
+    "host": "github",
+    "repo": "TASVideos/tasvideos",
+    "repo_url": "https://github.com/TASVideos/tasvideos",
+    "role": "Community TAS Submission & Archive Platform",
+    "license_tier": "permissive",
+    "license_detail": "MIT",
+    "language_engine": "C# / ASP.NET",
+    "summary": "Open-source backend behind TASVideos.org: movie verification rules, submission review workflows, and verified publication metadata."
+  }
+]

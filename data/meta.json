@@ -1,0 +1,62 @@
+{
+  "name": "open-tas-bench",
+  "generated_at": "2026-12-25T05:36:18+00:00",
+  "total_games": 159,
+  "total_frameworks": 8,
+  "enriched_live_games": 153,
+  "total_github_stars": 310343,
+  "avg_spectator_appeal": 3.96,
+  "license_tiers": {
+    "permissive": 78,
+    "copyleft": 80,
+    "asset_restricted": 1
+  },
+  "categories": {
+    "Action / Bullet-Hell / Boss-Rush / Roguelike": 19,
+    "Godot / LÖVE / Pygame / Rust": 18,
+    "Platformers / Climbers / Rage": 22,
+    "Puzzle / Sokoban / Logic / Combinatorial": 22,
+    "Racing / Time-Trial / Movement / Physics-Sport": 21,
+    "Rhythm / Arena-FPS / Sandbox / Arcade / RPG": 18,
+    "Strategy / Factory / Tycoon / Tactics / 4X": 19,
+    "Web / HTML5 / JS / TS / WASM": 20
+  },
+  "fetch_statuses": {
+    "live_github": 151,
+    "live_codeberg": 1,
+    "live_gitlab": 1,
+    "non_api_sourceforge": 4,
+    "non_api_gitea": 1,
+    "fallback_http_404": 1
+  },
+  "phase1_starter_picks": [
+    "DDNet",
+    "Ninja Game",
+    "Quad-Fighter-2",
+    "Taisei Project",
+    "HexGL",
+    "Q1K3",
+    "13th Floor",
+    "Panel Attack",
+    "baba-is-auto"
+  ],
+  "excluded": [
+    {
+      "name": "PolyTrack",
+      "reason": "Proprietary/commercial web racer; source code is not open-source OSI-licensed.",
+      "category": "Racing / Time-Trial / Movement / Physics-Sport"
+    },
+    {
+      "name": "Momentum Mod",
+      "reason": "Proprietary Valve Source engine SDK restrictions prevent unrestricted redistribution and commercial benchmarking.",
+      "category": "Racing / Time-Trial / Movement / Physics-Sport"
+    },
+    {
+      "name": "Noita (decompilers / recompilers)",
+      "reason": "Commercial closed-source game; fan recompilers and mod harnesses require proprietary game assets.",
+      "category": "Action / Bullet-Hell / Boss-Rush / Roguelike"
+    }
+  ],
+  "repo_visibility": "PRIVATE",
+  "repo_slug": "guoshaoyang-pku/open-tas-bench"
+}

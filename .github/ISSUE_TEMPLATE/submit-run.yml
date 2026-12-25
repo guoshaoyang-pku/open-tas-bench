@@ -1,0 +1,67 @@
+name: Submit a TAS / Optimization Run
+description: Submit a verified TAS or AI/agent optimization run for open-tas-bench
+title: "[Run]: "
+labels: ["run-submission", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a reproducible TAS or automated optimization run.
+        Every run must include an exact commit SHA, RNG seed (if applicable), metric, replay artifact URL or SHA-256 hash, and verifier command.
+  - type: input
+    id: game
+    attributes:
+      label: Game Name
+      placeholder: "e.g. DDNet"
+    validations:
+      required: true
+  - type: input
+    id: commit_sha
+    attributes:
+      label: Repository Commit SHA
+      placeholder: "40-character git commit SHA (or exact release tag)"
+    validations:
+      required: true
+  - type: input
+    id: scenario
+    attributes:
+      label: Level / Scenario / Category
+      placeholder: "e.g. Tutorial / Map01 / Any% 0-death"
+    validations:
+      required: true
+  - type: input
+    id: rng_seed
+    attributes:
+      label: RNG Seed
+      placeholder: "e.g. 0, 42, or N/A (deterministic)"
+    validations:
+      required: true
+  - type: input
+    id: metric
+    attributes:
+      label: Metric / Frames / Score
+      placeholder: "e.g. 1423 ticks (28.46s @ 50Hz)"
+    validations:
+      required: true
+  - type: input
+    id: replay_ref
+    attributes:
+      label: Replay File URL or SHA-256 Hash
+      placeholder: "e.g. sha256:abcdef... or link to .demo/.tsr/.tws/.rpl"
+    validations:
+      required: true
+  - type: textarea
+    id: verifier_command
+    attributes:
+      label: Verifier Command
+      placeholder: "Exact CLI command to replay and verify the metric"
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes & Methodology
+      placeholder: "Agent/tooling used (libTAS, BizHawk, custom solver, RL, search), hardware, caveats."
+    validations:
+      required: false
