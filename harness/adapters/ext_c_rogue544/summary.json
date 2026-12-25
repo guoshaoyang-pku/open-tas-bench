@@ -1,0 +1,50 @@
+{
+  "game_id": "ext_c_rogue544",
+  "upstream": "https://github.com/Davidslv/rogue",
+  "license": "BSD-3-Clause",
+  "commit_sha": "f4653c2a2ee6981a73abe9dfda055134285e1e79",
+  "engine": "Classic Rogue 5.4.4 (native C + ncurses, unmodified upstream)",
+  "build": "clang -O2 -DNCURSES_OPAQUE=0 -DHAVE_CONFIG_H + link-time det_seed_link.c shim",
+  "clear_target": "Reach dungeon floor 26+, retrieve Amulet of Yendor, and escape alive",
+  "max_ticks": 1500,
+  "all_double_run_verified": true,
+  "verified_at": "2026-12-25T10:03:49Z",
+  "runs": [
+    {
+      "agent_id": "baseline_noop",
+      "run_file": "submissions/runs/ext_c_rogue544_baseline_noop_seed42.json",
+      "seed": 42,
+      "solved": false,
+      "max_floor": 1,
+      "final_floor": 1,
+      "gold": 0,
+      "hp": 3,
+      "max_hp": 12,
+      "exp_level": 1,
+      "exp_pts": 0,
+      "death_cause": "killed by a kestrel",
+      "death_tick": 9,
+      "ticks": 9,
+      "determinism_hash": "sha256:4701feadfce6b77a645119eccdf693204a5040eea1ec88902d9986bef14f218e",
+      "verified_double_run": true
+    },
+    {
+      "agent_id": "scripted_explorer_combat",
+      "run_file": "submissions/runs/ext_c_rogue544_scripted_explorer_seed42.json",
+      "seed": 42,
+      "solved": false,
+      "max_floor": 6,
+      "final_floor": 6,
+      "gold": 374,
+      "hp": 28,
+      "max_hp": 28,
+      "exp_level": 3,
+      "exp_pts": 36,
+      "death_cause": "timeout_max_ticks",
+      "death_tick": null,
+      "ticks": 1500,
+      "determinism_hash": "sha256:d83a0b688e36543c63eda96bdae1dc03020b7f66290386e7375115c6ad9d848c",
+      "verified_double_run": true
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_baislicka_wac_hard",
+  "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+  "level_id": "wac-hard-10-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "wac230_rb4_quiet_sac:b7h7:cp=120:n=2968:ok=0",
+    "wac141_qxf4_deep_tac:g2f1:cp=-211:n=24071:ok=0",
+    "wac163_qg2_sac:c6d5:cp=26:n=12625:ok=0",
+    "wac146_bishop_endgame:f5h3:cp=373:n=2399:ok=1",
+    "wac200_ra7_deflect:a1a7:cp=869:n=9938:ok=1",
+    "wac291_h3_quiet_luft:b1c2:cp=139:n=25598:ok=0",
+    "wac248_qc5_check:d6c5:cp=-24:n=11836:ok=1",
+    "wac164_rxc4_exchange_sac:c2c4:cp=223:n=7423:ok=1",
+    "wac142_re8_or_f6:c4e3:cp=198:n=12768:ok=0",
+    "wac266_rxh2_deep_sac:e4g3:cp=1:n=18484:ok=0"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 128110,
+  "metric_label": "tactics_solved_of_10",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2942ed46fe6fb73573224373f725c03b74bf998944ca53972dce220ff1888fe8",
+  "agent_id": "baislicka_depth5",
+  "verified_at": "2026-12-25T09:59:54Z",
+  "verified_double_run": true,
+  "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on 10-position Win At Chess hard suite (fixed depth 5, Hash=32MB, fresh subprocess per FEN, time/nps stripped). Solved 4/10 positions (128110 nodes).",
+  "extra": {
+    "upstream_repo": "https://github.com/kz04px/Baislicka",
+    "license": "MIT",
+    "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+    "depth": 5,
+    "hash_mb": 32,
+    "solved_count": 4,
+    "total_positions": 10,
+    "total_nodes": 128110,
+    "double_run_match": true,
+    "run2_hash": "sha256:2942ed46fe6fb73573224373f725c03b74bf998944ca53972dce220ff1888fe8",
+    "timing_fields_stripped": [
+      "time",
+      "nps"
+    ],
+    "positions": [
+      {
+        "id": "wac230_rb4_quiet_sac",
+        "wac_id": "WAC.230",
+        "category": "quiet_sacrifice",
+        "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+        "targets": [
+          "b7b4"
+        ],
+        "bestmove": "b7h7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 120,
+        "nodes": 2968,
+        "pv": "b7h7 f2f4 c8a6 b2h2 h7h2"
+      },
+      {
+        "id": "wac141_qxf4_deep_tac",
+        "wac_id": "WAC.141",
+        "category": "long_sacrifice",
+        "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+        "targets": [
+          "c1f4"
+        ],
+        "bestmove": "g2f1",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -211,
+        "nodes": 24071,
+        "pv": "g2f1 e8e2 a2a3 e2f2 f1f2 f4d3 f2e3 d3c1"
+      },
+      {
+        "id": "wac163_qg2_sac",
+        "wac_id": "WAC.163",
+        "category": "long_sacrifice",
+        "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+        "targets": [
+          "f3g2"
+        ],
+        "bestmove": "c6d5",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 26,
+        "nodes": 12625,
+        "pv": "c6d5 b3d5 g4e6 d5e5 f3f6 e5b5"
+      },
+      {
+        "id": "wac146_bishop_endgame",
+        "wac_id": "WAC.146",
+        "category": "quiet_endgame",
+        "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+        "targets": [
+          "f5c8",
+          "f5d3",
+          "f5h3"
+        ],
+        "bestmove": "f5h3",
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 373,
+        "nodes": 2399,
+        "pv": "f5h3 f4e5 h3d7 f3f2 c6c7"
+      },
+      {
+        "id": "wac200_ra7_deflect",
+        "wac_id": "WAC.200",
+        "category": "quiet_deflection",
+        "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+        "targets": [
+          "a1a7"
+        ],
+        "bestmove": "a1a7",
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 869,
+        "nodes": 9938,
+        "pv": "a1a7 c8d7 a7d7 f8e8 d7e7"
+      },
+      {
+        "id": "wac291_h3_quiet_luft",
+        "wac_id": "WAC.291",
+        "category": "deep_defense",
+        "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+        "targets": [
+          "h2h3"
+        ],
+        "bestmove": "b1c2",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 139,
+        "nodes": 25598,
+        "pv": "b1c2 g2f4 g1h1 f4h3 f2e3"
+      },
+      {
+        "id": "wac248_qc5_check",
+        "wac_id": "WAC.248",
+        "category": "deep_defense",
+        "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+        "targets": [
+          "d6c5"
+        ],
+        "bestmove": "d6c5",
+        "solved": true,
+        "score_type": "cp",
+        "score_value": -24,
+        "nodes": 11836,
+        "pv": "d6c5 g1h1 c5d5 g5e5 f8f1 e1f1 d5e5"
+      },
+      {
+        "id": "wac164_rxc4_exchange_sac",
+        "wac_id": "WAC.164",
+        "category": "long_sacrifice",
+        "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+        "targets": [
+          "c2c4"
+        ],
+        "bestmove": "c2c4",
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 223,
+        "nodes": 7423,
+        "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4"
+      },
+      {
+        "id": "wac142_re8_or_f6",
+        "wac_id": "WAC.142",
+        "category": "long_sacrifice",
+        "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+        "targets": [
+          "e1e8",
+          "f5f6"
+        ],
+        "bestmove": "c4e3",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 198,
+        "nodes": 12768,
+        "pv": "c4e3 d8f6 e3g4 f6f5 f2f3"
+      },
+      {
+        "id": "wac266_rxh2_deep_sac",
+        "wac_id": "WAC.266",
+        "category": "long_sacrifice",
+        "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+        "targets": [
+          "h8h2"
+        ],
+        "bestmove": "e4g3",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 1,
+        "nodes": 18484,
+        "pv": "e4g3 f4g3 f2g3 e5g4 e7f7 e2f3 e8d7"
+      }
+    ]
+  }
+}

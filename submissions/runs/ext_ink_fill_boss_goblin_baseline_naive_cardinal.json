@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_ink_fill",
+  "commit_sha": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+  "level_id": "boss-goblin",
+  "rng_seed": 0,
+  "tick_rate_hz": 120,
+  "actions": [
+    {
+      "x": 480,
+      "y": 0,
+      "power": 0.95
+    },
+    {
+      "x": 960,
+      "y": 320,
+      "power": 0.95
+    },
+    {
+      "x": 480,
+      "y": 640,
+      "power": 0.95
+    },
+    {
+      "x": 0,
+      "y": 320,
+      "power": 0.95
+    },
+    {
+      "x": 960,
+      "y": 0,
+      "power": 0.95
+    },
+    {
+      "x": 0,
+      "y": 640,
+      "power": 0.95
+    }
+  ],
+  "final_score": 82.7521,
+  "frames_or_moves": 6,
+  "metric_label": "ink_coverage_pct",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:faf576efcebdbe52c6a03339afd1ea5b6e44b66a7a5e83997eb0d7464f36c6f3",
+  "agent_id": "baseline_naive_cardinal",
+  "verified_at": "2026-12-25T10:06:31.431Z",
+  "verified_double_run": true,
+  "notes": "Naive rotating cardinal/corner edge shots (power=0.95) up to par budget.",
+  "extra": {
+    "solved": false,
+    "win": false,
+    "end_reason": "par_budget_exhausted",
+    "shots": 6,
+    "par": 6,
+    "lives": 3,
+    "stars": 0,
+    "boss_hp_remaining": 3,
+    "enemies_remaining": 1,
+    "frames_simulated": 2318,
+    "stage_index": 38,
+    "chapter": 5,
+    "variant": 1,
+    "mechanics": [
+      "splitter",
+      "bomb",
+      "blackhole",
+      "barrier",
+      "boss"
+    ],
+    "goal_pct": null,
+    "upstream_fingerprint": "42343bf59eda82bbb9f60c77833657c69316e86cd7a61ae7395b95498d7e3bbe",
+    "noise_robust_cases_verified": null
+  }
+}

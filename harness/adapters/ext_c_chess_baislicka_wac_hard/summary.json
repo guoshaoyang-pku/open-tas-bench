@@ -1,0 +1,437 @@
+{
+  "game_id": "ext_c_chess_baislicka_wac_hard",
+  "level_id": "wac-hard-10-v1",
+  "upstream_repo": "https://github.com/kz04px/Baislicka",
+  "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+  "license": "MIT",
+  "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+  "hash_mb": 32,
+  "depths": [
+    2,
+    5,
+    7
+  ],
+  "timing_fields_stripped": [
+    "time",
+    "nps"
+  ],
+  "verified_at": "2026-12-25T09:59:54Z",
+  "all_double_runs_matched": true,
+  "depth_comparison": [
+    {
+      "depth": 2,
+      "replay_file": "submissions/runs/ext_c_chess_baislicka_wac_hard_depth2_seed42.json",
+      "solved": 1,
+      "total": 10,
+      "solve_rate": 0.1,
+      "total_nodes": 3865,
+      "double_run_match": true,
+      "determinism_hash": "sha256:031aa4dbe84f80a414bc533940393e31f0081ebcbccebc60baa1de62c00130f0",
+      "run2_hash": "sha256:031aa4dbe84f80a414bc533940393e31f0081ebcbccebc60baa1de62c00130f0",
+      "misses": [
+        "wac230_rb4_quiet_sac",
+        "wac141_qxf4_deep_tac",
+        "wac163_qg2_sac",
+        "wac146_bishop_endgame",
+        "wac200_ra7_deflect",
+        "wac291_h3_quiet_luft",
+        "wac164_rxc4_exchange_sac",
+        "wac142_re8_or_f6",
+        "wac266_rxh2_deep_sac"
+      ]
+    },
+    {
+      "depth": 5,
+      "replay_file": "submissions/runs/ext_c_chess_baislicka_wac_hard_depth5_seed42.json",
+      "solved": 4,
+      "total": 10,
+      "solve_rate": 0.4,
+      "total_nodes": 128110,
+      "double_run_match": true,
+      "determinism_hash": "sha256:2942ed46fe6fb73573224373f725c03b74bf998944ca53972dce220ff1888fe8",
+      "run2_hash": "sha256:2942ed46fe6fb73573224373f725c03b74bf998944ca53972dce220ff1888fe8",
+      "misses": [
+        "wac230_rb4_quiet_sac",
+        "wac141_qxf4_deep_tac",
+        "wac163_qg2_sac",
+        "wac291_h3_quiet_luft",
+        "wac142_re8_or_f6",
+        "wac266_rxh2_deep_sac"
+      ]
+    },
+    {
+      "depth": 7,
+      "replay_file": "submissions/runs/ext_c_chess_baislicka_wac_hard_depth7_seed42.json",
+      "solved": 4,
+      "total": 10,
+      "solve_rate": 0.4,
+      "total_nodes": 1022696,
+      "double_run_match": true,
+      "determinism_hash": "sha256:9ac7534acc54ceb4697769596977407e37ce35871f3f8ec6f37147733b9c0a21",
+      "run2_hash": "sha256:9ac7534acc54ceb4697769596977407e37ce35871f3f8ec6f37147733b9c0a21",
+      "misses": [
+        "wac230_rb4_quiet_sac",
+        "wac141_qxf4_deep_tac",
+        "wac163_qg2_sac",
+        "wac291_h3_quiet_luft",
+        "wac248_qc5_check",
+        "wac266_rxh2_deep_sac"
+      ]
+    }
+  ],
+  "positions": [
+    {
+      "wac_id": "WAC.230",
+      "category": "quiet_sacrifice",
+      "label": "WAC.230 quiet rook sacrifice Rb4",
+      "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+      "targets": [
+        "b7b4"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "b7h7",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 105,
+          "nodes": 85,
+          "pv": "b7h7 f2f4"
+        },
+        "depth5": {
+          "bestmove": "b7h7",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 120,
+          "nodes": 2968,
+          "pv": "b7h7 f2f4 c8a6 b2h2 h7h2"
+        },
+        "depth7": {
+          "bestmove": "b7h7",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 124,
+          "nodes": 17174,
+          "pv": "b7h7 f2f4 a5a4 b2h2 h7h2 g3h2 b3b2"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.141",
+      "category": "long_sacrifice",
+      "label": "WAC.141 queen capture Qxf4 (deep tactic)",
+      "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+      "targets": [
+        "c1f4"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "g2f1",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": -198,
+          "nodes": 610,
+          "pv": "g2f1 e8e2 c1f4"
+        },
+        "depth5": {
+          "bestmove": "g2f1",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": -211,
+          "nodes": 24071,
+          "pv": "g2f1 e8e2 a2a3 e2f2 f1f2 f4d3 f2e3 d3c1"
+        },
+        "depth7": {
+          "bestmove": "g2f1",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": -162,
+          "nodes": 345501,
+          "pv": "g2f1 a7a5 h1g1 g8h7 g1g5 e8e2 c1c3 a5a4"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.163",
+      "category": "long_sacrifice",
+      "label": "WAC.163 queen sacrifice Qg2+ (deep mate)",
+      "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+      "targets": [
+        "f3g2"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "c6c5",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": -11,
+          "nodes": 562,
+          "pv": "c6c5 d5d6 g4e6"
+        },
+        "depth5": {
+          "bestmove": "c6d5",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 26,
+          "nodes": 12625,
+          "pv": "c6d5 b3d5 g4e6 d5e5 f3f6 e5b5"
+        },
+        "depth7": {
+          "bestmove": "c6d5",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 35,
+          "nodes": 69255,
+          "pv": "c6d5 b3d5 g4e6 d5b5 f3h5 b5b4 h5e5 h2g1"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.146",
+      "category": "quiet_endgame",
+      "label": "WAC.146 bishop endgame quiet winning move (Bc8/Bd3/Bh3)",
+      "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+      "targets": [
+        "f5c8",
+        "f5d3",
+        "f5h3"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "f5g6",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 409,
+          "nodes": 88,
+          "pv": "f5g6 f4e5"
+        },
+        "depth5": {
+          "bestmove": "f5h3",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 373,
+          "nodes": 2399,
+          "pv": "f5h3 f4e5 h3d7 f3f2 c6c7"
+        },
+        "depth7": {
+          "bestmove": "f5h3",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 438,
+          "nodes": 9868,
+          "pv": "f5h3 f4e5 h3f1 f3f2 f1e2 e5d4 c6d6"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.200",
+      "category": "quiet_deflection",
+      "label": "WAC.200 deflection rook move Ra7",
+      "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+      "targets": [
+        "a1a7"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "a1a8",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 198,
+          "nodes": 337,
+          "pv": "a1a8 e5e4"
+        },
+        "depth5": {
+          "bestmove": "a1a7",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 869,
+          "nodes": 9938,
+          "pv": "a1a7 c8d7 a7d7 f8e8 d7e7"
+        },
+        "depth7": {
+          "bestmove": "a1a7",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 1434,
+          "nodes": 44764,
+          "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 e5e4"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.291",
+      "category": "deep_defense",
+      "label": "WAC.291 quiet luft / counter-trap h3",
+      "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+      "targets": [
+        "h2h3"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "e5d5",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 188,
+          "nodes": 243,
+          "pv": "e5d5 f8e8"
+        },
+        "depth5": {
+          "bestmove": "b1c2",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 139,
+          "nodes": 25598,
+          "pv": "b1c2 g2f4 g1h1 f4h3 f2e3"
+        },
+        "depth7": {
+          "bestmove": "e5e7",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 161,
+          "nodes": 109033,
+          "pv": "e5e7 d7f5 h2h3 g4g5 e7e5 g2h4 b1f5"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.248",
+      "category": "deep_defense",
+      "label": "WAC.248 counterattacking check Qc5+",
+      "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+      "targets": [
+        "d6c5"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "d6c5",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": -106,
+          "nodes": 367,
+          "pv": "d6c5 g1h1 c5d5"
+        },
+        "depth5": {
+          "bestmove": "d6c5",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": -24,
+          "nodes": 11836,
+          "pv": "d6c5 g1h1 c5d5 g5e5 f8f1 e1f1 d5e5"
+        },
+        "depth7": {
+          "bestmove": "d6d5",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 13,
+          "nodes": 112549,
+          "pv": "d6d5 h2h3 d5d4 g1h2 e5e4 e1c3 d4c3 b2c3"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.164",
+      "category": "long_sacrifice",
+      "label": "WAC.164 exchange sacrifice Rxc4+",
+      "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+      "targets": [
+        "c2c4"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "c2d2",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 128,
+          "nodes": 315,
+          "pv": "c2d2 d4e5 b4c6 e5f4"
+        },
+        "depth5": {
+          "bestmove": "c2c4",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 223,
+          "nodes": 7423,
+          "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4"
+        },
+        "depth7": {
+          "bestmove": "c2c4",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 225,
+          "nodes": 49423,
+          "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 b2b3 c4c3 a3b4"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.142",
+      "category": "long_sacrifice",
+      "label": "WAC.142 breakthrough Re8 or f6+",
+      "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+      "targets": [
+        "e1e8",
+        "f5f6"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "c4e3",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 166,
+          "nodes": 763,
+          "pv": "c4e3 d8e7"
+        },
+        "depth5": {
+          "bestmove": "c4e3",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 198,
+          "nodes": 12768,
+          "pv": "c4e3 d8f6 e3g4 f6f5 f2f3"
+        },
+        "depth7": {
+          "bestmove": "f5f6",
+          "solved": true,
+          "score_type": "cp",
+          "score_value": 275,
+          "nodes": 126797,
+          "pv": "f5f6 d8f6 h1h7 g7h7 f4f6 g5h5 e1e7 h5h2 f2g1 h2g2 g1h1"
+        }
+      }
+    },
+    {
+      "wac_id": "WAC.266",
+      "category": "long_sacrifice",
+      "label": "WAC.266 rook sacrifice Rxh2+",
+      "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+      "targets": [
+        "h8h2"
+      ],
+      "by_depth": {
+        "depth2": {
+          "bestmove": "e4g3",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 1,
+          "nodes": 495,
+          "pv": "e4g3 f4g3 f2g3"
+        },
+        "depth5": {
+          "bestmove": "e4g3",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": 1,
+          "nodes": 18484,
+          "pv": "e4g3 f4g3 f2g3 e5g4 e7f7 e2f3 e8d7"
+        },
+        "depth7": {
+          "bestmove": "f2g3",
+          "solved": false,
+          "score_type": "cp",
+          "score_value": -27,
+          "nodes": 138332,
+          "pv": "f2g3 e5f3 g3f4 d2e4 e8c6 e4c5 e7f6 h2h3"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_rogue544",
+  "commit_sha": "f4653c2a2ee6981a73abe9dfda055134285e1e79",
+  "level_id": "dungeon_amulet_of_yendor",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    ".",
+    ".",
+    ".",
+    ".",
+    ".",
+    ".",
+    ".",
+    ".",
+    "."
+  ],
+  "final_score": 0,
+  "frames_or_moves": 9,
+  "metric_label": "gold",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4701feadfce6b77a645119eccdf693204a5040eea1ec88902d9986bef14f218e",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T10:03:49Z",
+  "verified_double_run": true,
+  "notes": "Strict clear target: retrieve Amulet of Yendor (floor >= 26) without dying. solved=False, max_floor=1, hp=3/12, death_cause='killed by a kestrel', death_tick=9.",
+  "extra": {
+    "solved": false,
+    "max_floor": 1,
+    "final_floor": 1,
+    "gold": 0,
+    "hp": 3,
+    "max_hp": 12,
+    "exp_level": 1,
+    "exp_pts": 0,
+    "death_cause": "killed by a kestrel",
+    "death_tick": 9,
+    "clear_target": "Reach floor 26+, retrieve Amulet of Yendor, and escape alive",
+    "final_screen_tail": [
+      "                  |   killed by a    |",
+      "                  |     kestrel      |",
+      "                  |       1970       |",
+      "                 *|     *  *  *      | *",
+      "         ________)/\\\\_//(\\/(/\\)/\\//\\/|_)_______",
+      "[Press return to continue]"
+    ]
+  }
+}

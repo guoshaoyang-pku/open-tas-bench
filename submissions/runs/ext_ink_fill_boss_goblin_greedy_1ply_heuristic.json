@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_ink_fill",
+  "commit_sha": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+  "level_id": "boss-goblin",
+  "rng_seed": 0,
+  "tick_rate_hz": 120,
+  "actions": [
+    {
+      "x": 416,
+      "y": 252,
+      "power": 0.7
+    },
+    {
+      "x": 720,
+      "y": 640,
+      "power": 0.95
+    },
+    {
+      "x": 720,
+      "y": 640,
+      "power": 0.95
+    },
+    {
+      "x": 0,
+      "y": 400,
+      "power": 0.95
+    },
+    {
+      "x": 212.1948,
+      "y": 640,
+      "power": 0.95
+    }
+  ],
+  "final_score": 100,
+  "frames_or_moves": 5,
+  "metric_label": "ink_coverage_pct",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:82fb05cccedb73c73ae60ec70c545930418fb876cd5d632eb32b4f757b649f24",
+  "agent_id": "greedy_1ply_heuristic",
+  "verified_at": "2026-12-25T10:06:31.431Z",
+  "verified_double_run": true,
+  "notes": "1-ply greedy agent picking highest immediate state value from edge/orb/blade/boost candidates.",
+  "extra": {
+    "solved": true,
+    "win": true,
+    "end_reason": "win",
+    "shots": 5,
+    "par": 6,
+    "lives": 3,
+    "stars": 3,
+    "boss_hp_remaining": 0,
+    "enemies_remaining": 0,
+    "frames_simulated": 1320,
+    "stage_index": 38,
+    "chapter": 5,
+    "variant": 1,
+    "mechanics": [
+      "splitter",
+      "bomb",
+      "blackhole",
+      "barrier",
+      "boss"
+    ],
+    "goal_pct": null,
+    "upstream_fingerprint": "42343bf59eda82bbb9f60c77833657c69316e86cd7a61ae7395b95498d7e3bbe",
+    "noise_robust_cases_verified": null
+  }
+}

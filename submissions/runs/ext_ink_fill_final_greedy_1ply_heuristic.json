@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_ink_fill",
+  "commit_sha": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+  "level_id": "final",
+  "rng_seed": 0,
+  "tick_rate_hz": 120,
+  "actions": [
+    {
+      "x": 356,
+      "y": 156,
+      "power": 0.7
+    },
+    {
+      "x": 369.9158,
+      "y": 0,
+      "power": 0.95
+    },
+    {
+      "x": 564,
+      "y": 104,
+      "power": 0.95
+    },
+    {
+      "x": 720,
+      "y": 0,
+      "power": 0.95
+    },
+    {
+      "x": 480,
+      "y": 640,
+      "power": 0.95
+    }
+  ],
+  "final_score": 78.4454,
+  "frames_or_moves": 5,
+  "metric_label": "ink_coverage_pct",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1f110cff635d15b8887f300aef31955603f5239d8be044aa3d9e1198c9c91b89",
+  "agent_id": "greedy_1ply_heuristic",
+  "verified_at": "2026-12-25T10:06:31.431Z",
+  "verified_double_run": true,
+  "notes": "1-ply greedy agent picking highest immediate state value from edge/orb/blade/boost candidates.",
+  "extra": {
+    "solved": true,
+    "win": true,
+    "end_reason": "win",
+    "shots": 5,
+    "par": 6,
+    "lives": 3,
+    "stars": 3,
+    "boss_hp_remaining": 0,
+    "enemies_remaining": 2,
+    "frames_simulated": 1147,
+    "stage_index": 50,
+    "chapter": 6,
+    "variant": 0,
+    "mechanics": [
+      "nest",
+      "charger",
+      "eraser",
+      "bomb",
+      "barrier"
+    ],
+    "goal_pct": null,
+    "upstream_fingerprint": "42343bf59eda82bbb9f60c77833657c69316e86cd7a61ae7395b95498d7e3bbe",
+    "noise_robust_cases_verified": null
+  }
+}

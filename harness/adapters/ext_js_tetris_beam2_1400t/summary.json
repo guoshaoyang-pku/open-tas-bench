@@ -1,0 +1,85 @@
+{
+  "game_id": "ext_js_tetris_beam2_1400t",
+  "level_id": "sprint-40l-1400t",
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+  "commit_sha": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+  "reused_adapter": "harness/adapters/ext_js_tetris/adapter.js",
+  "solver": {
+    "agent_id": "beam2_lookahead",
+    "beam_width": 12,
+    "lookahead_plies": 2,
+    "uses_preview_piece": true,
+    "exact_placement_tick_sim": true,
+    "weights": {
+      "cleared": 10,
+      "aggregateHeight": 0.2,
+      "holes": -16,
+      "bumpiness": -2,
+      "rowTransitions": -1.5,
+      "colTransitions": -4,
+      "wellSums": -1.2,
+      "maxHeightPenaltyStart": 14,
+      "maxHeightPenalty": -10,
+      "placementTicks": -4,
+      "finishLineBonus": 35
+    }
+  },
+  "target": {
+    "type": "ultra_tight_40l_sprint",
+    "target_rows": 40,
+    "max_ticks": 1400,
+    "max_seconds_at_60hz": 23.33,
+    "tick_rate_hz": 60,
+    "zero_top_out": true
+  },
+  "seeds": [
+    42,
+    99
+  ],
+  "total_runs": 2,
+  "solved_runs": 0,
+  "all_double_run_verified": true,
+  "verified_at": "2026-12-25T10:03:11.680Z",
+  "runs": [
+    {
+      "agent_id": "beam2_lookahead",
+      "agent_tier": "solver",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_js_tetris_beam2_1400t_beam2_lookahead_seed42.json",
+      "solved": false,
+      "rows_cleared": 36,
+      "target_rows": 40,
+      "game_score": 4750,
+      "pieces_locked": 105,
+      "avg_ticks_per_piece": 13.33,
+      "ticks": 1400,
+      "max_ticks": 1400,
+      "top_out_tick": null,
+      "end_reason": "tick_cap",
+      "playing": true,
+      "determinism_hash": "sha256:fc997ca03b38fb06e58d950c624c685627c0f9d2b7b1bc957bee39fe79e41ba2",
+      "verified_double_run": true,
+      "elapsed_sec": 0.3041
+    },
+    {
+      "agent_id": "beam2_lookahead",
+      "agent_tier": "solver",
+      "seed": 99,
+      "replay_file": "submissions/runs/ext_js_tetris_beam2_1400t_beam2_lookahead_seed99.json",
+      "solved": false,
+      "rows_cleared": 34,
+      "target_rows": 40,
+      "game_score": 4360,
+      "pieces_locked": 96,
+      "avg_ticks_per_piece": 14.58,
+      "ticks": 1400,
+      "max_ticks": 1400,
+      "top_out_tick": null,
+      "end_reason": "tick_cap",
+      "playing": true,
+      "determinism_hash": "sha256:fe523e234c0b33983ae036cf193dff4ff9de064485872081930c7f16de819a94",
+      "verified_double_run": true,
+      "elapsed_sec": 0.2754
+    }
+  ]
+}

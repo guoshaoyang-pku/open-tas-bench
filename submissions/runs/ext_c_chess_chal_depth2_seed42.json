@@ -1,0 +1,178 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_chal",
+  "commit_sha": "dcf634b00a8dfd9baea1495fa04d679117a98bdc",
+  "level_id": "hard-tactical-endgame-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "wac018_q_sac_m4:d7g7:cp=-208:n=97:ok=0",
+    "discovered_mate_m3:f6f7:cp=646:n=109:ok=0",
+    "qh8_sac_m3:e7f6:cp=935:n=145:ok=0",
+    "qd1_sac_m3:b7b6:cp=-960:n=188:ok=0",
+    "wac001_qg6:f6h5:cp=-18:n=613:ok=0",
+    "wac004_qxh7:h6f4:cp=194:n=298:ok=0",
+    "bk05_qc4:c6d6:cp=-244:n=53:ok=0",
+    "reti_1921_endgame:c6c7:cp=84:n=30:ok=0",
+    "wac002_hard_rook_sac:f6e6:cp=400:n=51:ok=0",
+    "lucena_endgame:c1d1:cp=750:n=69:ok=0"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 1653,
+  "metric_label": "tactics_solved_of_10",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+  "agent_id": "chal_depth2",
+  "verified_at": "2026-12-25T10:06:54Z",
+  "verified_double_run": true,
+  "notes": "Unmodified namanthanki/chal (MIT, dcf634b00a8d) single-file NNUE UCI fixed depth 2 (Hash=32MB, fresh subprocess per FEN, waits for bestmove before quit, time/nps stripped). Solved 0/10 positions (1653 nodes).",
+  "extra": {
+    "upstream_repo": "https://github.com/namanthanki/chal",
+    "license": "MIT",
+    "engine_name": "Chal 2.0.0",
+    "depth": 2,
+    "hash_mb": 32,
+    "solved_count": 0,
+    "total_positions": 10,
+    "total_nodes": 1653,
+    "double_run_match": true,
+    "run2_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+    "timing_fields_stripped": [
+      "time",
+      "nps"
+    ],
+    "positions": [
+      {
+        "id": "wac018_q_sac_m4",
+        "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+        "targets": [
+          "d3h7"
+        ],
+        "bestmove": "d7g7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -208,
+        "nodes": 97,
+        "pv": "d7g7 h3h2 g1f1"
+      },
+      {
+        "id": "discovered_mate_m3",
+        "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+        "targets": [
+          "f6a6",
+          "f6g6"
+        ],
+        "bestmove": "f6f7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 646,
+        "nodes": 109,
+        "pv": "f6f7 g8g7 f7g7"
+      },
+      {
+        "id": "qh8_sac_m3",
+        "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+        "targets": [
+          "c3h8"
+        ],
+        "bestmove": "e7f6",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 935,
+        "nodes": 145,
+        "pv": "e7f6 c7c6"
+      },
+      {
+        "id": "qd1_sac_m3",
+        "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+        "targets": [
+          "d6d1"
+        ],
+        "bestmove": "b7b6",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -960,
+        "nodes": 188,
+        "pv": "b7b6 e3h6"
+      },
+      {
+        "id": "wac001_qg6",
+        "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+        "targets": [
+          "g3g6"
+        ],
+        "bestmove": "f6h5",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -18,
+        "nodes": 613,
+        "pv": "f6h5 g7g6"
+      },
+      {
+        "id": "wac004_qxh7",
+        "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+        "targets": [
+          "h6h7"
+        ],
+        "bestmove": "h6f4",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 194,
+        "nodes": 298,
+        "pv": "h6f4 g8f8"
+      },
+      {
+        "id": "bk05_qc4",
+        "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+        "targets": [
+          "c6c4"
+        ],
+        "bestmove": "c6d6",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -244,
+        "nodes": 53,
+        "pv": "c6d6 h3h7"
+      },
+      {
+        "id": "reti_1921_endgame",
+        "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+        "targets": [
+          "h8g7"
+        ],
+        "bestmove": "c6c7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 84,
+        "nodes": 30,
+        "pv": "c6c7 a6b7"
+      },
+      {
+        "id": "wac002_hard_rook_sac",
+        "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+        "targets": [
+          "b3b2"
+        ],
+        "bestmove": "f6e6",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 400,
+        "nodes": 51,
+        "pv": "f6e6 e3e4"
+      },
+      {
+        "id": "lucena_endgame",
+        "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+        "targets": [
+          "c1c4"
+        ],
+        "bestmove": "c1d1",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 750,
+        "nodes": 69,
+        "pv": "c1d1 d8e7 d1d5"
+      }
+    ]
+  }
+}

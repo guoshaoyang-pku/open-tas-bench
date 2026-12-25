@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext-ps-hard-v4-castlemouse",
+  "commit_sha": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "level_id": "level-17",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    0,
+    3
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "moves (lower is better; solved=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:b31c0e9d97b4ca95f2df0b0948dfad070efb6f7a7477166d776aac0fa779142c",
+  "agent_id": "bfs-budgeted-35k",
+  "verified_at": "2026-12-25T10:03:19.771Z",
+  "verified_double_run": true,
+  "notes": "Exact BFS solution within strict 35000-node budget on unmodified src/demo/castlemouse.txt level 17 (expanded 2 nodes, visited 8 states in 12.297ms).",
+  "extra": {
+    "suite": "ext_puzzlescript_hard_v4",
+    "upstream_repo": "increpare/PuzzleScript",
+    "upstream_url": "https://github.com/increpare/PuzzleScript",
+    "upstream_license": "MIT",
+    "upstream_demo_file": "src/demo/castlemouse.txt",
+    "game_name": "Memories Of Castlemouse (late stage, castlemouse.txt)",
+    "game_author": "Wayne Myers",
+    "level_index": 17,
+    "win_condition": "No MovingMouse; No Mouse",
+    "grid_size": "19x14",
+    "solved": true,
+    "action_encoding": {
+      "0": "up",
+      "1": "left",
+      "2": "down",
+      "3": "right",
+      "4": "action"
+    },
+    "final_state_hash": "sha256:d276e06e7c6f870d227de6233a20e854616a512364b3583a53581333c0797803",
+    "run1_ms": 6.511,
+    "policy": "bfs_budgeted",
+    "status": "solved",
+    "termination_reason": "win_condition_met",
+    "budget_max_nodes": 35000,
+    "budget_max_depth": 150,
+    "solver_expanded_nodes": 2,
+    "solver_visited_states": 8,
+    "solver_elapsed_ms": 12.297,
+    "action_names": [
+      "up",
+      "right"
+    ]
+  }
+}

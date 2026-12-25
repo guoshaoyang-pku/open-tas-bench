@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-25T02:05:00-08:00",
+  "batch": 12,
+  "clone_root": "/tmp/open-tas-ext-batch12",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang (/usr/bin/clang)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11"
+  ],
+  "dropped_candidates": [
+    {
+      "repo": "selenebun/bullethell",
+      "reason": "Duplicate of /tmp/open-tas-ext-batch9/bullethell"
+    },
+    {
+      "repo": "db3108/michi-c2",
+      "reason": "No LICENSE file present in repository root"
+    },
+    {
+      "repo": "JerryZ8889/TowerDefense",
+      "reason": "No LICENSE file present in repository root"
+    },
+    {
+      "repo": "IncludeLuisFerreira/Checkers-intelligence",
+      "reason": "Java codebase (src/Main.java), outside C/JS target scope"
+    }
+  ],
+  "repos": [
+    {
+      "repo": "namanthanki/chal",
+      "url": "https://github.com/namanthanki/chal",
+      "language": "C",
+      "genre": "Single-File NNUE UCI Chess Engine",
+      "commit_sha": "dcf634b00a8dfd9baea1495fa04d679117a98bdc",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 -I src passed on 1/1 .c file (src/chal.c)",
+        "build_check": "clang -O2 -Wno-everything -o /tmp/open-tas-ext-batch12/_chal_bin src/chal.c -lm succeeded (rc=0)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "time": 0,
+          "gettimeofday": 0,
+          "clock_gettime": 0,
+          "clock": 7,
+          "sleep_usleep": 0
+        },
+        "perft_check": "Perft(4) = 197281 nodes in 0.003s (69.76 MNPS)",
+        "headless_determinism_test": "Passed via UCI piped session (go depth 5, normalizing time/nps fields)",
+        "run1_startpos_depth5": {
+          "bestmove": "g1f3",
+          "score_cp": 30,
+          "nodes": 894,
+          "pv": "g1f3 g8f6 d2d4 d7d5 c2c3",
+          "sha256": "51fbd6633b3d3cd0cfabda5adf797e50b42d70e66b42153a9de37ada315246f0"
+        },
+        "run2_startpos_depth5": {
+          "bestmove": "g1f3",
+          "score_cp": 30,
+          "nodes": 894,
+          "pv": "g1f3 g8f6 d2d4 d7d5 c2c3",
+          "sha256": "51fbd6633b3d3cd0cfabda5adf797e50b42d70e66b42153a9de37ada315246f0"
+        },
+        "run3_altpos_depth5": {
+          "moves": "e2e4 e7e5 g1f3 b8c6",
+          "bestmove": "d2d4",
+          "score_cp": 60,
+          "nodes": 1511,
+          "pv": "d2d4 e5d4 f3d4 c6d4 d1d4",
+          "sha256": "f7f375121593f44c7da3c5cde9625d79a157e021910846a51c8663eee556264f"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "simpleusername96/ink-fill",
+      "url": "https://github.com/simpleusername96/ink-fill",
+      "language": "JavaScript",
+      "genre": "Physics Territory-Capture Puzzle-Action (52 Stages, 7 Worlds + Bosses)",
+      "commit_sha": "9ac8f362e4cf9a2b215fae2e80adfe26bbecb7e7",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Playwright Chromium only for browser UI suite (tests/gameplay.cjs); headless engine runs natively in Node"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 7/7 .cjs files + extracted 244066-byte inline script (/tmp/open-tas-ext-batch12/_ink_fill_inline.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 1
+        },
+        "headless_replay_test": "Passed using built-in tools/campaign.cjs (loadEngine + verifyStage) against tests/campaign-certificate.json (52 stages total)",
+        "run1_first_line": {
+          "cases": 3,
+          "par": 1,
+          "stage_hash": "1dd553a50d5bba155a2c32f5206a52132b1b2d8c884dd5df82abb54984332b8f",
+          "sha256": "68370969802820dce1f5f3c0cfd6bcb0e131cd2157d9cbc82d2b28e749a77518"
+        },
+        "run2_first_line": {
+          "cases": 3,
+          "par": 1,
+          "stage_hash": "1dd553a50d5bba155a2c32f5206a52132b1b2d8c884dd5df82abb54984332b8f",
+          "sha256": "68370969802820dce1f5f3c0cfd6bcb0e131cd2157d9cbc82d2b28e749a77518"
+        },
+        "run3_boss_final": {
+          "cases": 3,
+          "par": 6,
+          "stage_hash": "10abadc7a9b572dba19c733e21d4fb8288055ce13129a66989f4df87546a1bc7",
+          "sha256": "14f43a800e245865e4f57f1517f93862d1a059c52ca04d5d5f5fe0509cdf773b"
+        },
+        "deterministic_double_run": true,
+        "stage_sensitive": true
+      }
+    },
+    {
+      "repo": "Wladyslaw13/rogue-2d-game",
+      "url": "https://github.com/Wladyslaw13/rogue-2d-game",
+      "language": "JavaScript",
+      "genre": "2D Dungeon Roguelike (DOM/JS)",
+      "commit_sha": "8f9ce2c2226d1569f53ae67c83dfd567da8ea0a1",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal DOM element stub (parentElement, getBoundingClientRect, innerWidth/Height)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (index.js, 10880 bytes)",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed in Node VM with seeded LCG Math.random and DOM stub instantiating new Game(), calling game.init(), and dispatching 30 WASD/Space keydown events",
+        "run1_seed42": {
+          "err": null,
+          "rng_calls": 354,
+          "tiles": 22080,
+          "sha256": "28c993e99f4bf07e3a55675767ad476bcdc29dab7fcb94293b033a3cbf50346a"
+        },
+        "run2_seed42": {
+          "err": null,
+          "rng_calls": 354,
+          "tiles": 22080,
+          "sha256": "28c993e99f4bf07e3a55675767ad476bcdc29dab7fcb94293b033a3cbf50346a"
+        },
+        "run3_seed99": {
+          "err": null,
+          "rng_calls": 463,
+          "tiles": 28800,
+          "sha256": "f3b1e11931e135d771a48daabf6487ddf42bc8f52c7a64b63567af83116d48b6"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "amitjoshi2724/Spaceship-Flight",
+      "url": "https://github.com/amitjoshi2724/Spaceship-Flight",
+      "language": "JavaScript",
+      "genre": "Asteroids-Style Classic Arcade + RL Agent & Asteroidle Daily Challenge (HTML5 Canvas)",
+      "commit_sha": "7e9f4c362b43e45856e79f012fa7ebbf91942ab4",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM/Audio for full game.js arcade loop"
+      ],
+      "smoke_status": "pass_headless_module_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 11/11 .js files",
+        "rng_clock_scan": {
+          "math_random": 65,
+          "date_now": 15,
+          "new_date": 10,
+          "performance_now": 8,
+          "request_animation_frame": 8,
+          "timers": 17
+        },
+        "headless_module_test": "Passed via Node ESM import of asteroidle/js/prng.js (hashString, createMulberry32, generateDailyChallenges)",
+        "run1_date_2026_12_25": {
+          "hash": 1294219629,
+          "challenge_count": 5,
+          "sample": [
+            0.9862539840396494,
+            0.0874921940267086,
+            0.059775207191705704
+          ],
+          "sha256": "9e9fe3cedafb33ef17983642696fec2fa3606a1b2d6bc34767f689bace788864"
+        },
+        "run2_date_2026_12_25": {
+          "hash": 1294219629,
+          "challenge_count": 5,
+          "sample": [
+            0.9862539840396494,
+            0.0874921940267086,
+            0.059775207191705704
+          ],
+          "sha256": "9e9fe3cedafb33ef17983642696fec2fa3606a1b2d6bc34767f689bace788864"
+        },
+        "run3_date_2026_12_26": {
+          "hash": 1243886772,
+          "challenge_count": 5,
+          "sample": [
+            0.6839279620908201,
+            0.5369729700032622,
+            0.3456309153698385
+          ],
+          "sha256": "726282d1d3142ecf91ed3f795a74c6eb6a3917e5b3f8b7a98f3a893a37ad9654"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "vidushisen/Elemental-Tower-Defence",
+      "url": "https://github.com/vidushisen/Elemental-Tower-Defence",
+      "language": "JavaScript",
+      "genre": "Elemental Tower Defense (HTML5 Canvas ES Modules)",
+      "commit_sha": "5df5aa93a72453eff68a5d2e512ea00636c48d95",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM/WebAudio runtime for full game loop"
+      ],
+      "smoke_status": "pass_syntax_requires_canvas_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 8/8 .js ES module files",
+        "rng_clock_scan": {
+          "math_random": 16,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 5
+        },
+        "notes": "Clean modular ES architecture (map.js, enemies.js, towers.js, reactions.js, particles.js, audio.js, ui.js, main.js); zero external npm dependencies."
+      }
+    },
+    {
+      "repo": "bibryam/space-shooter",
+      "url": "https://github.com/bibryam/space-shooter",
+      "language": "JavaScript",
+      "genre": "Retro Space-Shooter / Shmup (p5.js)",
+      "commit_sha": "6cd66acaaa8da45cdb7fd3f32ac392c009d112a2",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "p5.js 1.7.0 + p5.sound.min.js + browser DOM runtime"
+      ],
+      "smoke_status": "pass_syntax_requires_p5_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 6/6 .js files (bullet.js, enemy.js, particle.js, player.js, powerup.js, sketch.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 4
+        },
+        "notes": "Loads p5.js 1.7.0 and p5.sound.min.js from cdnjs; uses p5 random() rather than Math.random()."
+      }
+    }
+  ]
+}

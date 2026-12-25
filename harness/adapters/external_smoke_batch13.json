@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-12-25T02:05:00-08:00",
+  "batch": 13,
+  "clone_root": "/tmp/open-tas-ext-batch13",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang (/usr/bin/clang)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12"
+  ],
+  "dropped_candidates": [
+    {
+      "repo": "js13kGames/rainweaver",
+      "url": "https://github.com/js13kGames/rainweaver",
+      "commit_sha": "2e66c4622bce176337852a3399bd072ffbada49b",
+      "reason": "No LICENSE file found after clone; removed and replaced with MIT-licensed jubelcassio/js13kGames-Entry."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "kigster/gomoku-ansi-c",
+      "url": "https://github.com/kigster/gomoku-ansi-c",
+      "language": "C",
+      "genre": "Gomoku AI Engine (Gomocup Protocol / Alpha-Beta)",
+      "commit_sha": "8c72aa931c5190e4e35732d4ebf5c864f46ad7d9",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang",
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "json-c + sys/epoll.h (only needed for HTTP daemon/TUI; Gomocup brain builds cleanly with -DNO_JSON)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=gnu11 passed 14/41 .c files (remaining files hit Linux sys/epoll.h or json-c headers); 2/2 .js files pass node --check",
+        "build_check": "clang -O2 -DNO_JSON -Wno-everything -o /tmp/open-tas-ext-batch13/_gomocup_bin gomocup/*.c gomoku/{ai,board,game,gomoku}.c -lm succeeded (rc=0)",
+        "rng_clock_scan": {
+          "c_files": 41,
+          "rand": 4,
+          "srand": 2,
+          "random": 0,
+          "time": 6,
+          "gettimeofday": 2,
+          "clock": 0,
+          "sleep_usleep": 5,
+          "getch": 0
+        },
+        "headless_determinism_test": "Passed via Gomocup protocol stdin/stdout (START 15, INFO timeout_turn 2000, INFO max_depth 3, BOARD ... DONE, END)",
+        "run1_posA": {
+          "rc": 0,
+          "output": "OK\n6,7",
+          "sha256": "9348507ec3973696eac27095ed0c7f41b57e9e4f0fcef6d32c64e4fb202a2ab2"
+        },
+        "run2_posA": {
+          "rc": 0,
+          "output": "OK\n6,7",
+          "sha256": "9348507ec3973696eac27095ed0c7f41b57e9e4f0fcef6d32c64e4fb202a2ab2"
+        },
+        "run3_posB": {
+          "rc": 0,
+          "output": "OK\n8,7",
+          "sha256": "16a138024f13bdec8af0c88c12b4bda22da0932e49ef53be76178ca0cc410feb"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "js13kGames/roygbiv",
+      "url": "https://github.com/js13kGames/roygbiv",
+      "language": "JavaScript",
+      "genre": "Action Roguelike Shooter (js13k 2026, HTML5 Canvas)",
+      "commit_sha": "21f7817c41045a93187375176d0a4f9f3050055b",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Audio stubs for headless VM"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 4/4 repo .js files and 1/1 extracted inline script (/tmp/open-tas-ext-batch13/_roygbiv_inline.js, 59333 bytes)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed in Node VM with fixed clock, seeded LCG Math.random, and Canvas/DOM/Audio stubs stepping 120 rAF frames",
+        "run1_seed42": {
+          "err": null,
+          "stepped": 120,
+          "draw_calls": 259352,
+          "rng_calls": 0,
+          "sha256": "5099f32183947ba132db8be8ee09fcaa298949fbf03350847c2980589c37e52f"
+        },
+        "run2_seed42": {
+          "err": null,
+          "stepped": 120,
+          "draw_calls": 259352,
+          "rng_calls": 0,
+          "sha256": "5099f32183947ba132db8be8ee09fcaa298949fbf03350847c2980589c37e52f"
+        },
+        "run3_seed99": {
+          "err": null,
+          "stepped": 120,
+          "draw_calls": 259352,
+          "rng_calls": 0,
+          "sha256": "5099f32183947ba132db8be8ee09fcaa298949fbf03350847c2980589c37e52f"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": false
+      }
+    },
+    {
+      "repo": "Sourdface/example-retro-3d",
+      "url": "https://github.com/Sourdface/example-retro-3d",
+      "language": "JavaScript",
+      "genre": "3D Retro Platformer (Vanilla Canvas + AABB Physics)",
+      "commit_sha": "42542436a6e7a135725e159adb4c6e6032dce976",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM for full render loop"
+      ],
+      "smoke_status": "pass_headless_module_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 15/15 .js files",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 0
+        },
+        "headless_esm_test": "Passed in Node ESM importing src/rand.js (arrayPick) and src/geom.js with seeded LCG Math.random",
+        "run1_seed42": {
+          "picks": ["wall", "coin", "jump", "wall", "wall", "coin", "jump", "coin"],
+          "rng_calls": 8,
+          "sha256": "fdd6b49c95e794db3543c2b627e39a3fe8a44887c62b371988682a6502c20f78"
+        },
+        "run2_seed42": {
+          "picks": ["wall", "coin", "jump", "wall", "wall", "coin", "jump", "coin"],
+          "rng_calls": 8,
+          "sha256": "fdd6b49c95e794db3543c2b627e39a3fe8a44887c62b371988682a6502c20f78"
+        },
+        "run3_seed99": {
+          "picks": ["wall", "wall", "ledge", "wall", "wall", "ledge", "coin", "wall"],
+          "rng_calls": 8,
+          "sha256": "753529b34a49a3871972e4ab04e7d1ca4eca628c45b5382844bbf90986577280"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "jubelcassio/js13kGames-Entry",
+      "url": "https://github.com/jubelcassio/js13kGames-Entry",
+      "language": "JavaScript",
+      "genre": "Roguelike Dungeon Crawler (BSP / js13k)",
+      "commit_sha": "efdc2aff1faec568ed4d9df57b2507803d839f84",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM for full game loop"
+      ],
+      "smoke_status": "pass_headless_module_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 10/10 .js files",
+        "rng_clock_scan": {
+          "math_random": 14,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed in Node VM loading util.js and BSP.js (randint) with seeded LCG Math.random",
+        "run1_seed42": {
+          "ints": [25, 8, 57, 22, 37, 2, 44, 11],
+          "rng_calls": 8,
+          "sha256": "a6e93292789344e96fe108093b6862db7c84268d9f775908d21900104738d156"
+        },
+        "run2_seed42": {
+          "ints": [25, 8, 57, 22, 37, 2, 44, 11],
+          "rng_calls": 8,
+          "sha256": "a6e93292789344e96fe108093b6862db7c84268d9f775908d21900104738d156"
+        },
+        "run3_seed99": {
+          "ints": [27, 25, 60, 33, 36, 64, 1, 33],
+          "rng_calls": 8,
+          "sha256": "ca2ec3816b65bdee704e8cac9ee94d869e32c0cb13fdf2d0d0cd664c7fbbff75"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "TheTrustedComputer/Four-The-Win",
+      "url": "https://github.com/TheTrustedComputer/Four-The-Win",
+      "language": "C",
+      "genre": "Connect Four Exact Solver (4x4 to 16x16, Alpha-Beta + TT)",
+      "commit_sha": "cf11cba968a356505428811b0a44ca4f5e75a702",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang"
+      ],
+      "host_deps_missing": [
+        "Small CLI/TTY quit harness (interactive loop does not exit cleanly on piped EOF/text)"
+      ],
+      "smoke_status": "pass_clang_build_interactive_tty",
+      "smoke_details": {
+        "syntax_check": "Unity build model: individual .c files fail standalone -fsyntax-only (0/8; windowgui.c is Win32-only), but main.c unity-compiles cleanly",
+        "build_check": "clang -O2 -Wno-everything -o /tmp/open-tas-ext-batch13/_ftw_bin main.c succeeded (rc=0)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "time": 2,
+          "gettimeofday": 0,
+          "clock": 8,
+          "sleep_usleep": 0,
+          "getch": 0
+        },
+        "cli_probe": "_ftw_bin --help succeeded; _ftw_bin -s 4x4 -t 1 -B initialized 67108859-entry hash table and printed live 'Current best: 3 (n)' progress, then timed out waiting for TTY/input exit.",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "js13kGames/spectral-horn",
+      "url": "https://github.com/js13kGames/spectral-horn",
+      "language": "TypeScript",
+      "genre": "2D Optical Physics Puzzle (js13k 2026, Raytracer)",
+      "commit_sha": "6ea3aecd766f4082af8cb79a5ffdfc0f4df14ef3",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "TypeScript/bundler build (extensionless ./types imports fail direct Node ESM execution)"
+      ],
+      "smoke_status": "pass_syntax_requires_ts_bundler",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 8/9 src/*.ts files (audio.ts fails check on TS annotation syntax)",
+        "rng_clock_scan": {
+          "ts_files": 13,
+          "math_random": 0,
+          "date_now": 4,
+          "new_date": 0,
+          "performance_now": 5,
+          "request_animation_frame": 1,
+          "timers": 3
+        },
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    }
+  ]
+}
