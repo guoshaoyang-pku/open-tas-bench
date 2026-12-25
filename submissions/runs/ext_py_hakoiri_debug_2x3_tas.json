@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hakoiri",
+  "commit_sha": "50909f33ef29f935146b9c1a4fb287b0c64bfb4d",
+  "level_id": "debug_2x3_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "koma": "p3",
+      "koma_id": 3,
+      "dir": "S"
+    },
+    {
+      "koma": "p1",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "p4",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "p2",
+      "koma_id": 2,
+      "dir": "S"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "move_count (minimize single-unit slides to goal)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8d0de51199c7648c88ec4d2d58110644729258900f3100a6239a5ff8bf327b12",
+  "agent_id": "tas_bfs_symmetry_optimal",
+  "verified_at": "2026-12-25T23:28:57.808952Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Minimal 2x3 4-piece sanity puzzle (BYCLSHASH, mirror-symmetric) | xml=debug.xml | policy=tas | solved=True | moves=4 | expanded=7 | verified step-by-step against unmodified upstream hakocom.py/readpuzzle.py.",
+  "extra": {
+    "upstream_repo": "tarohs/hakoiri",
+    "upstream_url": "https://github.com/tarohs/hakoiri",
+    "license": "MIT",
+    "xml_file": "debug.xml",
+    "puzzle_name": "hakoiri basic",
+    "board_size": "2x3",
+    "num_koma": 4,
+    "num_classes": 1,
+    "goal_type": "BYCLSHASH",
+    "mirror_ident": true,
+    "ext_walls": 0,
+    "difficulty_tier": "warmup",
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "move_count": 4,
+    "expanded_nodes": 7,
+    "visited_symmetric": 8,
+    "visited_states": null,
+    "elapsed_ms": 0.265,
+    "final_goal_manhattan": 0,
+    "actions_sha256": "sha256:524554f9da7e050a1d8645e40e4e0d6155b905e17b52e7b59c213fc7cda4125b",
+    "state_sha256": "sha256:b0bc4ac0694d8f6e004185e47d0fd9f7f10a8fb48e0c2330fd4275f7a945550b"
+  }
+}

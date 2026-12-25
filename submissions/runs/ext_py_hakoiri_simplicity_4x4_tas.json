@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hakoiri",
+  "commit_sha": "50909f33ef29f935146b9c1a4fb287b0c64bfb4d",
+  "level_id": "simplicity_4x4_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "N"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "W"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "E"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "S"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "E"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "N"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "E"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "N"
+    }
+  ],
+  "final_score": 31,
+  "frames_or_moves": 31,
+  "metric_label": "move_count (minimize single-unit slides to goal)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:19f60252b3387910a3cddd6fc7581eaac7a5d63384be23d8fd713356499b0f5a",
+  "agent_id": "tas_bfs_symmetry_optimal",
+  "verified_at": "2026-12-25T23:28:57.817056Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Simplicity 4x4 4-piece sliding puzzle (BYID, asymmetric) | xml=simplicity.xml | policy=tas | solved=True | moves=31 | expanded=97 | verified step-by-step against unmodified upstream hakocom.py/readpuzzle.py.",
+  "extra": {
+    "upstream_repo": "tarohs/hakoiri",
+    "upstream_url": "https://github.com/tarohs/hakoiri",
+    "license": "MIT",
+    "xml_file": "simplicity.xml",
+    "puzzle_name": "Simplicity",
+    "board_size": "4x4",
+    "num_koma": 4,
+    "num_classes": 4,
+    "goal_type": "BYID",
+    "mirror_ident": false,
+    "ext_walls": 0,
+    "difficulty_tier": "easy",
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "move_count": 31,
+    "expanded_nodes": 97,
+    "visited_symmetric": 98,
+    "visited_states": null,
+    "elapsed_ms": 2.747,
+    "final_goal_manhattan": 0,
+    "actions_sha256": "sha256:bd1f41ebf8c6aeb68329a33e10f43e2b1f8b0624abb6cedc0103066d22c73f62",
+    "state_sha256": "sha256:979e41d5c436519753637d7c09c597552da687264cde3c6cc3244b68e43cac44"
+  }
+}

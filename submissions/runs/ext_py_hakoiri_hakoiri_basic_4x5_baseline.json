@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hakoiri",
+  "commit_sha": "50909f33ef29f935146b9c1a4fb287b0c64bfb4d",
+  "level_id": "hakoiri_basic_4x5_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "koma": "kadou",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "sadou",
+      "koma_id": 2,
+      "dir": "S"
+    },
+    {
+      "koma": "kyoudai",
+      "koma_id": 9,
+      "dir": "S"
+    },
+    {
+      "koma": "musume",
+      "koma_id": 10,
+      "dir": "S"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "move_count (minimize single-unit slides to goal)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:243df969e927c03fd04a646ee857da112cc3d52a7d5e6e4f5ce216e15542d945",
+  "agent_id": "baseline_greedy_manhattan",
+  "verified_at": "2026-12-25T23:29:02.632861Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Classic Hakoiri-musume / Klotski 4x5 10-piece puzzle (BYID, mirror-symmetric) | xml=hakoiri-basic.xml | policy=baseline | solved=False | moves=4 | expanded=25000 | verified step-by-step against unmodified upstream hakocom.py/readpuzzle.py.",
+  "extra": {
+    "upstream_repo": "tarohs/hakoiri",
+    "upstream_url": "https://github.com/tarohs/hakoiri",
+    "license": "MIT",
+    "xml_file": "hakoiri-basic.xml",
+    "puzzle_name": "hakoiri basic",
+    "board_size": "4x5",
+    "num_koma": 10,
+    "num_classes": 4,
+    "goal_type": "BYID",
+    "mirror_ident": true,
+    "ext_walls": 0,
+    "difficulty_tier": "classic",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "move_count": 4,
+    "expanded_nodes": 25000,
+    "visited_symmetric": null,
+    "visited_states": 26340,
+    "elapsed_ms": 1441.769,
+    "final_goal_manhattan": 2,
+    "actions_sha256": "sha256:720f857bf5c296a5241858e80a5e1821fdc94479fd248e3c41a5883cb131a349",
+    "state_sha256": "sha256:9d76c250c82362aa81b78075056b2a28448c6cb63795872cfc678710ece3eca9"
+  }
+}

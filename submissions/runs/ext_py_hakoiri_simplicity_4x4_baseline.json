@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hakoiri",
+  "commit_sha": "50909f33ef29f935146b9c1a4fb287b0c64bfb4d",
+  "level_id": "simplicity_4x4_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "W"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "N"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "E"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "S"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "N"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "E"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "E"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "N"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "S"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "W"
+    },
+    {
+      "koma": "blue",
+      "koma_id": 1,
+      "dir": "W"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "yellow",
+      "koma_id": 4,
+      "dir": "S"
+    },
+    {
+      "koma": "green",
+      "koma_id": 2,
+      "dir": "E"
+    },
+    {
+      "koma": "red",
+      "koma_id": 3,
+      "dir": "N"
+    }
+  ],
+  "final_score": 31,
+  "frames_or_moves": 31,
+  "metric_label": "move_count (minimize single-unit slides to goal)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c69081e121cbbe21904a7e79d66abedc1fca860f34bcd795258b1cb3eb3e5055",
+  "agent_id": "baseline_greedy_manhattan",
+  "verified_at": "2026-12-25T23:28:57.811774Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Simplicity 4x4 4-piece sliding puzzle (BYID, asymmetric) | xml=simplicity.xml | policy=baseline | solved=True | moves=31 | expanded=71 | verified step-by-step against unmodified upstream hakocom.py/readpuzzle.py.",
+  "extra": {
+    "upstream_repo": "tarohs/hakoiri",
+    "upstream_url": "https://github.com/tarohs/hakoiri",
+    "license": "MIT",
+    "xml_file": "simplicity.xml",
+    "puzzle_name": "Simplicity",
+    "board_size": "4x4",
+    "num_koma": 4,
+    "num_classes": 4,
+    "goal_type": "BYID",
+    "mirror_ident": false,
+    "ext_walls": 0,
+    "difficulty_tier": "easy",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "move_count": 31,
+    "expanded_nodes": 71,
+    "visited_symmetric": null,
+    "visited_states": 89,
+    "elapsed_ms": 1.893,
+    "final_goal_manhattan": 0,
+    "actions_sha256": "sha256:2af82ec90dcc3b49ecbbe715ed6f27ed13725bd1fcce29bf616b2a6c5a9543b5",
+    "state_sha256": "sha256:979e41d5c436519753637d7c09c597552da687264cde3c6cc3244b68e43cac44"
+  }
+}

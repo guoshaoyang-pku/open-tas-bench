@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kazu",
+  "commit_sha": "e0127ded214cc68ff2ff3e4f541ab474a3161ec1",
+  "level_id": "akari_5x5_easy_s101",
+  "rng_seed": 101,
+  "tick_rate_hz": 60,
+  "actions": [
+    "B:4",
+    "B:6",
+    "B:15",
+    "B:18",
+    "B:22"
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "Penalty-adjusted actions (moves + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7ee08aa0fdb3553346365f4479c478aa24de7d4e586befb4eed72c2beced9198",
+  "agent_id": "baseline_local_prop_v1",
+  "verified_at": "2026-12-25T23:29:22.931Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/johnmorrisdotca/kazu (MIT, v2.4.2, commit e0127de). Game=akari (5x5, difficulty=easy, seed=101). solved=true, moves=5, score=5, errors=0, nodes=0.",
+  "extra": {
+    "upstream_repo": "https://github.com/johnmorrisdotca/kazu",
+    "upstream_version": "2.4.2",
+    "license": "MIT",
+    "subgame": "akari",
+    "agent_tier": "baseline",
+    "width": 5,
+    "height": 5,
+    "difficulty": "easy",
+    "actions_sha256": "sha256:2cb9440be1de8e2e7f58b8e7fe534a554c550a00fc3a0dbc628ae233fd0f85ba",
+    "state_sha256": "sha256:4c4335e9f97ca3ca28c622d7e0de197863f9508596cc1600c30729deab3ddb2b",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": true,
+    "errors_count": 0,
+    "solver_nodes": 0,
+    "unique_complete": null,
+    "elapsed_sec": 0.000115
+  }
+}
