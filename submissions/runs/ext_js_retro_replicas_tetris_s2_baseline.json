@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_retro_replicas",
+  "upstream_repo": "https://github.com/BiosSystem/retro-game-replicas",
+  "commit_sha": "9fb908cd2448e809b28f1d5639b0a383cc4c09b0",
+  "replica": "tetris",
+  "level_id": "tetris_s2",
+  "policy": "baseline",
+  "rng_seed": 2,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "op": "DROP"
+    },
+    {
+      "t": 1,
+      "op": "DROP"
+    },
+    {
+      "t": 2,
+      "op": "DROP"
+    },
+    {
+      "t": 3,
+      "op": "DROP"
+    },
+    {
+      "t": 4,
+      "op": "DROP"
+    },
+    {
+      "t": 5,
+      "op": "DROP"
+    },
+    {
+      "t": 6,
+      "op": "DROP"
+    },
+    {
+      "t": 7,
+      "op": "DROP"
+    },
+    {
+      "t": 8,
+      "op": "DROP"
+    },
+    {
+      "t": 9,
+      "op": "DROP"
+    },
+    {
+      "t": 10,
+      "op": "DROP"
+    }
+  ],
+  "frames_or_moves": 11,
+  "final_score": 0,
+  "higher_is_better": true,
+  "cleared": false,
+  "solved": false,
+  "final_state": {
+    "ticks": 11,
+    "score": 0,
+    "lines": 0,
+    "pieces": 11,
+    "filledCells": 44,
+    "cleared": false,
+    "done": true
+  },
+  "actions_sha256": "sha256:059904726494a380978aad0fcb868e41b58ed3e696b56f4d8d2c88f382ffdd3b",
+  "state_sha256": "sha256:1b19f6b7e0e63379b2fae398fc0d629865f3f1b89112e5fce31da8259ef7e319",
+  "determinism_hash": "sha256:48785f8dafe134646b1deace91a313ca8ca2e01733db8cfb14018179030b4279",
+  "verified_double_run": true,
+  "elapsed_ms": 0.05,
+  "metric_label": "score",
+  "agent_id": "retro_replicas_tetris_baseline_v1",
+  "verified_at": "2026-12-25T22:20:00Z"
+}
