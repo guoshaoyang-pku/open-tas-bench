@@ -1,0 +1,333 @@
+{
+  "generated_at": "2026-12-25T16:20:00+08:00",
+  "batch": 3,
+  "clone_root": "/tmp/open-tas-ext-batch3",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "3.14.7 (/opt/homebrew/bin/python3)",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "npm": "11.16.0",
+      "clang": "/usr/bin/clang",
+      "gcc": "/usr/bin/gcc",
+      "g++": "/usr/bin/g++",
+      "make": "/usr/bin/make",
+      "sdl2-config": "/opt/homebrew/bin/sdl2-config",
+      "dotnet": "/opt/homebrew/bin/dotnet",
+      "java": "stub_only (/usr/bin/java - Unable to locate a Java Runtime)",
+      "javac": "stub_only (/usr/bin/javac - Unable to locate a Java Runtime)",
+      "mvn": null,
+      "gradle": null,
+      "ant": null,
+      "cmake": null,
+      "pkg-config": null,
+      "cargo": null,
+      "rustc": null,
+      "go": null,
+      "lua": null,
+      "love": null,
+      "godot": null,
+      "emcc": null
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "repos": [
+    {
+      "repo": "jakesgordon/javascript-racer",
+      "url": "https://github.com/jakesgordon/javascript-racer",
+      "language": "JavaScript/HTML",
+      "genre": "Racing / Time-Trial",
+      "stars_in_catalog": 1185,
+      "commit_sha": "3e8a060b5900755db27f899612a74a77427c853e",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "minimal DOM/Canvas/HTMLElement stubs for headless runs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 4/4 .js files",
+        "inline_script_check": "v4.final.html inline script extracted (28,301 chars)",
+        "headless_vm_test": "Passed using common.js + v4.final.html with stubbed HTMLElement/document/Canvas/Stats, fixed dt=1/60s, keyFaster=true, 300 steps, seeded LCG",
+        "run1_seed42": {
+          "position": 21014.333272,
+          "speed": 3208.368762,
+          "playerX": 0,
+          "currentLapTime": 4.983333,
+          "car0": {
+            "offset": 0.2478,
+            "z": 897981.8785,
+            "speed": 3316.3757
+          },
+          "sha256": "535d021d0a776eeafee00dcf56a13aa09e26d553ec8c5b4ec1867e1cb3e8fd2e"
+        },
+        "run2_seed42": {
+          "position": 21014.333272,
+          "speed": 3208.368762,
+          "playerX": 0,
+          "currentLapTime": 4.983333,
+          "car0": {
+            "offset": 0.2478,
+            "z": 897981.8785,
+            "speed": 3316.3757
+          },
+          "sha256": "535d021d0a776eeafee00dcf56a13aa09e26d553ec8c5b4ec1867e1cb3e8fd2e"
+        },
+        "run3_seed99": {
+          "position": 29900,
+          "speed": 12000,
+          "playerX": 0,
+          "currentLapTime": 4.983333,
+          "car0": {
+            "offset": 0.003,
+            "z": 1274103.2519,
+            "speed": 8740.6504
+          },
+          "sha256": "a5a8c0c80f01a77289cd27675f476d80af63d33a1e1642b03a232428c118a3be"
+        },
+        "det_match_same_seed": true,
+        "diverged_diff_seed": true
+      },
+      "determinism_notes": "Strictly deterministic in Node VM when Math.random is seeded, Date.now is virtualized, and update(1/60) is stepped directly. Requires HTMLElement and document.createElement stubs (used by common.js Dom.get and Game.stats).",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jakesgordon/javascript-tetris",
+      "url": "https://github.com/jakesgordon/javascript-tetris",
+      "language": "JavaScript/HTML",
+      "genre": "Puzzle / Falling-Block",
+      "stars_in_catalog": 749,
+      "commit_sha": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "minimal DOM/Canvas stubs for headless runs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (stats.js) and extracted inline index.html script (14,629 chars)",
+        "headless_vm_test": "Passed using index.html inline script with stubbed DOM/Canvas/Stats, fixed dt=1/60s, 180 steps, scripted DIR action queue, seeded LCG",
+        "run1_seed42": {
+          "score": 0,
+          "rows": 0,
+          "current": {
+            "type": "blue",
+            "x": 1,
+            "y": 9,
+            "dir": 1
+          },
+          "next": "green",
+          "sha256": "8b4f4fb871e2a685326eaad47be45d9ef4333b7a87219e07048bf1b4ea5d1ca8"
+        },
+        "run2_seed42": {
+          "score": 0,
+          "rows": 0,
+          "current": {
+            "type": "blue",
+            "x": 1,
+            "y": 9,
+            "dir": 1
+          },
+          "next": "green",
+          "sha256": "8b4f4fb871e2a685326eaad47be45d9ef4333b7a87219e07048bf1b4ea5d1ca8"
+        },
+        "run3_seed99": {
+          "score": 0,
+          "rows": 0,
+          "current": {
+            "type": "blue",
+            "x": 2,
+            "y": 9,
+            "dir": 1
+          },
+          "next": "green",
+          "sha256": "51891f54c3d499b4a2800179a46e06caa27f803a0538b874dc4e11348e640a8"
+        },
+        "det_match_same_seed": true,
+        "diverged_diff_seed": true
+      },
+      "determinism_notes": "Clean single-file inline JS with only 1 Math.random call and 1 Date.now call in game code (plus stats.js). Driving update(1/60) with injected actions[] and seeded Math.random gives bit-exact reproducible state.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "phoboslab/underrun",
+      "url": "https://github.com/phoboslab/underrun",
+      "language": "JavaScript",
+      "genre": "Action / 3D WebGL Shooter",
+      "stars_in_catalog": 1112,
+      "commit_sha": "f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "license_note": "LICENSE.md specifies MIT (Copyright 2018 Dominic Szablewski); package.json contains boilerplate 'ISC'.",
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "node_modules (uglify-es for build.sh)",
+        "WebGL/Canvas/Audio stubs or headless Chromium"
+      ],
+      "smoke_status": "pass_syntax_and_rng_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 19/19 .js files in source/",
+        "rng_vm_test": "Passed using source/random.js (random_seed/random_int, 64 samples)",
+        "rng_run1_seed42": {
+          "first5": [
+            2873,
+            52,
+            7290,
+            3256,
+            3927
+          ],
+          "sha256": "8b76d5477a27d96b382f3bd97e6d56507b5f5168c03c2b18793978b03a90c484"
+        },
+        "rng_run2_seed42": {
+          "first5": [
+            2873,
+            52,
+            7290,
+            3256,
+            3927
+          ],
+          "sha256": "8b76d5477a27d96b382f3bd97e6d56507b5f5168c03c2b18793978b03a90c484"
+        },
+        "rng_run3_seed99": {
+          "first5": [
+            2881,
+            49,
+            7283,
+            3220,
+            3812
+          ],
+          "sha256": "a96f622c3f7215c21855d6ed0f35a7cbb56ae45d7a48c970e6680f993ec6110a"
+        },
+        "build_dir": "build/ contains dummy.txt only (unbuilt in repo)"
+      },
+      "determinism_notes": "Zero Math.random() calls in source/; uses built-in deterministic PRNG source/random.js. Loop uses performance.now() (game.js:13,180) and RAF (game.js:233); audio/terminal use setTimeout. Needs WebGL/audio decoupling or stubbing to step simulation headlessly.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "dmcinnes/HTML5-Asteroids",
+      "url": "https://github.com/dmcinnes/HTML5-Asteroids",
+      "language": "JavaScript",
+      "genre": "Arcade / Vector Physics",
+      "stars_in_catalog": 355,
+      "commit_sha": "930301cbda83ed3b120f64b801d937d077ee2da0",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "DOM/Canvas/jQuery 1.4.1 stubs (or headless Chromium)"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 4/4 .js files (game.js 1,218 lines, ipad.js, jquery-1.4.1.min.js, vector_battle_regular.typeface.js)",
+        "entrypoints_found": [
+          "mainLoop at game.js:1127",
+          "requestAnimationFrame at game.js:1117",
+          "setInterval/setTimeout at game.js:1123",
+          "Date.now at game.js:942,967,969,974,977",
+          "Math.random at game.js:399,486,493,524,534",
+          "GridNode spatial hash at game.js:721"
+        ]
+      },
+      "determinism_notes": "Uses delta-based sprite simulation with Math.random() for asteroid spawning/velocity and Date.now() for frame timing. Requires stubbing Canvas 2D, jQuery bindings, RAF/timers, Date.now(), and seeding Math.random().",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "Fragsurf/airaccel",
+      "url": "https://github.com/Fragsurf/airaccel",
+      "language": "TypeScript",
+      "genre": "Racing / Movement / Surf Physics",
+      "stars_in_catalog": 11,
+      "commit_sha": "09c85458a1989cf57e49152e0603395acac37e50",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "license_note": "LICENSE specifies MIT (Copyright 2024 Fragsurf); package.json contains boilerplate 'ISC'.",
+      "host_deps_available": [
+        "node v26.3.0 (native TS type-stripping)",
+        "npm 11.16.0"
+      ],
+      "host_deps_missing": [
+        "node_modules (@babylonjs/core, @babylonjs/havok WASM, vite, vue, typescript, sass, protobufjs, pako)"
+      ],
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 13/13 .ts/.js files in src/",
+        "core_modules": [
+          "src/game/airaccel.ts",
+          "src/game/gameloop.ts",
+          "src/game/gamephysics.ts",
+          "src/game/player/playercontroller.ts",
+          "src/game/player/clientinput.ts",
+          "src/game/map/gbformat.ts",
+          "src/game/map/gbmap.ts"
+        ]
+      },
+      "determinism_notes": "Core player movement has zero Math.random() calls (only devtest/havoktest.ts uses Math.random). Uses performance.now() in gameloop.ts (lines 33,38,49,84) and BabylonJS/Havok WASM physics; deterministic headless runs require fixed-dt stepping and installed Havok WASM runtime.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "nullpomino/nullpomino",
+      "url": "https://github.com/nullpomino/nullpomino",
+      "language": "Java",
+      "genre": "Puzzle / Replay Engine",
+      "stars_in_catalog": 570,
+      "commit_sha": "4de098dd0b48d991247313d8dba30b9721e6f9d9",
+      "license_file": "LICENSE",
+      "license": "BSD-3-Clause",
+      "license_verified": true,
+      "host_deps_available": [],
+      "host_deps_missing": [
+        "JDK 8+ (macOS /usr/bin/java is stub only)",
+        "Apache Maven (mvn)"
+      ],
+      "smoke_status": "static_ok_blocked_missing_jdk_maven",
+      "smoke_details": {
+        "java_file_count": 251,
+        "build_files": [
+          "nullpomino-parent/pom.xml",
+          "nullpomino-core/pom.xml",
+          "nullpomino-run/pom.xml"
+        ],
+        "target_java_version": "1.8 (maven-compiler-plugin 3.1)",
+        "replay_files": [
+          "nullpomino-core/src/main/java/mu/nu/nullpo/game/component/ReplayData.java (145 lines, 60Hz inputDataArray)",
+          "nullpomino-core/src/main/java/mu/nu/nullpo/gui/sdl/StateReplaySelectSDL.java",
+          "nullpomino-core/src/main/java/mu/nu/nullpo/gui/slick/StateReplaySelect.java"
+        ]
+      },
+      "determinism_notes": "Built-in frame-indexed ReplayData.java stores raw button inputs per frame (default capacity 60*60*10 = 36,000 frames / 10 min). Core logic is cleanly separated under nullpomino-core/ from SDL/Slick GUIs, making headless TAS evaluation very viable once JDK 8+ and Maven are installed.",
+      "integration_effort": "hard"
+    }
+  ]
+}

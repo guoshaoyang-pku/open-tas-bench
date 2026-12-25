@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "game_id": "clash_perfect_micro",
+  "commit_sha": "58192b9f7c0161d539b4b01d343b68a6fb376cf0",
+  "level_id": "melee_noncontiguous_hole",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "tick": 0,
+      "card": "lumberjack_analog",
+      "x": 9,
+      "y": 23
+    }
+  ],
+  "final_score": 1000.0,
+  "frames_or_moves": 72,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:da67c0e999dd85fef8a5fe025c46dddfca51a4a5b708831e35f89ecf2bc9ac8b",
+  "agent_id": "coarse_to_fine_prior_solver",
+  "verified_at": "2026-12-25T08:22:55.944812Z",
+  "verified_double_run": true,
+  "notes": "Bonus track (bonus_rare_solution) 20 Hz puzzle 'melee_noncontiguous_hole' solved by coarse_to_fine_prior_solver. evals=1/1800, exact_wins=113 (6.2778%).",
+  "extra": {
+    "track": "bonus_rare_solution",
+    "puzzle_id": "melee_noncontiguous_hole",
+    "won": true,
+    "tower_hp": 2500.0,
+    "tower_damage": 0.0,
+    "enemies_alive": 0,
+    "evaluations_to_first_solution": 1,
+    "total_search_space": 1800,
+    "exact_winning_count": 113,
+    "solution_density": 0.062778,
+    "noncontiguous_hole_count": 1,
+    "noncontiguous_hole_examples": [
+      {
+        "x": 10,
+        "y": 25,
+        "num_islands": 2,
+        "winning_ticks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ],
+        "islands": [
+          [
+            0,
+            8
+          ],
+          [
+            10,
+            10
+          ]
+        ]
+      }
+    ]
+  }
+}

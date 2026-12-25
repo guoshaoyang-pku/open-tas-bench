@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "game_id": "clash_perfect_micro",
+  "commit_sha": "58192b9f7c0161d539b4b01d343b68a6fb376cf0",
+  "level_id": "ranged_vs_swarm",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "tick": 12,
+      "card": "princess_analog",
+      "x": 9,
+      "y": 27
+    }
+  ],
+  "final_score": 1000.0,
+  "frames_or_moves": 45,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:41afbed5a63a770b6721378e3b93d3b39b406a99a33a9a3c04687e9e55bcd2c4",
+  "agent_id": "coarse_to_fine_prior_solver",
+  "verified_at": "2026-12-25T08:22:55.562699Z",
+  "verified_double_run": true,
+  "notes": "Bonus track (bonus_rare_solution) 20 Hz puzzle 'ranged_vs_swarm' solved by coarse_to_fine_prior_solver. evals=84/2520, exact_wins=50 (1.9841%).",
+  "extra": {
+    "track": "bonus_rare_solution",
+    "puzzle_id": "ranged_vs_swarm",
+    "won": true,
+    "tower_hp": 2500.0,
+    "tower_damage": 0.0,
+    "enemies_alive": 0,
+    "evaluations_to_first_solution": 84,
+    "total_search_space": 2520,
+    "exact_winning_count": 50,
+    "solution_density": 0.019841
+  }
+}

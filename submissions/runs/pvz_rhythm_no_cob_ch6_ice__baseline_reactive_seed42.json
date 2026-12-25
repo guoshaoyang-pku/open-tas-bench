@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "game_id": "pvz_rhythm_micro",
+  "commit_sha": "a2d7705ab61085669e2c7aa92de686a13f97134e",
+  "level_id": "no_cob_ch6_ice",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    {
+      "tick_cs": 1539,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 1689,
+      "action": "cherry_bomb",
+      "row": 0,
+      "col": 5.7,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 1789,
+      "action": "jalapeno",
+      "row": 0,
+      "col": 7.0,
+      "wave_index": 0
+    },
+    {
+      "tick_cs": 6539,
+      "action": "ice_shroom",
+      "row": 2,
+      "col": 6.5,
+      "wave_index": 5
+    },
+    {
+      "tick_cs": 6689,
+      "action": "cherry_bomb",
+      "row": 4,
+      "col": 5.0,
+      "wave_index": 5
+    },
+    {
+      "tick_cs": 9475,
+      "action": "jalapeno",
+      "row": 4,
+      "col": 7.0,
+      "wave_index": 7
+    }
+  ],
+  "final_score": -125.0,
+  "frames_or_moves": 9750,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:841d4771ce1108790592ec9c59cbcf50a8619fd69d2c8a23f00032927f9459d2",
+  "agent_id": "baseline_reactive",
+  "verified_at": "2026-12-25T08:21:33.297570Z",
+  "verified_double_run": true,
+  "notes": "Double-run SHA-256 verified pvz_rhythm_micro run (no_cob_ch6_ice, baseline_reactive, rhythm=ch6/I3, zero_loss=False).",
+  "extra": {
+    "level_id": "no_cob_ch6_ice",
+    "rhythm_label": "ch6/I3",
+    "proposition_ids": [
+      "prop_pe_no_cob",
+      "prop_rhythm_ch6",
+      "prop_rhythm_i3_c2u",
+      "prop_zero_loss"
+    ],
+    "won": false,
+    "zero_loss": false,
+    "tick_cs": 9750,
+    "kills": 53,
+    "total_spawned": 54,
+    "window_hits": 0,
+    "sun_remaining": 1300,
+    "sun_spent": 850,
+    "cob_shots": 0,
+    "ice_activations": 2,
+    "instant_uses": 6,
+    "plants_lost": 6,
+    "lawnmowers_lost": 0,
+    "score": -125.0
+  }
+}
