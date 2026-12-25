@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_claude_game_prestige_wave10",
+  "commit_sha": "8b02fe3d",
+  "level_id": "prestige_wave10",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "final_score": 10259,
+  "frames_or_moves": 10259,
+  "metric_label": "frames_to_clear",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:f5f27980234872e6467dc3fca3bd3debd9d09e8eb6cbef6879b8f85f14722941",
+  "actions_sha256": "sha256:e578f3b781e46ef4a329c53b2dabbbcba27719131c79a59647b5a17a52e855d9",
+  "agent_id": "tas_param_hillclimb",
+  "verified_at": "2026-12-25T19:49:26.659Z",
+  "verified_double_run": true,
+  "notes": "Double-run verified headless simulation of mdkess/claude-game (8b02fe3d) prestige_wave10 (tas, seed=42)",
+  "actions": [
+    {
+      "frame": 0,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 151,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 722,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 994,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 1594,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 1685,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 2194,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 2341,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 2416,
+      "op": "upgrade",
+      "type": "range"
+    },
+    {
+      "frame": 2693,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 2922,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 3135,
+      "op": "upgrade",
+      "type": "goldPerRound"
+    },
+    {
+      "frame": 3331,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 3522,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 3667,
+      "op": "upgrade",
+      "type": "range"
+    },
+    {
+      "frame": 3892,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 4134,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 4734,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 4773,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 4938,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 4939,
+      "op": "upgrade",
+      "type": "goldPerRound"
+    },
+    {
+      "frame": 5334,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 5451,
+      "op": "upgrade",
+      "type": "range"
+    },
+    {
+      "frame": 5623,
+      "op": "upgrade",
+      "type": "interest"
+    },
+    {
+      "frame": 5800,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 5934,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 6499,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 6534,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 6725,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 6873,
+      "op": "upgrade",
+      "type": "goldPerRound"
+    },
+    {
+      "frame": 7154,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 7521,
+      "op": "upgrade",
+      "type": "range"
+    },
+    {
+      "frame": 7754,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 7909,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 8354,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 8548,
+      "op": "upgrade",
+      "type": "interest"
+    },
+    {
+      "frame": 8954,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 9213,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 9584,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 9872,
+      "op": "upgrade",
+      "type": "goldPerRound"
+    },
+    {
+      "frame": 10157,
+      "op": "upgrade",
+      "type": "range"
+    }
+  ],
+  "extra": {
+    "tier": "tas",
+    "solved": true,
+    "end_reason": "waves_cleared",
+    "solve_time_ms": 6370,
+    "actions_sha256": "sha256:e578f3b781e46ef4a329c53b2dabbbcba27719131c79a59647b5a17a52e855d9",
+    "score": 1330,
+    "max_wave": 11,
+    "waves_cleared": 10,
+    "kills": 431,
+    "enemies_killed_by_type": {
+      "basic": 48,
+      "swarm": 360,
+      "tank": 14,
+      "splitter": 9
+    },
+    "damage_taken": 0,
+    "damage_dealt": 23179.5,
+    "leaks": 0,
+    "gold_earned": 1971,
+    "gold_spent": 2086,
+    "essence_earned": 0,
+    "final_hp": 255,
+    "max_hp": 255,
+    "perfect_wave_streak": 3,
+    "speed_boosts_used": 16,
+    "upgrades_purchased": 25,
+    "upgrade_levels": {
+      "damage": 5,
+      "fireRate": 5,
+      "maxHealth": 4,
+      "healthRegen": 0,
+      "range": 5,
+      "goldPerRound": 4,
+      "interest": 2
+    },
+    "time_s": 170.983,
+    "search_meta": {
+      "bestCfgName": "rand_w_194",
+      "evals": 344,
+      "tapeImprovements": 3
+    },
+    "wave_checkpoints": [
+      {
+        "frame": 722,
+        "wave": 2,
+        "score": 15,
+        "hp": 175,
+        "dmgTaken": 0,
+        "gold": 41,
+        "kills": 3
+      },
+      {
+        "frame": 1778,
+        "wave": 3,
+        "score": 45,
+        "hp": 195,
+        "dmgTaken": 0,
+        "gold": 28,
+        "kills": 9
+      },
+      {
+        "frame": 2693,
+        "wave": 4,
+        "score": 95,
+        "hp": 195,
+        "dmgTaken": 0,
+        "gold": 66,
+        "kills": 28
+      },
+      {
+        "frame": 3893,
+        "wave": 5,
+        "score": 215,
+        "hp": 215,
+        "dmgTaken": 0,
+        "gold": 15,
+        "kills": 76
+      },
+      {
+        "frame": 4938,
+        "wave": 6,
+        "score": 285,
+        "hp": 215,
+        "dmgTaken": 0,
+        "gold": 140,
+        "kills": 84
+      },
+      {
+        "frame": 5939,
+        "wave": 7,
+        "score": 485,
+        "hp": 235,
+        "dmgTaken": 0,
+        "gold": 92,
+        "kills": 184
+      },
+      {
+        "frame": 6931,
+        "wave": 8,
+        "score": 670,
+        "hp": 255,
+        "dmgTaken": 0,
+        "gold": 109,
+        "kills": 257
+      },
+      {
+        "frame": 7934,
+        "wave": 9,
+        "score": 790,
+        "hp": 255,
+        "dmgTaken": 0,
+        "gold": 77,
+        "kills": 269
+      },
+      {
+        "frame": 9214,
+        "wave": 10,
+        "score": 1050,
+        "hp": 255,
+        "dmgTaken": 0,
+        "gold": 166,
+        "kills": 361
+      },
+      {
+        "frame": 10259,
+        "wave": 11,
+        "score": 1330,
+        "hp": 255,
+        "dmgTaken": 0,
+        "gold": 465,
+        "kills": 431
+      }
+    ]
+  }
+}

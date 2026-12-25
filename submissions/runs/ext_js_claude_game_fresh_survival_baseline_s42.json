@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_claude_game_fresh_survival",
+  "commit_sha": "8b02fe3d",
+  "level_id": "fresh_survival",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "final_score": 163,
+  "frames_or_moves": 3629,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:6482434f8d92ec0dc687660613a95e02546bd2f830cec335024b0f3c5fa98c7b",
+  "actions_sha256": "sha256:18c4a06891a5af16ac99c825e2eb48c309c0d9286c158ad1e84ac4e85db08866",
+  "agent_id": "baseline_balanced_nosb",
+  "verified_at": "2026-12-25T19:49:15.923Z",
+  "verified_double_run": true,
+  "notes": "Double-run verified headless simulation of mdkess/claude-game (8b02fe3d) fresh_survival (baseline, seed=42)",
+  "actions": [
+    {
+      "frame": 0,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 726,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 1710,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 2310,
+      "op": "upgrade",
+      "type": "range"
+    },
+    {
+      "frame": 2802,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 3432,
+      "op": "upgrade",
+      "type": "goldPerRound"
+    }
+  ],
+  "extra": {
+    "tier": "baseline",
+    "solved": false,
+    "end_reason": "tower_destroyed",
+    "solve_time_ms": 32,
+    "actions_sha256": "sha256:18c4a06891a5af16ac99c825e2eb48c309c0d9286c158ad1e84ac4e85db08866",
+    "score": 163,
+    "max_wave": 4,
+    "waves_cleared": 3,
+    "kills": 59,
+    "enemies_killed_by_type": {
+      "basic": 15,
+      "swarm": 44
+    },
+    "damage_taken": 120,
+    "damage_dealt": 845,
+    "leaks": 120,
+    "gold_earned": 163,
+    "gold_spent": 195,
+    "essence_earned": 24,
+    "final_hp": 0,
+    "max_hp": 120,
+    "perfect_wave_streak": 0,
+    "speed_boosts_used": 0,
+    "upgrades_purchased": 6,
+    "upgrade_levels": {
+      "damage": 2,
+      "fireRate": 1,
+      "maxHealth": 1,
+      "healthRegen": 0,
+      "range": 1,
+      "goldPerRound": 1,
+      "interest": 0
+    },
+    "time_s": 60.483,
+    "search_meta": {
+      "strategy": "upstream_balanced_6f_no_speedboost"
+    },
+    "wave_checkpoints": [
+      {
+        "frame": 721,
+        "wave": 2,
+        "score": 15,
+        "hp": 100,
+        "dmgTaken": 0,
+        "gold": 35,
+        "kills": 3
+      },
+      {
+        "frame": 1775,
+        "wave": 3,
+        "score": 45,
+        "hp": 120,
+        "dmgTaken": 0,
+        "gold": 20,
+        "kills": 9
+      },
+      {
+        "frame": 2798,
+        "wave": 4,
+        "score": 95,
+        "hp": 85,
+        "dmgTaken": 35,
+        "gold": 55,
+        "kills": 28
+      }
+    ]
+  }
+}

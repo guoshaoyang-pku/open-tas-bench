@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_claude_game_fresh_survival",
+  "commit_sha": "8b02fe3d",
+  "level_id": "fresh_survival",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "final_score": 389,
+  "frames_or_moves": 5861,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b62021a498c944f36e950dd307cec866fd7b254a35766e3fc437d6e56df02b37",
+  "actions_sha256": "sha256:359f25712e3c891e78c600e6dcf79d455a498202aaacc1b56673ae931e6339dc",
+  "agent_id": "tas_param_hillclimb",
+  "verified_at": "2026-12-25T19:49:18.158Z",
+  "verified_double_run": true,
+  "notes": "Double-run verified headless simulation of mdkess/claude-game (8b02fe3d) fresh_survival (tas, seed=42)",
+  "actions": [
+    {
+      "frame": 0,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 1023,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 1344,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 2193,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 2354,
+      "op": "upgrade",
+      "type": "fireRate"
+    },
+    {
+      "frame": 2674,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 2961,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 3237,
+      "op": "upgrade",
+      "type": "damage"
+    },
+    {
+      "frame": 3561,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 3978,
+      "op": "upgrade",
+      "type": "healthRegen"
+    },
+    {
+      "frame": 4219,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 4819,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 5247,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 5519,
+      "op": "speed_boost"
+    },
+    {
+      "frame": 5756,
+      "op": "upgrade",
+      "type": "maxHealth"
+    },
+    {
+      "frame": 5757,
+      "op": "upgrade",
+      "type": "range"
+    }
+  ],
+  "extra": {
+    "tier": "tas",
+    "solved": false,
+    "end_reason": "tower_destroyed",
+    "solve_time_ms": 2225,
+    "actions_sha256": "sha256:359f25712e3c891e78c600e6dcf79d455a498202aaacc1b56673ae931e6339dc",
+    "score": 389,
+    "max_wave": 6,
+    "waves_cleared": 5,
+    "kills": 136,
+    "enemies_killed_by_type": {
+      "basic": 27,
+      "swarm": 107,
+      "tank": 2
+    },
+    "damage_taken": 195,
+    "damage_dealt": 2565,
+    "leaks": 195,
+    "gold_earned": 389,
+    "gold_spent": 387,
+    "essence_earned": 58,
+    "final_hp": 0,
+    "max_hp": 160,
+    "perfect_wave_streak": 0,
+    "speed_boosts_used": 7,
+    "upgrades_purchased": 9,
+    "upgrade_levels": {
+      "damage": 2,
+      "fireRate": 2,
+      "maxHealth": 3,
+      "healthRegen": 1,
+      "range": 1,
+      "goldPerRound": 0,
+      "interest": 0
+    },
+    "time_s": 97.683,
+    "search_meta": {
+      "bestCfgName": "rand_p_59",
+      "evals": 344,
+      "tapeImprovements": 5
+    },
+    "wave_checkpoints": [
+      {
+        "frame": 721,
+        "wave": 2,
+        "score": 15,
+        "hp": 100,
+        "dmgTaken": 0,
+        "gold": 35,
+        "kills": 3
+      },
+      {
+        "frame": 1775,
+        "wave": 3,
+        "score": 45,
+        "hp": 100,
+        "dmgTaken": 0,
+        "gold": 47,
+        "kills": 9
+      },
+      {
+        "frame": 2803,
+        "wave": 4,
+        "score": 95,
+        "hp": 110,
+        "dmgTaken": 10,
+        "gold": 27,
+        "kills": 28
+      },
+      {
+        "frame": 4032,
+        "wave": 5,
+        "score": 215,
+        "hp": 55.9,
+        "dmgTaken": 65,
+        "gold": 57,
+        "kills": 76
+      },
+      {
+        "frame": 5128,
+        "wave": 6,
+        "score": 285,
+        "hp": 74.17,
+        "dmgTaken": 65,
+        "gold": 177,
+        "kills": 84
+      }
+    ]
+  }
+}

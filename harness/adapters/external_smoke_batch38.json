@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-25T19:51:30Z",
+  "batch": 38,
+  "clone_root": "/tmp/open-tas-ext-batch38",
+  "fetch_note": "Lightweight git clone --depth 1 --single-branch on MacBook-Pro-3.local -> slim tarball (21M, excluding .git, node_modules, *.mp4, *.mov, *.avi, *.webm) scp to pro5kvrdma2:/tmp/open-tas-ext-batch38 -> Mac temp dir and tarball deleted immediately. Also completed pending Batch 37 checks for andymai/ecsia and braedonsaunders/parlour already staged under pro5kvrdma2:/tmp/open-tas-ext-batch37/. All installs, builds, tests, Python double-run smoke checks, and RNG/DOM audits executed on pro5kvrdma2 (nice -n 10, zero GPU, never touched pro5kvrdma6).",
+  "host": "pro5kvrdma2",
+  "host_smoke_executed": true,
+  "node_version_path": "/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node",
+  "compiler_toolchain": "g++ 11.4.0 / gcc 11.4.0 / Python 3.10.12 (no cmake, no cargo, no pytest on host)",
+  "dedup_baseline": {
+    "games_json_count": 305,
+    "batch_json_count": 34,
+    "unique_existing_identifiers_count": 402,
+    "note": "Checked against data/games.json (305 entries) and 34 prior external_smoke_batch*.json files (402 unique GitHub owner/repo pairs). andymai/ecsia and braedonsaunders/parlour were explicitly promoted from Batch 37 pending_or_deferred."
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "andymai/ecsia",
+      "url": "https://github.com/andymai/ecsia",
+      "language": "TypeScript",
+      "genre": "deterministic ECS with byte-for-byte replay & Echo Survivors horde demo",
+      "commit_sha": "66c01811b812ff1d9b94601aae6ccf67c8b3c0b5",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "origin_stage": "batch37_deferred_completed",
+      "host_deps_available": ["node-v22.24.0", "vitest", "tsc"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["packages/core/src/", "packages/serialization/src/", "embers/"],
+      "rng_clock_coupling": "CLEAN: 4 grep hits in packages/core/src/ (no unseeded Math.random in sim step).",
+      "smoke_status": "PASS",
+      "smoke_details": "vitest run (195/196 files passed, 1,461 passed, 0 failed, 5 skipped in 11.92s); tsc -b (exit 0)."
+    },
+    {
+      "rank": 2,
+      "repo": "braedonsaunders/parlour",
+      "url": "https://github.com/braedonsaunders/parlour",
+      "language": "TypeScript",
+      "genre": "deterministic card-game engine (23 game packages + engine)",
+      "commit_sha": "e0e38e961f096116d3875d7c19802c8e4fb5f49d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "origin_stage": "batch37_deferred_completed",
+      "host_deps_available": ["node-v22.24.0", "vitest", "tsc"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["packages/engine/src/", "packages/game-*/src/"],
+      "rng_clock_coupling": "CLEAN: 0 actual RNG/clock hits in packages/engine/src/ (2 grep hits are eslint purity comments; uses pure-rand).",
+      "smoke_status": "PASS",
+      "smoke_details": "Per-package vitest run across all 24 packages: 24/24 PASS, 1,406 passed, 0 failed, 17 skipped (85.87s total)."
+    },
+    {
+      "rank": 3,
+      "repo": "eozgit/footballsim",
+      "url": "https://github.com/eozgit/footballsim",
+      "language": "TypeScript",
+      "genre": "headless football match simulation engine (modular physics & AI intent)",
+      "commit_sha": "ea35bbd3245af9c822f7db5cb359b119fb60ab33",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "origin_stage": "batch38_fresh",
+      "host_deps_available": ["node-v22.24.0", "npm-10.9.9", "vitest"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/engine.ts", "src/lib/", "src/init_config/"],
+      "rng_clock_coupling": "CLEAN: 1 RNG default in src/lib/common.ts:9 (let matchRNG = Math.random, overridden when seeded); 0 DOM/clock hits.",
+      "smoke_status": "PASS",
+      "smoke_details": "npm install --ignore-scripts (exit 0, 1,367 pkgs in 6s); vitest run (16/16 files, 563 passed, 0 failed, 2 skipped in 1.01s)."
+    },
+    {
+      "rank": 4,
+      "repo": "masabinhok/lettermancer",
+      "url": "https://github.com/masabinhok/lettermancer",
+      "language": "TypeScript",
+      "genre": "typing roguelike with deterministic seed+action replay engine",
+      "commit_sha": "77462744004e99963845887bdba583017be517c5",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "origin_stage": "batch38_fresh",
+      "host_deps_available": ["node-v22.24.0", "npm-10.9.9", "vitest", "tsc", "esbuild"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["packages/engine/src/"],
+      "rng_clock_coupling": "CLEAN: 0 RNG/clock/DOM hits across all of packages/.",
+      "smoke_status": "PASS_CORE",
+      "smoke_details": "npm install --ignore-scripts (exit 0, 209 pkgs in 3s); vitest run packages/engine (8/8 files, 94/94 passed in 1.70s); tsc -p packages/engine --noEmit (exit 0); esbuild --platform=neutral bundle 232.8kb in 8ms (exit 0). Full repo vitest had 1 transform error in apps/web/src/lib/game/snapshot.test.ts."
+    },
+    {
+      "rank": 5,
+      "repo": "forbiddenlink/briarwake",
+      "url": "https://github.com/forbiddenlink/briarwake",
+      "language": "TypeScript",
+      "genre": "Apeiron/Breakout-style arcade remake (rootwyrm) with fixed-timestep engine",
+      "commit_sha": "c47bf1cc9bc99dc63d69a5a87ab1342c3b8b0f9a",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "origin_stage": "batch38_fresh",
+      "host_deps_available": ["node-v22.24.0", "npm-10.9.9", "vitest", "tsc"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/"],
+      "rng_clock_coupling": "AUDIT_NEEDED: 71 grep hits in src/game/ (PowerUp.ts/UFO.ts take injectable rand defaulting to Math.random; Engine.ts uses Math.random only as default seed; DOM/RAF calls live in rendering/PostFX/BackgroundEffects).",
+      "smoke_status": "PASS",
+      "smoke_details": "npm install --ignore-scripts (exit 0, 74 pkgs in 12s); vitest run (27/28 files, 115 passed, 0 failed, 2 skipped in 28.80s); tsc --noEmit (exit 0)."
+    },
+    {
+      "rank": 6,
+      "repo": "hakan-gecili/pacman-arena",
+      "url": "https://github.com/hakan-gecili/pacman-arena",
+      "language": "Python",
+      "genre": "headless seeded Pac-Man arena for agent comparison",
+      "commit_sha": "93ab708dc7134f6a14630df547ad2a4281cf5710",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "origin_stage": "batch38_fresh",
+      "host_deps_available": ["python3-3.10.12"],
+      "host_deps_missing": ["pytest"],
+      "sim_core_paths": ["pacman_arena/game.py"],
+      "rng_clock_coupling": "CLEAN: per-game random.Random(seed) in pacman_arena/game.py:95; zero clock/wall-time hits.",
+      "smoke_status": "PASS",
+      "smoke_details": "Zero-dep Python 3.10.12 200-step double-run determinism smoke (seed=42, cyclic direction input): r1 == r2 == (tick=115, score=50, pellets_eaten=5, lives=0, lives_lost=3, pac=(6, 7), done=True)."
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "mattcone/air-honcho",
+      "commit_sha": "19210f3585a138d3f0740abbaa74496e631669cf",
+      "license": "MIT",
+      "reason": "Requires Node >= 23 (vitest hangs under host Node v22.24.0) and tsc --noEmit fails due to missing build-time src/data/world-110m.geo.json. Note: src/sim/ itself is clean (0 Math.random hits)."
+    },
+    {
+      "repo": "EyalShahaf/SkyRoadsDuplicate",
+      "commit_sha": "ab0de40d46f247f1d994d7b096db1dc4d6420f9a",
+      "license": "MIT",
+      "reason": "sim/Level.hpp:3 includes <raylib.h> (not installed on pro5kvrdma2); g++ -std=c++20 compile of sim/*.cpp exited 2."
+    },
+    {
+      "repo": "mmank/jimbot-sim",
+      "commit_sha": "d9cf82400b7bc0a78646f3b3ca9c79fdc5adb69d",
+      "license": "MIT",
+      "reason": "Headless Balatro runtime requires Python package 'lupa' (luajit21), not installed on pro5kvrdma2."
+    },
+    {
+      "repo": "OmriL997/RenderLoopLab",
+      "commit_sha": "552c526d3b65390c0ab2b19dbc138b93cb2f88aa",
+      "license": "MIT",
+      "reason": "Game-loop lab (not a full game) and requires glm/glm.hpp (not installed on pro5kvrdma2)."
+    },
+    {
+      "repo": "sv-tmueller/pitfall",
+      "commit_sha": "7b562e2f2d41e8c9d2ba1b9823895f1861b604ce",
+      "license": "All rights reserved",
+      "reason": "Non-permissive LICENSE (Copyright 2026 Thomas Mueller. All rights reserved.)."
+    },
+    {
+      "repo": "killian01/claude-of-legends",
+      "reason": "Skipped during fetch: shallow clone exceeded 144M and timed out (host /tmp had 6.1G free)."
+    },
+    {
+      "repo": "tombackert/ninja-game",
+      "reason": "Already present in data/games.json or prior external_smoke_batch*.json."
+    },
+    {
+      "repo": "Mansour-ElCheikh/StarDefender-Alpha",
+      "reason": "Already present in data/games.json or prior external_smoke_batch*.json."
+    },
+    {
+      "repo": "petsto/towerclaudefence",
+      "reason": "Already present in data/games.json or prior external_smoke_batch*.json."
+    },
+    {
+      "repo": "phaethix/polished-arcade-shooter",
+      "reason": "Already present in data/games.json or prior external_smoke_batch*.json."
+    }
+  ]
+}
