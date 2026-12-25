@@ -70,13 +70,23 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         for k in ("lost", "crashed", "failed", "budget_exhausted", "step_budget_exceeded", "wall_clock_exceeded")
     ):
         return False
-    if extra.get("solved") is False or extra.get("cleared") is False or extra.get("won") is False:
+    if (
+        extra.get("solved") is False
+        or extra.get("cleared") is False
+        or extra.get("won") is False
+        or extra.get("win") is False
+        or extra.get("goalMet") is False
+        or extra.get("summit_reached") is False
+    ):
         return False
 
     for k in (
         "solved",
         "cleared",
         "won",
+        "win",
+        "goalMet",
+        "summit_reached",
         "won_2048",
         "full_clear",
         "zero_loss",

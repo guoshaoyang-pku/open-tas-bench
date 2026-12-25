@@ -1,0 +1,156 @@
+{
+  "game_id": "ext_js_pong_favicon",
+  "upstream_repo": "https://github.com/franzenzenhofer/pong-in-a-favicon",
+  "upstream_license": "MIT",
+  "commit_sha": "86f4968b6f0128674ea5a53301406429ea1555d9",
+  "target_score": 11,
+  "tick_rate_hz": 60,
+  "max_move_px_per_tick": 3,
+  "physics_audit": {
+    "default_ball_speed": 0.35,
+    "ai_speed": 0.42,
+    "ai_deadzone": 2,
+    "paddle_hit_threshold_px": 7,
+    "exhaustive_sweep_states_at_0_35": 45430,
+    "wins_possible_at_0_35": 0,
+    "max_ai_miss_gap_at_0_35_px": 4,
+    "min_tested_speed_with_1shot_win": 0.7,
+    "speed_max_setting": 1.5
+  },
+  "default_0_35": {
+    "seed42": {
+      "noop": {
+        "file": "ext_js_pong_favicon_baseline_noop_seed42.json",
+        "outcome": "loss",
+        "score": "0-11",
+        "ticks": 3156,
+        "avg_rally_ticks": 286.91,
+        "goals_conceded": 11,
+        "determinism_hash": "sha256:6830eb7b8244a3cca7c893a16b7742c0ca91d8e7b47928245905b656fd9af5d0",
+        "actions_sha256": "sha256:971c95ab1cad72d6b14180ecae334faf145da3bb7d9d37dcb2fe7f150aee1a07"
+      },
+      "tracker": {
+        "file": "ext_js_pong_favicon_baseline_tracker_seed42.json",
+        "outcome": "timeout",
+        "score": "0-0",
+        "ticks": 10000,
+        "goals_conceded": 0,
+        "player_hits": 71,
+        "ai_hits": 72,
+        "determinism_hash": "sha256:45eade1c5ff9e73430347f0b9482b3d934777fbddbddfdb054ad8bf7eb2399a9",
+        "actions_sha256": "sha256:0ae1f4af8d7bc380c52d0df7b241a2d8cae0bdad86ce246eb7ba6f21207c34b6"
+      },
+      "tas": {
+        "file": "ext_js_pong_favicon_tas_bounce_opt_seed42.json",
+        "outcome": "timeout",
+        "score": "0-0",
+        "ticks": 10000,
+        "goals_conceded": 0,
+        "player_hits": 63,
+        "ai_hits": 64,
+        "search_evals": 46764,
+        "determinism_hash": "sha256:5bbbce46f47a8d7d3e11fc90e693156bdb36aa78bdff83d66bf8875127475455",
+        "actions_sha256": "sha256:ae0b04dbe5b74ba8688a442eff7571e3bd1f7ac8d2e3d5e3aaf3d46ba3ead417"
+      }
+    },
+    "seed99": {
+      "noop": {
+        "file": "ext_js_pong_favicon_baseline_noop_seed99.json",
+        "outcome": "loss",
+        "score": "0-11",
+        "ticks": 3529,
+        "avg_rally_ticks": 320.82,
+        "goals_conceded": 11,
+        "determinism_hash": "sha256:63abf9dc173d67d69bda3f69f091b3c044a54f667daf033c1e24af55d73a6fd5",
+        "actions_sha256": "sha256:d5e4b53ff4b733cb45be1a6efcf148dc609acb50e0c7bac24663784a11e30171"
+      },
+      "tracker": {
+        "file": "ext_js_pong_favicon_baseline_tracker_seed99.json",
+        "outcome": "timeout",
+        "score": "0-0",
+        "ticks": 10000,
+        "goals_conceded": 0,
+        "player_hits": 71,
+        "ai_hits": 71,
+        "determinism_hash": "sha256:02dacd383c71890a9340a7d5033f4839d9b39bc982edc0dfe1ea1c1bd49f5003",
+        "actions_sha256": "sha256:3acd256da50c178cc29a045a07183e757975d412abfc03f27f574e90bcf14769"
+      },
+      "tas": {
+        "file": "ext_js_pong_favicon_tas_bounce_opt_seed99.json",
+        "outcome": "timeout",
+        "score": "0-0",
+        "ticks": 10000,
+        "goals_conceded": 0,
+        "player_hits": 64,
+        "ai_hits": 63,
+        "search_evals": 46759,
+        "determinism_hash": "sha256:d3456a1cb10494d05edf0b415d56cd3efbeb0432acb65abab959f376910ca608",
+        "actions_sha256": "sha256:b475d2776e89b0d93e29fe849385b5d3972d5f880efb1373559b88f4f0a6638d"
+      }
+    }
+  },
+  "fast_1_00": {
+    "seed42": {
+      "tracker": {
+        "file": "ext_js_pong_favicon_speed100_baseline_tracker_seed42.json",
+        "outcome": "win",
+        "score": "11-0",
+        "ticks": 3350,
+        "avg_rally_ticks": 304.55,
+        "goals_conceded": 0,
+        "player_hits": 66,
+        "ai_hits": 56,
+        "determinism_hash": "sha256:6985e5567d47ee34f24532ef065101fabdc5e072f562494a4a1ad0ed9cfb09eb",
+        "actions_sha256": "sha256:3f3d00129033c920eaddb0c5cb1fb5498e6c8c96f2a146aa319737bb0b5e40e3"
+      },
+      "tas": {
+        "file": "ext_js_pong_favicon_speed100_tas_bounce_opt_seed42.json",
+        "outcome": "win",
+        "score": "11-0",
+        "ticks": 720,
+        "avg_rally_ticks": 65.45,
+        "goals_conceded": 0,
+        "player_hits": 15,
+        "ai_hits": 5,
+        "shots_planned": 15,
+        "direct_winners": 11,
+        "tick_delta_vs_tracker": -2630,
+        "search_evals": 11053,
+        "search_elapsed_sec": 0.0239,
+        "determinism_hash": "sha256:f1cf34ca70a0661f749df76238512151f13bf14084e4abb698d6a5723a9a1a3c",
+        "actions_sha256": "sha256:9393f41770371bbc9c7bcf23f73449d483395d510051c313182a7f293d872f13"
+      }
+    },
+    "seed99": {
+      "tracker": {
+        "file": "ext_js_pong_favicon_speed100_baseline_tracker_seed99.json",
+        "outcome": "win",
+        "score": "11-0",
+        "ticks": 1845,
+        "avg_rally_ticks": 167.73,
+        "goals_conceded": 0,
+        "player_hits": 40,
+        "ai_hits": 29,
+        "determinism_hash": "sha256:d4f877408b50ed2e5fae6a748b66083fc027b72de1efbc6c1db5546fabcdec25",
+        "actions_sha256": "sha256:d4ca43f1db8090d29763449578698a12d44c27699a365e2543e5f2f8e920751e"
+      },
+      "tas": {
+        "file": "ext_js_pong_favicon_speed100_tas_bounce_opt_seed99.json",
+        "outcome": "win",
+        "score": "11-0",
+        "ticks": 763,
+        "avg_rally_ticks": 69.36,
+        "goals_conceded": 0,
+        "player_hits": 17,
+        "ai_hits": 6,
+        "shots_planned": 17,
+        "direct_winners": 11,
+        "tick_delta_vs_tracker": -1082,
+        "search_evals": 12479,
+        "search_elapsed_sec": 0.0162,
+        "determinism_hash": "sha256:45ec588fdbb2f37bfdd9fc40986fdacfe5783383a7a67c550b3b52fba6f023c9",
+        "actions_sha256": "sha256:b19694b9c25356c783fa1005464b83157bf91c358f6e5dc8bfcc92228b19e66b"
+      }
+    }
+  }
+}

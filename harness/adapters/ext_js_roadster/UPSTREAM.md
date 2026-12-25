@@ -1,0 +1,24 @@
+# ext_js_roadster
+
+- **Upstream repo**: `sebayaki/roadster`
+- **License**: MIT
+- **Pinned commit SHA**: `8486687c6c88` (`8486687c6c885d49231744d5d9434ac4fe21f951`)
+- **Source files driven directly** (bundled via upstream `rolldown v1.2.13`, zero physics port, zero DOM/Three.js):
+  - `src/physics/car-physics.ts`
+  - `src/physics/autopilot.ts`
+  - `src/physics/scoring.ts`
+  - `src/physics/tuning.ts`
+  - `src/physics/collision.ts`
+  - `src/physics/track.ts`
+  - `src/physics/wreck.ts`
+  - `src/levels/backflip.ts`
+  - `src/levels/kickflip.ts`
+  - `src/levels/index.ts`
+  - `src/core/car-spec.ts`, `src/core/math.ts`, `src/core/snapshot.ts`, `src/core/types.ts`
+- **Upstream test suite**: 17/17 files (112/112 tests) passing (`vitest run`), including `determinism.test.ts`.
+- **Fixed timestep**: `240 Hz` (`TUNING.substep = 1 / 240`, exact single sub-step per tick).
+- **Determinism**: Zero RNG in `CarPhysics`; double-run SHA-256 verified over full action array (`actions_sha256`) and canonical final state (`determinism_hash`).
+- **Levels**:
+  - `backflip` ("The Curl"): 24.5 m tall curl ramp, pitch spin axis, `gasCapacity = 2.6 s`, `requireRampLaunch = true`.
+  - `kickflip` ("The Lineup"): flat runway with 5 parked vehicles + stage, roll spin axis, `gasCapacity = 2.2 s`, `minTouchdownX` past lineup.
+- **Action encoding**: `throttle:brake:thrust:spin` string per 240 Hz tick (e.g. `1:0:0:0`, `0:0:1:-1`).
