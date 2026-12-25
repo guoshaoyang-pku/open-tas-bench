@@ -1,0 +1,141 @@
+{
+  "game_id": "ext_js_briarwake",
+  "upstream_repo": "forbiddenlink/briarwake",
+  "upstream_name": "Rootwyrm Remake",
+  "commit_sha": "c47bf1cc",
+  "license": "MIT",
+  "level_id": "classic_3waves_0death_fast",
+  "game_mode": "classic",
+  "tick_rate_hz": 60,
+  "target_waves": 3,
+  "seeds": [
+    42,
+    99
+  ],
+  "candidates_evaluated": 24,
+  "runs": [
+    {
+      "seed": 42,
+      "baseline": {
+        "waves_cleared": 2,
+        "deaths": 3,
+        "lives_remaining": 0,
+        "frames_or_moves": 4244,
+        "score": 10473,
+        "shots_fired": 0,
+        "powerups_collected": 0,
+        "solved": false,
+        "end_reason": "game_over",
+        "wave_clear_ticks": {
+          "1": 1035,
+          "2": 2458
+        },
+        "determinism_hash": "sha256:9107cb4f16eff06d91d560f2829c6ddd5983039bcfc8a732968ae10f30896230",
+        "actions_sha256": "sha256:8d0f4b8b2847b5e644b17938b247cde23b292bcebdd63aeabba9d420623f9610",
+        "file": "ext_js_briarwake_baseline_reactive_seed42.json"
+      },
+      "tas_optimal": {
+        "waves_cleared": 3,
+        "deaths": 0,
+        "lives_remaining": 3,
+        "frames_or_moves": 3788,
+        "score": 7422,
+        "shots_fired": 182,
+        "powerups_collected": 1,
+        "solved": true,
+        "end_reason": "target_waves_cleared",
+        "wave_clear_ticks": {
+          "1": 1605,
+          "2": 2616,
+          "3": 3788
+        },
+        "determinism_hash": "sha256:f7a99ed06f56d25f1848abccd5801acf64b6a2dbc2069aeb5b4a2c38757dffca",
+        "actions_sha256": "sha256:8f2e7d8ca88b5690892279804fa0ec253860cff822425bb1fd520aa37ba25be4",
+        "solve_elapsed_sec": 150.096,
+        "candidates_evaluated": 48,
+        "solver_params": {
+          "lookaheadSec": 0.536137120630592,
+          "safePadX": 8.107349587371573,
+          "safePadY": 18.832568926969543,
+          "threatWeight": 143.1748979119584,
+          "targetRowPref": 0.3506396345910616,
+          "aimWeight": 2.711499560624361,
+          "powerUpWeight": 0.7720120032783597,
+          "spiderPriorityDist": 153.7165986886248,
+          "leadScale": 1.1709227132960223,
+          "mushroomClearWeight": 0.6779436656273902,
+          "edgeAvoidWeight": 0.052117790002375854,
+          "ufoPriority": 1.1427778265904636,
+          "cornerEscapeMargin": 19.04825709015131
+        },
+        "file": "ext_js_briarwake_tas_optimal_seed42.json"
+      },
+      "deltas": {
+        "waves_cleared": 1,
+        "deaths": -3,
+        "frames_or_moves": -456,
+        "score": -3051
+      }
+    },
+    {
+      "seed": 99,
+      "baseline": {
+        "waves_cleared": 0,
+        "deaths": 3,
+        "lives_remaining": 0,
+        "frames_or_moves": 1875,
+        "score": 464,
+        "shots_fired": 0,
+        "powerups_collected": 0,
+        "solved": false,
+        "end_reason": "game_over",
+        "wave_clear_ticks": {},
+        "determinism_hash": "sha256:a886010a50cc05cecdc224cf397826df9ccfdd5399fdd2b0b2be3124a34eb2e5",
+        "actions_sha256": "sha256:50de2f76541d93d3a6102545f6beee180769a00495fbaabd32b8e1ecd05b6e37",
+        "file": "ext_js_briarwake_baseline_reactive_seed99.json"
+      },
+      "tas_optimal": {
+        "waves_cleared": 3,
+        "deaths": 0,
+        "lives_remaining": 3,
+        "frames_or_moves": 3225,
+        "score": 12598,
+        "shots_fired": 149,
+        "powerups_collected": 0,
+        "solved": true,
+        "end_reason": "target_waves_cleared",
+        "wave_clear_ticks": {
+          "1": 1120,
+          "2": 2198,
+          "3": 3225
+        },
+        "determinism_hash": "sha256:4e2dc98c519a4204259aadaa8a0f35cf6a2557f9e7343fbd51b93fc664764291",
+        "actions_sha256": "sha256:95a2756b4dea6974aef6ff3e0d526e5b841effc25ed67faace9648f7273eb0fe",
+        "solve_elapsed_sec": 75.178,
+        "candidates_evaluated": 24,
+        "solver_params": {
+          "lookaheadSec": 0.5209948402829467,
+          "safePadX": 11.802819344215095,
+          "safePadY": 18.688144774874672,
+          "threatWeight": 158.36539534386247,
+          "targetRowPref": 0.38249905143165963,
+          "aimWeight": 2.086379712447524,
+          "powerUpWeight": 0.9904425868298858,
+          "spiderPriorityDist": 112.00565908104181,
+          "leadScale": 1.2088179798214695,
+          "mushroomClearWeight": 0.7810773714445531,
+          "edgeAvoidWeight": 0.11297113597393037,
+          "ufoPriority": 0.9231580849271268,
+          "cornerEscapeMargin": 19.716074007563293
+        },
+        "file": "ext_js_briarwake_tas_optimal_seed99.json"
+      },
+      "deltas": {
+        "waves_cleared": 3,
+        "deaths": -3,
+        "frames_or_moves": 1350,
+        "score": 12134
+      }
+    }
+  ]
+}

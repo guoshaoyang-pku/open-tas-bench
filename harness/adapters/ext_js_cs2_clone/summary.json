@@ -1,0 +1,183 @@
+{
+  "game_id": "ext_js_cs2_clone",
+  "upstream_repo": "soham2008xyz/cs2-clone",
+  "commit_sha": "2372c670",
+  "map": "dust2",
+  "team_size": 5,
+  "tick_rate_hz": 60,
+  "verified_at": "2026-12-25T20:11:00.204Z",
+  "seeds": {
+    "42": {
+      "baseline": {
+        "file": "ext_js_cs2_clone_dust2_baseline_seed42.json",
+        "policy": "baseline_pistol_rush",
+        "final_score": 18950,
+        "t_rounds": 13,
+        "ct_rounds": 1,
+        "t_kills": 49,
+        "t_deaths": 44,
+        "t_plants": 4,
+        "t_explodes": 2,
+        "ct_defuses": 0,
+        "ticks": 28799,
+        "won_match": true,
+        "determinism_hash": "sha256:9b3b614b7597c06102db6f43a47f3b7d90b160ba7c2e0f60d02c0ff70cb1de90",
+        "actions_sha256": "sha256:be31dba78512e6ae59b7e77687ac6b26fdb7f66c65412890552ae53df8bdbd59",
+        "action_count": 58532,
+        "verified_double_run": true
+      },
+      "tas_optimized": {
+        "file": "ext_js_cs2_clone_dust2_tas_seed42.json",
+        "policy": "tas_smart_B_stop_fast",
+        "final_score": 21300,
+        "score_delta": 2350,
+        "t_rounds": 13,
+        "ct_rounds": 0,
+        "t_kills": 65,
+        "t_deaths": 0,
+        "t_plants": 9,
+        "t_explodes": 0,
+        "ct_defuses": 0,
+        "ticks": 13207,
+        "won_match": true,
+        "determinism_hash": "sha256:7191d069d2f35e9a81214faae148403e4e2300076139105512cbbfc157070169",
+        "actions_sha256": "sha256:39ee5fcb9a543280b8da233cd6b96f6b949f15133fe8b4fddd90a41309ed3655",
+        "action_count": 35233,
+        "verified_double_run": true
+      },
+      "candidates": [
+        {
+          "policy": "tas_smart_split_stop_util",
+          "score": 17450,
+          "t_rounds": 10,
+          "ct_rounds": 11,
+          "t_kills": 69,
+          "t_plants": 4,
+          "ticks": 60000
+        },
+        {
+          "policy": "tas_force_A_stop_tap",
+          "score": 20050,
+          "t_rounds": 13,
+          "ct_rounds": 2,
+          "t_kills": 68,
+          "t_plants": 1,
+          "ticks": 17079
+        },
+        {
+          "policy": "tas_smart_A_stop_fast",
+          "score": 20050,
+          "t_rounds": 13,
+          "ct_rounds": 2,
+          "t_kills": 68,
+          "t_plants": 1,
+          "ticks": 17079
+        },
+        {
+          "policy": "tas_force_A_stop_spray",
+          "score": 7150,
+          "t_rounds": 3,
+          "ct_rounds": 13,
+          "t_kills": 41,
+          "t_plants": 2,
+          "ticks": 58899
+        },
+        {
+          "policy": "tas_smart_B_stop_fast",
+          "score": 21300,
+          "t_rounds": 13,
+          "ct_rounds": 0,
+          "t_kills": 65,
+          "t_plants": 9,
+          "ticks": 13207
+        }
+      ]
+    },
+    "99": {
+      "baseline": {
+        "file": "ext_js_cs2_clone_dust2_baseline_seed99.json",
+        "policy": "baseline_pistol_rush",
+        "final_score": 11550,
+        "t_rounds": 6,
+        "ct_rounds": 5,
+        "t_kills": 35,
+        "t_deaths": 33,
+        "t_plants": 7,
+        "t_explodes": 6,
+        "ct_defuses": 0,
+        "ticks": 60000,
+        "won_match": false,
+        "determinism_hash": "sha256:7b64bb7e3e9c5411c0ab05e366ce7a263d315d81e68ee6340ead1cff9396c315",
+        "actions_sha256": "sha256:b2d5c09bbf9f8d4d9c721df09d3f3a9c7b26643a64681945c9a06194608958be",
+        "action_count": 142534,
+        "verified_double_run": true
+      },
+      "tas_optimized": {
+        "file": "ext_js_cs2_clone_dust2_tas_seed99.json",
+        "policy": "tas_force_A_stop_spray",
+        "final_score": 20750,
+        "score_delta": 9200,
+        "t_rounds": 13,
+        "ct_rounds": 6,
+        "t_kills": 63,
+        "t_deaths": 0,
+        "t_plants": 5,
+        "t_explodes": 5,
+        "ct_defuses": 0,
+        "ticks": 59373,
+        "won_match": true,
+        "determinism_hash": "sha256:34a4615a1fc207d3a19da9c1c99db5f492c20ae03c4b94253e88244bce75de29",
+        "actions_sha256": "sha256:1f7a1dbcf2ca83a6158de11f0f7a486b94fdaccce7465ff684e0a9fa54da9951",
+        "action_count": 232773,
+        "verified_double_run": true
+      },
+      "candidates": [
+        {
+          "policy": "tas_smart_split_stop_util",
+          "score": 6500,
+          "t_rounds": 3,
+          "ct_rounds": 1,
+          "t_kills": 19,
+          "t_plants": 6,
+          "ticks": 60000
+        },
+        {
+          "policy": "tas_force_A_stop_tap",
+          "score": 9800,
+          "t_rounds": 3,
+          "ct_rounds": 13,
+          "t_kills": 71,
+          "t_plants": 1,
+          "ticks": 19239
+        },
+        {
+          "policy": "tas_smart_A_stop_fast",
+          "score": 20750,
+          "t_rounds": 13,
+          "ct_rounds": 6,
+          "t_kills": 63,
+          "t_plants": 5,
+          "ticks": 59411
+        },
+        {
+          "policy": "tas_force_A_stop_spray",
+          "score": 20750,
+          "t_rounds": 13,
+          "ct_rounds": 6,
+          "t_kills": 63,
+          "t_plants": 5,
+          "ticks": 59373
+        },
+        {
+          "policy": "tas_smart_B_stop_fast",
+          "score": 8050,
+          "t_rounds": 0,
+          "ct_rounds": 13,
+          "t_kills": 63,
+          "t_plants": 12,
+          "ticks": 56805
+        }
+      ]
+    }
+  }
+}

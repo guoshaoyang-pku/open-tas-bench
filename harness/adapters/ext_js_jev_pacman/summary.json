@@ -1,0 +1,73 @@
+{
+  "game_id": "ext_js_jev_pacman",
+  "upstream_repo": "tetsuya-dev-jp/jev-pacman",
+  "commit_sha": "e364d2ee",
+  "seeds": {
+    "42": {
+      "baseline": {
+        "won": true,
+        "ticks": 3539,
+        "score": 4000,
+        "deaths": 2,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 3,
+        "determinism_hash": "sha256:572b2b9c29666bbdf94ab607ea58be51a2782eb64d4be80c435725b503e91adc",
+        "actions_sha256": "sha256:a8fdad866388cd7eb8e8ca15f68c614e5626bb1cfc3ec3bf255ea84f96c7ebfe"
+      },
+      "tas": {
+        "won": true,
+        "ticks": 3496,
+        "score": 3400,
+        "deaths": 0,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 3,
+        "optimizer": "cluster_safe_bfs",
+        "best_config": "rand_1003",
+        "optimizer_evals": 1510,
+        "determinism_hash": "sha256:98f390b3821862795696fdf459b72bd284989a563da5cda021563800b4d3f1aa",
+        "actions_sha256": "sha256:6b73297c9714797d126a9e0e386318a643bdb6f84bc3b152dcb5aeb68d4d2db2"
+      },
+      "delta": {
+        "frames_saved": 43,
+        "speedup_pct": 1.22,
+        "score_delta": -600,
+        "deaths_delta": -2
+      }
+    },
+    "99": {
+      "baseline": {
+        "won": true,
+        "ticks": 4135,
+        "score": 2800,
+        "deaths": 1,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 1,
+        "determinism_hash": "sha256:91546a07eb600760df099fad637f6bea26c52807f41f789b7f43bc0afcb7f1f6",
+        "actions_sha256": "sha256:93c5a29554c8f27be47557d707da38de6627d9e003b4d99ec9683a6d2e800643"
+      },
+      "tas": {
+        "won": true,
+        "ticks": 3363,
+        "score": 2600,
+        "deaths": 0,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 0,
+        "optimizer": "cluster_safe_bfs",
+        "best_config": "rand_912",
+        "optimizer_evals": 1510,
+        "determinism_hash": "sha256:77df96dd2536a1dddbb7f2fa1f1434e2bcc0173ac9a72d6c2600cb67e16b642f",
+        "actions_sha256": "sha256:d7c7c56c96a8ef9ce33334710d048b03142ff6ea84be23e7b0cb0f816ee71cff"
+      },
+      "delta": {
+        "frames_saved": 772,
+        "speedup_pct": 18.67,
+        "score_delta": -200,
+        "deaths_delta": -1
+      }
+    }
+  }
+}

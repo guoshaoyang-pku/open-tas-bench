@@ -147,6 +147,13 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         and str(extra.get("result") or "").lower() == "win"
     ):
         return True
+    if (
+        entry.get("game_id") == "ext_cpp_clash_royale_clone"
+        and str(extra.get("result") or "").upper() == "PLAYER_ONE_WINS"
+    ):
+        return True
+    if entry.get("game_id") == "ext_js_cs2_clone" and extra.get("won_match") is True:
+        return True
     metrics = extra.get("metrics") if isinstance(extra.get("metrics"), dict) else {}
     if metrics.get("cleared") is False or metrics.get("solved") is False or metrics.get("won") is False:
         return False
