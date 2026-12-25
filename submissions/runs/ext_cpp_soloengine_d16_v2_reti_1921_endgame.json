@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_soloengine_d16_v2",
+  "commit_sha": "a1df7595d970247f541db9df4cab7f6cb218c5f4",
+  "level_id": "reti_1921_endgame",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "h8g7",
+    "h5h4",
+    "g7f6",
+    "a6b6"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 170376,
+  "metric_label": "tactic_solved",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:141df7d386d72e90116c9b11ac4db0c57133d657f4ec4fa86721682282187689",
+  "agent_id": "soloengine_drop_razor_d16",
+  "verified_at": "2026-12-25T17:10:00Z",
+  "verified_double_run": true,
+  "notes": "Patched yunusemreyldz07/SoloEngine (Solo 2.2.0, MIT, a1df7595d970 + harness/adapters/ext_cpp_soloengine_d16_v2/search_drop_razor.patch) fixed depth 16, Hash=32MB, Threads=1, timeout=20s/FEN on pro5kvrdma1. reti_1921_endgame: bestmove=h8g7 (cp -1), nodes=170376, elapsed=0.102s / 0.104s, double_run_match=True.",
+  "extra": {
+    "upstream_repo": "https://github.com/yunusemreyldz07/SoloEngine",
+    "engine_name": "Solo 2.2.0 (drop_razor patch)",
+    "license": "MIT",
+    "patch_file": "harness/adapters/ext_cpp_soloengine_d16_v2/search_drop_razor.patch",
+    "binary_sha256": "db621bf1c00542fa1eab1467e431247a39630d4018335ced5c65f34a50b00ea7",
+    "label": "Reti 1921 endgame study (Kg7 draw)",
+    "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+    "targets": [
+      "h8g7"
+    ],
+    "depth": 16,
+    "reached_depth": 16,
+    "hash_mb": 32,
+    "threads": 1,
+    "use_nnue": true,
+    "timeout_s": 20.0,
+    "bestmove": "h8g7",
+    "solved": true,
+    "timed_out": false,
+    "score_type": "cp",
+    "score_value": -1,
+    "nodes": 170376,
+    "elapsed_s": 0.102,
+    "run2_elapsed_s": 0.104,
+    "pv": "h8g7 h5h4 g7f6 a6b6",
+    "run1_sha256": "sha256:141df7d386d72e90116c9b11ac4db0c57133d657f4ec4fa86721682282187689",
+    "run2_sha256": "sha256:141df7d386d72e90116c9b11ac4db0c57133d657f4ec4fa86721682282187689",
+    "double_run_match": true
+  }
+}

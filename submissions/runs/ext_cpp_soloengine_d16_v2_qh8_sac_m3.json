@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_soloengine_d16_v2",
+  "commit_sha": "a1df7595d970247f541db9df4cab7f6cb218c5f4",
+  "level_id": "qh8_sac_m3",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "c3h8",
+    "g8h8",
+    "e7f6"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 11330312,
+  "metric_label": "tactic_solved",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9421d5bc2e51fad1c7db8f73a9a488acb0ee213b688214713385465af96e8d13",
+  "agent_id": "soloengine_drop_razor_d16",
+  "verified_at": "2026-12-25T17:10:00Z",
+  "verified_double_run": true,
+  "notes": "Patched yunusemreyldz07/SoloEngine (Solo 2.2.0, MIT, a1df7595d970 + harness/adapters/ext_cpp_soloengine_d16_v2/search_drop_razor.patch) fixed depth 16, Hash=32MB, Threads=1, timeout=20s/FEN on pro5kvrdma1. qh8_sac_m3: bestmove=c3h8 (mate 3), nodes=11330312, elapsed=5.643s / 5.654s, double_run_match=True.",
+  "extra": {
+    "upstream_repo": "https://github.com/yunusemreyldz07/SoloEngine",
+    "engine_name": "Solo 2.2.0 (drop_razor patch)",
+    "license": "MIT",
+    "patch_file": "harness/adapters/ext_cpp_soloengine_d16_v2/search_drop_razor.patch",
+    "binary_sha256": "db621bf1c00542fa1eab1467e431247a39630d4018335ced5c65f34a50b00ea7",
+    "label": "Qxh8+ queen sacrifice (mate in 3)",
+    "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+    "targets": [
+      "c3h8"
+    ],
+    "depth": 16,
+    "reached_depth": 16,
+    "hash_mb": 32,
+    "threads": 1,
+    "use_nnue": true,
+    "timeout_s": 20.0,
+    "bestmove": "c3h8",
+    "solved": true,
+    "timed_out": false,
+    "score_type": "mate",
+    "score_value": 3,
+    "nodes": 11330312,
+    "elapsed_s": 5.643,
+    "run2_elapsed_s": 5.654,
+    "pv": "c3h8 g8h8 e7f6",
+    "run1_sha256": "sha256:9421d5bc2e51fad1c7db8f73a9a488acb0ee213b688214713385465af96e8d13",
+    "run2_sha256": "sha256:9421d5bc2e51fad1c7db8f73a9a488acb0ee213b688214713385465af96e8d13",
+    "double_run_match": true
+  }
+}

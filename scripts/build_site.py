@@ -97,6 +97,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         "survived_cap",
         "tour_complete",
         "complete",
+        "completed",
         "all_perfect",
         "full_combo",
         "docking_success",

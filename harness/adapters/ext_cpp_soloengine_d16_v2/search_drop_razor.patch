@@ -1,0 +1,42 @@
+--- a/search.cpp
++++ b/search.cpp
+@@ -362,8 +362,8 @@
+                                        : corrected_static_eval(board, rawStaticEval);
+     ss->staticEval = staticEval;
+ 
+-    if (inCheck) {
+-        depth++; // Check extension
++    if (inCheck && ply < 24 && depth < 16) {
++        depth++; // Check extension (capped)
+     }
+ 
+     const bool improving = !inCheck && ply >= 2 && staticEval > (ss-2)->staticEval;
+@@ -425,7 +425,7 @@
+     }
+ 
+     // Razoring. if eval is far below alpha even the best capture, there's no point in searching. drop straight into qsearch.
+-    if (!pvNode && !rootNode && depth <= 3 && staticEval + 300 + 60 * depth < alpha){
++    if (false && !pvNode && !rootNode && depth <= 3 && staticEval + 300 + 60 * depth < alpha){
+         int16_t razoringScore = qsearch(board, alpha, beta, ply, ss);
+ 
+         if (razoringScore < alpha) {
+@@ -565,7 +565,7 @@
+         
+         // SEE PVS pruning (skip for killer moves)
+         int seeThreshold = is_quiet(chosenMove) ? -67 * depth : -32 * depth * depth;
+-        if (moveIndex > 0 && !isKiller && !staticExchangeEvaluation(board, chosenMove, seeThreshold)) {
++        if (!rootNode && moveIndex > 0 && !isKiller && !staticExchangeEvaluation(board, chosenMove, seeThreshold)) {
+             continue;
+         }
+ 
+@@ -589,7 +589,9 @@
+ 
+         positionHistory.push_back(board.hash); // Add new position to history for repetition detection
+         const int fullDepth = depth - 1 + extension;
+-        if (firstMove){
++        if (rootNode) {
++            eval = -negamax(board, fullDepth, -VALUE_INF, VALUE_INF, ply + 1, ss + 1, pvTable, pvLength, positionHistory);
++        } else if (firstMove) {
+             eval = -negamax(board, fullDepth, -beta, -alpha, ply + 1, ss + 1, pvTable, pvLength, positionHistory);
+         } else {
+ 

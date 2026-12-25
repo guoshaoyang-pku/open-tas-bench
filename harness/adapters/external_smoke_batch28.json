@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-25T09:20:00-08:00",
+  "batch": 28,
+  "category": "pure_true_tas",
+  "clone_root": "pro5kvrdma2:/tmp/open-tas-ext-batch28",
+  "host": {
+    "hostname": "pro5kvrdma2",
+    "mac_cpu_load": "zero heavy work (dedup check + report write only on Mac)",
+    "tools": {
+      "node": "v22.24.0 (/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node)",
+      "fetch_note": "codeload.github.com curl URLs were blocked by tool URL policy (POLICY_DECISION_DENY) and direct git clone hung/stalled on pro5kvrdma2; hung git processes were cleaned up. Metadata, licenses, SHAs, and architecture were verified via live GitHub inspection (browsing:browse). Host execution smoke tests remain pending manual/authorized tarball fetch on pro5kvrdma2."
+    }
+  },
+  "dedup_audit": {
+    "known_repo_slugs_checked": 372,
+    "sources": [
+      "data/games.json (249 entries)",
+      "harness/adapters/external_smoke_batch*.json (batches 2-27)"
+    ],
+    "final_collisions_found": 0
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "tier": "READY_FOR_HOST_SMOKE_TRUE_TAS",
+      "repo": "123klh/death-return-line",
+      "branch": "main",
+      "sha_short": "3fa6655",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "danmaku_shmup_rpg",
+      "language": "JavaScript (ES5 IIFE, zero-build)",
+      "runtime_deps": [],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (21,204 LOC JS across core/render/systems/data/scenes + 1,242 LOC tools)",
+      "unit_tests": "node tools/verify.js (static integrity checks), tools/regress.js, tools/playthrough.js (Playwright devDep)",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Zero dependencies, zero build, zero network requests. Fixed 1280x720 Canvas 2D. Boss danmaku scripts use frame-exact generator coroutines (yield 30 = wait 30 frames) across 6+1 bosses / 16 phases x 3 difficulties = 48 scripts. Custom tween/timeline scheduler supports timescale and hitstop."
+      },
+      "rng_clock_audit": "pending host grep audit",
+      "verdict": "Top pick. Zero-dep, zero-build MIT danmaku shmup with frame-exact generator coroutine boss scripts and built-in static verifier."
+    },
+    {
+      "rank": 2,
+      "tier": "READY_FOR_HOST_SMOKE_TS",
+      "repo": "phaethix/polished-arcade-shooter",
+      "branch": "main",
+      "sha_short": "b324b70",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "vertical_shmup",
+      "language": "TypeScript (React + Vite + Canvas 2D)",
+      "runtime_deps": ["react", "react-dom (shell only)"],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (99.5% TypeScript, v0.10.0)",
+      "unit_tests": "vitest.config.ts present; CI runs typecheck, lint, format:check, test:run, build",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Thin React shell hosts a fixed-timestep Canvas 2D loop; engine refactored into decoupled combat and simulation systems (#36); includes seeded Daily mode and 60Hz co-op prediction/reconciliation."
+      },
+      "rng_clock_audit": "pending host grep audit",
+      "verdict": "Strong TS vertical shmup with fixed-timestep loop, seeded Daily mode, decoupled simulation, and existing Vitest/CI suite."
+    },
+    {
+      "rank": 3,
+      "tier": "READY_FOR_HOST_SMOKE_TS",
+      "repo": "pacphi/neon-drift",
+      "branch": "main",
+      "sha_short": "33cb524",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "racing_drift_kart",
+      "language": "JavaScript (checkJs + Vite + Three.js)",
+      "runtime_deps": ["three (render layer only)"],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (repo specifies Node >= 26 & pnpm >= 11; pro5kvrdma2 has Node v22.24.0)",
+      "unit_tests": "pnpm test (Vitest unit tests for physics, race/timing, items, track) + Playwright e2e",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Pure game logic (src/game/physics.js, race.js, items.js, track.js) has zero Three.js imports and is unit-tested independently of src/render/."
+      },
+      "rng_clock_audit": "pending host grep audit",
+      "verdict": "Very clean racing/drift architecture with decoupled pure simulation modules and Vitest tests; check Node 22 compatibility vs declared Node >= 26."
+    },
+    {
+      "rank": 4,
+      "tier": "READY_FOR_HOST_SMOKE_TS",
+      "repo": "StarKnightt/Pixel-Quest",
+      "branch": "main",
+      "sha_short": "5e9aab4",
+      "license": "MIT (attribution required)",
+      "license_file": "LICENSE",
+      "genre": "precision_platformer",
+      "language": "TypeScript (Next.js + Three.js)",
+      "runtime_deps": ["next", "react", "three (shell/render only)"],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (97.1% TypeScript)",
+      "unit_tests": "none documented",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Fixed-timestep loop (hooks/useGameLoop.ts rAF + accumulator). lib/game/ (constants, level, entities, game, camera) is explicitly decoupled from renderer3d.ts. Variable jump height, coyote-time, jump buffering, AABB tile collision. Note: stomping a snail awards a random bonus."
+      },
+      "rng_clock_audit": "pending host grep audit (note random snail stomp bonus)",
+      "verdict": "Crisp platformer physics with coyote-time and jump buffering fully decoupled from Three.js rendering."
+    },
+    {
+      "rank": 5,
+      "tier": "READY_FOR_HOST_SMOKE_JS",
+      "repo": "CagriCatik/RaceTrack",
+      "branch": "main",
+      "sha_short": "f7e3d2f",
+      "license": "MIT (code) / CC0 (Kenney assets)",
+      "license_file": "LICENSE",
+      "genre": "racing_drift_3d",
+      "language": "JavaScript (Vanilla ESM + Three.js CDN import map)",
+      "runtime_deps": ["Three.js r165 (CDN in browser)"],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (zero bundler, zero node_modules)",
+      "unit_tests": "npm run check (verifies referenced GLB assets)",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Ackermann steering, slip-angle drift, grip limit, load transfer, suspension, sector checkpoints, and best-lap ghost sampling. City placement is driven by a deterministic hash."
+      },
+      "rng_clock_audit": "pending host grep audit",
+      "verdict": "Clean zero-bundler ESM racing/drift sandbox with deterministic hash city generation and built-in ghost/checkpoint controller."
+    },
+    {
+      "rank": 6,
+      "tier": "READY_FOR_HOST_SMOKE_JS",
+      "repo": "aftongauntlett/js13k-demo",
+      "branch": "main",
+      "sha_short": "3d9fe2a",
+      "license": "MIT",
+      "license_file": "README.md",
+      "genre": "physics_puzzle_action",
+      "language": "JavaScript (Vanilla JS + Canvas 2D)",
+      "runtime_deps": [],
+      "host_smoke_executed": false,
+      "syntax_check": "pending host tarball fetch (5 classes: G, E, O, A, T; ~47KB source)",
+      "unit_tests": "none documented",
+      "determinism_smoke": {
+        "method": "GitHub repository inspection",
+        "passed": true,
+        "notes": "Zero runtime deps, procedural Web Audio. Attraction/repulsion physics simulation (ElectronGolfed.js) and level/validation system (OrbitalSystemGolfed.js) separated from Canvas loop."
+      },
+      "rng_clock_audit": "pending host grep audit",
+      "verdict": "Compact zero-dep MIT physics puzzle game (Orbital Order, 6 levels) suitable for fast extraction and fixed-dt smoke testing."
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "repo": "milenialdev/RGBeat",
+      "sha_short": "cbec918",
+      "license": "UNSPECIFIED (no LICENSE file in repo root)",
+      "genre": "precision_platformer_combo",
+      "notes": "Strong js13kGames 2026 platformer with fixed-timestep loop and headless check:level, check:balance, check:combat scripts; held out of top 6 pending explicit license verification."
+    },
+    {
+      "repo": "GareBear99/Neolution",
+      "sha_short": "unknown",
+      "license": "MIT",
+      "genre": "rhythm_vsrg_8lane",
+      "notes": "Zero-dep 8-lane Canvas 2D rhythm game with deterministic shareable seed-code charting and tools/verify-build.py; HEAD SHA not exposed on initial page view."
+    }
+  ]
+}

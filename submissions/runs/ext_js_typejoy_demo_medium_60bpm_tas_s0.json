@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_typejoy",
+  "commit_sha": "f731cc9021",
+  "level_id": "demo_medium_60bpm",
+  "rng_seed": 0,
+  "tick_rate_hz": 120,
+  "actions": [
+    "120:1:h",
+    "121:0:h",
+    "240:1:e",
+    "241:0:e",
+    "360:1:l",
+    "361:0:l",
+    "480:1:l",
+    "481:0:l",
+    "600:1:o",
+    "601:0:o",
+    "720:1:SPACE",
+    "721:0:SPACE",
+    "840:1:w",
+    "841:0:w",
+    "960:1:o",
+    "961:0:o",
+    "1080:1:r",
+    "1081:0:r",
+    "1200:1:l",
+    "1201:0:l",
+    "1320:1:d",
+    "1321:0:d"
+  ],
+  "final_score": 3300,
+  "frames_or_moves": 1321,
+  "metric_label": "accuracy_pct_and_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:027a9e558c845afa7ad8d54be98562a5c23af4a704f2c45264cc5f86af9b3035",
+  "agent_id": "tas_all_perfect_120hz",
+  "verified_at": "2026-12-25T17:17:21.269Z",
+  "verified_double_run": true,
+  "notes": "ahrazzle/typejoy (MIT) medium 60BPM demo_medium_60bpm: 100% (rank S), score=3300, max_combo=11/11, judgments={\"perfect\":11,\"great\":0,\"good\":0,\"miss\":0}, wrong_keys=0",
+  "extra": {
+    "repo": "ahrazzle/typejoy",
+    "license": "MIT",
+    "title": "Demo Hello World (Medium 60 BPM)",
+    "content_length": 11,
+    "bpm": 60,
+    "difficulty": "medium",
+    "timing_windows_ms": {
+      "perfect": 300,
+      "great": 500,
+      "good": 700
+    },
+    "stripped_module_hashes": {
+      "types": "f3b418474169",
+      "BeatMap": "007ab35c43f3",
+      "beatmap-generator": "76ce2b244a6f",
+      "BeatClockJudge": "bd9a278c74d2",
+      "RawBus": "d985b32effe6",
+      "NormalizedBus": "b3de405dcbd5"
+    },
+    "total_notes": 11,
+    "accuracy_pct": 100,
+    "accuracy_ratio": 1,
+    "ranking": "S",
+    "passed": true,
+    "combo": 11,
+    "max_combo": 11,
+    "judgments": {
+      "perfect": 11,
+      "great": 0,
+      "good": 0,
+      "miss": 0
+    },
+    "wrong_key_count": 0,
+    "stale_count": 0,
+    "combo_breaks": 0,
+    "streak_thresholds": [
+      10
+    ],
+    "timing": {
+      "max_abs_error_ms": 0,
+      "mean_abs_error_ms": 0
+    },
+    "final_pos_ms": 11000,
+    "all_perfect": true,
+    "full_combo": true
+  }
+}

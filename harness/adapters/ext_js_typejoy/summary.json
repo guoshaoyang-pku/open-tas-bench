@@ -1,0 +1,322 @@
+{
+  "game_id": "ext_js_typejoy",
+  "repo": "ahrazzle/typejoy",
+  "commit_sha": "f731cc9021",
+  "license": "MIT",
+  "node_version": "v22.24.0",
+  "tick_rate_hz": 120,
+  "stripped_module_hashes": {
+    "types": "f3b418474169",
+    "BeatMap": "007ab35c43f3",
+    "beatmap-generator": "76ce2b244a6f",
+    "BeatClockJudge": "bd9a278c74d2",
+    "RawBus": "d985b32effe6",
+    "NormalizedBus": "b3de405dcbd5"
+  },
+  "verified_at": "2026-12-25T17:17:21.269Z",
+  "all_deterministic": true,
+  "all_tas_perfect": true,
+  "total_runs": 10,
+  "results": [
+    {
+      "file": "ext_js_typejoy_demo_easy_40bpm_baseline_s0.json",
+      "level_id": "demo_easy_40bpm",
+      "difficulty": "easy",
+      "bpm": 40,
+      "seed": 0,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 11,
+      "ticks": 2063,
+      "score": 2300,
+      "accuracy_pct": 75,
+      "ranking": "B",
+      "combo": 8,
+      "max_combo": 8,
+      "judgments": {
+        "perfect": 5,
+        "great": 3,
+        "good": 2,
+        "miss": 1
+      },
+      "wrong_key_count": 1,
+      "timing": {
+        "max_abs_error_ms": 783.3333,
+        "mean_abs_error_ms": 500.8333
+      },
+      "all_perfect": false,
+      "full_combo": false,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:39ddad8cdb9a51774e96ccf60a27841e99e43f12002768f8a464bd0e17f36526"
+    },
+    {
+      "file": "ext_js_typejoy_demo_easy_40bpm_tas_s0.json",
+      "level_id": "demo_easy_40bpm",
+      "difficulty": "easy",
+      "bpm": 40,
+      "seed": 0,
+      "agent_id": "tas_all_perfect_120hz",
+      "total_notes": 11,
+      "ticks": 1981,
+      "score": 3300,
+      "accuracy_pct": 100,
+      "ranking": "S",
+      "combo": 11,
+      "max_combo": 11,
+      "judgments": {
+        "perfect": 11,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "wrong_key_count": 0,
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "all_perfect": true,
+      "full_combo": true,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:7bc6b1323d366f68669ea4bd37e552b2bbdde6a4738be8c3cdd7a4ed1887a34f"
+    },
+    {
+      "file": "ext_js_typejoy_demo_medium_60bpm_baseline_s0.json",
+      "level_id": "demo_medium_60bpm",
+      "difficulty": "medium",
+      "bpm": 60,
+      "seed": 0,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 11,
+      "ticks": 1379,
+      "score": 2200,
+      "accuracy_pct": 72.73,
+      "ranking": "B",
+      "combo": 8,
+      "max_combo": 8,
+      "judgments": {
+        "perfect": 4,
+        "great": 4,
+        "good": 2,
+        "miss": 1
+      },
+      "wrong_key_count": 1,
+      "timing": {
+        "max_abs_error_ms": 550,
+        "mean_abs_error_ms": 351.6667
+      },
+      "all_perfect": false,
+      "full_combo": false,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:11840dd8d5452bb4e52ffd53013d1af6068d2ac26dafdf54488e69e5a1af99ab"
+    },
+    {
+      "file": "ext_js_typejoy_demo_medium_60bpm_tas_s0.json",
+      "level_id": "demo_medium_60bpm",
+      "difficulty": "medium",
+      "bpm": 60,
+      "seed": 0,
+      "agent_id": "tas_all_perfect_120hz",
+      "total_notes": 11,
+      "ticks": 1321,
+      "score": 3300,
+      "accuracy_pct": 100,
+      "ranking": "S",
+      "combo": 11,
+      "max_combo": 11,
+      "judgments": {
+        "perfect": 11,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "wrong_key_count": 0,
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "all_perfect": true,
+      "full_combo": true,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:027a9e558c845afa7ad8d54be98562a5c23af4a704f2c45264cc5f86af9b3035"
+    },
+    {
+      "file": "ext_js_typejoy_pangram_hard_120bpm_baseline_s42.json",
+      "level_id": "pangram_hard_120bpm",
+      "difficulty": "hard",
+      "bpm": 120,
+      "seed": 42,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 43,
+      "ticks": 2654,
+      "score": 4900,
+      "accuracy_pct": 42.44,
+      "ranking": "D",
+      "combo": 0,
+      "max_combo": 7,
+      "judgments": {
+        "perfect": 9,
+        "great": 7,
+        "good": 8,
+        "miss": 19
+      },
+      "wrong_key_count": 21,
+      "timing": {
+        "max_abs_error_ms": 475,
+        "mean_abs_error_ms": 235.0694
+      },
+      "all_perfect": false,
+      "full_combo": false,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:0b69a3bfa66a9ff1d93bafafee3593002b86c567cbfbd9b4185b963fc72e5d44"
+    },
+    {
+      "file": "ext_js_typejoy_pangram_hard_120bpm_tas_s42.json",
+      "level_id": "pangram_hard_120bpm",
+      "difficulty": "hard",
+      "bpm": 120,
+      "seed": 42,
+      "agent_id": "tas_all_perfect_120hz",
+      "total_notes": 43,
+      "ticks": 2593,
+      "score": 12900,
+      "accuracy_pct": 100,
+      "ranking": "S",
+      "combo": 43,
+      "max_combo": 43,
+      "judgments": {
+        "perfect": 43,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "wrong_key_count": 0,
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "all_perfect": true,
+      "full_combo": true,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:78a1cbf9be8382be10535d08e65f05e8b522b952eab3a302cef99b3056394ef1"
+    },
+    {
+      "file": "ext_js_typejoy_rhythm_expert_180bpm_baseline_s101.json",
+      "level_id": "rhythm_expert_180bpm",
+      "difficulty": "expert",
+      "bpm": 180,
+      "seed": 101,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 50,
+      "ticks": 1989,
+      "score": 8600,
+      "accuracy_pct": 63,
+      "ranking": "C",
+      "combo": 9,
+      "max_combo": 10,
+      "judgments": {
+        "perfect": 19,
+        "great": 8,
+        "good": 13,
+        "miss": 10
+      },
+      "wrong_key_count": 10,
+      "timing": {
+        "max_abs_error_ms": 233,
+        "mean_abs_error_ms": 104.3917
+      },
+      "all_perfect": false,
+      "full_combo": false,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:ac6132b8fe80c38ba5525d0c8bd92db7ac7fc2334b72aee99c4a54f408c37317"
+    },
+    {
+      "file": "ext_js_typejoy_rhythm_expert_180bpm_tas_s101.json",
+      "level_id": "rhythm_expert_180bpm",
+      "difficulty": "expert",
+      "bpm": 180,
+      "seed": 101,
+      "agent_id": "tas_all_perfect_120hz",
+      "total_notes": 50,
+      "ticks": 2003,
+      "score": 15000,
+      "accuracy_pct": 100,
+      "ranking": "S",
+      "combo": 50,
+      "max_combo": 50,
+      "judgments": {
+        "perfect": 50,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "wrong_key_count": 0,
+      "timing": {
+        "max_abs_error_ms": 0.3333,
+        "mean_abs_error_ms": 0.22
+      },
+      "all_perfect": true,
+      "full_combo": true,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:8e05f65a1f69bee6d56e82cbc7ac346cf90096bef3fa4a3a110a54ec775fc697"
+    },
+    {
+      "file": "ext_js_typejoy_speed_impossible_240bpm_baseline_s777.json",
+      "level_id": "speed_impossible_240bpm",
+      "difficulty": "impossible",
+      "bpm": 240,
+      "seed": 777,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 54,
+      "ticks": 1628,
+      "score": 9000,
+      "accuracy_pct": 64.81,
+      "ranking": "C",
+      "combo": 4,
+      "max_combo": 25,
+      "judgments": {
+        "perfect": 14,
+        "great": 12,
+        "good": 24,
+        "miss": 4
+      },
+      "wrong_key_count": 6,
+      "timing": {
+        "max_abs_error_ms": 141.6667,
+        "mean_abs_error_ms": 68.5
+      },
+      "all_perfect": false,
+      "full_combo": false,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:5d89c4905a135f33282439e9cee3cf75aba4189d158b15b95f4c0e9c13c58860"
+    },
+    {
+      "file": "ext_js_typejoy_speed_impossible_240bpm_tas_s777.json",
+      "level_id": "speed_impossible_240bpm",
+      "difficulty": "impossible",
+      "bpm": 240,
+      "seed": 777,
+      "agent_id": "tas_all_perfect_120hz",
+      "total_notes": 54,
+      "ticks": 1621,
+      "score": 16200,
+      "accuracy_pct": 100,
+      "ranking": "S",
+      "combo": 54,
+      "max_combo": 54,
+      "judgments": {
+        "perfect": 54,
+        "great": 0,
+        "good": 0,
+        "miss": 0
+      },
+      "wrong_key_count": 0,
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "all_perfect": true,
+      "full_combo": true,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:eed97a6be2ec08619e088506ed85fe300d99ebfdbd587c40a2794a8d9d4bdc95"
+    }
+  ]
+}
