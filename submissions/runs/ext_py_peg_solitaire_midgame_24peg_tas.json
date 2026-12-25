@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "midgame_24peg_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 8,
+      "over": 15,
+      "to": 22
+    },
+    {
+      "from": 10,
+      "over": 9,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "over": 4,
+      "to": 9
+    },
+    {
+      "from": 2,
+      "over": 5,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "over": 6,
+      "to": 11
+    },
+    {
+      "from": 8,
+      "over": 9,
+      "to": 10
+    },
+    {
+      "from": 18,
+      "over": 11,
+      "to": 6
+    },
+    {
+      "from": 13,
+      "over": 12,
+      "to": 11
+    },
+    {
+      "from": 27,
+      "over": 20,
+      "to": 13
+    },
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 13,
+      "over": 12,
+      "to": 11
+    },
+    {
+      "from": 6,
+      "over": 11,
+      "to": 18
+    },
+    {
+      "from": 16,
+      "over": 23,
+      "to": 28
+    },
+    {
+      "from": 21,
+      "over": 22,
+      "to": 23
+    },
+    {
+      "from": 24,
+      "over": 23,
+      "to": 22
+    },
+    {
+      "from": 31,
+      "over": 28,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "over": 23,
+      "to": 24
+    },
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 33,
+      "over": 30,
+      "to": 25
+    },
+    {
+      "from": 17,
+      "over": 24,
+      "to": 29
+    },
+    {
+      "from": 26,
+      "over": 25,
+      "to": 24
+    },
+    {
+      "from": 29,
+      "over": 24,
+      "to": 17
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 23,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:475677455b0390905cab80c9efd4f717a35a6d5be83de61ab1f85a15dc9eeeab",
+  "agent_id": "tas_d4_pagoda_dfs",
+  "verified_at": "2026-12-25T23:50:40.076929Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Wide Midgame (24 pegs) (hard) | initial_pegs=24 | policy=tas | solved=True | final_pegs=1 | moves=23 | expanded=31028 | term=solved | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 24,
+    "difficulty_tier": "hard",
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "final_pegs_remaining": 1,
+    "moves_count": 23,
+    "nodes_expanded": 31028,
+    "visited_states": 31129,
+    "termination": "solved",
+    "elapsed_ms": 865.5,
+    "actions_sha256": "sha256:973a07b3477cf92db294cc462d70152a34fca04b7fb6f396c4f809d0ec3328ee",
+    "state_sha256": "sha256:b7530fe686da97295123cdc4f866bf202782e16018d585783e65209d31889cf1"
+  }
+}

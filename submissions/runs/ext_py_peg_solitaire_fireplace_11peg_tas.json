@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "fireplace_11peg_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "over": 6,
+      "to": 11
+    },
+    {
+      "from": 1,
+      "over": 2,
+      "to": 3
+    },
+    {
+      "from": 18,
+      "over": 11,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "over": 6,
+      "to": 11
+    },
+    {
+      "from": 12,
+      "over": 11,
+      "to": 10
+    },
+    {
+      "from": 5,
+      "over": 10,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "over": 16,
+      "to": 15
+    },
+    {
+      "from": 4,
+      "over": 9,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "over": 16,
+      "to": 17
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 10,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:f00883b1df8c564f5d0ee78d363c1f480b0caef5f04a14a31b5643337b257b41",
+  "agent_id": "tas_d4_pagoda_dfs",
+  "verified_at": "2026-12-25T23:50:35.636810Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Fireplace Formation (11 pegs) (easy) | initial_pegs=11 | policy=tas | solved=True | final_pegs=1 | moves=10 | expanded=156 | term=solved | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 11,
+    "difficulty_tier": "easy",
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "final_pegs_remaining": 1,
+    "moves_count": 10,
+    "nodes_expanded": 156,
+    "visited_states": 160,
+    "termination": "solved",
+    "elapsed_ms": 1.881,
+    "actions_sha256": "sha256:c978f30af073e8805f1911580e401a7028b1937d7465c5d99595207dc5f9472c",
+    "state_sha256": "sha256:31ebde79e3aff520a8e3cbe3abdc46f4d5b166f0370425f7f516e2a31d707dc1"
+  }
+}

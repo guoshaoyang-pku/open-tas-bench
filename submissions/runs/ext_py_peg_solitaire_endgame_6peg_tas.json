@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "endgame_6peg_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 33,
+      "over": 30,
+      "to": 25
+    },
+    {
+      "from": 17,
+      "over": 24,
+      "to": 29
+    },
+    {
+      "from": 26,
+      "over": 25,
+      "to": 24
+    },
+    {
+      "from": 29,
+      "over": 24,
+      "to": 17
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 5,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:22cf7256087a21b015ff299408f591c249efe66b191442dfd7648900e4f75e87",
+  "agent_id": "tas_d4_pagoda_dfs",
+  "verified_at": "2026-12-25T23:50:35.629966Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Corner Endgame (6 pegs) (warmup) | initial_pegs=6 | policy=tas | solved=True | final_pegs=1 | moves=5 | expanded=15 | term=solved | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 6,
+    "difficulty_tier": "warmup",
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "final_pegs_remaining": 1,
+    "moves_count": 5,
+    "nodes_expanded": 15,
+    "visited_states": 18,
+    "termination": "solved",
+    "elapsed_ms": 0.137,
+    "actions_sha256": "sha256:cdadd7bd81e13fad2fc823ed33a138d7f2476b2df246f6bcf841e12ff6aee583",
+    "state_sha256": "sha256:ed7d29a00da32accc02184ad9da7e8af9908abfbd11e0b722230dd7b81bec29b"
+  }
+}

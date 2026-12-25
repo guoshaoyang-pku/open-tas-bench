@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_abalone",
+  "commit_sha": "08aff8dc280cce804a5c922dead8cc68cddf517d",
+  "level_id": "tactical_sumito_midgame_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "B3->NW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 2,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "E8->SW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 3,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "D3->NE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 4,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "I8->SE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 5,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "D4->NE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 6,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "H8->W",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 7,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "G6->SE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 8,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "B6->W",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 9,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "F5->SE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 10,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "A5-B5->W",
+      "kind": "broadside",
+      "ejected": false
+    },
+    {
+      "ply": 11,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "D6->SW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 12,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "G5-H6->SE",
+      "kind": "broadside",
+      "ejected": false
+    },
+    {
+      "ply": 13,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "C4->SE",
+      "kind": "inline",
+      "ejected": true
+    },
+    {
+      "ply": 14,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "A3->NW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 15,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "A4->NW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 16,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "H7->SW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 17,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "D3->SE",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 18,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "D7->NW",
+      "kind": "inline",
+      "ejected": false
+    },
+    {
+      "ply": 19,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "C3->SE",
+      "kind": "inline",
+      "ejected": true
+    }
+  ],
+  "final_score": 201,
+  "frames_or_moves": 19,
+  "metric_label": "win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:73ef32bb98bc36ea9766e3bb8322a57137ef52bae62a681334de91e97092f484",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-25T23:51:21.236709Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Tactical Sumito Clash (Agent=Black, 10v10) | policy=tas | opp=fixed_opp_d2 | outcome=win | ejected=2 | lost=0 | plies=19 | score=201 | verified step-by-step against unmodified upstream abalone.game.Game.",
+  "extra": {
+    "upstream_repo": "Scriptim/Abalone-BoAI",
+    "upstream_url": "https://github.com/Scriptim/Abalone-BoAI",
+    "license": "MIT",
+    "position_id": "tactical_sumito_midgame",
+    "position_name": "Tactical Sumito Clash (Agent=Black, 10v10)",
+    "position_kind": "tactical_midgame",
+    "difficulty_tier": "tactical",
+    "initial_position": "CUSTOM",
+    "agent_player": "BLACK",
+    "policy": "tas",
+    "opponent": "fixed_opp_d2",
+    "outcome": "win",
+    "winner": "BLACK",
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies": 19,
+    "max_plies": 60,
+    "agent_moves": 10,
+    "start_marbles": {
+      "BLACK": 10,
+      "WHITE": 10
+    },
+    "final_marbles": {
+      "BLACK": 10,
+      "WHITE": 8
+    },
+    "opponent_ejected": 2,
+    "own_lost": 0,
+    "marble_margin": 2,
+    "search_nodes": 85433,
+    "tt_hits": 3297,
+    "max_depth_reached": 4,
+    "avg_completed_depth": 3.6,
+    "tas_node_budget": 15000,
+    "elapsed_ms": 1030.65,
+    "actions_sha256": "sha256:2da6e6c3368dbdeb430d5fb8d4d4b62546b3d3eee8a37c408d128069f4a536b4",
+    "state_sha256": "sha256:e4217a2a76dcb4653cfd49011dc2f54c254dcc9ec1a57d07cf691ba961f40185"
+  }
+}

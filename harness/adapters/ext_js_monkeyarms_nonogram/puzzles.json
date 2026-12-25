@@ -1,0 +1,85 @@
+[
+  {
+    "level_id": "small_5x5_cross_s101",
+    "rng_seed": 101,
+    "difficulty": "easy",
+    "source": "grid",
+    "description": "5x5 symmetric cross fixture",
+    "grid": [
+      [0, 1, 1, 1, 0],
+      [1, 0, 1, 0, 1],
+      [1, 1, 1, 1, 1],
+      [1, 0, 1, 0, 1],
+      [0, 1, 1, 1, 0]
+    ]
+  },
+  {
+    "level_id": "gen_7x7_sparse_s202",
+    "rng_seed": 202,
+    "difficulty": "easy",
+    "source": "generated",
+    "description": "7x7 generated via upstream Creator.createRandom with Mulberry32 PRNG shim (density=0.55)",
+    "width": 7,
+    "height": 7,
+    "density": 0.55
+  },
+  {
+    "level_id": "lib_small1_8x8_s301",
+    "rng_seed": 301,
+    "difficulty": "easy",
+    "source": "library",
+    "library_key": "Small Example 1",
+    "description": "Upstream PuzzleLibrary Small Example 1 (8x8)"
+  },
+  {
+    "level_id": "lib_small2_8x8_s302",
+    "rng_seed": 302,
+    "difficulty": "medium",
+    "source": "library",
+    "library_key": "Small Example 2",
+    "description": "Upstream PuzzleLibrary Small Example 2 (8x8)"
+  },
+  {
+    "level_id": "lib_small3_10x10_s401",
+    "rng_seed": 401,
+    "difficulty": "medium",
+    "source": "library",
+    "library_key": "Small Example 3",
+    "description": "Upstream PuzzleLibrary Small Example 3 (10x10)"
+  },
+  {
+    "level_id": "hard_10x10_diag_s501",
+    "rng_seed": 501,
+    "difficulty": "hard",
+    "source": "grid",
+    "description": "10x10 sparse diagonal/ring pattern requiring constraint propagation + backtracking",
+    "grid": [
+      [1, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+      [0, 1, 0, 0, 0, 1, 0, 0, 1, 0],
+      [0, 0, 1, 0, 0, 0, 1, 1, 0, 0],
+      [0, 0, 0, 1, 0, 0, 1, 0, 0, 1],
+      [1, 0, 0, 0, 1, 1, 0, 0, 1, 0],
+      [0, 1, 0, 0, 1, 0, 0, 1, 0, 0],
+      [0, 0, 1, 0, 0, 0, 1, 0, 0, 1],
+      [0, 0, 0, 1, 0, 1, 0, 0, 1, 0],
+      [0, 1, 0, 0, 1, 0, 0, 1, 0, 0],
+      [1, 0, 1, 0, 0, 0, 1, 0, 0, 1]
+    ]
+  },
+  {
+    "level_id": "lib_med2_15x15_s601",
+    "rng_seed": 601,
+    "difficulty": "hard",
+    "source": "library",
+    "library_key": "Medium Example 2",
+    "description": "Upstream PuzzleLibrary Medium Example 2 (15x15)"
+  },
+  {
+    "level_id": "lib_large1_30x30_s701",
+    "rng_seed": 701,
+    "difficulty": "expert",
+    "source": "library",
+    "library_key": "Large Example 1",
+    "description": "Upstream PuzzleLibrary Large Example 1 (30x30)"
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "midgame_20peg_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 9,
+      "over": 8,
+      "to": 7
+    },
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 3,
+      "over": 6,
+      "to": 11
+    },
+    {
+      "from": 12,
+      "over": 11,
+      "to": 10
+    },
+    {
+      "from": 16,
+      "over": 23,
+      "to": 28
+    },
+    {
+      "from": 21,
+      "over": 22,
+      "to": 23
+    },
+    {
+      "from": 24,
+      "over": 23,
+      "to": 22
+    },
+    {
+      "from": 10,
+      "over": 17,
+      "to": 24
+    },
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 27,
+      "over": 26,
+      "to": 25
+    },
+    {
+      "from": 13,
+      "over": 20,
+      "to": 27
+    },
+    {
+      "from": 24,
+      "over": 25,
+      "to": 26
+    },
+    {
+      "from": 27,
+      "over": 26,
+      "to": 25
+    },
+    {
+      "from": 31,
+      "over": 28,
+      "to": 23
+    },
+    {
+      "from": 22,
+      "over": 23,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "over": 25,
+      "to": 26
+    },
+    {
+      "from": 33,
+      "over": 30,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "over": 26,
+      "to": 27
+    }
+  ],
+  "final_score": 2,
+  "frames_or_moves": 18,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8a00b5eda827f78d7ecdf86ce556d38ec91ef8acb463329f3aeeafe24c8c5b93",
+  "agent_id": "baseline_dfs_canonical",
+  "verified_at": "2026-12-25T23:50:36.197381Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Asymmetric Midgame (20 pegs) (hard) | initial_pegs=20 | policy=baseline | solved=False | final_pegs=2 | moves=18 | expanded=50000 | term=budget_exceeded | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 20,
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "final_pegs_remaining": 2,
+    "moves_count": 18,
+    "nodes_expanded": 50000,
+    "visited_states": 50052,
+    "termination": "budget_exceeded",
+    "elapsed_ms": 209.026,
+    "actions_sha256": "sha256:7542b4ed68bbfc0c0871d2a5c6916b617de15ffedd32949c3e86d279da36c1aa",
+    "state_sha256": "sha256:72bdd68598f966f8fb77dc475fdb4cb1cf32de78f2139d7e0c3ecc0b393f7eaa"
+  }
+}

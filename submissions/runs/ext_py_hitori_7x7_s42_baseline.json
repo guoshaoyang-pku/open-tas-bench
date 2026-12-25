@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hitori",
+  "commit_sha": "353740eac83c44fc04aecd47a6c8b449cc5afc4e",
+  "level_id": "7x7_s42_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "r": 0,
+      "c": 2,
+      "val": 5,
+      "action": "shade"
+    },
+    {
+      "r": 0,
+      "c": 6,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 1,
+      "c": 4,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 2,
+      "c": 1,
+      "val": 7,
+      "action": "shade"
+    },
+    {
+      "r": 3,
+      "c": 3,
+      "val": 5,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 2,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 5,
+      "val": 3,
+      "action": "shade"
+    },
+    {
+      "r": 6,
+      "c": 0,
+      "val": 2,
+      "action": "shade"
+    },
+    {
+      "r": 6,
+      "c": 4,
+      "val": 2,
+      "action": "shade"
+    }
+  ],
+  "final_score": 9,
+  "frames_or_moves": 9,
+  "metric_label": "shaded_edits (minimize cells shaded to reach valid Hitori solution)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:f6719ef54959cceebd8d46d77976622602e276237e9827791e03a7d9b90a5075",
+  "agent_id": "baseline_upstream_backtrack",
+  "verified_at": "2026-12-25T23:49:44.214167Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hitori 7x7 (seed=42) | policy=baseline | status=solved | solved=True | shaded_edits=9 | nodes=7600 | upstream_check=合法",
+  "extra": {
+    "upstream_repo": "ljiang9/hitori",
+    "upstream_url": "https://github.com/ljiang9/hitori",
+    "license": "MIT",
+    "puzzle_id": "7x7_s42",
+    "board_size": "7x7",
+    "n": 7,
+    "seed": 42,
+    "gen_mode": "latin_mutate_tas_verified",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "shaded_count": 9,
+    "unshaded_count": 40,
+    "duplicate_cells_initial": 22,
+    "nodes_expanded": 7600,
+    "node_budget": 250000,
+    "propagations": 0,
+    "elapsed_ms": 200.706,
+    "upstream_check_ok": true,
+    "upstream_check_msg": "合法",
+    "actions_sha256": "sha256:4da38a92d3cde5e4c63d32c61345413cee1fcd2a985aba776b10aed8224ec86d",
+    "state_sha256": "sha256:5eafb14ddff67b58a3565504898d28205d5b910d316c8713c86f18eadf0721e7",
+    "initial_grid": [
+      [
+        1,
+        7,
+        5,
+        4,
+        6,
+        5,
+        4
+      ],
+      [
+        7,
+        6,
+        4,
+        2,
+        4,
+        1,
+        5
+      ],
+      [
+        2,
+        7,
+        7,
+        5,
+        1,
+        4,
+        3
+      ],
+      [
+        6,
+        3,
+        2,
+        5,
+        4,
+        7,
+        1
+      ],
+      [
+        4,
+        2,
+        1,
+        7,
+        5,
+        3,
+        6
+      ],
+      [
+        5,
+        1,
+        4,
+        3,
+        7,
+        3,
+        4
+      ],
+      [
+        2,
+        4,
+        5,
+        1,
+        2,
+        2,
+        7
+      ]
+    ],
+    "gen_attempts": 13
+  }
+}

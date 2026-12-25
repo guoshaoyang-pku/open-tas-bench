@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hitori",
+  "commit_sha": "353740eac83c44fc04aecd47a6c8b449cc5afc4e",
+  "level_id": "8x8_s101_baseline",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "r": 0,
+      "c": 5,
+      "val": 6,
+      "action": "shade"
+    },
+    {
+      "r": 0,
+      "c": 7,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 2,
+      "c": 2,
+      "val": 5,
+      "action": "shade"
+    },
+    {
+      "r": 2,
+      "c": 7,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 3,
+      "c": 0,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 3,
+      "c": 4,
+      "val": 7,
+      "action": "shade"
+    },
+    {
+      "r": 3,
+      "c": 6,
+      "val": 8,
+      "action": "shade"
+    },
+    {
+      "r": 4,
+      "c": 1,
+      "val": 8,
+      "action": "shade"
+    },
+    {
+      "r": 4,
+      "c": 5,
+      "val": 2,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 2,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 6,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 7,
+      "c": 1,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 7,
+      "c": 4,
+      "val": 8,
+      "action": "shade"
+    }
+  ],
+  "final_score": 13,
+  "frames_or_moves": 13,
+  "metric_label": "shaded_edits (minimize cells shaded to reach valid Hitori solution)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:dd4a80fbf3834869cece3d840ca78487aef446345fdcc19a5b1aabb957bcf858",
+  "agent_id": "baseline_upstream_backtrack",
+  "verified_at": "2026-12-25T23:49:45.591241Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hitori 8x8 (seed=101) | policy=baseline | status=solved | solved=True | shaded_edits=13 | nodes=566 | upstream_check=合法",
+  "extra": {
+    "upstream_repo": "ljiang9/hitori",
+    "upstream_url": "https://github.com/ljiang9/hitori",
+    "license": "MIT",
+    "puzzle_id": "8x8_s101",
+    "board_size": "8x8",
+    "n": 8,
+    "seed": 101,
+    "gen_mode": "latin_mutate_tas_verified",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "shaded_count": 13,
+    "unshaded_count": 51,
+    "duplicate_cells_initial": 30,
+    "nodes_expanded": 566,
+    "node_budget": 250000,
+    "propagations": 0,
+    "elapsed_ms": 19.779,
+    "upstream_check_ok": true,
+    "upstream_check_msg": "合法",
+    "actions_sha256": "sha256:dfb7cacc3aea0b6b5235713f3020e0630502f3b5205df2614ac4c7833dd90a58",
+    "state_sha256": "sha256:7bc96bc2275bfe24a960770051f2487ec6ccacad010c50fd5336408955d52de9",
+    "initial_grid": [
+      [
+        6,
+        4,
+        5,
+        3,
+        7,
+        6,
+        1,
+        4
+      ],
+      [
+        2,
+        3,
+        4,
+        1,
+        8,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        5,
+        5,
+        4,
+        6,
+        2,
+        7,
+        4
+      ],
+      [
+        4,
+        7,
+        6,
+        8,
+        7,
+        1,
+        8,
+        2
+      ],
+      [
+        3,
+        8,
+        7,
+        6,
+        5,
+        2,
+        2,
+        8
+      ],
+      [
+        7,
+        8,
+        4,
+        5,
+        1,
+        4,
+        4,
+        3
+      ],
+      [
+        1,
+        6,
+        8,
+        2,
+        4,
+        7,
+        3,
+        5
+      ],
+      [
+        4,
+        4,
+        1,
+        7,
+        8,
+        3,
+        8,
+        6
+      ]
+    ],
+    "gen_attempts": 84
+  }
+}

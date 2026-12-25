@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_hitori",
+  "commit_sha": "353740eac83c44fc04aecd47a6c8b449cc5afc4e",
+  "level_id": "6x6_s101_baseline",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "r": 0,
+      "c": 2,
+      "val": 3,
+      "action": "shade"
+    },
+    {
+      "r": 1,
+      "c": 0,
+      "val": 5,
+      "action": "shade"
+    },
+    {
+      "r": 1,
+      "c": 5,
+      "val": 6,
+      "action": "shade"
+    },
+    {
+      "r": 2,
+      "c": 3,
+      "val": 1,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 1,
+      "val": 4,
+      "action": "shade"
+    },
+    {
+      "r": 5,
+      "c": 5,
+      "val": 4,
+      "action": "shade"
+    }
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "shaded_edits (minimize cells shaded to reach valid Hitori solution)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c3f470262760789835f19060e10c8629964822a7863a1097ff853eb5d6fcf4d6",
+  "agent_id": "baseline_upstream_backtrack",
+  "verified_at": "2026-12-25T23:49:44.006170Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hitori 6x6 (seed=101) | policy=baseline | status=solved | solved=True | shaded_edits=6 | nodes=56 | upstream_check=合法",
+  "extra": {
+    "upstream_repo": "ljiang9/hitori",
+    "upstream_url": "https://github.com/ljiang9/hitori",
+    "license": "MIT",
+    "puzzle_id": "6x6_s101",
+    "board_size": "6x6",
+    "n": 6,
+    "seed": 101,
+    "gen_mode": "latin_mutate_tas_verified",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "shaded_count": 6,
+    "unshaded_count": 30,
+    "duplicate_cells_initial": 16,
+    "nodes_expanded": 56,
+    "node_budget": 250000,
+    "propagations": 0,
+    "elapsed_ms": 0.787,
+    "upstream_check_ok": true,
+    "upstream_check_msg": "合法",
+    "actions_sha256": "sha256:78a5aef5804a2becd8eb25bc807e2791eb42f9e752732ab48d6b44f33ba681a0",
+    "state_sha256": "sha256:3c7219c569db856e0b571a4915bf7195fab7da8aae36386f100a958121110727",
+    "initial_grid": [
+      [
+        5,
+        6,
+        3,
+        4,
+        3,
+        1
+      ],
+      [
+        5,
+        4,
+        6,
+        2,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        3,
+        1,
+        6,
+        4
+      ],
+      [
+        3,
+        2,
+        4,
+        6,
+        1,
+        5
+      ],
+      [
+        2,
+        3,
+        5,
+        1,
+        4,
+        6
+      ],
+      [
+        6,
+        4,
+        1,
+        5,
+        2,
+        4
+      ]
+    ],
+    "gen_attempts": 3
+  }
+}

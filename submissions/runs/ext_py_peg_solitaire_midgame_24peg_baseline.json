@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "midgame_24peg_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 9,
+      "over": 8,
+      "to": 7
+    },
+    {
+      "from": 1,
+      "over": 4,
+      "to": 9
+    },
+    {
+      "from": 3,
+      "over": 2,
+      "to": 1
+    },
+    {
+      "from": 6,
+      "over": 5,
+      "to": 4
+    },
+    {
+      "from": 10,
+      "over": 9,
+      "to": 8
+    },
+    {
+      "from": 1,
+      "over": 4,
+      "to": 9
+    },
+    {
+      "from": 8,
+      "over": 9,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 13,
+      "over": 12,
+      "to": 11
+    },
+    {
+      "from": 24,
+      "over": 17,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "over": 11,
+      "to": 12
+    },
+    {
+      "from": 27,
+      "over": 20,
+      "to": 13
+    },
+    {
+      "from": 13,
+      "over": 12,
+      "to": 11
+    },
+    {
+      "from": 16,
+      "over": 23,
+      "to": 28
+    },
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 31,
+      "over": 28,
+      "to": 23
+    },
+    {
+      "from": 33,
+      "over": 30,
+      "to": 25
+    },
+    {
+      "from": 26,
+      "over": 25,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "over": 23,
+      "to": 22
+    },
+    {
+      "from": 22,
+      "over": 15,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "over": 8,
+      "to": 9
+    }
+  ],
+  "final_score": 3,
+  "frames_or_moves": 21,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:f014a2c8bb955123b22f4f5e18e59b75cc9c02bb067758e253964fa60fa60f3f",
+  "agent_id": "baseline_dfs_canonical",
+  "verified_at": "2026-12-25T23:50:38.341077Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Wide Midgame (24 pegs) (hard) | initial_pegs=24 | policy=baseline | solved=False | final_pegs=3 | moves=21 | expanded=50000 | term=budget_exceeded | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 24,
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "final_pegs_remaining": 3,
+    "moves_count": 21,
+    "nodes_expanded": 50000,
+    "visited_states": 50059,
+    "termination": "budget_exceeded",
+    "elapsed_ms": 202.358,
+    "actions_sha256": "sha256:51494df52642ff37ac3b7150088913a6da3ccadcce357fd4788f3431b810894a",
+    "state_sha256": "sha256:81e5ce41365e0cc2b7e5139a1005f67ce0cc412c6eb52246cf0c63166ccde548"
+  }
+}

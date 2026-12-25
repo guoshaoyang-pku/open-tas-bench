@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "plus_midgame_9peg_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 5,
+      "over": 10,
+      "to": 17
+    },
+    {
+      "from": 24,
+      "over": 17,
+      "to": 10
+    },
+    {
+      "from": 15,
+      "over": 16,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "over": 10,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "over": 5,
+      "to": 10
+    },
+    {
+      "from": 19,
+      "over": 18,
+      "to": 17
+    },
+    {
+      "from": 10,
+      "over": 17,
+      "to": 24
+    },
+    {
+      "from": 29,
+      "over": 24,
+      "to": 17
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 8,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:374c06b536f42ae7551c2ff51167ca5d47d37ea52780c0fb18ab87557178b698",
+  "agent_id": "baseline_dfs_canonical",
+  "verified_at": "2026-12-25T23:50:35.630405Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Symmetric Plus (9 pegs) (easy) | initial_pegs=9 | policy=baseline | solved=True | final_pegs=1 | moves=8 | expanded=29 | term=solved | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 9,
+    "difficulty_tier": "easy",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "final_pegs_remaining": 1,
+    "moves_count": 8,
+    "nodes_expanded": 29,
+    "visited_states": 46,
+    "termination": "solved",
+    "elapsed_ms": 0.11,
+    "actions_sha256": "sha256:4f9859397fc78a7e4d8f5a81b41c54815abf9d3d18bde3c117f624295b344762",
+    "state_sha256": "sha256:f421d1c10e92e7ad8697792a9adae23d3f650f13acde0057923f7dc0eba5380a"
+  }
+}

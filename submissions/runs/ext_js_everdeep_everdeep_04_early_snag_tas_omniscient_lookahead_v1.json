@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_everdeep",
+  "commit_sha": "450a486aabef70c2aa4831db5f1454bd1530deef",
+  "level_id": "everdeep_04_early_snag",
+  "rng_seed": 404,
+  "tick_rate_hz": 1,
+  "actions": [
+    {
+      "kind": "move",
+      "direction": "northwest"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "southwest"
+    },
+    {
+      "kind": "move",
+      "direction": "southwest"
+    },
+    {
+      "kind": "move",
+      "direction": "southwest"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "southwest"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "move",
+      "direction": "northwest"
+    },
+    {
+      "kind": "move",
+      "direction": "west"
+    },
+    {
+      "kind": "descend"
+    },
+    {
+      "kind": "move",
+      "direction": "southeast"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "southeast"
+    },
+    {
+      "kind": "move",
+      "direction": "southeast"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "south"
+    },
+    {
+      "kind": "move",
+      "direction": "southeast"
+    },
+    {
+      "kind": "move",
+      "direction": "southeast"
+    },
+    {
+      "kind": "move",
+      "direction": "east"
+    }
+  ],
+  "final_score": 200,
+  "frames_or_moves": 40,
+  "metric_label": "Run score (10000 - turns if cleared; else floor * 100)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:545ed247a0d136ece7000e2a8a5d0e54410614217466a837c7a61828ba6f2f17",
+  "agent_id": "tas_omniscient_lookahead_v1",
+  "verified_at": "2026-12-25T23:45:39.995Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/KeigoShimadaCC/generative-gaming (MIT, commit 450a486aab, 123 test files). seed=everdeep-4, strategy=balanced_lookahead_f1, terminal=LOSS, depth=2/12, turns=40, kills=0, hp=0/24, actions=41.",
+  "extra": {
+    "upstream_repo": "https://github.com/KeigoShimadaCC/generative-gaming",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "strategy": "balanced_lookahead_f1",
+    "seed_str": "everdeep-4",
+    "prng": "engine_seeded_rng",
+    "actions_sha256": "sha256:29d0f73e45b559f30208aa1a409744c5486fe3531f6d66d6737af41a7155e4a2",
+    "state_sha256": "sha256:ba48619df8bcbb5a558a22d3702c470be5e5b378a9e24a03e7d6f82ac27df8d1",
+    "replay_verified": true,
+    "solved": false,
+    "terminal_status": "LOSS",
+    "depth_reached": 2,
+    "final_floor": 12,
+    "turns": 40,
+    "kills": 0,
+    "hp_remaining": 0,
+    "hp_max": 24,
+    "actions_count": 41,
+    "scenario_description": "Early-floor bottleneck seed where built-in bots abort on Floor 2."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "pyramid_16peg_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 10,
+      "over": 5,
+      "to": 2
+    },
+    {
+      "from": 16,
+      "over": 9,
+      "to": 4
+    },
+    {
+      "from": 24,
+      "over": 17,
+      "to": 10
+    },
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 27,
+      "over": 26,
+      "to": 25
+    },
+    {
+      "from": 30,
+      "over": 25,
+      "to": 18
+    },
+    {
+      "from": 19,
+      "over": 18,
+      "to": 17
+    },
+    {
+      "from": 17,
+      "over": 10,
+      "to": 5
+    },
+    {
+      "from": 2,
+      "over": 5,
+      "to": 10
+    },
+    {
+      "from": 11,
+      "over": 10,
+      "to": 9
+    },
+    {
+      "from": 4,
+      "over": 9,
+      "to": 16
+    },
+    {
+      "from": 16,
+      "over": 23,
+      "to": 28
+    },
+    {
+      "from": 21,
+      "over": 22,
+      "to": 23
+    },
+    {
+      "from": 28,
+      "over": 23,
+      "to": 16
+    },
+    {
+      "from": 15,
+      "over": 16,
+      "to": 17
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 15,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ca7c09e404096b9ae5a77a7aba9e4b252e994e69db898b09529d7c620159aaaa",
+  "agent_id": "baseline_dfs_canonical",
+  "verified_at": "2026-12-25T23:50:35.658472Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Pyramid (16 pegs) (medium) | initial_pegs=16 | policy=baseline | solved=True | final_pegs=1 | moves=15 | expanded=2795 | term=solved | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 16,
+    "difficulty_tier": "medium",
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "final_pegs_remaining": 1,
+    "moves_count": 15,
+    "nodes_expanded": 2795,
+    "visited_states": 2825,
+    "termination": "solved",
+    "elapsed_ms": 10.612,
+    "actions_sha256": "sha256:efca794de7e14e9a13b4f7ca14f8b5ee1564c8467e2f58e8a915a206777f463c",
+    "state_sha256": "sha256:ffe94b43b8b00c85d379d71c4f240ef990521ec1c7b82f6c401d40697cc3bc31"
+  }
+}

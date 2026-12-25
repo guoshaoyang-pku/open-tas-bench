@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire",
+  "commit_sha": "bab4db6ae3cdb265e6fff935a9159875dc400e2f",
+  "level_id": "english_cross_full_32peg_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "from": 5,
+      "over": 10,
+      "to": 17
+    },
+    {
+      "from": 8,
+      "over": 9,
+      "to": 10
+    },
+    {
+      "from": 1,
+      "over": 4,
+      "to": 9
+    },
+    {
+      "from": 3,
+      "over": 2,
+      "to": 1
+    },
+    {
+      "from": 11,
+      "over": 6,
+      "to": 3
+    },
+    {
+      "from": 10,
+      "over": 9,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "over": 8,
+      "to": 9
+    },
+    {
+      "from": 16,
+      "over": 9,
+      "to": 4
+    },
+    {
+      "from": 1,
+      "over": 4,
+      "to": 9
+    },
+    {
+      "from": 13,
+      "over": 12,
+      "to": 11
+    },
+    {
+      "from": 18,
+      "over": 11,
+      "to": 6
+    },
+    {
+      "from": 3,
+      "over": 6,
+      "to": 11
+    },
+    {
+      "from": 21,
+      "over": 14,
+      "to": 7
+    },
+    {
+      "from": 22,
+      "over": 15,
+      "to": 8
+    },
+    {
+      "from": 8,
+      "over": 9,
+      "to": 10
+    },
+    {
+      "from": 11,
+      "over": 10,
+      "to": 9
+    },
+    {
+      "from": 24,
+      "over": 17,
+      "to": 10
+    },
+    {
+      "from": 10,
+      "over": 9,
+      "to": 8
+    },
+    {
+      "from": 7,
+      "over": 8,
+      "to": 9
+    },
+    {
+      "from": 20,
+      "over": 19,
+      "to": 18
+    },
+    {
+      "from": 28,
+      "over": 23,
+      "to": 16
+    },
+    {
+      "from": 9,
+      "over": 16,
+      "to": 23
+    },
+    {
+      "from": 26,
+      "over": 25,
+      "to": 24
+    },
+    {
+      "from": 23,
+      "over": 24,
+      "to": 25
+    },
+    {
+      "from": 32,
+      "over": 29,
+      "to": 24
+    },
+    {
+      "from": 24,
+      "over": 25,
+      "to": 26
+    },
+    {
+      "from": 33,
+      "over": 30,
+      "to": 25
+    },
+    {
+      "from": 18,
+      "over": 25,
+      "to": 30
+    },
+    {
+      "from": 27,
+      "over": 26,
+      "to": 25
+    },
+    {
+      "from": 25,
+      "over": 30,
+      "to": 33
+    }
+  ],
+  "final_score": 2,
+  "frames_or_moves": 30,
+  "metric_label": "final_pegs_remaining (minimize remaining pegs; 1 in center = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:acc387490351dca2273f39300af02adc492927d1e717b7e34f41df3e48a33f83",
+  "agent_id": "baseline_dfs_canonical",
+  "verified_at": "2026-12-25T23:50:42.668595Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Standard English Cross (32 pegs) (expert) | initial_pegs=32 | policy=baseline | solved=False | final_pegs=2 | moves=30 | expanded=50000 | term=budget_exceeded | verified step-by-step against unmodified upstream utils.py.",
+  "extra": {
+    "upstream_repo": "canmayda17/PegSolitaireSolver",
+    "upstream_url": "https://github.com/canmayda17/PegSolitaireSolver",
+    "license": "MIT",
+    "excluded_files": [
+      "d_dfs_random.py"
+    ],
+    "board_type": "english_33_hole",
+    "goal_hole": 17,
+    "initial_pegs": 32,
+    "difficulty_tier": "expert",
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "final_pegs_remaining": 2,
+    "moves_count": 30,
+    "nodes_expanded": 50000,
+    "visited_states": 50110,
+    "termination": "budget_exceeded",
+    "elapsed_ms": 209.658,
+    "actions_sha256": "sha256:932c0b9364c2fbee01ef216ecdacce9d285b119828a6aa0b488d3b9cbe1ac0a1",
+    "state_sha256": "sha256:07780a88ae98ff8da1278003f6013acb7f082d3815365add872b8ae646671c69"
+  }
+}

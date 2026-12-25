@@ -1,0 +1,25 @@
+# ext_js_monkeyarms_nonogram — Upstream Metadata
+
+- **Repository**: https://github.com/monkeyArms/nonogram
+- **Package**: `nonogram` v0.2.1
+- **Commit**: `a61efe2cb85452417fcdcdb6e2399eb4f7bd45b1` (`a61efe2`)
+- **License**: MIT (`LICENSE`)
+- **Language / Runtime**: JavaScript (ESM, zero runtime dependencies), Node.js v22.24.0
+- **PRNG / Clock Shim**: Upstream `Creator.createRandom` and `Utility.getRandomIntBetween` invoke `Math.random` (2 call sites, 0 clock calls in core solving). `adapter.mjs` wraps `createRandom` with a deterministic Mulberry32 `Math.random` shim (restored in `finally`).
+- **Curated Puzzles (8 puzzles across sizes/difficulty tiers)**:
+  - `small_5x5_cross_s101` (5x5, easy, fixed grid fixture)
+  - `gen_7x7_sparse_s202` (7x7, easy, seeded `Creator.createRandom` with Mulberry32 shim)
+  - `lib_small1_8x8_s301` (8x8, easy, upstream `PuzzleLibrary["Small Example 1"]`)
+  - `lib_small2_8x8_s302` (8x8, medium, upstream `PuzzleLibrary["Small Example 2"]`)
+  - `lib_small3_10x10_s401` (10x10, medium, upstream `PuzzleLibrary["Small Example 3"]`)
+  - `hard_10x10_diag_s501` (10x10, hard, sparse diagonal/ring fixture requiring backtracking)
+  - `lib_med2_15x15_s601` (15x15, hard, upstream `PuzzleLibrary["Medium Example 2"]`)
+  - `lib_large1_30x30_s701` (30x30, expert, upstream `PuzzleLibrary["Large Example 1"]`)
+- **Upstream Data Bug Found**:
+  - `PuzzleLibrary["Large Example 1"]` (30x30): `sum(rowHints) = 682` vs `sum(columnHints) = 683` (unsatisfiable). Upstream `Solver` falsely reports solved with 682 fills; strict adapter clue verifier catches the mismatch honestly (`solved: false`).
+  - (`PuzzleLibrary["Medium Example 1"]` (16x18) also has `sum(rowHints) = 166` vs `sum(columnHints) = 165` and was not selected.)
+- **Benchmark Agents**:
+  - `baseline_upstream_line_pass_v1`: Upstream `monkeyArms/nonogram` `Solver` (line-pass heuristics, no DP intersection or backtracking) — **6/8 cleared**
+  - `tas_line_prop_bt_v1`: Exact deterministic $O(L \cdot K)$ forward-backward DP line-constraint propagation + MRV backtracking — **7/8 cleared** (8th puzzle provably UNSAT at `nodes=0`)
+- **Metric**: `Penalty-adjusted cell toggles (moves + 10000 if unsolved, lower is better)` (`higher_is_better: false`), with top-level `solved` propagated into `extra.solved`.
+- **Verification**: All runs and strict double-run determinism checks (`determinism_hash`, `actions_sha256`, `state_sha256`) executed off-Mac on `pro5kvrdma2` (`nice -n 10`, CPU-only, `/dev/shm/monkeyarms_nonogram_work`, cleaned afterward).
