@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ricochet_robots",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "rr-level-04",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "U"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      3,
+      "U"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      1,
+      "U"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "U"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      3,
+      "U"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "U"
+    ],
+    [
+      3,
+      "R"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      3,
+      "U"
+    ]
+  ],
+  "final_score": 25.0,
+  "frames_or_moves": 25,
+  "metric_label": "slides",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:b2afa0cb8a335acdb07caf42862f3bab1c454776a5a67ca37538532634021a5e",
+  "agent_id": "greedy_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:00:56+00:00",
+  "verified_double_run": true,
+  "notes": "Deterministic greedy Manhattan-distance baseline with visited-state avoidance.",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "robot": "Y",
+    "dir": "U",
+    "from": [
+      15,
+      11
+    ],
+    "to": [
+      10,
+      11
+    ],
+    "moves": 25,
+    "moves_taken": 25,
+    "visited_states": 26,
+    "elapsed_ms": 0.37,
+    "optimal_slides": 5,
+    "optimal_gap": 20
+  }
+}

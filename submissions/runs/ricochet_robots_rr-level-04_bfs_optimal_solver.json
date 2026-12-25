@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ricochet_robots",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "rr-level-04",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      "U"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "L"
+    ],
+    [
+      3,
+      "D"
+    ],
+    [
+      3,
+      "R"
+    ]
+  ],
+  "final_score": 5.0,
+  "frames_or_moves": 5,
+  "metric_label": "slides",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:37e4185d7c4f6c016e4f85fd0a17faae2a396c07e379969659f9f22a5174d433",
+  "agent_id": "bfs_optimal_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:00:56+00:00",
+  "verified_double_run": true,
+  "notes": "Exact BFS state-space solver with helper-robot symmetry reduction (minimum slides).",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "robot": "Y",
+    "dir": "R",
+    "from": [
+      10,
+      0
+    ],
+    "to": [
+      10,
+      11
+    ],
+    "moves": 5,
+    "nodes_expanded": 827,
+    "visited_states": 3070,
+    "optimal_slides": 5,
+    "elapsed_ms": 11.36,
+    "optimal_gap": 0
+  }
+}

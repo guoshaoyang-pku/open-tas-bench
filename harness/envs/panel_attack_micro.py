@@ -330,8 +330,52 @@ def chain_heuristic_agent(level_id: str = "classic-6x12", seed: int = 42) -> tup
                         best_val = val
                         best_pos = (x, y)
         if best_pos is None:
-            actions.append("raise")
-            env.step("raise")
+            # Look for a swap that improves same-color adjacency or drops a tall column
+            setup_val = 0.0
+            setup_pos = None
+            for y in range(BOARD_H):
+                for x in range(BOARD_W - 1):
+                    a = env.grid[y][x]
+                    b = env.grid[y][x + 1]
+                    if a == b:
+                        continue
+                    sim = [r[:] for r in env.grid]
+                    sim[y][x], sim[y][x + 1] = b, a
+                    _apply_gravity(sim)
+                    # Count horizontal/vertical adjacent pairs of same color
+                    adj = 0
+                    for r in range(BOARD_H):
+                        for c in range(BOARD_W):
+                            v = sim[r][c]
+                            if v == 0:
+                                continue
+                            if c + 1 < BOARD_W and sim[r][c + 1] == v:
+                                adj += 1
+                            if r + 1 < BOARD_H and sim[r + 1][c] == v:
+                                adj += 1
+                    # Also reward any immediate match created after gravity
+                    g2, c2, ch2 = _resolve_cascades([rr[:] for rr in sim])
+                    score_est = g2 * 2.0 + ch2 * 60.0 + adj * 0.25 - 0.1 * (abs(env.cx - x) + abs(env.cy - y))
+                    if score_est > setup_val:
+                        setup_val = score_est
+                        setup_pos = (x, y)
+            if setup_pos is not None and setup_val > 2.0:
+                tx, ty = setup_pos
+                if env.cx < tx:
+                    act = "right"
+                elif env.cx > tx:
+                    act = "left"
+                elif env.cy < ty:
+                    act = "down"
+                elif env.cy > ty:
+                    act = "up"
+                else:
+                    act = "swap"
+            else:
+                stack_h = sum(1 for r in env.grid if any(v != 0 for v in r))
+                act = "raise" if stack_h <= 6 else "noop"
+            actions.append(act)
+            env.step(act)
         else:
             tx, ty = best_pos
             if env.cx < tx:

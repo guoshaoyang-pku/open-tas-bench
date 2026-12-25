@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tsp_grid",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "grid-14",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    0,
+    11,
+    6,
+    12,
+    4,
+    7,
+    13,
+    5,
+    10,
+    2,
+    3,
+    9,
+    8,
+    1
+  ],
+  "final_score": 514.5619,
+  "frames_or_moves": 14,
+  "metric_label": "Tour length (lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:35ff2477c1cf78b2bb0d790062579b8316a43a85511dde15d2cfb8555e803294",
+  "agent_id": "nearest_neighbor_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:03:06+00:00",
+  "verified_double_run": true,
+  "notes": "Greedy nearest-neighbor tour starting at city 0.",
+  "extra": {
+    "cities_visited": 14,
+    "total_cities": 14,
+    "tour_complete": true,
+    "tour_length": 514.5619,
+    "solver": "nearest_neighbor_baseline",
+    "start_city": 0
+  }
+}

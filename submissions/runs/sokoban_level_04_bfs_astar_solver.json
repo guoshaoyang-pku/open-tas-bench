@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "sokoban",
+  "env_name": "SokobanEnv",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "level_04",
+  "agent_id": "bfs_astar_solver",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "D",
+    "L",
+    "L",
+    "U",
+    "R",
+    "D",
+    "R",
+    "R",
+    "U",
+    "U",
+    "L",
+    "D",
+    "L",
+    "U"
+  ],
+  "moves": 14,
+  "pushes": 6,
+  "solved": true,
+  "final_score": 983.0,
+  "frames_or_moves": 14,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cdb8996f3ce1f94c117308b7bcb78a5b9adcfd57521158d706c5166209c7f955",
+  "double_run_verified": true,
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:01:01+00:00",
+  "extra": {
+    "strategy": "astar_min_pushes_moves",
+    "expansions": 3629,
+    "optimal": true
+  }
+}

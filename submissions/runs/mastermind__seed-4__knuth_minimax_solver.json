@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "game_id": "mastermind",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "seed-4",
+  "rng_seed": 4,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      0,
+      4
+    ],
+    [
+      1,
+      2,
+      0,
+      5
+    ]
+  ],
+  "final_score": 4.0,
+  "frames_or_moves": 4,
+  "metric_label": "Guesses to crack (lower is better; Knuth max <= 5)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c882ba32265d5f8745f6224e33f5e92e65be24d85d3c1e8f4052a18567596bdd",
+  "agent_id": "knuth_minimax_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:03:07+00:00",
+  "verified_double_run": true,
+  "notes": "Exact Donald Knuth (1977) minimax solver (max <= 5 guesses).",
+  "extra": {
+    "solved": true,
+    "guesses": 4,
+    "last_feedback": [
+      4,
+      0
+    ],
+    "secret": [
+      1,
+      2,
+      0,
+      5
+    ],
+    "solver": "knuth_minimax_solver",
+    "within_knuth_bound_5": true,
+    "elapsed_ms": 156.031
+  }
+}

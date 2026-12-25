@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tower_of_hanoi",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "hanoi-4p-7d",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "final_score": 25.0,
+  "frames_or_moves": 25,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:d49171a6e955d082d98d2c9466ac15d7abac7e1e143b64d3a4896d22f9f3535e",
+  "agent_id": "optimal_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:03:38+00:00",
+  "verified_double_run": true,
+  "notes": "Exact recursive solver (classic 3-peg / Frame-Stewart 4-peg optimal).",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "from": 0,
+    "to": 3,
+    "moves": 25,
+    "algorithm": "frame_stewart_4peg",
+    "optimal_moves": 25,
+    "theoretical_min": 25,
+    "elapsed_ms": 0.03,
+    "optimal_gap": 0
+  }
+}

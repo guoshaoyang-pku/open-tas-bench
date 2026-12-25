@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "game_id": "lights_out",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "standard-5x5",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    5,
+    6,
+    7,
+    9,
+    13,
+    17,
+    19,
+    21,
+    22,
+    23,
+    24
+  ],
+  "final_score": 11.0,
+  "frames_or_moves": 11,
+  "metric_label": "Presses (lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:0d1151cae5be283ccf817150377b59ce7696177e0dcd54724da2d1ddd4ed41b9",
+  "agent_id": "naive_chase_lights",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:01:13+00:00",
+  "verified_double_run": true,
+  "notes": "Single-pass greedy 'chase the lights' baseline across rows 0..3.",
+  "extra": {
+    "solved": false,
+    "lights_on": 2,
+    "solver": "naive_chase_lights",
+    "initial_lights_on": 15,
+    "final_lights_on": 2
+  }
+}

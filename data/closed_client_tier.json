@@ -1,0 +1,1102 @@
+{
+  "track": "closed_client_open_core",
+  "label": "Closed-Client / Open-Core (BYO Licensed Copy)",
+  "generated_at": "2026-12-25T07:06:16+00:00",
+  "total_repos": 13,
+  "total_github_stars": 45177,
+  "ecosystems": {
+    "Terraria": 2,
+    "Minecraft": 8,
+    "Don't Starve Together": 3
+  },
+  "policy_notes": "Strictly isolated from the pure open-source catalog (permissive / copyleft / asset_restricted). All entries here have open-source modding, bot, server, TAS, or benchmark wrappers, but require users to supply their own legitimately licensed retail client/assets.",
+  "entries": [
+    {
+      "name": "tModLoader",
+      "repo": "tModLoader/tModLoader",
+      "repo_url": "https://github.com/tModLoader/tModLoader",
+      "ecosystem": "Terraria",
+      "role": "Official Open-Source Modding API & Engine Wrapper",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Mod loader, C# hook API, build toolchain, networking/patch layer (MIT).",
+      "open_source_component": "Mod loader, C# hook API, build toolchain, networking/patch layer (MIT).",
+      "proprietary_requirement": "Requires retail licensed copy of Terraria (Re-Logic) for core game assets, sprites, audio, and base client binary.",
+      "tas_agent_notes": "Supports deterministic server/client tick hooks, FastFork-style state wrappers, and automated speedrun/boss benchmarks.",
+      "spectator_appeal": 5,
+      "stars": 5899,
+      "forks": 2219,
+      "primary_language": "C#",
+      "description": "A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations ",
+      "topics": [
+        "api",
+        "game",
+        "steam",
+        "terraria",
+        "terraria-modding-api",
+        "tml",
+        "tmodloader"
+      ],
+      "latest_push": "2026-12-23",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "TShock",
+      "repo": "Pryaxis/TShock",
+      "repo_url": "https://github.com/Pryaxis/TShock",
+      "ecosystem": "Terraria",
+      "role": "Open-Source Dedicated Server & Plugin Engine",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "GPL-3.0",
+      "license_detail": "Server management framework, plugin API, permissions, SSC, and REST API (GPL-3.0).",
+      "open_source_component": "Server management framework, plugin API, permissions, SSC, and REST API (GPL-3.0).",
+      "proprietary_requirement": "Wraps Terraria dedicated server logic; requires licensed Terraria game files/runtime.",
+      "tas_agent_notes": "Ideal for headless multi-agent world management, scripted boss arenas, and server-side state telemetry.",
+      "spectator_appeal": 4,
+      "stars": 2931,
+      "forks": 431,
+      "primary_language": "C#",
+      "description": "☕️⚡️TShock provides Terraria servers with server-side characters, anti-cheat, and community management tools.",
+      "topics": [
+        "c-sharp",
+        "otapi",
+        "terraria",
+        "terraria-api",
+        "terraria-server",
+        "terraria-servers",
+        "tsapi",
+        "tshock"
+      ],
+      "latest_push": "2026-12-07",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "Mineflayer",
+      "repo": "PrismarineJS/mineflayer",
+      "repo_url": "https://github.com/PrismarineJS/mineflayer",
+      "ecosystem": "Minecraft",
+      "role": "Headless JavaScript Bot & Protocol API",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Full JS protocol client, inventory/physics/world state abstractions, and plugin ecosystem (MIT).",
+      "open_source_component": "Full JS protocol client, inventory/physics/world state abstractions, and plugin ecosystem (MIT).",
+      "proprietary_requirement": "Connects to a Minecraft server; client assets/textures and official Mojang/Microsoft EULA apply to full game instances.",
+      "tas_agent_notes": "De facto headless harness for LLM/code-agent Minecraft speedruns (no GPU window needed).",
+      "spectator_appeal": 5,
+      "stars": 7883,
+      "forks": 1601,
+      "primary_language": "JavaScript",
+      "description": "Create Minecraft bots with a powerful, stable, and high level JavaScript API.",
+      "topics": [
+        "bot",
+        "minecraft",
+        "minecraft-api",
+        "minecraft-bot",
+        "network",
+        "nodejs"
+      ],
+      "latest_push": "2026-12-17",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "Baritone",
+      "repo": "cabaletta/baritone",
+      "repo_url": "https://github.com/cabaletta/baritone",
+      "ecosystem": "Minecraft",
+      "role": "Open-Source Pathfinding & Automation Core",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "LGPL-3.0",
+      "license_detail": "A*-based 3D block-world pathfinder, mining/bridging/building planner (LGPL-3.0).",
+      "open_source_component": "A*-based 3D block-world pathfinder, mining/bridging/building planner (LGPL-3.0).",
+      "proprietary_requirement": "Runs as a mod inside licensed Minecraft Java Edition client (Mojang/Microsoft proprietary assets & client).",
+      "tas_agent_notes": "Strong classical-search baseline for navigation, resource gathering, and nether/end routing.",
+      "spectator_appeal": 5,
+      "stars": 9431,
+      "forks": 2096,
+      "primary_language": "Java",
+      "description": "google maps for block game",
+      "topics": [
+        "astar",
+        "astar-algorithm",
+        "astar-pathfinding",
+        "forgegradle",
+        "gradle",
+        "impact",
+        "java",
+        "minecraft",
+        "pathfinding"
+      ],
+      "latest_push": "2026-12-24",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "Fabric API",
+      "repo": "FabricMC/fabric-api",
+      "repo_url": "https://github.com/FabricMC/fabric-api",
+      "ecosystem": "Minecraft",
+      "role": "Lightweight Modding Hooks & API Layer",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "Apache-2.0",
+      "license_detail": "Fabric core event/hook libraries used by modern MC speedrun and TAS mods (Apache-2.0).",
+      "open_source_component": "Fabric core event/hook libraries used by modern MC speedrun and TAS mods (Apache-2.0).",
+      "proprietary_requirement": "Requires licensed Minecraft Java Edition client/server jar and assets.",
+      "tas_agent_notes": "Standard foundation for LoTAS, TASmod, SpeedRunIGT, and custom deterministic tick harnesses.",
+      "spectator_appeal": 4,
+      "stars": 3246,
+      "forks": 589,
+      "primary_language": "Java",
+      "description": "Essential hooks for modding with Fabric.",
+      "topics": [
+        "fabric",
+        "java",
+        "minecraft"
+      ],
+      "latest_push": "2026-12-22",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "Paper",
+      "repo": "PaperMC/Paper",
+      "repo_url": "https://github.com/PaperMC/Paper",
+      "ecosystem": "Minecraft",
+      "role": "High-Performance Server Core & Patchset",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "NOASSERTION",
+      "license_detail": "Server optimization patches, plugin API, and async chunk/tick tooling (mixed GPL-3.0 + MIT; GitHub reports NOASSERTION).",
+      "open_source_component": "Server optimization patches, plugin API, and async chunk/tick tooling (mixed GPL-3.0 + MIT; GitHub reports NOASSERTION).",
+      "proprietary_requirement": "Patches decompiled Minecraft server software; Mojang/Microsoft EULA governs server distribution and official client use.",
+      "tas_agent_notes": "Best high-TPS server backend for parallel headless Mineflayer/bot evaluation.",
+      "spectator_appeal": 4,
+      "stars": 12912,
+      "forks": 3581,
+      "primary_language": "Java",
+      "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
+      "topics": [
+        "bukkit",
+        "java",
+        "minecraft",
+        "minecraft-api",
+        "minecraft-performance",
+        "minecraft-server",
+        "paper",
+        "paper-api",
+        "papermc",
+        "tacos"
+      ],
+      "latest_push": "2026-12-24",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "LoTAS",
+      "repo": "MinecraftTAS/LoTAS",
+      "repo_url": "https://github.com/MinecraftTAS/LoTAS",
+      "ecosystem": "Minecraft",
+      "role": "Low-Optimization TAS Mod (1.8.9–1.20.1)",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "GPL-3.0",
+      "license_detail": "Tickrate changer, savestates, RNG manipulation, and duplication tools (GPL-3.0).",
+      "open_source_component": "Tickrate changer, savestates, RNG manipulation, and duplication tools (GPL-3.0).",
+      "proprietary_requirement": "Requires licensed Minecraft Java Edition client and assets.",
+      "tas_agent_notes": "Used by the Minecraft TAS community for reproducible route discovery and RNG-seeded benchmarking.",
+      "spectator_appeal": 5,
+      "stars": 67,
+      "forks": 10,
+      "primary_language": "Java",
+      "description": "Low Optimization Tool Assisted Speedrun Mod 1.8.9-1.20.1",
+      "topics": [
+        "fabric",
+        "minecraft",
+        "minecraft-forge",
+        "minecraft-mod",
+        "tas"
+      ],
+      "latest_push": "2026-11-12",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "TASmod",
+      "repo": "MinecraftTAS/TASmod",
+      "repo_url": "https://github.com/MinecraftTAS/TASmod",
+      "ecosystem": "Minecraft",
+      "role": "Frame-Exact Input Playback TAS Mod",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "GPL-3.0",
+      "license_detail": "Input recording/playback engine, tick stepping, and deterministic playback hooks (GPL-3.0).",
+      "open_source_component": "Input recording/playback engine, tick stepping, and deterministic playback hooks (GPL-3.0).",
+      "proprietary_requirement": "Requires licensed Minecraft Java Edition client and assets.",
+      "tas_agent_notes": "Closest equivalent to libTAS/BizHawk inside Minecraft Java Edition with verifiable input tapes.",
+      "spectator_appeal": 5,
+      "stars": 43,
+      "forks": 7,
+      "primary_language": "Java",
+      "description": "Minecraft Tool-Assisted Speedrun (TAS) Tools with input playback",
+      "topics": [
+        "minecraft",
+        "minecraft-fabric-mod",
+        "minecraft-tas",
+        "mod",
+        "tas",
+        "tool-assisted-speedrun"
+      ],
+      "latest_push": "2026-12-08",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "SpeedRunIGT",
+      "repo": "RedLime/SpeedRunIGT",
+      "repo_url": "https://github.com/RedLime/SpeedRunIGT",
+      "ecosystem": "Minecraft",
+      "role": "Standard In-Game Timer (IGT) for MC Speedruns",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Official speedrun.com-accepted Fabric timing mod tracking ticks, RTA, and IGT splits (MIT).",
+      "open_source_component": "Official speedrun.com-accepted Fabric timing mod tracking ticks, RTA, and IGT splits (MIT).",
+      "proprietary_requirement": "Requires licensed Minecraft Java Edition client and assets.",
+      "tas_agent_notes": "Authoritative tick-based scoring oracle separating timing/verification from agent control.",
+      "spectator_appeal": 4,
+      "stars": 125,
+      "forks": 22,
+      "primary_language": "Java",
+      "description": "In-game Timer for Minecraft Speedrun",
+      "topics": [],
+      "latest_push": "2026-10-04",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "MineDojo",
+      "repo": "MineDojo/MineDojo",
+      "repo_url": "https://github.com/MineDojo/MineDojo",
+      "ecosystem": "Minecraft",
+      "role": "Open-Ended Embodied AI Benchmark Wrapper",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Gym-style task suite, simulator wrapper, and benchmark harness code (MIT).",
+      "open_source_component": "Gym-style task suite, simulator wrapper, and benchmark harness code (MIT).",
+      "proprietary_requirement": "Requires official Minecraft Java license/client runtime (Mojang/Microsoft EULA); not standalone zero-ROM.",
+      "tas_agent_notes": "Widely cited reference suite for open-world Minecraft RL/LLM agent comparisons.",
+      "spectator_appeal": 5,
+      "stars": 2288,
+      "forks": 196,
+      "primary_language": "Java",
+      "description": "Building Open-Ended Embodied Agents with Internet-Scale Knowledge",
+      "topics": [],
+      "latest_push": "2024-03-18",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "DST Dedicated Server (Docker)",
+      "repo": "mathielo/dst-dedicated-server",
+      "repo_url": "https://github.com/mathielo/dst-dedicated-server",
+      "ecosystem": "Don't Starve Together",
+      "role": "Dedicated Server & Mod Config Harness (Master + Caves)",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Dockerized Master/Caves shard config, Lua mod overrides, and worldgen templates (MIT).",
+      "open_source_component": "Dockerized Master/Caves shard config, Lua mod overrides, and worldgen templates (MIT).",
+      "proprietary_requirement": "Requires Klei cluster token and licensed Don't Starve Together dedicated server/client assets.",
+      "tas_agent_notes": "Clean headless shard deployment for reproducible boss-fight arenas and scripted Lua evaluators.",
+      "spectator_appeal": 4,
+      "stars": 341,
+      "forks": 65,
+      "primary_language": "Lua",
+      "description": "Don't Starve Together dedicated server guide for all platforms (Linux, Mac, Windows) with Docker. Extensive documentation covering mods installation, server config and performance, world generation and setting up admins.",
+      "topics": [
+        "admin",
+        "caves",
+        "cluster",
+        "dedicated-server",
+        "docker",
+        "docker-container",
+        "dont-starve",
+        "dont-starve-together",
+        "dst",
+        "game",
+        "game-server",
+        "linux",
+        "mac",
+        "master",
+        "mod",
+        "mods",
+        "windows"
+      ],
+      "latest_push": "2022-11-11",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "klei-tools",
+      "repo": "dstmodders/klei-tools",
+      "repo_url": "https://github.com/dstmodders/klei-tools",
+      "ecosystem": "Don't Starve Together",
+      "role": "Klei Official Modding Tools Mirror",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "NOASSERTION",
+      "license_detail": "Python/Klei asset & scripting toolchain mirror (GitHub reports NOASSERTION).",
+      "open_source_component": "Python/Klei asset & scripting toolchain mirror (GitHub reports NOASSERTION).",
+      "proprietary_requirement": "Intended for use with licensed Don't Starve / Don't Starve Together installations (Klei Entertainment).",
+      "tas_agent_notes": "Supports packaging deterministic Lua boss-arena mods and reading animation/state timing metadata.",
+      "spectator_appeal": 3,
+      "stars": 7,
+      "forks": 1,
+      "primary_language": "Python",
+      "description": "Modding tools by Klei Entertainment for the game Don't Starve. ",
+      "topics": [
+        "dont-starve",
+        "dont-starve-together",
+        "game",
+        "modding",
+        "modding-tools"
+      ],
+      "latest_push": "2023-04-04",
+      "archived": false,
+      "fetch_status": "live_github"
+    },
+    {
+      "name": "docker-dst-mod",
+      "repo": "dstmodders/docker-dst-mod",
+      "repo_url": "https://github.com/dstmodders/docker-dst-mod",
+      "ecosystem": "Don't Starve Together",
+      "role": "Dockerized DST Lua Modding Environment",
+      "license_tier": "closed_client_open_core",
+      "license_spdx": "MIT",
+      "license_detail": "Containerized Lua build/test environment for DST mods (MIT).",
+      "open_source_component": "Containerized Lua build/test environment for DST mods (MIT).",
+      "proprietary_requirement": "Requires licensed DST runtime/server assets for full in-engine execution.",
+      "tas_agent_notes": "Reproducible CI-friendly container for building custom combat/kiting benchmark mods.",
+      "spectator_appeal": 4,
+      "stars": 4,
+      "forks": 0,
+      "primary_language": "Shell",
+      "description": "Dockerized modding environment for the Klei Entertainment's game Don't Starve Together.",
+      "topics": [
+        "docker",
+        "dont-starve",
+        "dont-starve-together",
+        "ds-mod-tools",
+        "game",
+        "hacktoberfest",
+        "ktools",
+        "lua",
+        "tools"
+      ],
+      "latest_push": "2026-12-23",
+      "archived": false,
+      "fetch_status": "live_github"
+    }
+  ],
+  "hard_multiseed_benchmarks": {
+    "status": "proposed_schema_unverified_in_engine",
+    "warning": "All seed slots below are proposed benchmark schema placeholders for long-horizon multi-seed evaluation. No completion times or world-record numbers are asserted here; every slot must be verified in-engine on a licensed BYO client before scoring.",
+    "terraria": {
+      "suite_id": "terraria-hard-5seed-v1",
+      "runtime_stack": [
+        "tModLoader/tModLoader",
+        "Pryaxis/TShock (optional headless)",
+        "FastFork-style state hooks"
+      ],
+      "license_requirement": "BYO licensed Terraria retail copy (Re-Logic)",
+      "primary_metric": "min_frames_or_realtime_seconds (60 Hz tick reference; lower is better)",
+      "secondary_metrics": [
+        "clear_rate_across_seeds",
+        "death_count",
+        "boss_split_seconds"
+      ],
+      "milestones": [
+        "Skeletron",
+        "Wall of Flesh",
+        "Mechanical Bosses (3)",
+        "Plantera",
+        "Moon Lord",
+        "0-death clear"
+      ],
+      "determinism_and_anti_cheat": "Pin exact Terraria + tModLoader commit/version, lock world seed string, disable external mod cheats/item-injection/world-edit tools, log every input tick + RNG state, and separate scorer/timer oracle from the agent process. Report 0-death vs all-death separately.",
+      "aggregation_rule": "Geometric mean of normalized completion times over cleared seeds plus strict clear_rate (k/5). Failed/timed-out seeds receive max budget penalty so cherry-picking 1 seed cannot inflate rank.",
+      "seed_slots": [
+        {
+          "slot": "T-S1",
+          "seed_placeholder": "1.1.1.<PROPOSED_CLASSIC_SMALL_CORR>",
+          "difficulty": "Classic",
+          "world_size": "Small",
+          "evil_biome": "Corruption",
+          "target_milestone": "Wall of Flesh / Moon Lord",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "T-S2",
+          "seed_placeholder": "1.1.2.<PROPOSED_CLASSIC_SMALL_CRIM>",
+          "difficulty": "Classic",
+          "world_size": "Small",
+          "evil_biome": "Crimson",
+          "target_milestone": "Skeletron -> Wall of Flesh",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "T-S3",
+          "seed_placeholder": "2.2.1.<PROPOSED_EXPERT_MED_CORR>",
+          "difficulty": "Expert",
+          "world_size": "Medium",
+          "evil_biome": "Corruption",
+          "target_milestone": "Wall of Flesh -> Moon Lord",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "T-S4",
+          "seed_placeholder": "2.2.2.<PROPOSED_EXPERT_MED_CRIM>",
+          "difficulty": "Expert",
+          "world_size": "Medium",
+          "evil_biome": "Crimson",
+          "target_milestone": "Moon Lord (0-death bonus)",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "T-S5",
+          "seed_placeholder": "3.2.1.<PROPOSED_MASTER_MED_CORR>",
+          "difficulty": "Master",
+          "world_size": "Medium",
+          "evil_biome": "Corruption",
+          "target_milestone": "Moon Lord (hardest tier)",
+          "verified_in_engine": false
+        }
+      ]
+    },
+    "minecraft": {
+      "suite_id": "minecraft-hard-5seed-v1",
+      "runtime_stack": [
+        "FabricMC/fabric-api",
+        "PrismarineJS/mineflayer",
+        "cabaletta/baritone",
+        "MinecraftTAS/TASmod",
+        "RedLime/SpeedRunIGT",
+        "PaperMC/Paper (headless TPS)"
+      ],
+      "license_requirement": "BYO licensed Minecraft Java Edition copy (Mojang/Microsoft EULA)",
+      "java_version_pin": "Pin exact release jar + Fabric API version (e.g., 1.16.1 RSG/SSG standard or 1.20.1 modern track; never mix versions in one leaderboard)",
+      "primary_metric": "min_igt_ticks (20 Hz game ticks via SpeedRunIGT; lower is better)",
+      "secondary_metrics": [
+        "rta_seconds",
+        "clear_rate_across_seeds",
+        "advancements_completed"
+      ],
+      "milestones": [
+        "Nether entry",
+        "Bastion + Fortress",
+        "Stronghold entry",
+        "Ender Dragon Any% (SSG/RSG)",
+        "All Advancements (extended track)"
+      ],
+      "determinism_and_anti_cheat": "Pin exact Minecraft version, Fabric mod list hashes, Java runtime version, and difficulty (Normal/Hard). Record world seed, full input tape (TASmod) or bot action log (Mineflayer), and separate SpeedRunIGT oracle from agent control. Flag baritone/pathfinding-assisted vs pure vision/protocol runs distinctly.",
+      "aggregation_rule": "Median and geometric mean IGT ticks across cleared seeds alongside strict clear_rate (k/5). Separate SSG (Set Seed Glitchless) from RSG (Random Seed Glitchless) / held-out unseen seeds.",
+      "seed_slots": [
+        {
+          "slot": "MC-S1",
+          "seed_placeholder": "<PROPOSED_SPAWN_PLAINS_CLOSE_BASTION>",
+          "biome_profile": "Plains/village spawn, close Bastion & Fortress",
+          "category_track": "Any% SSG (baseline)",
+          "target_milestone": "Ender Dragon kill",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "MC-S2",
+          "seed_placeholder": "<PROPOSED_OCEAN_SHIPWRECK_SPLIT>",
+          "biome_profile": "Coastal/ocean spawn, shipwreck entry, split Nether travel",
+          "category_track": "Any% RSG-like held-out",
+          "target_milestone": "Bastion + Fortress -> Dragon",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "MC-S3",
+          "seed_placeholder": "<PROPOSED_FOREST_DISTANT_FORTRESS>",
+          "biome_profile": "Forest/taiga spawn, long Nether Fortress traversal",
+          "category_track": "Any% RSG-like held-out",
+          "target_milestone": "Nether entry -> Dragon",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "MC-S4",
+          "seed_placeholder": "<PROPOSED_DESERT_TEMPLE_HIGH_RNG>",
+          "biome_profile": "Desert/savanna spawn, high-variance barter/blaze routing",
+          "category_track": "Any% RSG-like held-out",
+          "target_milestone": "Ender Dragon kill",
+          "verified_in_engine": false
+        },
+        {
+          "slot": "MC-S5",
+          "seed_placeholder": "<PROPOSED_HARD_MODE_LONG_HORIZON>",
+          "biome_profile": "Diverse multi-biome seed, Hard difficulty",
+          "category_track": "All Advancements / Hard Any%",
+          "target_milestone": "Extended milestone / Dragon",
+          "verified_in_engine": false
+        }
+      ]
+    }
+  },
+  "scripted_combat_scenarios": {
+    "status": "proposed_schema_unverified_in_engine",
+    "note": "No completion times or world-record numbers are asserted. Every scenario requires a BYO licensed client and pinned mod/version hashes.",
+    "counts": {
+      "terraria_bosses": 15,
+      "minecraft_siege": 6,
+      "minecraft_play_as_mob": 5,
+      "dst_bosses": 10,
+      "total_scenarios": 36
+    },
+    "terraria_bosses": [
+      {
+        "scenario_id": "eye_of_cthulhu",
+        "name": "Eye of Cthulhu",
+        "game": "Terraria",
+        "phase": "Early Pre-Hardmode",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "pre-boss gear",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "eater_of_worlds",
+        "name": "Eater of Worlds",
+        "game": "Terraria",
+        "phase": "Corruption Pre-Hardmode",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "segment-pierce optimization",
+          "min-gear"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "brain_of_cthulhu",
+        "name": "Brain of Cthulhu",
+        "game": "Terraria",
+        "phase": "Crimson Pre-Hardmode",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "creeper-phase routing",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "skeletron",
+        "name": "Skeletron",
+        "game": "Terraria",
+        "phase": "Dungeon Gatekeeper",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "hand-then-head",
+          "pre-HM gear cap"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "queen_bee",
+        "name": "Queen Bee",
+        "game": "Terraria",
+        "phase": "Jungle Pre-Hardmode",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "dash-dodge timing",
+          "min-gear"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "wall_of_flesh",
+        "name": "Wall of Flesh",
+        "game": "Terraria",
+        "phase": "Hardmode Gatekeeper",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "bridge-length cap",
+          "pre-HM gear"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "the_twins",
+        "name": "The Twins",
+        "game": "Terraria",
+        "phase": "Mechanical Boss",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "dual-aggro spacing",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "the_destroyer",
+        "name": "The Destroyer",
+        "game": "Terraria",
+        "phase": "Mechanical Boss",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "pierce/DPS ceiling",
+          "min-gear"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "skeletron_prime",
+        "name": "Skeletron Prime",
+        "game": "Terraria",
+        "phase": "Mechanical Boss",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "multi-limb dodge",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "plantera",
+        "name": "Plantera",
+        "game": "Terraria",
+        "phase": "Mid-Hardmode Jungle",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "arena-size cap",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "golem",
+        "name": "Golem",
+        "game": "Terraria",
+        "phase": "Jungle Temple",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "min-ticks kill",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "duke_fishron",
+        "name": "Duke Fishron",
+        "game": "Terraria",
+        "phase": "High-Speed Ocean Boss",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "phase-3 teleport reads",
+          "min-gear"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "empress_of_light_daytime",
+        "name": "Empress of Light (Daytime)",
+        "game": "Terraria",
+        "phase": "1-Hit KO Bullet-Hell",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "mandatory 0-hit",
+          "bullet-hell micro-dodge",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "lunatic_cultist",
+        "name": "Lunatic Cultist",
+        "game": "Terraria",
+        "phase": "Endgame Pre-Pillars",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "decoy identification",
+          "min-ticks"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "moon_lord",
+        "name": "Moon Lord",
+        "game": "Terraria",
+        "phase": "Final Boss",
+        "primary_metric": "min_ticks_60hz_and_0hit",
+        "constraints": [
+          "0-hit",
+          "core-cycle timing",
+          "no-heal"
+        ],
+        "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      }
+    ],
+    "minecraft_siege": [
+      {
+        "scenario_id": "village_raid",
+        "name": "Village Raid Wave Defense",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "all waves cleared",
+          "0 villager deaths",
+          "min ticks"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "night_horde_siege",
+        "name": "Night Zombie/Skeleton Horde Siege",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "survive dawn / clear horde",
+          "0-hit bonus",
+          "fixed gear cap"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "nether_bastion_ambush",
+        "name": "Nether Bastion Ambush",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "loot target + survive",
+          "no-totem",
+          "min IGT ticks"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "warden_stealth_kill",
+        "name": "Warden Stealth / Kill",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "sonic-boom dodge",
+          "no-death",
+          "min gear/ticks"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "wither_duel",
+        "name": "Wither Duel",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "min IGT ticks",
+          "no-heal",
+          "no-cheese surface variant"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "ender_dragon_solo",
+        "name": "Ender Dragon Solo",
+        "game": "Minecraft",
+        "subtrack": "Siege / Survival",
+        "primary_metric": "min_igt_ticks_20hz",
+        "constraints": [
+          "crystal-cycle timing",
+          "one-cycle bonus",
+          "min IGT ticks"
+        ],
+        "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      }
+    ],
+    "minecraft_play_as_mob": [
+      {
+        "scenario_id": "skeleton_sniper",
+        "name": "Skeleton Archer Precision Sniper",
+        "game": "Minecraft",
+        "subtrack": "Play-as-Mob",
+        "primary_metric": "objective_score_and_min_ticks_20hz",
+        "constraints": [
+          "max accuracy / hit-rate",
+          "min ticks to eliminate target",
+          "fixed arrow budget"
+        ],
+        "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "creeper_detonation",
+        "name": "Creeper Stealth / Detonation Timing",
+        "game": "Minecraft",
+        "subtrack": "Play-as-Mob",
+        "primary_metric": "objective_score_and_min_ticks_20hz",
+        "constraints": [
+          "maximize lethal blast proximity",
+          "undetected approach bonus",
+          "min ticks"
+        ],
+        "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "enderman_blink_duel",
+        "name": "Enderman Blink-Dodge Duel",
+        "game": "Minecraft",
+        "subtrack": "Play-as-Mob",
+        "primary_metric": "objective_score_and_min_ticks_20hz",
+        "constraints": [
+          "0 projectile hits",
+          "optimal teleport flank",
+          "min ticks to win"
+        ],
+        "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "blaze_aerial_barrage",
+        "name": "Blaze Aerial Barrage",
+        "game": "Minecraft",
+        "subtrack": "Play-as-Mob",
+        "primary_metric": "objective_score_and_min_ticks_20hz",
+        "constraints": [
+          "3-fireball volley precision",
+          "elevation control",
+          "min ticks"
+        ],
+        "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "iron_golem_vs_horde",
+        "name": "Iron Golem vs Horde",
+        "game": "Minecraft",
+        "subtrack": "Play-as-Mob",
+        "primary_metric": "objective_score_and_min_ticks_20hz",
+        "constraints": [
+          "clear wave fastest",
+          "min HP lost",
+          "knockback chain optimization"
+        ],
+        "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      }
+    ],
+    "dst_bosses": [
+      {
+        "scenario_id": "deerclops",
+        "name": "Deerclops",
+        "game": "Don't Starve Together",
+        "phase": "Winter Seasonal",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "kiting frame timing",
+          "sanity-management",
+          "0-hit / min-armor"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "moose_goose",
+        "name": "Moose/Goose",
+        "game": "Don't Starve Together",
+        "phase": "Spring Seasonal",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "weapon-drop dodge cancel",
+          "0-hit",
+          "min-ticks"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "antlion",
+        "name": "Antlion",
+        "game": "Don't Starve Together",
+        "phase": "Summer Desert",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "spike/castle ring dodge",
+          "0-hit",
+          "no-heal"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "bearger",
+        "name": "Bearger",
+        "game": "Don't Starve Together",
+        "phase": "Autumn Seasonal",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "ground-pound cancel kite",
+          "0-hit",
+          "min-armor"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "dragonfly",
+        "name": "Dragonfly",
+        "game": "Don't Starve Together",
+        "phase": "Raid Boss",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "enrage/lavae control",
+          "0-hit",
+          "resource/armor cap"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "bee_queen",
+        "name": "Bee Queen",
+        "game": "Don't Starve Together",
+        "phase": "Raid Boss",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "grumble-bee kite spacing",
+          "no-heal",
+          "min-ticks"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "klaus",
+        "name": "Klaus",
+        "game": "Don't Starve Together",
+        "phase": "Winter Raid Boss",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "deer-elemental dodge",
+          "phase-2 chomp kite",
+          "min-armor"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "toadstool",
+        "name": "Toadstool",
+        "game": "Don't Starve Together",
+        "phase": "Cave Raid Boss",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "spore-tree chop timing",
+          "acid-rain cap",
+          "min-ticks"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "ancient_fuelweaver",
+        "name": "Ancient Fuelweaver",
+        "game": "Don't Starve Together",
+        "phase": "Endgame Shadow Boss",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "woven-shadow/snare control",
+          "0-hit",
+          "min-armor"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      },
+      {
+        "scenario_id": "celestial_champion",
+        "name": "Celestial Champion",
+        "game": "Don't Starve Together",
+        "phase": "Endgame Lunar Boss (3 phases)",
+        "primary_metric": "min_frames_30hz_kiting",
+        "constraints": [
+          "phase-3 beam/gestalt micro",
+          "0-hit",
+          "min-ticks"
+        ],
+        "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+        "seed_variants": "fixed_seed_arena + random_seed_variant",
+        "verified_in_engine": false
+      }
+    ]
+  }
+}

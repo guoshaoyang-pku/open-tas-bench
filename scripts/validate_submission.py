@@ -1,14 +1,5 @@
 #!/usr/bin/env python3
-"""Validate open-tas-bench catalog JSON files, canonical replays, and leaderboard.
-
-Checks:
-- Required fields & types on data/games.json and data/frameworks.json
-- Valid license_tier values ('permissive' | 'copyleft' | 'asset_restricted')
-- Valid spectator_appeal integers (1..5)
-- Zero duplicate repo URLs or slugs
-- Canonical replay schema checks on submissions/runs/*.json (matching harness/schema/replay.schema.json)
-- data/leaderboard.json consistency and run_file existence
-"""
+"""Validate open-tas-bench catalogs, closed-client tier, canonical replays, and leaderboard."""
 from __future__ import annotations
 
 import json
@@ -21,10 +12,11 @@ DATA_DIR = ROOT / "data"
 RUNS_DIR = ROOT / "submissions" / "runs"
 REPLAY_SCHEMA_PATH = ROOT / "harness" / "schema" / "replay.schema.json"
 LEADERBOARD_PATH = DATA_DIR / "leaderboard.json"
+CLOSED_CLIENT_PATH = DATA_DIR / "closed_client_tier.json"
 
 SHA256_RE = re.compile(r"^sha256:[0-9a-f]{64}$")
 
-VALID_TIERS = {"permissive", "copyleft", "asset_restricted"}
+VALID_TIERS = {"permissive", "copyleft", "asset_restricted", "unlicensed", "closed_client_open_core"}
 VALID_CATEGORIES = {
     "Platformers / Climbers / Rage",
     "Racing / Time-Trial / Movement / Physics-Sport",
@@ -34,6 +26,7 @@ VALID_CATEGORIES = {
     "Godot / LÖVE / Pygame / Rust",
     "Strategy / Factory / Tycoon / Tactics / 4X",
     "Rhythm / Arena-FPS / Sandbox / Arcade / RPG",
+    "I Wanna / IWBTG",
 }
 
 REQUIRED_GAME_FIELDS = [
@@ -95,6 +88,28 @@ def validate_frameworks(path: Path) -> tuple[int, list[str]]:
     return len(fws), errors
 
 
+def validate_closed_client(path: Path) -> tuple[int, int, list[str]]:
+    errors: list[str] = []
+    if not path.exists():
+        return 0, 0, [f"Missing file: {path}"]
+    d = json.loads(path.read_text(encoding="utf-8"))
+    entries = d.get("entries")
+    if not isinstance(entries, list):
+        return 0, 0, ["closed_client_tier.json: 'entries' must be a list"]
+    seen: set[str] = set()
+    for e in entries:
+        label = e.get("name", "?")
+        if e.get("license_tier") != "closed_client_open_core":
+            errors.append(f"closed_client[{label}]: expected license_tier 'closed_client_open_core'")
+        u = (e.get("repo_url") or "").rstrip("/").lower()
+        if u in seen:
+            errors.append(f"closed_client[{label}]: duplicate repo_url '{u}'")
+        seen.add(u)
+    sc = d.get("scripted_combat_scenarios", {})
+    total_sc = int(sc.get("counts", {}).get("total_scenarios", 0))
+    return len(entries), total_sc, errors
+
+
 def validate_runs(runs_dir: Path) -> tuple[int, list[str]]:
     errors: list[str] = []
     if not REPLAY_SCHEMA_PATH.exists():
@@ -154,17 +169,22 @@ def validate_leaderboard(path: Path) -> tuple[int, list[str]]:
 def main() -> int:
     g_count, g_err = validate_games(DATA_DIR / "games.json")
     f_count, f_err = validate_frameworks(DATA_DIR / "frameworks.json")
+    cc_count, sc_count, cc_err = validate_closed_client(CLOSED_CLIENT_PATH)
     r_count, r_err = validate_runs(RUNS_DIR)
     lb_count, lb_err = validate_leaderboard(LEADERBOARD_PATH)
 
-    all_errors = g_err + f_err + r_err + lb_err
-    print(f"Validated: {g_count} games, {f_count} frameworks, {r_count} replays, {lb_count} leaderboard entries.")
+    all_errors = g_err + f_err + cc_err + r_err + lb_err
+    print(
+        f"Validated: {g_count} games, {f_count} frameworks, "
+        f"{cc_count} closed-client repos ({sc_count} scenarios), "
+        f"{r_count} replays, {lb_count} leaderboard entries."
+    )
     if all_errors:
         print(f"FAILED with {len(all_errors)} error(s):", file=sys.stderr)
         for err in all_errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
-    print("OK: All catalog, replay schema, leaderboard, and deduplication checks passed.")
+    print("OK: All catalog, closed-client, replay schema, leaderboard, and deduplication checks passed.")
     return 0
 
 

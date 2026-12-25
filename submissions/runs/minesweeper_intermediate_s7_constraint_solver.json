@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.0",
+  "game_id": "minesweeper",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "intermediate",
+  "rng_seed": 7,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "reveal",
+      8,
+      8
+    ],
+    [
+      "reveal",
+      4,
+      5
+    ],
+    [
+      "reveal",
+      4,
+      11
+    ],
+    [
+      "reveal",
+      1,
+      9
+    ],
+    [
+      "reveal",
+      2,
+      9
+    ],
+    [
+      "reveal",
+      3,
+      4
+    ],
+    [
+      "reveal",
+      0,
+      2
+    ],
+    [
+      "reveal",
+      0,
+      1
+    ],
+    [
+      "reveal",
+      0,
+      0
+    ],
+    [
+      "reveal",
+      0,
+      6
+    ],
+    [
+      "reveal",
+      1,
+      0
+    ],
+    [
+      "reveal",
+      3,
+      7
+    ],
+    [
+      "reveal",
+      2,
+      7
+    ],
+    [
+      "reveal",
+      0,
+      7
+    ],
+    [
+      "reveal",
+      0,
+      8
+    ],
+    [
+      "reveal",
+      0,
+      10
+    ],
+    [
+      "reveal",
+      0,
+      13
+    ],
+    [
+      "reveal",
+      1,
+      13
+    ],
+    [
+      "reveal",
+      2,
+      8
+    ],
+    [
+      "reveal",
+      2,
+      13
+    ],
+    [
+      "reveal",
+      1,
+      14
+    ],
+    [
+      "reveal",
+      2,
+      14
+    ],
+    [
+      "reveal",
+      3,
+      14
+    ],
+    [
+      "reveal",
+      2,
+      15
+    ],
+    [
+      "reveal",
+      3,
+      15
+    ],
+    [
+      "reveal",
+      4,
+      13
+    ],
+    [
+      "reveal",
+      6,
+      4
+    ],
+    [
+      "reveal",
+      6,
+      13
+    ],
+    [
+      "reveal",
+      6,
+      14
+    ],
+    [
+      "reveal",
+      7,
+      4
+    ],
+    [
+      "reveal",
+      7,
+      5
+    ],
+    [
+      "reveal",
+      7,
+      12
+    ],
+    [
+      "reveal",
+      7,
+      13
+    ],
+    [
+      "reveal",
+      7,
+      14
+    ],
+    [
+      "reveal",
+      7,
+      15
+    ],
+    [
+      "reveal",
+      8,
+      5
+    ],
+    [
+      "reveal",
+      8,
+      12
+    ],
+    [
+      "reveal",
+      8,
+      13
+    ],
+    [
+      "reveal",
+      8,
+      14
+    ],
+    [
+      "reveal",
+      9,
+      4
+    ],
+    [
+      "reveal",
+      9,
+      5
+    ],
+    [
+      "reveal",
+      9,
+      13
+    ],
+    [
+      "reveal",
+      9,
+      15
+    ],
+    [
+      "reveal",
+      10,
+      11
+    ],
+    [
+      "reveal",
+      10,
+      12
+    ],
+    [
+      "reveal",
+      10,
+      13
+    ],
+    [
+      "reveal",
+      10,
+      14
+    ],
+    [
+      "reveal",
+      11,
+      11
+    ],
+    [
+      "reveal",
+      11,
+      12
+    ],
+    [
+      "reveal",
+      11,
+      15
+    ],
+    [
+      "reveal",
+      12,
+      15
+    ],
+    [
+      "reveal",
+      13,
+      13
+    ],
+    [
+      "reveal",
+      13,
+      14
+    ],
+    [
+      "reveal",
+      14,
+      11
+    ],
+    [
+      "reveal",
+      14,
+      12
+    ],
+    [
+      "reveal",
+      14,
+      13
+    ],
+    [
+      "reveal",
+      14,
+      14
+    ],
+    [
+      "reveal",
+      14,
+      15
+    ],
+    [
+      "reveal",
+      15,
+      0
+    ],
+    [
+      "reveal",
+      15,
+      2
+    ],
+    [
+      "reveal",
+      15,
+      3
+    ],
+    [
+      "reveal",
+      15,
+      5
+    ],
+    [
+      "reveal",
+      15,
+      6
+    ],
+    [
+      "reveal",
+      15,
+      13
+    ],
+    [
+      "reveal",
+      15,
+      14
+    ]
+  ],
+  "final_score": 0.8,
+  "frames_or_moves": 65,
+  "metric_label": "IOE (3BV/clicks)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:87134264deee0a5508c0044e4fb3ed20c7b002f5704cdde694f228be828fb925",
+  "agent_id": "constraint_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:01:05+00:00",
+  "verified_double_run": true,
+  "notes": "Deterministic single-cell + subset/difference constraint propagation, fallback guess only if forced.",
+  "extra": {
+    "level_id": "intermediate",
+    "seed": 7,
+    "rows": 16,
+    "cols": 16,
+    "num_mines": 40,
+    "won": true,
+    "lost": false,
+    "clicks": 65,
+    "3bv": 52,
+    "ioe": 0.8,
+    "revealed_safe": 216,
+    "total_safe": 216,
+    "clear_ratio": 1.0,
+    "effective": true,
+    "newly_revealed": 2,
+    "forced_guesses": 0,
+    "total_deductions": 119,
+    "known_mines_deduced": 40
+  }
+}

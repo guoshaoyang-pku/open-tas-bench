@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "game_id": "minesweeper",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "beginner",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "reveal",
+      4,
+      4
+    ],
+    [
+      "reveal",
+      2,
+      2
+    ],
+    [
+      "reveal",
+      2,
+      7
+    ],
+    [
+      "reveal",
+      3,
+      2
+    ],
+    [
+      "reveal",
+      3,
+      8
+    ],
+    [
+      "reveal",
+      2,
+      8
+    ],
+    [
+      "reveal",
+      1,
+      1
+    ],
+    [
+      "reveal",
+      1,
+      3
+    ],
+    [
+      "reveal",
+      1,
+      6
+    ],
+    [
+      "reveal",
+      0,
+      5
+    ],
+    [
+      "reveal",
+      0,
+      0
+    ],
+    [
+      "reveal",
+      0,
+      4
+    ],
+    [
+      "reveal",
+      0,
+      6
+    ],
+    [
+      "reveal",
+      0,
+      7
+    ],
+    [
+      "reveal",
+      0,
+      8
+    ],
+    [
+      "reveal",
+      1,
+      7
+    ],
+    [
+      "reveal",
+      3,
+      0
+    ],
+    [
+      "reveal",
+      4,
+      0
+    ],
+    [
+      "reveal",
+      4,
+      1
+    ],
+    [
+      "reveal",
+      5,
+      0
+    ],
+    [
+      "reveal",
+      8,
+      0
+    ]
+  ],
+  "final_score": 0.857143,
+  "frames_or_moves": 21,
+  "metric_label": "IOE (3BV/clicks)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ec2bd1ffcd11c6e6ec69c17f086999f1387ac25c434b74ee66b32c83774c1d5b",
+  "agent_id": "constraint_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:01:05+00:00",
+  "verified_double_run": true,
+  "notes": "Deterministic single-cell + subset/difference constraint propagation, fallback guess only if forced.",
+  "extra": {
+    "level_id": "beginner",
+    "seed": 42,
+    "rows": 9,
+    "cols": 9,
+    "num_mines": 10,
+    "won": true,
+    "lost": false,
+    "clicks": 21,
+    "3bv": 18,
+    "ioe": 0.857143,
+    "revealed_safe": 71,
+    "total_safe": 71,
+    "clear_ratio": 1.0,
+    "effective": true,
+    "newly_revealed": 1,
+    "forced_guesses": 0,
+    "total_deductions": 35,
+    "known_mines_deduced": 10
+  }
+}

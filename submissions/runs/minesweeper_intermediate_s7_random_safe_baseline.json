@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "game_id": "minesweeper",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "intermediate",
+  "rng_seed": 7,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "reveal",
+      8,
+      8
+    ],
+    [
+      "reveal",
+      15,
+      7
+    ],
+    [
+      "reveal",
+      11,
+      13
+    ],
+    [
+      "reveal",
+      15,
+      3
+    ],
+    [
+      "reveal",
+      4,
+      14
+    ],
+    [
+      "reveal",
+      4,
+      15
+    ],
+    [
+      "reveal",
+      15,
+      0
+    ],
+    [
+      "reveal",
+      2,
+      6
+    ]
+  ],
+  "final_score": 0.0,
+  "frames_or_moves": 8,
+  "metric_label": "IOE (3BV/clicks)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c8e504748ae6cea187e64951ba72132eb4da26e96af3685a1e78f25123d1daa6",
+  "agent_id": "random_safe_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:01:05+00:00",
+  "verified_double_run": true,
+  "notes": "Blind seeded random reveals after safe center start.",
+  "extra": {
+    "level_id": "intermediate",
+    "seed": 7,
+    "rows": 16,
+    "cols": 16,
+    "num_mines": 40,
+    "won": false,
+    "lost": true,
+    "clicks": 8,
+    "3bv": 52,
+    "ioe": 6.5,
+    "revealed_safe": 55,
+    "total_safe": 216,
+    "clear_ratio": 0.25463,
+    "effective": true,
+    "newly_revealed": 0,
+    "agent_note": "Blind seeded random reveals after safe center start."
+  }
+}

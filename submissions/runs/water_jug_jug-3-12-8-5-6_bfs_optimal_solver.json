@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "game_id": "water_jug",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "jug-3-12-8-5-6",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "pour",
+      0,
+      1
+    ],
+    [
+      "pour",
+      1,
+      2
+    ],
+    [
+      "pour",
+      2,
+      0
+    ],
+    [
+      "pour",
+      1,
+      2
+    ],
+    [
+      "pour",
+      0,
+      1
+    ],
+    [
+      "pour",
+      1,
+      2
+    ]
+  ],
+  "final_score": 6.0,
+  "frames_or_moves": 6,
+  "metric_label": "pours",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c629ad28dff36c7e73d321ae8acbcf76935e860c5ccc34b56553f23be1bd85ff",
+  "agent_id": "bfs_optimal_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:03:11+00:00",
+  "verified_double_run": true,
+  "notes": "Exact BFS over water-jug volume state space (minimum pours).",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "state": [
+      1,
+      6,
+      5
+    ],
+    "moves": 6,
+    "nodes_expanded": 17,
+    "visited_states": 21,
+    "optimal_pours": 6,
+    "elapsed_ms": 0.02,
+    "optimal_gap": 0
+  }
+}

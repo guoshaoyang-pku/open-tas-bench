@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "minesweeper",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "beginner",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "reveal",
+      4,
+      4
+    ],
+    [
+      "reveal",
+      1,
+      8
+    ]
+  ],
+  "final_score": 0.0,
+  "frames_or_moves": 2,
+  "metric_label": "IOE (3BV/clicks)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cc7fe8b29dfdc4f5ad346a5b9267c7c2ac8236ed53413f77065d221825c7fdee",
+  "agent_id": "random_safe_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:01:05+00:00",
+  "verified_double_run": true,
+  "notes": "Blind seeded random reveals after safe center start.",
+  "extra": {
+    "level_id": "beginner",
+    "seed": 42,
+    "rows": 9,
+    "cols": 9,
+    "num_mines": 10,
+    "won": false,
+    "lost": true,
+    "clicks": 2,
+    "3bv": 18,
+    "ioe": 9.0,
+    "revealed_safe": 46,
+    "total_safe": 71,
+    "clear_ratio": 0.647887,
+    "effective": true,
+    "newly_revealed": 0,
+    "agent_note": "Blind seeded random reveals after safe center start."
+  }
+}

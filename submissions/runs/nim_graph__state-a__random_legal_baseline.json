@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "nim_graph",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "state-a",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "final_score": 0.0,
+  "frames_or_moves": 6,
+  "metric_label": "Win (1=win, 0=loss; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:31d43a4e7a3a32d18e53abf23cbb832f032b8cbaae12adcf31877fde239272ea",
+  "agent_id": "random_legal_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:03:07+00:00",
+  "verified_double_run": true,
+  "notes": "Seeded uniform random legal Nim moves.",
+  "extra": {
+    "winner": "opponent",
+    "won": false,
+    "player_moves": 6,
+    "optimal_nim_sum_moves": 2,
+    "optimal_nim_sum_rate": 0.3333,
+    "final_heaps": [
+      0,
+      0,
+      0
+    ],
+    "solver": "random_legal_baseline",
+    "initial_heaps": [
+      3,
+      5,
+      7
+    ],
+    "initial_nim_sum": 1
+  }
+}

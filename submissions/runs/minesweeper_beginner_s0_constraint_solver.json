@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "game_id": "minesweeper",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "beginner",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      "reveal",
+      4,
+      4
+    ],
+    [
+      "reveal",
+      5,
+      8
+    ],
+    [
+      "reveal",
+      6,
+      5
+    ],
+    [
+      "reveal",
+      6,
+      7
+    ],
+    [
+      "reveal",
+      7,
+      4
+    ],
+    [
+      "reveal",
+      7,
+      5
+    ],
+    [
+      "reveal",
+      7,
+      6
+    ],
+    [
+      "reveal",
+      8,
+      3
+    ],
+    [
+      "reveal",
+      8,
+      4
+    ],
+    [
+      "reveal",
+      8,
+      7
+    ],
+    [
+      "reveal",
+      8,
+      8
+    ]
+  ],
+  "final_score": 0.636364,
+  "frames_or_moves": 11,
+  "metric_label": "IOE (3BV/clicks)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f9025b029888f10175937a258ac70b9b749c8f4d2d9f2b623881c64a19234988",
+  "agent_id": "constraint_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:01:05+00:00",
+  "verified_double_run": true,
+  "notes": "Deterministic single-cell + subset/difference constraint propagation, fallback guess only if forced.",
+  "extra": {
+    "level_id": "beginner",
+    "seed": 0,
+    "rows": 9,
+    "cols": 9,
+    "num_mines": 10,
+    "won": true,
+    "lost": false,
+    "clicks": 11,
+    "3bv": 7,
+    "ioe": 0.636364,
+    "revealed_safe": 71,
+    "total_safe": 71,
+    "clear_ratio": 1.0,
+    "effective": true,
+    "newly_revealed": 1,
+    "forced_guesses": 0,
+    "total_deductions": 22,
+    "known_mines_deduced": 10
+  }
+}

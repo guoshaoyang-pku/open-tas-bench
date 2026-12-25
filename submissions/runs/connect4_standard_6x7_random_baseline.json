@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "game_id": "connect4",
+  "env_name": "Connect4Env",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "standard_6x7",
+  "agent_id": "random_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    5,
+    0,
+    0,
+    5
+  ],
+  "plies": 8,
+  "winner": 2,
+  "solved": false,
+  "final_score": -992.0,
+  "frames_or_moves": 8,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:08008b8110b9fcb07d5ff6e27819c32f9c61b5dfc865603a1fc3bcf3c89b18a3",
+  "double_run_verified": true,
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:03:15+00:00",
+  "extra": {
+    "strategy": "seeded_random_legal_column"
+  }
+}

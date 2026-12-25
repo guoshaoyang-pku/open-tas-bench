@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "game_id": "nim_graph",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "state-b",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      3,
+      8
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 6,
+  "metric_label": "Win (1=win, 0=loss; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3e37a5a09d35fdd91627c577d4725794ca22f05c8a496d1d2caf57c40b30ffbc",
+  "agent_id": "sprague_grundy_optimal",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:03:07+00:00",
+  "verified_double_run": true,
+  "notes": "Exact Sprague-Grundy XOR nim-sum optimal policy.",
+  "extra": {
+    "winner": "player",
+    "won": true,
+    "player_moves": 6,
+    "optimal_nim_sum_moves": 6,
+    "optimal_nim_sum_rate": 1.0,
+    "final_heaps": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "solver": "sprague_grundy_optimal",
+    "initial_heaps": [
+      1,
+      4,
+      5,
+      8
+    ],
+    "initial_nim_sum": 8
+  }
+}

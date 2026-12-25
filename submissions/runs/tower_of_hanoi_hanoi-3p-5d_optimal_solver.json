@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tower_of_hanoi",
+  "commit_sha": "4c989cc64a5af7b1a37fe612e1c5615e25cd5f14",
+  "level_id": "hanoi-3p-5d",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "final_score": 31.0,
+  "frames_or_moves": 31,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:1cafcf783e8ff7b7082717bf4362ac03d1602fc462b389c8006819914a6c4893",
+  "agent_id": "optimal_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:03:38+00:00",
+  "verified_double_run": true,
+  "notes": "Exact recursive solver (classic 3-peg / Frame-Stewart 4-peg optimal).",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "from": 0,
+    "to": 2,
+    "moves": 31,
+    "algorithm": "classic_3peg",
+    "optimal_moves": 31,
+    "theoretical_min": 31,
+    "elapsed_ms": 0.02,
+    "optimal_gap": 0
+  }
+}

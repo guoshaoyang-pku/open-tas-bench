@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ice_maze",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "ice-02",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "D",
+    "R",
+    "D",
+    "R",
+    "U",
+    "R",
+    "D",
+    "R"
+  ],
+  "final_score": 8.0,
+  "frames_or_moves": 8,
+  "metric_label": "slides",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8de45f01c37b044a37f11cda5a2f00bc5e3616df4a6e6809597f6297778ea1e3",
+  "agent_id": "greedy_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:02:19+00:00",
+  "verified_double_run": true,
+  "notes": "Greedy Manhattan slide baseline with visited-state avoidance.",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "dir": "R",
+    "from": [
+      9,
+      8
+    ],
+    "to": [
+      9,
+      9
+    ],
+    "moves": 8,
+    "moves_taken": 8,
+    "visited_states": 9,
+    "elapsed_ms": 0.03,
+    "optimal_slides": 7,
+    "optimal_gap": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ice_maze",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "ice-03",
+  "rng_seed": 0,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "R",
+    "D",
+    "R",
+    "D",
+    "R",
+    "D",
+    "R"
+  ],
+  "final_score": 7.0,
+  "frames_or_moves": 7,
+  "metric_label": "slides",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:eab3fc327d5acf29d3fb112853a395bc2713d245b9895bbddb606ba7caed2144",
+  "agent_id": "bfs_optimal_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:02:19+00:00",
+  "verified_double_run": true,
+  "notes": "Exact BFS over 10x10 ice grid slide graph (minimum slides).",
+  "extra": {
+    "solved": true,
+    "moved": true,
+    "dir": "R",
+    "from": [
+      9,
+      7
+    ],
+    "to": [
+      9,
+      9
+    ],
+    "moves": 7,
+    "nodes_expanded": 23,
+    "visited_states": 28,
+    "optimal_slides": 7,
+    "elapsed_ms": 0.03,
+    "optimal_gap": 0
+  }
+}

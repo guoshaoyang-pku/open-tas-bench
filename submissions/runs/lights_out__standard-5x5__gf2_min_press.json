@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "lights_out",
+  "commit_sha": "c4a5f73db15b89bbd5c11de0e1ed3e6b31de5d0a",
+  "level_id": "standard-5x5",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    0,
+    3,
+    8,
+    10,
+    11,
+    12,
+    13,
+    15,
+    22,
+    23
+  ],
+  "final_score": 10.0,
+  "frames_or_moves": 10,
+  "metric_label": "Presses (lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:f02b754101c969e2384438f602f56115c8c6448c6cbff7631d2277d952c1d08e",
+  "agent_id": "gf2_min_press",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:01:13+00:00",
+  "verified_double_run": true,
+  "notes": "Exact GF(2) Gaussian elimination over 25x25 toggle matrix with full nullspace weight minimization.",
+  "extra": {
+    "solved": true,
+    "lights_on": 0,
+    "solver": "gf2_gaussian_elimination_min_press",
+    "initial_lights_on": 15,
+    "elapsed_ms": 0.04,
+    "matrix_rank": 23,
+    "nullspace_dim": 2,
+    "candidates_checked": 4,
+    "solvable": true,
+    "min_presses": 10
+  }
+}

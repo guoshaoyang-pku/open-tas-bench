@@ -3,844 +3,566 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>open-tas-bench — Open-Source TAS &amp; Game-Optimization Benchmark</title>
+<title>open-tas-bench — Games &amp; Verified TAS Trajectories</title>
 <style>
   :root {
-    --bg: #0b0e14;
-    --bg-elev: #111622;
-    --bg-card: #151b2a;
-    --bg-hover: #1b2336;
-    --border: #253047;
-    --text: #e6ecf5;
-    --muted: #8ea0bf;
-    --accent: #58a6ff;
-    --accent-2: #7ee787;
-    --warn: #f2cc60;
-    --danger: #f85149;
-    --purple: #bc8cff;
-    --cyan: #39d0d8;
-    --radius: 12px;
-    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --bg: #0a0d12; --bg-1: #10151e; --bg-2: #151b26; --bg-h: #1b2332;
+    --line: #232c3d; --text: #e6ecf5; --muted: #8b9bb4;
+    --accent: #58a6ff; --green: #7ee787; --warn: #f2cc60;
+    --red: #f85149; --purple: #c297ff;
+    --r: 10px; --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
   }
   * { box-sizing: border-box; }
-  html, body {
-    margin: 0; padding: 0;
-    background: var(--bg); color: var(--text);
-    font-family: var(--font); line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-  }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 14px; line-height: 1.45; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .shell { max-width: 1320px; margin: 0 auto; padding: 24px 20px 64px; }
+  .wrap { max-width: 1260px; margin: 0 auto; padding: 18px 20px 56px; }
 
-  header {
-    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
-    gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
-  }
-  .brand { display: flex; align-items: center; gap: 12px; }
-  .logo {
-    width: 40px; height: 40px; border-radius: 10px;
-    background: linear-gradient(135deg, #2563eb, #7c3aed);
-    display: grid; place-items: center; font-weight: 800; font-family: var(--mono);
-    font-size: 15px; color: #fff; box-shadow: 0 6px 20px rgba(88,166,255,0.22);
-  }
-  h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
-  .subtitle { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
-  .badge-priv {
-    display: inline-flex; align-items: center; gap: 6px;
-    background: rgba(242,204,96,0.12); color: var(--warn);
-    border: 1px solid rgba(242,204,96,0.35);
-    padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600;
-  }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+  .title-row { display: flex; align-items: center; gap: 10px; }
+  .mark { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg,#2563eb,#7c3aed); display: grid; place-items: center; font: 800 12px var(--mono); color: #fff; }
+  h1 { margin: 0; font-size: 20px; letter-spacing: -0.02em; }
+  .kpis { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kpi { background: var(--bg-1); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; font-size: 12px; color: var(--muted); }
+  .kpi b { color: var(--text); font-family: var(--mono); }
 
-  nav.tabs {
-    display: flex; gap: 6px; margin: 20px 0 18px;
-    border-bottom: 1px solid var(--border); overflow-x: auto;
-  }
-  .tab-btn {
-    background: transparent; color: var(--muted); border: none;
-    border-bottom: 2px solid transparent; padding: 10px 16px;
-    font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;
-    transition: color .15s, border-color .15s;
-  }
-  .tab-btn:hover { color: var(--text); }
-  .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
+  nav.tabs { display: flex; gap: 4px; margin: 14px 0 16px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+  .tab { background: none; border: none; border-bottom: 2px solid transparent; color: var(--muted); padding: 9px 14px; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
   .panel { display: none; }
   .panel.active { display: block; }
 
-  /* KPI Grid */
-  .kpi-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 12px; margin-bottom: 20px;
-  }
-  .kpi {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 14px 16px;
-  }
-  .kpi .label { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
-  .kpi .val { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
-  .kpi .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
-  .c-green { color: var(--accent-2); }
-  .c-blue { color: var(--accent); }
-  .c-warn { color: var(--warn); }
-  .c-purple { color: var(--purple); }
-  .c-cyan { color: var(--cyan); }
-  .c-red { color: var(--danger); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  input, select, textarea { background: var(--bg-1); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font-size: 12.5px; font-family: inherit; outline: none; }
+  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
+  input[type="search"] { flex: 1 1 200px; min-width: 170px; }
+  .chip { background: var(--bg-1); border: 1px solid var(--line); color: var(--muted); padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+  .chip.active { background: rgba(88,166,255,.15); color: var(--accent); border-color: rgba(88,166,255,.45); }
+  .btn { background: var(--accent); color: #06101f; border: none; border-radius: 8px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
+  .btn-g { background: var(--bg-2); color: var(--text); border: 1px solid var(--line); }
 
-  /* Charts */
-  .charts-grid {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px; margin-bottom: 22px;
-  }
-  @media (max-width: 900px) { .charts-grid { grid-template-columns: 1fr; } }
-  .chart-card {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 16px 18px;
-  }
-  .chart-card h3 { margin: 0 0 12px; font-size: 14px; font-weight: 600; color: var(--text); }
-  .chart-card svg { width: 100%; height: auto; display: block; }
+  .pill { font-size: 10.5px; padding: 2px 7px; border-radius: 999px; font-weight: 600; display: inline-block; border: 1px solid transparent; }
+  .p-perm { background: rgba(126,231,135,.12); color: var(--green); border-color: rgba(126,231,135,.3); }
+  .p-copy { background: rgba(88,166,255,.12); color: var(--accent); border-color: rgba(88,166,255,.3); }
+  .p-rest { background: rgba(248,81,73,.12); color: var(--red); border-color: rgba(248,81,73,.3); }
+  .p-unl  { background: rgba(242,204,96,.12); color: var(--warn); border-color: rgba(242,204,96,.3); }
+  .p-iw   { background: rgba(194,151,255,.14); color: var(--purple); border-color: rgba(194,151,255,.35); }
+  .p-cc   { background: rgba(242,204,96,.14); color: var(--warn); border-color: rgba(242,204,96,.4); }
+  .p-mut  { background: rgba(139,155,180,.12); color: #b7c6dc; }
 
-  /* Filters */
-  .toolbar {
-    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
-    background: var(--bg-elev); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 12px; margin-bottom: 16px;
-  }
-  .toolbar input, .toolbar select {
-    background: var(--bg-card); color: var(--text); border: 1px solid var(--border);
-    border-radius: 8px; padding: 8px 11px; font-size: 13px; outline: none;
-  }
-  .toolbar input:focus, .toolbar select:focus { border-color: var(--accent); }
-  .toolbar input[type="search"] { flex: 1 1 220px; min-width: 180px; }
-  .chip {
-    background: var(--bg-card); border: 1px solid var(--border); color: var(--muted);
-    padding: 7px 11px; border-radius: 8px; font-size: 12.5px; cursor: pointer; font-weight: 600;
-  }
-  .chip.active { background: rgba(88,166,255,0.16); color: var(--accent); border-color: rgba(88,166,255,0.5); }
-  .result-meta { color: var(--muted); font-size: 12.5px; margin-left: auto; }
-
-  /* Cards */
-  .cards-grid {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
-    gap: 12px;
-  }
-  .game-card {
-    background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 14px 15px; cursor: pointer;
-    display: flex; flex-direction: column; gap: 8px;
-    transition: border-color .15s, transform .12s, background .15s;
-  }
-  .game-card:hover { border-color: var(--accent); background: var(--bg-hover); transform: translateY(-1px); }
-  .gc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-  .gc-title { font-weight: 700; font-size: 15px; }
-  .gc-stars { font-family: var(--mono); font-size: 12px; color: var(--warn); white-space: nowrap; }
-  .gc-cat { font-size: 11.5px; color: var(--muted); }
-  .gc-obj { font-size: 12.5px; color: #cbd5e6; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .gc-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
-  .pill {
-    font-size: 11px; padding: 2px 8px; border-radius: 999px; font-weight: 600;
-    border: 1px solid transparent;
-  }
-  .pill-perm { background: rgba(126,231,135,0.12); color: var(--accent-2); border-color: rgba(126,231,135,0.3); }
-  .pill-copy { background: rgba(88,166,255,0.12); color: var(--accent); border-color: rgba(88,166,255,0.3); }
-  .pill-rest { background: rgba(248,81,73,0.12); color: var(--danger); border-color: rgba(248,81,73,0.35); }
-  .pill-lang { background: rgba(142,160,191,0.12); color: #b7c6de; }
-  .pill-pick { background: rgba(188,140,255,0.16); color: var(--purple); border-color: rgba(188,140,255,0.4); }
-
-  /* Table */
-  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card); }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-1); }
   table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); }
-  th { background: var(--bg-elev); color: var(--muted); font-weight: 600; position: sticky; top: 0; }
-  tr:hover td { background: var(--bg-hover); cursor: pointer; }
+  th, td { text-align: left; padding: 8px 11px; border-bottom: 1px solid var(--line); }
+  th { background: var(--bg-2); color: var(--muted); font-weight: 600; position: sticky; top: 0; }
+  tbody tr:hover { background: var(--bg-h); cursor: pointer; }
+  .mono { font-family: var(--mono); }
 
-  /* Modal */
-  .modal-bg {
-    display: none; position: fixed; inset: 0; z-index: 100;
-    background: rgba(5,8,14,0.75); backdrop-filter: blur(4px);
-    align-items: center; justify-content: center; padding: 20px;
-  }
+  /* Trajectory Replay Viewer */
+  .traj-layout { display: grid; grid-template-columns: 310px 1fr; gap: 14px; }
+  @media (max-width: 900px) { .traj-layout { grid-template-columns: 1fr; } }
+  .card { background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
+  .run-list { max-height: 540px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .run-item { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-2); cursor: pointer; }
+  .run-item:hover { border-color: var(--accent); }
+  .run-item.active { border-color: var(--green); background: rgba(126,231,135,.08); }
+  .player-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+  canvas#traj-canvas { width: 100%; height: 190px; background: #070a0f; border: 1px solid var(--line); border-radius: 8px; display: block; }
+  .scrubber { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+  .scrubber input[type="range"] { flex: 1 1 200px; accent-color: var(--accent); }
+  .act-badge { min-width: 72px; text-align: center; padding: 4px 10px; border-radius: 6px; background: rgba(88,166,255,.15); color: var(--accent); font: 700 13px var(--mono); }
+  .delta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin-top: 12px; }
+  .delta-box { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; }
+  .delta-box .lbl { font-size: 11px; color: var(--muted); }
+  .delta-box .val { font: 700 16px var(--mono); margin-top: 2px; }
+
+  .tape-strip { margin-top: 10px; background: #070a0f; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: 11.5px var(--mono); color: #a7b8d2; max-height: 82px; overflow-y: auto; word-break: break-word; }
+  .tape-strip .cur { background: var(--accent); color: #051020; border-radius: 3px; padding: 0 3px; font-weight: 700; }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .note { background: rgba(242,204,96,.09); border: 1px solid rgba(242,204,96,.32); color: #f0d788; border-radius: 8px; padding: 9px 12px; font-size: 12.5px; margin-bottom: 12px; }
+
+  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(4,6,10,.78); z-index: 99; align-items: center; justify-content: center; padding: 18px; }
   .modal-bg.open { display: flex; }
-  .modal {
-    background: var(--bg-elev); border: 1px solid var(--border);
-    border-radius: 14px; max-width: 680px; width: 100%; max-height: 88vh;
-    overflow-y: auto; padding: 22px 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.55);
-  }
-  .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
-  .modal-close {
-    background: var(--bg-card); border: 1px solid var(--border); color: var(--text);
-    width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-size: 18px;
-  }
-  .kv { display: grid; grid-template-columns: 150px 1fr; gap: 8px 14px; font-size: 13px; margin-top: 12px; }
-  .kv dt { color: var(--muted); font-weight: 600; }
-  .kv dd { margin: 0; }
-
-  /* Frameworks & Submit */
-  .fw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-bottom: 24px; }
-  .fw-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
-  .blueprint {
-    background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
-    padding: 18px 20px; font-size: 13.5px;
-  }
-  .blueprint pre {
-    background: #090d14; border: 1px solid var(--border); border-radius: 8px;
-    padding: 12px; overflow-x: auto; font-family: var(--mono); font-size: 12px;
-  }
-
-  .submit-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; }
-  @media (max-width: 960px) { .submit-grid { grid-template-columns: 1fr; } }
-  .form-card {
-    background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px;
-  }
-  .field { margin-bottom: 11px; }
-  .field label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
-  .field input, .field select, .field textarea {
-    width: 100%; background: #0c111b; color: var(--text); border: 1px solid var(--border);
-    border-radius: 8px; padding: 8px 10px; font-size: 13px; font-family: inherit;
-  }
-  .field textarea { min-height: 62px; resize: vertical; }
-  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 6px;
-    background: var(--accent); color: #06101f; border: none; border-radius: 8px;
-    padding: 8px 14px; font-size: 13px; font-weight: 700; cursor: pointer;
-  }
-  .btn-ghost {
-    background: var(--bg-elev); color: var(--text); border: 1px solid var(--border);
-  }
-  .btn:hover { filter: brightness(1.08); text-decoration: none; }
-  .preview-box {
-    background: #090d14; border: 1px solid var(--border); border-radius: 8px;
-    padding: 12px; font-family: var(--mono); font-size: 11.8px; white-space: pre-wrap;
-    word-break: break-word; max-height: 410px; overflow-y: auto;
-  }
-  .notice {
-    background: rgba(242,204,96,0.09); border: 1px solid rgba(242,204,96,0.35);
-    color: #f4dc91; border-radius: 10px; padding: 11px 14px; font-size: 12.8px; margin-bottom: 14px;
-  }
-  .err-msg { color: var(--danger); font-size: 12px; margin-top: 6px; }
-  .ok-msg { color: var(--accent-2); font-size: 12px; margin-top: 6px; }
-  .excluded-box {
-    margin-top: 22px; background: var(--bg-card); border: 1px solid var(--border);
-    border-radius: var(--radius); padding: 14px 18px; font-size: 13px;
-  }
+  .modal { background: var(--bg-1); border: 1px solid var(--line); border-radius: 12px; max-width: 640px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 20px; }
+  dl.kv { display: grid; grid-template-columns: 145px 1fr; gap: 7px 12px; font-size: 12.5px; margin: 12px 0 0; }
+  dl.kv dt { color: var(--muted); font-weight: 600; }
+  dl.kv dd { margin: 0; }
+  pre.code { background: #070a0f; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: 11.5px var(--mono); overflow-x: auto; max-height: 280px; white-space: pre-wrap; }
 </style>
 </head>
 <body>
-<div class="shell">
+<div class="wrap">
   <header>
     <div>
-      <div class="brand">
-        <div class="logo">OTB</div>
-        <div>
-          <h1>open-tas-bench</h1>
-          <p class="subtitle">Verified open-source TAS &amp; game-optimization benchmark catalog · live-enriched metadata &amp; community submission portal</p>
-        </div>
+      <div class="title-row">
+        <div class="mark">OTB</div>
+        <h1>open-tas-bench</h1>
+        <span class="pill p-cc">PRIVATE REPO</span>
       </div>
     </div>
-    <span class="badge-priv">PRIVATE REPO · collaborator access required for issues/PRs</span>
+    <div class="kpis" id="hdr-kpis"></div>
   </header>
 
-  <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="explore">Explore Catalog</button>
-    <button class="tab-btn" data-tab="leaderboard">Leaderboard &amp; Verified Runs</button>
-    <button class="tab-btn" data-tab="charts">Analytics &amp; Charts</button>
-    <button class="tab-btn" data-tab="frameworks">TAS Frameworks (8)</button>
-    <button class="tab-btn" data-tab="submit">Submit Game / Run</button>
+  <nav class="tabs">
+    <button class="tab active" data-tab="games">Games</button>
+    <button class="tab" data-tab="trajectories">Trajectories</button>
+    <button class="tab" data-tab="closed">Hard / Closed-Client</button>
+    <button class="tab" data-tab="submit">Submit &amp; Frameworks</button>
   </nav>
 
-  <section id="tab-explore" class="panel active">
-    <div class="kpi-grid" id="kpi-grid"></div>
-    <div class="toolbar">
-      <input type="search" id="f-search" placeholder="Search name, genre, engine, objective, repo..." />
-      <select id="f-cat"><option value="">All Categories</option></select>
-      <select id="f-lic">
+  <!-- TAB 1: GAMES -->
+  <section id="tab-games" class="panel active">
+    <div class="bar">
+      <input type="search" id="g-q" placeholder="Search name, repo, engine, objective..." />
+      <select id="g-cat"><option value="">All Categories</option></select>
+      <select id="g-lic">
         <option value="">All Licenses</option>
         <option value="permissive">Permissive</option>
         <option value="copyleft">Copyleft</option>
         <option value="asset_restricted">Asset-Restricted</option>
+        <option value="unlicensed">Unlicensed</option>
       </select>
-      <select id="f-appeal">
-        <option value="1">Appeal: 1+</option>
-        <option value="3">Appeal: 3+</option>
-        <option value="4">Appeal: 4+</option>
-        <option value="5">Appeal: 5 only</option>
+      <select id="g-sort">
+        <option value="stars">Stars ↓</option>
+        <option value="appeal">Appeal ↓</option>
+        <option value="name">Name A–Z</option>
+        <option value="push">Last Push ↓</option>
       </select>
-      <select id="f-sort">
-        <option value="stars">Sort: Stars ↓</option>
-        <option value="appeal">Sort: Appeal ↓</option>
-        <option value="name">Sort: Name A–Z</option>
-        <option value="push">Sort: Latest Push ↓</option>
-      </select>
-      <button class="chip" id="f-picks">Phase-1 Picks (9)</button>
-      <button class="chip active" id="v-cards">Cards</button>
-      <button class="chip" id="v-table">Table</button>
-      <span class="result-meta" id="result-meta"></span>
+      <button class="chip" id="g-iw-pill">I Wanna / IWBTG</button>
+      <span id="g-count" style="color:var(--muted);font-size:12px;margin-left:auto"></span>
     </div>
-    <div id="catalog-container"></div>
-    <div class="excluded-box" id="excluded-box"></div>
-  </section>
-
-  <section id="tab-leaderboard" class="panel">
-    <div class="kpi-grid" id="lb-kpi-grid"></div>
-    <div class="charts-grid" id="lb-compare-grid"></div>
-    <div class="table-wrap" style="margin-top:16px">
+    <div class="table-wrap">
       <table>
-        <thead>
-          <tr>
-            <th>Game</th><th>Level</th><th>Agent</th><th>Tier</th>
-            <th>Metric / Score</th><th>Frames / Moves</th><th>Seed</th>
-            <th>Determinism</th><th>Replay</th>
-          </tr>
-        </thead>
-        <tbody id="lb-tbody"></tbody>
+        <thead><tr><th>Game</th><th>Category</th><th>Engine</th><th>License</th><th>Stars</th><th>Appeal</th><th>Push</th></tr></thead>
+        <tbody id="g-tbody"></tbody>
       </table>
     </div>
   </section>
 
-  <section id="tab-charts" class="panel">
-    <div class="charts-grid">
-      <div class="chart-card">
-        <h3>Games by Category</h3>
-        <div id="chart-cat"></div>
+  <!-- TAB 2: TRAJECTORIES -->
+  <section id="tab-trajectories" class="panel">
+    <div class="traj-layout">
+      <div class="card">
+        <div class="bar" style="margin-bottom:6px">
+          <input type="search" id="t-q" placeholder="Filter 34 envs / runs..." style="min-width:120px" />
+          <select id="t-tier">
+            <option value="">All</option>
+            <option value="solver">Solver</option>
+            <option value="baseline">Baseline</option>
+          </select>
+        </div>
+        <div class="run-list" id="t-list"></div>
       </div>
-      <div class="chart-card">
-        <h3>License Tier Breakdown</h3>
-        <div id="chart-lic"></div>
-      </div>
-      <div class="chart-card">
-        <h3>Spectator Appeal Distribution (1–5)</h3>
-        <div id="chart-appeal"></div>
-      </div>
-      <div class="chart-card">
-        <h3>Top 12 Starred Games (Live API)</h3>
-        <div id="chart-stars"></div>
+      <div class="card" id="t-player">
+        <div class="player-head">
+          <div>
+            <h2 style="margin:0;font-size:18px" id="tp-title">Select a verified run</h2>
+            <div style="color:var(--muted);font-size:12px;margin-top:2px" id="tp-sub"></div>
+          </div>
+          <div style="display:flex;gap:6px;align-items:center">
+            <span class="pill p-perm" id="tp-hash">✓ verified</span>
+            <a class="btn btn-g" id="tp-dl" target="_blank" rel="noopener">Raw JSON ↗</a>
+          </div>
+        </div>
+        <canvas id="traj-canvas" width="840" height="190"></canvas>
+        <div class="scrubber">
+          <button class="btn" id="tp-play">Play</button>
+          <button class="btn btn-g" id="tp-reset">Reset</button>
+          <select id="tp-speed">
+            <option value="1">1×</option>
+            <option value="4" selected>4×</option>
+            <option value="16">16×</option>
+          </select>
+          <input type="range" id="tp-scrub" min="0" max="0" value="0" />
+          <span class="mono" style="font-size:12px" id="tp-step">0 / 0</span>
+          <span class="act-badge" id="tp-act">—</span>
+        </div>
+        <div class="delta-grid" id="tp-deltas"></div>
+        <div class="tape-strip" id="tp-tape"></div>
       </div>
     </div>
   </section>
 
-  <section id="tab-frameworks" class="panel">
-    <div class="fw-grid" id="fw-grid"></div>
-    <div class="blueprint">
-      <h3 style="margin-top:0">Minimal Deterministic TAS Harness Blueprint</h3>
-      <p style="color:var(--muted);margin-top:4px">Every benchmark environment exposes a uniform replayable contract so human TASers, search algorithms, and RL/LLM agents are scored identically.</p>
-      <pre>{
-  "env_id": "ddnet/tutorial",
-  "commit_sha": "&lt;pinned-40-char-sha&gt;",
-  "tick_rate_hz": 50,
-  "rng_seed": 0,
-  "input_stream": "sha256:...",   // per-tick discrete/continuous action tape
-  "metric": { "ticks": 1423, "seconds": 28.46, "deaths": 0 },
-  "verifier_cmd": "./verify --map tutorial --demo run.demo"
-}</pre>
-      <ul style="color:var(--muted);padding-left:18px;margin-bottom:0">
-        <li><b>Native replay engines</b> (DDNet, SRB2, Ring Racers, Tile World, Lix, Taisei, OpenRA, Hedgewars, Panel Attack, X-Moto, Neverball, BrogueCE) verify runs out of the box.</li>
-        <li><b>Linux native games without built-in demos</b> run cleanly inside <b>libTAS</b> with locked clock + deterministic PRNG preload.</li>
-        <li><b>Browser / HTML5 / WASM games</b> use fixed-dt RAF hooks or <b>WASM-4</b> linear-memory snapshots for millisecond-fast rollouts.</li>
-      </ul>
+  <!-- TAB 3: CLOSED-CLIENT / HARD SUITES -->
+  <section id="tab-closed" class="panel">
+    <div class="note">
+      <b>Closed-Client / Open-Core (`closed_client_open_core`, BYO Licensed Copy):</b> Strictly separated from the zero-ROM open-source catalog and CI harness. All <b>5-seed hard suites</b> and <b>36 scripted combat scenarios</b> are marked <b>Proposed Schema / Unverified In-Engine</b> — no fabricated times or WR numbers.
+    </div>
+    <h3 style="margin:10px 0 8px">Verified Ecosystem Repos (13)</h3>
+    <div class="table-wrap" style="margin-bottom:16px">
+      <table>
+        <thead><tr><th>Repo</th><th>Ecosystem</th><th>License</th><th>Lang</th><th>Stars</th><th>Role</th></tr></thead>
+        <tbody id="cc-repos"></tbody>
+      </table>
+    </div>
+    <div class="grid-2" id="cc-suites" style="margin-bottom:16px"></div>
+    <h3 style="margin:12px 0 8px">Scripted Combat, Siege &amp; Play-as-Mob Scenarios (36 — Proposed Schema)</h3>
+    <div class="bar" id="cc-scen-filters"></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Scenario</th><th>Game / Track</th><th>Primary Metric</th><th>Constraints</th><th>Status</th></tr></thead>
+        <tbody id="cc-scenarios"></tbody>
+      </table>
     </div>
   </section>
 
+  <!-- TAB 4: SUBMIT & FRAMEWORKS -->
   <section id="tab-submit" class="panel">
-    <div class="notice">
-      <b>Private repository notice:</b> While <code>open-tas-bench</code> is <b>PRIVATE</b>, external community members will need collaborator access (or a future public mirror / intake endpoint) before opening GitHub issues or pull requests directly. You can still generate, copy, or download validated JSON payloads below.
+    <h3 style="margin:0 0 8px">TAS &amp; Replay Frameworks (8)</h3>
+    <div class="table-wrap" style="margin-bottom:18px">
+      <table>
+        <thead><tr><th>Framework</th><th>Role</th><th>License</th><th>Engine</th><th>Stars</th></tr></thead>
+        <tbody id="fw-tbody"></tbody>
+      </table>
     </div>
-    <div style="display:flex;gap:8px;margin-bottom:14px">
-      <button class="chip active" id="sub-mode-game">Submit a Game</button>
-      <button class="chip" id="sub-mode-run">Submit a Run / TAS</button>
-      <button class="chip" id="sub-fmt-json" style="margin-left:auto">Preview: JSON</button>
-      <button class="chip" id="sub-fmt-yaml">Preview: YAML</button>
+    <div class="note">
+      <b>Private repo caveat:</b> External contributors need collaborator access (or a public mirror) before opening issues/PRs directly. Use the generator below to copy or download validated payloads.
     </div>
-    <div class="submit-grid">
-      <div class="form-card" id="sub-form-host"></div>
-      <div class="form-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-          <h3 style="margin:0;font-size:14px">Live Generated Payload</h3>
-          <span style="font-size:11.5px;color:var(--muted)" id="sub-valid-badge"></span>
+    <div class="grid-2">
+      <div class="card">
+        <div class="bar">
+          <button class="chip active" id="sm-game">Submit Game</button>
+          <button class="chip" id="sm-run">Submit Run</button>
+          <button class="chip active" id="sf-json" style="margin-left:auto">JSON</button>
+          <button class="chip" id="sf-yaml">YAML</button>
         </div>
-        <div class="preview-box" id="sub-preview"></div>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
-          <button class="btn" id="btn-copy">Copy Payload</button>
-          <button class="btn btn-ghost" id="btn-dl">Download .json</button>
-          <a class="btn btn-ghost" id="btn-gh-issue" target="_blank" rel="noopener">Open Pre-filled GitHub Issue ↗</a>
+        <div id="sub-fields"></div>
+      </div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+          <b>Live Payload</b><span id="sub-stat" style="font-size:12px"></span>
         </div>
-        <div id="sub-feedback"></div>
+        <pre class="code" id="sub-out"></pre>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+          <button class="btn" id="sub-copy">Copy</button>
+          <button class="btn btn-g" id="sub-dl">Download .json</button>
+          <a class="btn btn-g" id="sub-gh" target="_blank" rel="noopener">Open GitHub Issue ↗</a>
+        </div>
       </div>
     </div>
   </section>
 </div>
 
-<div class="modal-bg" id="modal-bg">
-  <div class="modal" id="modal-body"></div>
-</div>
+<div class="modal-bg" id="modal-bg"><div class="modal" id="modal-body"></div></div>
 
 <script>
-const BOOTSTRAP = /*__OPEN_TAS_BENCH_DATA__*/null;
-
+const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
 (function () {
-  const games = (BOOTSTRAP && BOOTSTRAP.games) || [];
-  const frameworks = (BOOTSTRAP && BOOTSTRAP.frameworks) || [];
-  const meta = (BOOTSTRAP && BOOTSTRAP.meta) || {};
-  const picksSet = new Set((meta.phase1_starter_picks || []).map(x => x.toLowerCase()));
+  const games = DATA.games || [];
+  const fws = DATA.frameworks || [];
+  const meta = DATA.meta || {};
+  const cc = DATA.closed_client || {};
+  const lb = DATA.leaderboard || { entries: [] };
+  const runs = lb.entries || [];
+  const previews = DATA.previews || {};
   const repoSlug = meta.repo_slug || "guoshaoyang-pku/open-tas-bench";
 
-  let state = {
-    tab: "explore", view: "cards", picksOnly: false,
-    subMode: "game", subFmt: "json"
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const num = n => typeof n === "number" ? n.toLocaleString() : "—";
+  const licBadge = t => {
+    const map = { permissive:["p-perm","permissive"], copyleft:["p-copy","copyleft"], asset_restricted:["p-rest","asset_restricted"], unlicensed:["p-unl","unlicensed"], closed_client_open_core:["p-cc","closed_client"] };
+    const [cls, lbl] = map[t] || ["p-mut", t || "unknown"];
+    return `<span class="pill ${cls}">${esc(lbl)}</span>`;
   };
 
-  function esc(s) {
-    return String(s ?? "").replace(/[&<>"']/g, c => (
-      {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]
-    ));
-  }
-  function fmtNum(n) { return typeof n === "number" ? n.toLocaleString() : "—"; }
-  function licPill(tier) {
-    if (tier === "permissive") return `<span class="pill pill-perm">Permissive</span>`;
-    if (tier === "copyleft") return `<span class="pill pill-copy">Copyleft</span>`;
-    return `<span class="pill pill-rest">Asset-Restricted</span>`;
-  }
+  // Header KPIs
+  document.getElementById("hdr-kpis").innerHTML = [
+    ["Games", `${meta.games_total || games.length} (${meta.iwanna_count || 0} I Wanna)`],
+    ["Runnable Envs", meta.runnable_envs || 0],
+    ["Verified Runs", runs.length],
+    ["Closed-Client", `${cc.total_repos || 0} repos · ${meta.scripted_scenarios || 0} scenarios`],
+    ["Stars", num(meta.total_github_stars)],
+  ].map(([k,v]) => `<span class="kpi">${esc(k)}: <b>${esc(v)}</b></span>`).join("");
 
   // Tabs
-  document.querySelectorAll(".tab-btn").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-      state.tab = btn.dataset.tab;
-    });
-  });
+  document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(x => x.classList.remove("active"));
+    b.classList.add("active");
+    document.getElementById("tab-" + b.dataset.tab).classList.add("active");
+    if (b.dataset.tab === "trajectories") drawCanvas();
+  }));
 
-  // KPIs
-  const lic = meta.license_tiers || {};
-  document.getElementById("kpi-grid").innerHTML = [
-    ["Unique Verified Games", meta.total_games || games.length, `${meta.enriched_live_games || 0} live-enriched`, "c-blue"],
-    ["TAS Frameworks", meta.total_frameworks || frameworks.length, "Replay & harness layer", "c-purple"],
-    ["Permissive", lic.permissive || 0, "MIT / BSD / ISC / zlib / CC0", "c-green"],
-    ["Copyleft", lic.copyleft || 0, "GPL / LGPL / AGPL / MPL", "c-cyan"],
-    ["Asset-Restricted", lic.asset_restricted || 0, "Source-available / BYO assets", "c-red"],
-    ["Avg Spectator Appeal", (meta.avg_spectator_appeal ?? "—") + " / 5", "Visual & speedrun spectacle", "c-warn"],
-    ["Total Live Stars", fmtNum(meta.total_github_stars), "Across GitHub/GitLab/Codeberg", "c-warn"],
-  ].map(([l, v, s, c]) =>
-    `<div class="kpi"><div class="label">${esc(l)}</div><div class="val ${c}">${esc(v)}</div><div class="sub">${esc(s)}</div></div>`
-  ).join("");
-
-  // Populate Category Filter
+  // --- TAB 1: GAMES ---
   const cats = Object.keys(meta.categories || {}).sort();
-  const catSel = document.getElementById("f-cat");
-  cats.forEach(c => {
-    const o = document.createElement("option");
-    o.value = c; o.textContent = `${c} (${meta.categories[c]})`;
-    catSel.appendChild(o);
-  });
-
-  // Excluded games box
-  const excl = meta.excluded || [];
-  document.getElementById("excluded-box").innerHTML =
-    `<b>Excluded Non-Free / Commercial Games (${excl.length}):</b> ` +
-    excl.map(e => `<span><b>${esc(e.name)}</b> — ${esc(e.reason)}</span>`).join(" &nbsp;·&nbsp; ");
-
-  // Filter & render
-  function getFiltered() {
-    const q = document.getElementById("f-search").value.trim().toLowerCase();
-    const cat = document.getElementById("f-cat").value;
-    const lt = document.getElementById("f-lic").value;
-    const minA = parseInt(document.getElementById("f-appeal").value, 10) || 1;
-    const sortBy = document.getElementById("f-sort").value;
-
+  const catSel = document.getElementById("g-cat");
+  cats.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = `${c} (${meta.categories[c]})`; catSel.appendChild(o); });
+  let iwOnly = false;
+  function renderGames() {
+    const q = document.getElementById("g-q").value.trim().toLowerCase();
+    const c = catSel.value, l = document.getElementById("g-lic").value, s = document.getElementById("g-sort").value;
     let rows = games.filter(g => {
-      if (state.picksOnly && !picksSet.has(g.name.toLowerCase())) return false;
-      if (cat && g.category !== cat) return false;
-      if (lt && g.license_tier !== lt) return false;
-      if ((g.spectator_appeal || 0) < minA) return false;
-      if (q) {
-        const hay = [g.name, g.repo, g.genre, g.language_engine, g.optimization_objective, g.category, (g.topics||[]).join(" ")].join(" ").toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
+      if (iwOnly && g.category !== "I Wanna / IWBTG") return false;
+      if (c && g.category !== c) return false;
+      if (l && g.license_tier !== l) return false;
+      if (q && ![g.name,g.repo,g.genre,g.language_engine,g.optimization_objective,g.category].join(" ").toLowerCase().includes(q)) return false;
       return true;
     });
-
-    rows.sort((a, b) => {
-      if (sortBy === "stars") return (b.stars ?? -1) - (a.stars ?? -1) || a.name.localeCompare(b.name);
-      if (sortBy === "appeal") return (b.spectator_appeal - a.spectator_appeal) || ((b.stars ?? -1) - (a.stars ?? -1));
-      if (sortBy === "push") return String(b.latest_push || "").localeCompare(String(a.latest_push || ""));
-      return a.name.localeCompare(b.name);
-    });
-    return rows;
+    rows.sort((a,b) => s === "stars" ? (b.stars??-1)-(a.stars??-1) : s === "appeal" ? b.spectator_appeal-a.spectator_appeal : s === "push" ? String(b.latest_push||"").localeCompare(String(a.latest_push||"")) : a.name.localeCompare(b.name));
+    document.getElementById("g-count").textContent = `${rows.length} / ${games.length}`;
+    const tb = document.getElementById("g-tbody");
+    tb.innerHTML = rows.map((g,i) => `<tr data-i="${i}">
+      <td><b>${esc(g.name)}</b></td>
+      <td>${g.category==="I Wanna / IWBTG" ? `<span class="pill p-iw">I Wanna / IWBTG</span>` : esc(g.category.split(" / ")[0])}</td>
+      <td style="color:var(--muted)">${esc(g.language_engine)}</td>
+      <td>${licBadge(g.license_tier)}</td>
+      <td class="mono">${num(g.stars)}</td>
+      <td class="mono">${g.spectator_appeal}/5</td>
+      <td class="mono" style="color:var(--muted)">${esc((g.latest_push||"—").slice(0,10))}</td>
+    </tr>`).join("");
+    tb.querySelectorAll("tr").forEach(tr => tr.addEventListener("click", () => openGame(rows[+tr.dataset.i])));
   }
-
-  function renderCatalog() {
-    const rows = getFiltered();
-    document.getElementById("result-meta").textContent = `Showing ${rows.length} of ${games.length}`;
-    const host = document.getElementById("catalog-container");
-    if (!rows.length) {
-      host.innerHTML = `<div style="padding:36px;text-align:center;color:var(--muted)">No games match the current filters.</div>`;
-      return;
-    }
-    if (state.view === "cards") {
-      host.innerHTML = `<div class="cards-grid">` + rows.map((g, i) => `
-        <div class="game-card" data-idx="${i}">
-          <div class="gc-top">
-            <div class="gc-title">${esc(g.name)}</div>
-            <div class="gc-stars">★ ${fmtNum(g.stars)}</div>
-          </div>
-          <div class="gc-cat">${esc(g.genre)} · ${esc(g.category.split(" / ")[0])}</div>
-          <div class="gc-obj">${esc(g.optimization_objective)}</div>
-          <div class="gc-pills">
-            ${licPill(g.license_tier)}
-            <span class="pill pill-lang">Appeal ${g.spectator_appeal}/5</span>
-            ${g.primary_language ? `<span class="pill pill-lang">${esc(g.primary_language)}</span>` : ""}
-            ${picksSet.has(g.name.toLowerCase()) ? `<span class="pill pill-pick">Phase-1 Pick</span>` : ""}
-          </div>
-        </div>
-      `).join("") + `</div>`;
-    } else {
-      host.innerHTML = `<div class="table-wrap"><table>
-        <thead><tr><th>Game</th><th>Category</th><th>Engine</th><th>License</th><th>Stars</th><th>Appeal</th><th>Last Push</th></tr></thead>
-        <tbody>` + rows.map((g, i) => `
-          <tr data-idx="${i}">
-            <td><b>${esc(g.name)}</b></td>
-            <td>${esc(g.category.split(" / ")[0])}</td>
-            <td>${esc(g.language_engine)}</td>
-            <td>${licPill(g.license_tier)}</td>
-            <td style="font-family:var(--mono)">${fmtNum(g.stars)}</td>
-            <td>${g.spectator_appeal}/5</td>
-            <td style="font-family:var(--mono);color:var(--muted)">${esc(g.latest_push || "—")}</td>
-          </tr>`).join("") + `</tbody></table></div>`;
-    }
-    host.querySelectorAll("[data-idx]").forEach(el => {
-      el.addEventListener("click", () => openModal(rows[parseInt(el.dataset.idx, 10)]));
-    });
-  }
-
-  function openModal(g) {
+  function openGame(g) {
     document.getElementById("modal-body").innerHTML = `
-      <div class="modal-head">
-        <div>
-          <h2 style="margin:0;font-size:22px">${esc(g.name)}</h2>
-          <div style="color:var(--muted);font-size:13px;margin-top:3px">${esc(g.genre)} · ${esc(g.category)}</div>
-        </div>
-        <button class="modal-close" id="m-close">×</button>
+      <div style="display:flex;justify-content:space-between;align-items:start">
+        <div><h2 style="margin:0">${esc(g.name)}</h2><div style="color:var(--muted);font-size:12.5px">${esc(g.genre)} · ${esc(g.category)}</div></div>
+        <button class="btn btn-g" id="mc">×</button>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px">
-        ${licPill(g.license_tier)}
-        <span class="pill pill-lang">★ ${fmtNum(g.stars)}</span>
-        <span class="pill pill-lang">Forks ${fmtNum(g.forks)}</span>
-        <span class="pill pill-lang">Appeal ${g.spectator_appeal}/5</span>
-        ${g.license_spdx ? `<span class="pill pill-lang">${esc(g.license_spdx)}</span>` : ""}
-        ${g.latest_push ? `<span class="pill pill-lang">Push ${esc(g.latest_push)}</span>` : ""}
-      </div>
-      ${g.description ? `<p style="font-size:13.5px;color:#cbd5e6;margin:8px 0 12px">${esc(g.description)}</p>` : ""}
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">${licBadge(g.license_tier)}<span class="pill p-mut">★ ${num(g.stars)}</span><span class="pill p-mut">Appeal ${g.spectator_appeal}/5</span></div>
       <dl class="kv">
-        <dt>Repository</dt><dd><a href="${esc(g.repo_url)}" target="_blank" rel="noopener">${esc(g.repo_url)} ↗</a> (${esc(g.fetch_status || "seed")})</dd>
-        <dt>Optimization Goal</dt><dd>${esc(g.optimization_objective)}</dd>
-        <dt>TAS / Replay</dt><dd>${esc(g.tas_replay_support)}</dd>
-        <dt>Determinism Notes</dt><dd>${esc(g.determinism_notes)}</dd>
+        <dt>Repository</dt><dd><a href="${esc(g.repo_url)}" target="_blank" rel="noopener">${esc(g.repo_url)} ↗</a></dd>
+        <dt>Objective</dt><dd>${esc(g.optimization_objective)}</dd>
+        <dt>Replay / TAS</dt><dd>${esc(g.tas_replay_support)}</dd>
+        <dt>Determinism</dt><dd>${esc(g.determinism_notes)}</dd>
         <dt>License Detail</dt><dd>${esc(g.license_detail)}</dd>
-        <dt>Language / Engine</dt><dd>${esc(g.language_engine)}</dd>
-        <dt>Spectator Reason</dt><dd>${esc(g.spectator_reason)}</dd>
-      </dl>
-    `;
+      </dl>`;
     document.getElementById("modal-bg").classList.add("open");
-    document.getElementById("m-close").addEventListener("click", () => document.getElementById("modal-bg").classList.remove("open"));
+    document.getElementById("mc").onclick = () => document.getElementById("modal-bg").classList.remove("open");
   }
-  document.getElementById("modal-bg").addEventListener("click", e => {
-    if (e.target.id === "modal-bg") e.currentTarget.classList.remove("open");
-  });
+  document.getElementById("modal-bg").onclick = e => { if (e.target.id === "modal-bg") e.currentTarget.classList.remove("open"); };
+  ["g-q","g-cat","g-lic","g-sort"].forEach(id => document.getElementById(id).addEventListener("input", renderGames));
+  document.getElementById("g-iw-pill").onclick = e => { iwOnly = !iwOnly; e.currentTarget.classList.toggle("active", iwOnly); renderGames(); };
 
-  ["f-search","f-cat","f-lic","f-appeal","f-sort"].forEach(id => {
-    document.getElementById(id).addEventListener("input", renderCatalog);
-    document.getElementById(id).addEventListener("change", renderCatalog);
-  });
-  document.getElementById("f-picks").addEventListener("click", e => {
-    state.picksOnly = !state.picksOnly;
-    e.currentTarget.classList.toggle("active", state.picksOnly);
-    renderCatalog();
-  });
-  document.getElementById("v-cards").addEventListener("click", () => {
-    state.view = "cards";
-    document.getElementById("v-cards").classList.add("active");
-    document.getElementById("v-table").classList.remove("active");
-    renderCatalog();
-  });
-  document.getElementById("v-table").addEventListener("click", () => {
-    state.view = "table";
-    document.getElementById("v-table").classList.add("active");
-    document.getElementById("v-cards").classList.remove("active");
-    renderCatalog();
-  });
+  // --- TAB 2: TRAJECTORIES ---
+  let curRun = runs.find(r => r.game_id === "2048" && r.agent_tier === "solver") || runs[0] || null;
+  let curActs = [], curIdx = 0, playTimer = null;
 
-  // Charts (Pure inline SVG)
-  function renderHBar(containerId, items, color) {
-    const max = Math.max(...items.map(x => x[1]), 1);
-    const rowH = 28, padL = 178, padR = 54, w = 560, h = items.length * rowH + 10;
-    const barW = w - padL - padR;
-    const svg = `<svg viewBox="0 0 ${w} ${h}">` + items.map(([label, val], i) => {
-      const y = i * rowH + 6;
-      const bw = Math.max(2, (val / max) * barW);
-      return `<text x="${padL - 8}" y="${y + 15}" text-anchor="end" fill="#cbd5e6" font-size="11.5">${esc(label.length > 26 ? label.slice(0,25)+"…" : label)}</text>
-              <rect x="${padL}" y="${y + 3}" width="${barW}" height="16" rx="4" fill="#1e273a"/>
-              <rect x="${padL}" y="${y + 3}" width="${bw}" height="16" rx="4" fill="${color}"/>
-              <text x="${padL + bw + 6}" y="${y + 15}" fill="#e6ecf5" font-size="11.5" font-family="monospace">${fmtNum(val)}</text>`;
-    }).join("") + `</svg>`;
-    document.getElementById(containerId).innerHTML = svg;
+  function renderRunList() {
+    const q = document.getElementById("t-q").value.trim().toLowerCase();
+    const tier = document.getElementById("t-tier").value;
+    const filtered = runs.filter(r => (!tier || r.agent_tier === tier) && (!q || `${r.game_id} ${r.level_id} ${r.agent_id}`.toLowerCase().includes(q)));
+    const host = document.getElementById("t-list");
+    host.innerHTML = filtered.map((r, i) => `
+      <div class="run-item ${curRun && r.run_file===curRun.run_file?'active':''}" data-rf="${esc(r.run_file)}">
+        <div style="display:flex;justify-content:space-between;gap:6px">
+          <b>${esc(r.game_id)}</b>
+          <span class="pill ${r.agent_tier==='solver'?'p-perm':'p-mut'}">${esc(r.agent_tier)}</span>
+        </div>
+        <div style="font-size:11.5px;color:var(--muted)">${esc(r.level_id)} · ${esc(r.agent_id)}</div>
+        <div class="mono" style="font-size:11.5px;margin-top:2px">score: <b>${num(r.final_score)}</b> · ${num(r.frames_or_moves)} steps</div>
+      </div>`).join("");
+    host.querySelectorAll(".run-item").forEach(el => el.onclick = () => {
+      const target = runs.find(x => x.run_file === el.dataset.rf);
+      if (target) selectRun(target);
+    });
   }
 
-  function renderDonut(containerId, slices) {
-    const total = slices.reduce((a, b) => a + b[1], 0) || 1;
-    let angle = -Math.PI / 2;
-    const cx = 110, cy = 100, r = 74, ir = 46;
-    const paths = slices.map(([label, val, color]) => {
-      const frac = val / total;
-      const a2 = angle + frac * Math.PI * 2;
-      const x1 = cx + r * Math.cos(angle), y1 = cy + r * Math.sin(angle);
-      const x2 = cx + r * Math.cos(a2), y2 = cy + r * Math.sin(a2);
-      const ix1 = cx + ir * Math.cos(a2), iy1 = cy + ir * Math.sin(a2);
-      const ix2 = cx + ir * Math.cos(angle), iy2 = cy + ir * Math.sin(angle);
-      const large = frac > 0.5 ? 1 : 0;
-      const d = `M ${x1} ${y1} A ${r} ${r} 0 ${large} 1 ${x2} ${y2} L ${ix1} ${iy1} A ${ir} ${ir} 0 ${large} 0 ${ix2} ${iy2} Z`;
-      angle = a2;
-      return `<path d="${d}" fill="${color}"/>`;
-    }).join("");
-    const legend = slices.map(([label, val, color], i) =>
-      `<rect x="225" y="${46 + i*32}" width="12" height="12" rx="3" fill="${color}"/>
-       <text x="245" y="${56 + i*32}" fill="#e6ecf5" font-size="12.5">${esc(label)}: <b>${val}</b> (${((val/total)*100).toFixed(1)}%)</text>`
+  function selectRun(r) {
+    stopPlay();
+    curRun = r;
+    const pv = previews[r.run_file] || { actions: [], total: r.action_count || 0, truncated: false };
+    curActs = pv.actions;
+    curIdx = 0;
+    document.getElementById("tp-title").textContent = `${r.game_id} — ${r.agent_id}`;
+    document.getElementById("tp-sub").textContent = `Level: ${r.level_id} · Seed: ${r.rng_seed} · ${r.tick_rate_hz ? r.tick_rate_hz + " Hz" : "turn-based"} · ${pv.total} total actions${pv.truncated ? " (previewing first " + curActs.length + ")" : ""}`;
+    document.getElementById("tp-hash").textContent = `✓ ${r.determinism_hash.slice(0, 18)}…`;
+    document.getElementById("tp-hash").title = r.determinism_hash;
+    document.getElementById("tp-dl").href = `../${r.run_file}`;
+    const scrub = document.getElementById("tp-scrub");
+    scrub.max = Math.max(0, curActs.length - 1);
+    scrub.value = 0;
+
+    // Pair baseline vs solver delta
+    const peers = runs.filter(x => x.game_id === r.game_id && x.level_id === r.level_id);
+    const base = peers.find(x => x.agent_tier === "baseline");
+    const solv = peers.find(x => x.agent_tier === "solver");
+    document.getElementById("tp-deltas").innerHTML = [
+      ["Selected Score", num(r.final_score)],
+      ["Steps / Frames", num(r.frames_or_moves)],
+      ["Baseline Score", base ? num(base.final_score) : "—"],
+      ["Solver Score", solv ? num(solv.final_score) : "—"],
+    ].map(([l,v]) => `<div class="delta-box"><div class="lbl">${esc(l)}</div><div class="val">${esc(v)}</div></div>`).join("");
+
+    renderStep();
+    renderRunList();
+  }
+
+  function actToVal(a) {
+    const s = String(a);
+    const map = { U: 1, D: -1, L: -0.6, R: 0.6, N: 0, "0": 0, "1": 1, "false": 0, "true": 1 };
+    if (s in map) return map[s];
+    const n = Number(a);
+    if (!Number.isNaN(n)) return Math.max(-2, Math.min(2, n / (Math.abs(n) > 4 ? 10 : 1)));
+    let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 17;
+    return (h - 8) / 8;
+  }
+
+  function drawCanvas() {
+    const c = document.getElementById("traj-canvas");
+    if (!c) return;
+    const ctx = c.getContext("2d");
+    const W = c.width, H = c.height;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = "#070a0f"; ctx.fillRect(0, 0, W, H);
+    // Midline
+    ctx.strokeStyle = "#1d2638"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(0, H/2); ctx.lineTo(W, H/2); ctx.stroke();
+    if (!curActs.length) {
+      ctx.fillStyle = "#8b9bb4"; ctx.font = "13px sans-serif";
+      ctx.fillText("No action preview available.", 18, H/2); return;
+    }
+    const n = curActs.length;
+    const vals = curActs.map(actToVal);
+    // Sparkline of action tape
+    ctx.strokeStyle = "#3b82f6"; ctx.lineWidth = 1.5; ctx.beginPath();
+    for (let i = 0; i < n; i++) {
+      const x = (i / Math.max(1, n - 1)) * (W - 24) + 12;
+      const y = H/2 - vals[i] * (H * 0.34);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+    // Playhead
+    const px = (curIdx / Math.max(1, n - 1)) * (W - 24) + 12;
+    const py = H/2 - vals[curIdx] * (H * 0.34);
+    ctx.strokeStyle = "#7ee787"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(px, 10); ctx.lineTo(px, H - 10); ctx.stroke();
+    ctx.fillStyle = "#7ee787"; ctx.beginPath(); ctx.arc(px, py, 5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#8b9bb4"; ctx.font = "11px monospace";
+    ctx.fillText("Action Tape Sparkline (real recorded inputs)", 12, 18);
+  }
+
+  function renderStep() {
+    const n = curActs.length;
+    document.getElementById("tp-scrub").value = curIdx;
+    document.getElementById("tp-step").textContent = `${n ? curIdx + 1 : 0} / ${n}`;
+    document.getElementById("tp-act").textContent = n ? String(curActs[curIdx]).slice(0, 12) : "—";
+    const start = Math.max(0, curIdx - 18), end = Math.min(n, start + 48);
+    document.getElementById("tp-tape").innerHTML = curActs.slice(start, end).map((a, k) => {
+      const idx = start + k;
+      return idx === curIdx ? `<span class="cur">${esc(a)}</span>` : esc(a);
+    }).join(" ");
+    drawCanvas();
+  }
+  function stopPlay() { if (playTimer) { clearInterval(playTimer); playTimer = null; } document.getElementById("tp-play").textContent = "Play"; }
+  document.getElementById("tp-play").onclick = () => {
+    if (playTimer) { stopPlay(); return; }
+    if (!curActs.length) return;
+    document.getElementById("tp-play").textContent = "Pause";
+    playTimer = setInterval(() => {
+      const spd = +document.getElementById("tp-speed").value;
+      curIdx += spd;
+      if (curIdx >= curActs.length) { curIdx = curActs.length - 1; renderStep(); stopPlay(); return; }
+      renderStep();
+    }, 60);
+  };
+  document.getElementById("tp-reset").onclick = () => { stopPlay(); curIdx = 0; renderStep(); };
+  document.getElementById("tp-scrub").oninput = e => { curIdx = +e.target.value; renderStep(); };
+  ["t-q","t-tier"].forEach(id => document.getElementById(id).addEventListener("input", renderRunList));
+
+  // --- TAB 3: CLOSED-CLIENT ---
+  document.getElementById("cc-repos").innerHTML = (cc.entries || []).map(e => `
+    <tr onclick="window.open('${esc(e.repo_url)}','_blank')">
+      <td><b>${esc(e.name)}</b><div style="font-size:11px;color:var(--muted)">${esc(e.repo)}</div></td>
+      <td>${esc(e.ecosystem)}</td>
+      <td><span class="pill p-cc">${esc(e.license_spdx || "NOASSERTION")}</span></td>
+      <td style="color:var(--muted)">${esc(e.primary_language || "—")}</td>
+      <td class="mono">${num(e.stars)}</td>
+      <td style="font-size:12px">${esc(e.role)}</td>
+    </tr>`).join("");
+
+  const hs = cc.hard_multiseed_benchmarks || {};
+  document.getElementById("cc-suites").innerHTML = ["terraria","minecraft"].filter(k => hs[k]).map(k => {
+    const s = hs[k];
+    return `<div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b>${esc(s.suite_id)}</b><span class="pill p-unl">Proposed · Unverified</span>
+      </div>
+      <div style="font-size:12px;color:var(--muted);margin:4px 0 8px">Metric: ${esc(s.primary_metric)} · ${k==="minecraft"?"SSG & RSG tracks separated":"0-death vs all-death separated"}</div>
+      <div style="font-size:12px">${(s.seed_slots||[]).map(sl => `<div style="padding:3px 0;border-top:1px solid var(--line)"><span class="mono">${esc(sl.slot)}</span> — ${esc(sl.difficulty || sl.category_track)} · ${esc(sl.target_milestone)}</div>`).join("")}</div>
+    </div>`;
+  }).join("");
+
+  const scRoot = cc.scripted_combat_scenarios || {};
+  const allScens = [
+    ...(scRoot.terraria_bosses || []).map(x => ({...x, group:"Terraria Boss"})),
+    ...(scRoot.minecraft_siege || []).map(x => ({...x, group:"MC Siege"})),
+    ...(scRoot.minecraft_play_as_mob || []).map(x => ({...x, group:"MC Play-as-Mob"})),
+    ...(scRoot.dst_bosses || []).map(x => ({...x, group:"DST Boss"})),
+  ];
+  let scFilter = "ALL";
+  function renderScens() {
+    document.getElementById("cc-scen-filters").innerHTML = ["ALL","Terraria Boss","MC Siege","MC Play-as-Mob","DST Boss"].map(g =>
+      `<button class="chip ${scFilter===g?'active':''}" data-g="${esc(g)}">${esc(g)} (${g==="ALL"?allScens.length:allScens.filter(x=>x.group===g).length})</button>`
     ).join("");
-    document.getElementById(containerId).innerHTML =
-      `<svg viewBox="0 0 480 200">${paths}<text x="${cx}" y="${cy-4}" text-anchor="middle" fill="#e6ecf5" font-size="22" font-weight="700">${total}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" fill="#8ea0bf" font-size="11">games</text>${legend}</svg>`;
+    document.querySelectorAll("#cc-scen-filters .chip").forEach(b => b.onclick = () => { scFilter = b.dataset.g; renderScens(); });
+    const rows = allScens.filter(x => scFilter === "ALL" || x.group === scFilter);
+    document.getElementById("cc-scenarios").innerHTML = rows.map(x => `
+      <tr>
+        <td><b>${esc(x.name)}</b></td>
+        <td><span class="pill p-mut">${esc(x.group)}</span></td>
+        <td class="mono" style="font-size:11.5px">${esc(x.primary_metric)}</td>
+        <td style="font-size:12px;color:var(--muted)">${esc((x.constraints||[]).join(", "))}</td>
+        <td><span class="pill p-unl">Proposed · SSG/RSG</span></td>
+      </tr>`).join("");
   }
 
-  function renderCharts() {
-    const catItems = Object.entries(meta.categories || {}).map(([k,v]) => [k.split(" / ")[0] + (k.includes("Bullet")?"/Shmup":""), v]).sort((a,b) => b[1]-a[1]);
-    renderHBar("chart-cat", catItems, "#58a6ff");
-    renderDonut("chart-lic", [
-      ["Permissive", lic.permissive || 0, "#7ee787"],
-      ["Copyleft", lic.copyleft || 0, "#58a6ff"],
-      ["Asset-Restricted", lic.asset_restricted || 0, "#f85149"],
-    ]);
-    const appealBuckets = [1,2,3,4,5].map(n => [`Score ${n} / 5`, games.filter(g => g.spectator_appeal === n).length]);
-    renderHBar("chart-appeal", appealBuckets, "#f2cc60");
-    const topStars = [...games].filter(g => typeof g.stars === "number").sort((a,b) => b.stars - a.stars).slice(0,12).map(g => [g.name, g.stars]);
-    renderHBar("chart-stars", topStars, "#bc8cff");
+  // --- TAB 4: SUBMIT & FRAMEWORKS ---
+  document.getElementById("fw-tbody").innerHTML = fws.map(f => `
+    <tr onclick="window.open('${esc(f.repo_url)}','_blank')">
+      <td><b>${esc(f.name)}</b></td><td>${esc(f.role)}</td><td>${licBadge(f.license_tier)}</td>
+      <td style="color:var(--muted)">${esc(f.language_engine)}</td><td class="mono">${num(f.stars)}</td>
+    </tr>`).join("");
+
+  let sm = "game", sf = "json";
+  function renderSubForm() {
+    document.getElementById("sub-fields").innerHTML = sm === "game"
+      ? `<div style="display:grid;gap:8px">
+          <input id="sg-name" placeholder="Game Name *" />
+          <input id="sg-url" placeholder="Repo URL *" />
+          <select id="sg-cat">${cats.map(c=>`<option>${esc(c)}</option>`).join("")}</select>
+          <select id="sg-lt"><option value="permissive">permissive</option><option value="copyleft">copyleft</option><option value="asset_restricted">asset_restricted</option><option value="unlicensed">unlicensed</option></select>
+          <input id="sg-eng" placeholder="Language / Engine *" />
+          <input id="sg-obj" placeholder="Optimization Objective *" />
+        </div>`
+      : `<div style="display:grid;gap:8px">
+          <input id="sr-game" placeholder="Game ID *" />
+          <input id="sr-lvl" placeholder="Level ID *" />
+          <input id="sr-sha" placeholder="Commit SHA *" />
+          <input id="sr-seed" value="0" placeholder="RNG Seed *" />
+          <input id="sr-met" placeholder="Final Score / Metric *" />
+          <input id="sr-hash" placeholder="Determinism Hash (sha256:...) *" />
+        </div>`;
+    document.querySelectorAll("#sub-fields input, #sub-fields select").forEach(el => el.addEventListener("input", updateSub));
+    updateSub();
   }
-
-  // Frameworks
-  document.getElementById("fw-grid").innerHTML = frameworks.map(fw => `
-    <div class="fw-card">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
-        <b style="font-size:15.5px">${esc(fw.name)}</b>
-        <span class="gc-stars">★ ${fmtNum(fw.stars)}</span>
-      </div>
-      <div style="font-size:12px;color:var(--accent);margin:3px 0 8px">${esc(fw.role)}</div>
-      <div style="font-size:12.8px;color:#cbd5e6;margin-bottom:10px">${esc(fw.summary)}</div>
-      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px">
-        ${licPill(fw.license_tier)}
-        <span class="pill pill-lang">${esc(fw.language_engine)}</span>
-      </div>
-      <a href="${esc(fw.repo_url)}" target="_blank" rel="noopener" style="font-size:12.5px">${esc(fw.repo_url)} ↗</a>
-    </div>
-  `).join("");
-
-  // Submit Channel
-  function renderSubmitForm() {
-    const host = document.getElementById("sub-form-host");
-    if (state.subMode === "game") {
-      host.innerHTML = `
-        <div class="form-row">
-          <div class="field"><label>Game Name *</label><input id="sg-name" placeholder="e.g. Celeste Classic (PICO-8)" /></div>
-          <div class="field"><label>Repository URL *</label><input id="sg-url" placeholder="https://github.com/owner/repo" /></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label>Category *</label><select id="sg-cat">${cats.map(c=>`<option>${esc(c)}</option>`).join("")}</select></div>
-          <div class="field"><label>License Tier *</label><select id="sg-lt"><option value="permissive">permissive</option><option value="copyleft">copyleft</option><option value="asset_restricted">asset_restricted</option></select></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label>License &amp; Asset Detail *</label><input id="sg-ld" placeholder="MIT (code) / CC-BY (assets)" /></div>
-          <div class="field"><label>Language / Engine *</label><input id="sg-eng" placeholder="C++ / SDL2" /></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label>Genre *</label><input id="sg-genre" placeholder="Precision 2D Platformer" /></div>
-          <div class="field"><label>Spectator Appeal (1–5) *</label><select id="sg-app"><option>5</option><option>4</option><option selected>3</option><option>2</option><option>1</option></select></div>
-        </div>
-        <div class="field"><label>Optimization Objective *</label><input id="sg-obj" placeholder="Minimize completion ticks" /></div>
-        <div class="field"><label>Replay / Headless / TAS Support *</label><textarea id="sg-rep" placeholder="Built-in demo recorder, libTAS, headless CLI..."></textarea></div>
-        <div class="field"><label>Determinism Notes *</label><textarea id="sg-det" placeholder="Fixed tick rate, RNG seeding..."></textarea></div>
-        <div class="field"><label>Spectator Reason *</label><input id="sg-rsn" placeholder="Tight routing and dramatic skips" /></div>
-      `;
-    } else {
-      host.innerHTML = `
-        <div class="form-row">
-          <div class="field"><label>Game Name *</label><input id="sr-game" placeholder="e.g. DDNet" /></div>
-          <div class="field"><label>Commit SHA *</label><input id="sr-sha" placeholder="40-char git commit SHA" /></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label>Level / Scenario *</label><input id="sr-scen" placeholder="e.g. Tutorial" /></div>
-          <div class="field"><label>RNG Seed *</label><input id="sr-seed" value="0" /></div>
-        </div>
-        <div class="form-row">
-          <div class="field"><label>Metric / Frames / Score *</label><input id="sr-met" placeholder="1423 ticks (28.46s @ 50Hz)" /></div>
-          <div class="field"><label>Replay URL or SHA-256 *</label><input id="sr-ref" placeholder="sha256:..." /></div>
-        </div>
-        <div class="field"><label>Verifier Command *</label><textarea id="sr-cmd" placeholder="./verify --demo run.demo"></textarea></div>
-        <div class="field"><label>Notes &amp; Tooling</label><textarea id="sr-notes" placeholder="libTAS / search / RL setup"></textarea></div>
-      `;
-    }
-    host.querySelectorAll("input,select,textarea").forEach(el => el.addEventListener("input", updatePreview));
-    updatePreview();
+  let subObj = {};
+  function updateSub() {
+    const v = id => (document.getElementById(id)?.value || "").trim();
+    if (sm === "game") subObj = { name: v("sg-name"), repo_url: v("sg-url"), category: v("sg-cat"), license_tier: v("sg-lt"), language_engine: v("sg-eng"), optimization_objective: v("sg-obj") };
+    else subObj = { game_id: v("sr-game"), level_id: v("sr-lvl"), commit_sha: v("sr-sha"), rng_seed: v("sr-seed"), final_score: v("sr-met"), determinism_hash: v("sr-hash") };
+    const missing = Object.entries(subObj).filter(([,val]) => !val).map(([k]) => k);
+    document.getElementById("sub-stat").innerHTML = missing.length ? `<span style="color:var(--red)">${missing.length} missing</span>` : `<span style="color:var(--green)">✓ ready</span>`;
+    document.getElementById("sub-out").textContent = sf === "json" ? JSON.stringify(subObj, null, 2) : Object.entries(subObj).map(([k,val]) => `${k}: ${JSON.stringify(val)}`).join("\n");
+    const tpl = sm === "game" ? "submit-game.yml" : "submit-run.yml";
+    document.getElementById("sub-gh").href = `https://github.com/${repoSlug}/issues/new?template=${tpl}&body=${encodeURIComponent("```json\n" + JSON.stringify(subObj, null, 2) + "\n```")}`;
   }
-
-  function toYaml(obj) {
-    return Object.entries(obj).map(([k,v]) => `${k}: ${JSON.stringify(v)}`).join("\n");
-  }
-
-  let lastPayload = {};
-  function updatePreview() {
-    let obj = {}, missing = [];
-    if (state.subMode === "game") {
-      const val = id => (document.getElementById(id)?.value || "").trim();
-      obj = {
-        name: val("sg-name"), repo_url: val("sg-url"), category: val("sg-cat"),
-        license_tier: val("sg-lt"), license_detail: val("sg-ld"), language_engine: val("sg-eng"),
-        genre: val("sg-genre"), optimization_objective: val("sg-obj"),
-        tas_replay_support: val("sg-rep"), determinism_notes: val("sg-det"),
-        spectator_appeal: parseInt(val("sg-app") || "3", 10), spectator_reason: val("sg-rsn"),
-      };
-      ["name","repo_url","license_detail","language_engine","genre","optimization_objective","tas_replay_support","determinism_notes","spectator_reason"]
-        .forEach(k => { if (!obj[k]) missing.push(k); });
-    } else {
-      const val = id => (document.getElementById(id)?.value || "").trim();
-      obj = {
-        game: val("sr-game"), commit_sha: val("sr-sha"), scenario: val("sr-scen"),
-        rng_seed: val("sr-seed"), metric: val("sr-met"), replay_ref: val("sr-ref"),
-        verifier_command: val("sr-cmd"), notes: val("sr-notes"),
-      };
-      ["game","commit_sha","scenario","rng_seed","metric","replay_ref","verifier_command"]
-        .forEach(k => { if (!obj[k]) missing.push(k); });
-    }
-    lastPayload = obj;
-    document.getElementById("sub-preview").textContent = state.subFmt === "json" ? JSON.stringify(obj, null, 2) : toYaml(obj);
-    const badge = document.getElementById("sub-valid-badge");
-    badge.innerHTML = missing.length
-      ? `<span class="err-msg">${missing.length} required field(s) missing</span>`
-      : `<span class="ok-msg">✓ Ready to submit</span>`;
-    const tpl = state.subMode === "game" ? "submit-game.yml" : "submit-run.yml";
-    const title = state.subMode === "game" ? `[Game]: ${obj.name || "New Game"}` : `[Run]: ${obj.game || "Game"} - ${obj.scenario || "Scenario"}`;
-    const body = "```json\n" + JSON.stringify(obj, null, 2) + "\n```";
-    document.getElementById("btn-gh-issue").href =
-      `https://github.com/${repoSlug}/issues/new?template=${tpl}&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-  }
-
-  document.getElementById("sub-mode-game").addEventListener("click", e => {
-    state.subMode = "game";
-    e.currentTarget.classList.add("active");
-    document.getElementById("sub-mode-run").classList.remove("active");
-    renderSubmitForm();
-  });
-  document.getElementById("sub-mode-run").addEventListener("click", e => {
-    state.subMode = "run";
-    e.currentTarget.classList.add("active");
-    document.getElementById("sub-mode-game").classList.remove("active");
-    renderSubmitForm();
-  });
-  document.getElementById("sub-fmt-json").addEventListener("click", e => {
-    state.subFmt = "json";
-    e.currentTarget.classList.add("active");
-    document.getElementById("sub-fmt-yaml").classList.remove("active");
-    updatePreview();
-  });
-  document.getElementById("sub-fmt-yaml").addEventListener("click", e => {
-    state.subFmt = "yaml";
-    e.currentTarget.classList.add("active");
-    document.getElementById("sub-fmt-json").classList.remove("active");
-    updatePreview();
-  });
-  document.getElementById("btn-copy").addEventListener("click", async () => {
-    const txt = document.getElementById("sub-preview").textContent;
-    try { await navigator.clipboard.writeText(txt); } catch {}
-    document.getElementById("sub-feedback").innerHTML = `<div class="ok-msg">Copied payload to clipboard.</div>`;
-  });
-  document.getElementById("btn-dl").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify(lastPayload, null, 2) + "\n"], { type: "application/json" });
+  document.getElementById("sm-game").onclick = e => { sm="game"; e.currentTarget.classList.add("active"); document.getElementById("sm-run").classList.remove("active"); renderSubForm(); };
+  document.getElementById("sm-run").onclick = e => { sm="run"; e.currentTarget.classList.add("active"); document.getElementById("sm-game").classList.remove("active"); renderSubForm(); };
+  document.getElementById("sf-json").onclick = e => { sf="json"; e.currentTarget.classList.add("active"); document.getElementById("sf-yaml").classList.remove("active"); updateSub(); };
+  document.getElementById("sf-yaml").onclick = e => { sf="yaml"; e.currentTarget.classList.add("active"); document.getElementById("sf-json").classList.remove("active"); updateSub(); };
+  document.getElementById("sub-copy").onclick = async () => { try { await navigator.clipboard.writeText(document.getElementById("sub-out").textContent); } catch {} };
+  document.getElementById("sub-dl").onclick = () => {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = state.subMode === "game" ? "game-submission.json" : "run-submission.json";
-    a.click();
-    URL.revokeObjectURL(a.href);
-  });
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(subObj, null, 2) + "\n"], { type: "application/json" }));
+    a.download = sm === "game" ? "game-submission.json" : "run-submission.json";
+    a.click(); URL.revokeObjectURL(a.href);
+  };
 
-  function renderLeaderboard() {
-    const lb = (BOOTSTRAP && BOOTSTRAP.leaderboard) || { entries: [] };
-    const entries = lb.entries || [];
-    const envIds = [...new Set(entries.map(e => e.game_id))];
-    const verifiedCount = entries.filter(e => e.verified_double_run).length;
-    document.getElementById("lb-kpi-grid").innerHTML = [
-      ["Verified Runs", entries.length, "Stored in submissions/runs/", "c-green"],
-      ["Runnable Envs", envIds.length, "Zero-ROM permissive Python", "c-blue"],
-      ["Double-Run Pass", entries.length ? `${verifiedCount}/${entries.length} (100%)` : "0/0", "Identical SHA-256 hash", "c-purple"],
-      ["Schema Version", lb.schema_version || "1.0", "replay.schema.json", "c-cyan"],
-    ].map(([l, v, sub, c]) =>
-      `<div class="kpi"><div class="label">${esc(l)}</div><div class="val ${c}">${esc(v)}</div><div class="sub">${esc(sub)}</div></div>`
-    ).join("");
-
-    // Baseline vs Solver comparison cards (inline SVG bars)
-    const compareHtml = envIds.map(gid => {
-      const grp = entries.filter(e => e.game_id === gid);
-      const base = grp.find(e => e.agent_tier === "baseline");
-      const solv = grp.find(e => e.agent_tier === "solver");
-      if (!base || !solv) return "";
-      const hib = solv.higher_is_better;
-      const labelNote = hib ? "higher is better" : "lower is better (unsolved penalized)";
-      const bVal = base.final_score, sVal = solv.final_score;
-      const maxV = Math.max(Math.abs(bVal), Math.abs(sVal), 1);
-      const bw = Math.max(4, (bVal / maxV) * 290);
-      const sw = Math.max(4, (sVal / maxV) * 290);
-      const fmtVal = (e) => e.game_id === "sokoban" && e.extra && e.extra.solved === false
-        ? `unsolved (${e.frames_or_moves}m)` : fmtNum(e.final_score);
-      return `<div class="chart-card">
-        <h3>${esc(gid)} — <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(labelNote)}</span></h3>
-        <svg viewBox="0 0 460 74">
-          <text x="0" y="18" fill="#8ea0bf" font-size="11.5">Baseline</text>
-          <rect x="78" y="6" width="290" height="16" rx="4" fill="#1e273a"/>
-          <rect x="78" y="6" width="${bw}" height="16" rx="4" fill="#f2cc60"/>
-          <text x="376" y="18" fill="#e6ecf5" font-size="11.5" font-family="monospace">${esc(fmtVal(base))}</text>
-          <text x="0" y="50" fill="#7ee787" font-size="11.5" font-weight="600">Solver</text>
-          <rect x="78" y="38" width="290" height="16" rx="4" fill="#1e273a"/>
-          <rect x="78" y="38" width="${sw}" height="16" rx="4" fill="#7ee787"/>
-          <text x="376" y="50" fill="#7ee787" font-size="11.5" font-family="monospace" font-weight="700">${esc(fmtVal(solv))}</text>
-        </svg>
-      </div>`;
-    }).join("");
-    document.getElementById("lb-compare-grid").innerHTML = compareHtml;
-
-    const tbody = document.getElementById("lb-tbody");
-    tbody.innerHTML = entries.map((e, i) => {
-      const scoreTxt = e.game_id === "sokoban" && e.extra && e.extra.solved === false
-        ? `unsolved (${fmtNum(e.final_score)})`
-        : `${fmtNum(e.final_score)} ${esc(e.game_id === "snake-8x8" ? "/ 64" : "")}`;
-      const tierPill = e.agent_tier === "solver"
-        ? `<span class="pill pill-perm">solver</span>`
-        : `<span class="pill pill-lang">baseline</span>`;
-      const hashShort = (e.determinism_hash || "").slice(0, 18) + "…";
-      return `<tr data-lb-idx="${i}">
-        <td><b>${esc(e.game_id)}</b></td>
-        <td style="font-family:var(--mono)">${esc(e.level_id)}</td>
-        <td>${esc(e.agent_id)}</td>
-        <td>${tierPill}</td>
-        <td style="font-family:var(--mono)"><b>${scoreTxt}</b></td>
-        <td style="font-family:var(--mono)">${fmtNum(e.frames_or_moves)}</td>
-        <td style="font-family:var(--mono)">${esc(e.rng_seed)}</td>
-        <td><span class="pill pill-perm" title="${esc(e.determinism_hash)}">✓ ${esc(hashShort)}</span></td>
-        <td><a href="../${esc(e.run_file)}" target="_blank" rel="noopener">JSON ↗</a></td>
-      </tr>`;
-    }).join("");
-  }
-
-  renderCatalog();
-  renderLeaderboard();
-  renderCharts();
-  renderSubmitForm();
+  renderGames();
+  renderScens();
+  renderSubForm();
+  if (curRun) selectRun(curRun); else renderRunList();
 })();
 </script>
 </body>
