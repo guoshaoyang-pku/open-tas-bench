@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_marble_race",
+  "commit_sha": "6597230afdd9bd9dcbf5cc9bdfbe4a62480c82ed",
+  "level_id": "seed42_m6_4m_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 240,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "select_release_slot",
+      "marble": "Alpha",
+      "from_slot": 0,
+      "to_slot": 3,
+      "x": 630.5
+    },
+    {
+      "tick": 75,
+      "type": "release_marble",
+      "marble": "Alpha",
+      "slot": 3,
+      "delay_s": 0.3125
+    }
+  ],
+  "final_score": 11.9375,
+  "frames_or_moves": 2865,
+  "metric_label": "finish_time_s (lower_is_better)",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:99cb34351ee9d91f2f71fdf5e2c3bffc8415387d2aa986767784393270d627bb",
+  "agent_id": "tas_release_search",
+  "verified_at": "2026-12-25T23:09:50.305Z",
+  "verified_double_run": true,
+  "notes": "thorvg/thorvg.demo.marblerace headless TS seed=42 modules=6 marbles=4 policy=tas 240Hz (finish_time_s=11.9375, rank=1/4, solved=true, slot=3, release_tick=75). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "thorvg/thorvg.demo.marblerace",
+    "license": "MIT",
+    "policy": "tas",
+    "course_id": "seed42_m6_4m",
+    "course_label": "smoke_6m",
+    "seed": 42,
+    "modules": 6,
+    "marble_count": 4,
+    "max_seconds": 90,
+    "solved": true,
+    "rank": 1,
+    "target_marble": "Alpha",
+    "original_slot": 0,
+    "chosen_slot": 3,
+    "release_tick": 75,
+    "action_events": 2,
+    "actions_sha256": "sha256:557690befd6adf4d93ab5f01eee9578e24e160d9b61fe3dc8e2e1baf609ec237",
+    "state_sha256": "sha256:9c6cb6d7eacc9ab046dd30080c11d64a8f280eaf8999f683fdbe54db345a8f16",
+    "search_evals": 159,
+    "baseline_finish_time_s": 16.225,
+    "baseline_rank": 3,
+    "speedup_s": 4.2875,
+    "elapsed_ms": 445,
+    "final_state": {
+      "course_seed": 42,
+      "modules": 6,
+      "course_height": 4689,
+      "finish_y": 4429,
+      "marble_count": 4,
+      "ticks": 2865,
+      "solved": true,
+      "target_name": "Alpha",
+      "target_slot_original": 0,
+      "target_slot_used": 3,
+      "release_tick": 75,
+      "target_finish_time_s": 11.9375,
+      "target_drop_to_finish_s": 11.625,
+      "target_rank": 1,
+      "target_best_y": 4431.222711,
+      "target_x": 433.49995,
+      "target_y": 4431.222711,
+      "target_vx": -90.832198,
+      "target_vy": 1096.243363,
+      "finished_count": 1,
+      "winner": {
+        "name": "Alpha",
+        "index": 0,
+        "time_s": 11.9375
+      },
+      "marbles": [
+        {
+          "index": 0,
+          "name": "Alpha",
+          "x": 433.49995,
+          "y": 4431.222711,
+          "best": 4431.222711,
+          "rank": 1,
+          "finished": true,
+          "finishTime": 11.9375
+        },
+        {
+          "index": 1,
+          "name": "Bravo",
+          "x": 282.147666,
+          "y": 3302.330203,
+          "best": 3302.330203,
+          "rank": 4,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 2,
+          "name": "Charlie",
+          "x": 413.065953,
+          "y": 3350.248008,
+          "best": 3350.248008,
+          "rank": 3,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 3,
+          "name": "Delta",
+          "x": 538.696111,
+          "y": 4213.721402,
+          "best": 4213.721402,
+          "rank": 2,
+          "finished": false,
+          "finishTime": null
+        }
+      ]
+    }
+  }
+}

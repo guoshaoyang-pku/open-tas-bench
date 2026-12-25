@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_dead_end",
+  "commit_sha": "bfb53a0d294fda94f32f255a8978122cfcbd11d1",
+  "level_id": "level_15",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    "down",
+    "down",
+    "down",
+    "right",
+    "right",
+    "right",
+    "left",
+    "down",
+    "down",
+    "right",
+    "up",
+    "right",
+    "right",
+    "up",
+    "up",
+    "right",
+    "right",
+    "right"
+  ],
+  "final_score": 18,
+  "frames_or_moves": 18,
+  "metric_label": "Moves (minimum moves to reach exit, lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:34c80db473442963693bfd71ec83953426cfbf66e4b4b643daa06b12e32aac45",
+  "agent_id": "dead_end_tas_astar",
+  "verified_at": "2026-12-25T23:12:00.582Z",
+  "verified_double_run": true,
+  "notes": "Upstream DeadEnd level #15 (hard: 15x14 mixed arrow puzzle, 28 reg + 5 arrow stones); unsolved (budget exceeded); 4485ms, 350000 expanded.",
+  "extra": {
+    "upstream_level_id": 15,
+    "tier": "hard",
+    "solved": false,
+    "optimal": false,
+    "moves": 18,
+    "pushes": 5,
+    "bumps": 0,
+    "expanded_nodes": 350000,
+    "budget_exceeded": true,
+    "final_ball": [
+      7,
+      19
+    ],
+    "exit": [
+      5,
+      19
+    ],
+    "actions_sha256": "sha256:e74d1e6a9098fd14b033660e79da1e3ec098df43d1fbd1bd75e894d50e2627d9",
+    "state_sha256": "sha256:07b4e791c3ca133e3665807e2b2c6f81b6d4f57e2737f7a15490547b55c6c697",
+    "solve_ms": 4485
+  }
+}

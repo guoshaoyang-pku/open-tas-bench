@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_marble_race",
+  "commit_sha": "6597230afdd9bd9dcbf5cc9bdfbe4a62480c82ed",
+  "level_id": "seed101_m9_short_6m_tas",
+  "rng_seed": 101,
+  "tick_rate_hz": 240,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "select_release_slot",
+      "marble": "Alpha",
+      "from_slot": 4,
+      "to_slot": 2,
+      "x": 324.333333
+    },
+    {
+      "tick": 129,
+      "type": "release_marble",
+      "marble": "Alpha",
+      "slot": 2,
+      "delay_s": 0.5375
+    }
+  ],
+  "final_score": 15.345833,
+  "frames_or_moves": 3683,
+  "metric_label": "finish_time_s (lower_is_better)",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:3721576d52094a310d7a9e74b5a6d458dd7baf5eccc882960cf605e136fc1459",
+  "agent_id": "tas_release_search",
+  "verified_at": "2026-12-25T23:09:51.162Z",
+  "verified_double_run": true,
+  "notes": "thorvg/thorvg.demo.marblerace headless TS seed=101 modules=9 marbles=6 policy=tas 240Hz (finish_time_s=15.345833, rank=1/6, solved=true, slot=2, release_tick=129). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "thorvg/thorvg.demo.marblerace",
+    "license": "MIT",
+    "policy": "tas",
+    "course_id": "seed101_m9_short_6m",
+    "course_label": "short_9m",
+    "seed": 101,
+    "modules": 9,
+    "marble_count": 6,
+    "max_seconds": 120,
+    "solved": true,
+    "rank": 1,
+    "target_marble": "Alpha",
+    "original_slot": 4,
+    "chosen_slot": 2,
+    "release_tick": 129,
+    "action_events": 2,
+    "actions_sha256": "sha256:f69c85b2744641e5d72d5504c2a2c55f9097722e7259b3b231926852629e7ec7",
+    "state_sha256": "sha256:d0dd638a23bfb454a928b7791671fc5e1a9d70a1e395d47609981e099a004612",
+    "search_evals": 189,
+    "baseline_finish_time_s": 16.704167,
+    "baseline_rank": 2,
+    "speedup_s": 1.358334,
+    "elapsed_ms": 854,
+    "final_state": {
+      "course_seed": 101,
+      "modules": 9,
+      "course_height": 6374,
+      "finish_y": 6114,
+      "marble_count": 6,
+      "ticks": 3683,
+      "solved": true,
+      "target_name": "Alpha",
+      "target_slot_original": 4,
+      "target_slot_used": 2,
+      "release_tick": 129,
+      "target_finish_time_s": 15.345833,
+      "target_drop_to_finish_s": 14.808333,
+      "target_rank": 1,
+      "target_best_y": 6114.709579,
+      "target_x": 393.31242,
+      "target_y": 6114.709579,
+      "target_vx": -61.334452,
+      "target_vy": 1098.288707,
+      "finished_count": 1,
+      "winner": {
+        "name": "Alpha",
+        "index": 0,
+        "time_s": 15.345833
+      },
+      "marbles": [
+        {
+          "index": 0,
+          "name": "Alpha",
+          "x": 393.31242,
+          "y": 6114.709579,
+          "best": 6114.709579,
+          "rank": 1,
+          "finished": true,
+          "finishTime": 15.345833
+        },
+        {
+          "index": 1,
+          "name": "Bravo",
+          "x": 404.440713,
+          "y": 5247.155143,
+          "best": 5330.709381,
+          "rank": 2,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 2,
+          "name": "Charlie",
+          "x": 605.037065,
+          "y": 4068.699375,
+          "best": 4068.699375,
+          "rank": 4,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 3,
+          "name": "Delta",
+          "x": 423.011625,
+          "y": 4791.31754,
+          "best": 4842.272114,
+          "rank": 3,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 4,
+          "name": "Echo",
+          "x": 664.436938,
+          "y": 3874.820245,
+          "best": 3874.820245,
+          "rank": 6,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 5,
+          "name": "Foxtrot",
+          "x": 634.522923,
+          "y": 3976.488997,
+          "best": 3976.488997,
+          "rank": 5,
+          "finished": false,
+          "finishTime": null
+        }
+      ]
+    }
+  }
+}

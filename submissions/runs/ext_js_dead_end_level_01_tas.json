@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_dead_end",
+  "commit_sha": "bfb53a0d294fda94f32f255a8978122cfcbd11d1",
+  "level_id": "level_01",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    "left",
+    "left",
+    "left",
+    "up",
+    "up",
+    "right",
+    "right",
+    "right",
+    "right",
+    "up",
+    "up",
+    "left",
+    "left",
+    "up"
+  ],
+  "final_score": 14,
+  "frames_or_moves": 14,
+  "metric_label": "Moves (minimum moves to reach exit, lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:336a0b1550b4ac4760ced7f0fb662733f5432dac410e5c7704ef37cd04a3282e",
+  "agent_id": "dead_end_tas_astar",
+  "verified_at": "2026-12-25T23:11:55.689Z",
+  "verified_double_run": true,
+  "notes": "Upstream DeadEnd level #1 (easy: 15x8 opener, 28 regular stones); exact optimal A*; 1ms, 39 expanded.",
+  "extra": {
+    "upstream_level_id": 1,
+    "tier": "easy",
+    "solved": true,
+    "optimal": true,
+    "moves": 14,
+    "pushes": 6,
+    "bumps": 0,
+    "expanded_nodes": 39,
+    "budget_exceeded": false,
+    "final_ball": [
+      7,
+      15
+    ],
+    "exit": [
+      7,
+      15
+    ],
+    "actions_sha256": "sha256:0fdedd2e5df27c04f7cfcbbc73f48c9870249c597965592fd9ee3aaa8ee6c4f0",
+    "state_sha256": "sha256:05d8bc01b6ca378d0860fd1286363eff418f19b39b3ea3eb0caa04787af0fe3a",
+    "solve_ms": 1
+  }
+}

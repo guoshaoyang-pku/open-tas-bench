@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_marble_race",
+  "commit_sha": "6597230afdd9bd9dcbf5cc9bdfbe4a62480c82ed",
+  "level_id": "seed9999_m26_epic_8m_tas",
+  "rng_seed": 9999,
+  "tick_rate_hz": 240,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "select_release_slot",
+      "marble": "Alpha",
+      "from_slot": 7,
+      "to_slot": 2,
+      "x": 254.75
+    },
+    {
+      "tick": 147,
+      "type": "release_marble",
+      "marble": "Alpha",
+      "slot": 2,
+      "delay_s": 0.6125
+    }
+  ],
+  "final_score": 36.420833,
+  "frames_or_moves": 8741,
+  "metric_label": "finish_time_s (lower_is_better)",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:e68850b788aaaea62a1a206a18027def08788575369e07b03deb6c9265624366",
+  "agent_id": "tas_release_search",
+  "verified_at": "2026-12-25T23:10:02.985Z",
+  "verified_double_run": true,
+  "notes": "thorvg/thorvg.demo.marblerace headless TS seed=9999 modules=26 marbles=8 policy=tas 240Hz (finish_time_s=36.420833, rank=1/8, solved=true, slot=2, release_tick=147). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "thorvg/thorvg.demo.marblerace",
+    "license": "MIT",
+    "policy": "tas",
+    "course_id": "seed9999_m26_epic_8m",
+    "course_label": "epic_26m",
+    "seed": 9999,
+    "modules": 26,
+    "marble_count": 8,
+    "max_seconds": 240,
+    "solved": true,
+    "rank": 1,
+    "target_marble": "Alpha",
+    "original_slot": 7,
+    "chosen_slot": 2,
+    "release_tick": 147,
+    "action_events": 2,
+    "actions_sha256": "sha256:31ead03cba20c7b81648d37150f7a9a4f696424029793b51757282da16fb28ac",
+    "state_sha256": "sha256:0ab92cf7d3d296be379e34dfa63dc96d64d5e1ad01ce426c7f67055224722b5d",
+    "search_evals": 243,
+    "baseline_finish_time_s": 44.545833,
+    "baseline_rank": 6,
+    "speedup_s": 8.125,
+    "elapsed_ms": 4154,
+    "final_state": {
+      "course_seed": 9999,
+      "modules": 26,
+      "course_height": 16263,
+      "finish_y": 16003,
+      "marble_count": 8,
+      "ticks": 8741,
+      "solved": true,
+      "target_name": "Alpha",
+      "target_slot_original": 7,
+      "target_slot_used": 2,
+      "release_tick": 147,
+      "target_finish_time_s": 36.420833,
+      "target_drop_to_finish_s": 35.808333,
+      "target_rank": 1,
+      "target_best_y": 16005.069169,
+      "target_x": 436.907922,
+      "target_y": 16005.069169,
+      "target_vx": -243.530813,
+      "target_vy": 838.817982,
+      "finished_count": 1,
+      "winner": {
+        "name": "Alpha",
+        "index": 0,
+        "time_s": 36.420833
+      },
+      "marbles": [
+        {
+          "index": 0,
+          "name": "Alpha",
+          "x": 436.907922,
+          "y": 16005.069169,
+          "best": 16005.069169,
+          "rank": 1,
+          "finished": true,
+          "finishTime": 36.420833
+        },
+        {
+          "index": 1,
+          "name": "Bravo",
+          "x": 66.665092,
+          "y": 13949.909649,
+          "best": 13949.909649,
+          "rank": 3,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 2,
+          "name": "Charlie",
+          "x": 342.116998,
+          "y": 14133.315043,
+          "best": 14133.315043,
+          "rank": 2,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 3,
+          "name": "Delta",
+          "x": 451.887416,
+          "y": 11306.128444,
+          "best": 11306.128444,
+          "rank": 8,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 4,
+          "name": "Echo",
+          "x": 675.501986,
+          "y": 13042.582655,
+          "best": 13042.582655,
+          "rank": 4,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 5,
+          "name": "Foxtrot",
+          "x": 382.26029,
+          "y": 12208.928167,
+          "best": 12228.239171,
+          "rank": 5,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 6,
+          "name": "Golf",
+          "x": 344.078811,
+          "y": 12153.034841,
+          "best": 12226.778552,
+          "rank": 6,
+          "finished": false,
+          "finishTime": null
+        },
+        {
+          "index": 7,
+          "name": "Hotel",
+          "x": 374.183611,
+          "y": 12175.133103,
+          "best": 12214.02617,
+          "rank": 7,
+          "finished": false,
+          "finishTime": null
+        }
+      ]
+    }
+  }
+}

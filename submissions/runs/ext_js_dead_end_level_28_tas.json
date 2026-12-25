@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_dead_end",
+  "commit_sha": "bfb53a0d294fda94f32f255a8978122cfcbd11d1",
+  "level_id": "level_28",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    "right",
+    "right",
+    "right",
+    "down",
+    "right",
+    "right",
+    "up",
+    "up",
+    "right",
+    "right",
+    "up",
+    "right",
+    "right",
+    "down",
+    "right",
+    "down",
+    "right",
+    "right",
+    "up",
+    "up",
+    "right",
+    "up"
+  ],
+  "final_score": 22,
+  "frames_or_moves": 22,
+  "metric_label": "Moves (minimum moves to reach exit, lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:93ab8ce83225880d2ad40233998ecf6d85268e4d3af5b38872201eec8a291e3d",
+  "agent_id": "dead_end_tas_astar",
+  "verified_at": "2026-12-25T23:12:05.785Z",
+  "verified_double_run": true,
+  "notes": "Upstream DeadEnd level #28 (expert: 18x14 arrow-majority gauntlet, 17 reg + 21 arrow stones); unsolved (budget exceeded); 5201ms, 350000 expanded.",
+  "extra": {
+    "upstream_level_id": 28,
+    "tier": "expert",
+    "solved": false,
+    "optimal": false,
+    "moves": 22,
+    "pushes": 5,
+    "bumps": 0,
+    "expanded_nodes": 350000,
+    "budget_exceeded": true,
+    "final_ball": [
+      11,
+      22
+    ],
+    "exit": [
+      10,
+      23
+    ],
+    "actions_sha256": "sha256:e0fc215215af2c3ebb0461d3a427d20694d6eead6405952224d5766f8fb74134",
+    "state_sha256": "sha256:bd07c5c6d3a2494747b0cb2f5fcff383baa5b9fb9332c96b126d36f1c3b423e5",
+    "solve_ms": 5201
+  }
+}
