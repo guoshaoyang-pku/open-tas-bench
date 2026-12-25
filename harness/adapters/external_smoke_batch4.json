@@ -1,0 +1,345 @@
+{
+  "generated_at": "2026-12-25T16:31:00+08:00",
+  "batch": 4,
+  "clone_root": "/tmp/open-tas-ext-batch4",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "3.14.7 (/opt/homebrew/bin/python3)",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "npm": "11.16.0",
+      "clang": "/usr/bin/clang",
+      "gcc": "/usr/bin/gcc",
+      "g++": "/usr/bin/g++",
+      "make": "/usr/bin/make",
+      "sdl2-config": "/opt/homebrew/bin/sdl2-config",
+      "dotnet": "/usr/bin/dotnet",
+      "java": "stub_only (/usr/bin/java - Unable to locate a Java Runtime)",
+      "javac": "stub_only (/usr/bin/javac - Unable to locate a Java Runtime)",
+      "mvn": null,
+      "gradle": null,
+      "ant": null,
+      "cmake": null,
+      "pkg-config": null,
+      "cargo": null,
+      "rustc": null,
+      "go": null,
+      "lua": null,
+      "love": null,
+      "godot": null,
+      "emcc": null
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "excluded_batch3_repos": [
+    "jakesgordon/javascript-racer",
+    "jakesgordon/javascript-tetris",
+    "phoboslab/underrun",
+    "dmcinnes/HTML5-Asteroids",
+    "Fragsurf/airaccel",
+    "nullpomino/nullpomino"
+  ],
+  "repos": [
+    {
+      "repo": "taniarascia/sokoban",
+      "url": "https://github.com/taniarascia/sokoban",
+      "language": "JavaScript",
+      "genre": "Clean Browser Sokoban",
+      "stars_in_catalog": 91,
+      "commit_sha": "23ee71c46566506d85445130c78dfae2b6347792",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "minimal document.querySelector('canvas') 2D context stub for headless runs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 4/4 .js files",
+        "rng_timer_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed via ES module import of Sokoban.js with stubbed document.querySelector('canvas') 2D context, stepping move(findPlayerCoords(), dir)",
+        "run1_seqA": {
+          "moves": ["right", "right", "down", "right", "down"],
+          "player": { "x": 5, "y": 4 },
+          "sha256": "590c9e4382e2a773bd9fdfa6444446eff5cfbaf3073ef9ed55f6744cabffc840"
+        },
+        "run2_seqA": {
+          "moves": ["right", "right", "down", "right", "down"],
+          "player": { "x": 5, "y": 4 },
+          "sha256": "590c9e4382e2a773bd9fdfa6444446eff5cfbaf3073ef9ed55f6744cabffc840"
+        },
+        "run3_seqB": {
+          "moves": ["left", "right", "right"],
+          "player": { "x": 3, "y": 2 },
+          "sha256": "c6e37c8147c94a80b8e06ac99cfe1e0d80a82a3ca906e96476360e2f841e753e"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Zero RNG, clock, rAF, or timer usage anywhere in repo. Pure discrete grid state machine; ideal instant headless TAS puzzle adapter.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jakesgordon/javascript-breakout",
+      "url": "https://github.com/jakesgordon/javascript-breakout",
+      "language": "JavaScript",
+      "genre": "Classic Brick-Breaker",
+      "stars_in_catalog": 78,
+      "commit_sha": "eed59e2affa9423b93d2ac8ff93061bb88b33284",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "minimal DOM/Canvas/soundManager stubs for headless runs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 7/7 .js files",
+        "rng_timer_scan": {
+          "math_random": 1,
+          "date_now": 5,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 31,
+          "notes": "Math.random at game.js:320; game Date.now at game.js:332 (remaining 4 are inside bundled soundmanager2)"
+        },
+        "headless_vm_test": "Passed in Node VM loading game.js, breakout.js, levels.js with stubbed DOM/Canvas/soundManager, seeded LCG, fixed dt=1/60s, 300 steps after ball.launchNow()",
+        "run1_seed42_seqA": {
+          "score": 75,
+          "lives": 2,
+          "paddle_x": 110,
+          "ball_x": 152,
+          "ball_y": 396.8,
+          "ball_dx": 0,
+          "ball_dy": 0,
+          "numbricks": 30,
+          "numhits": 1,
+          "sha256": "8144384f385f275fa398e88f515a27e147d15a2a5c4a3034e5391cbf7d4bc73a"
+        },
+        "run2_seed42_seqA": {
+          "score": 75,
+          "lives": 2,
+          "paddle_x": 110,
+          "ball_x": 152,
+          "ball_y": 396.8,
+          "ball_dx": 0,
+          "ball_dy": 0,
+          "numbricks": 30,
+          "numhits": 1,
+          "sha256": "8144384f385f275fa398e88f515a27e147d15a2a5c4a3034e5391cbf7d4bc73a"
+        },
+        "run3_seed99_seqB": {
+          "score": 75,
+          "lives": 2,
+          "paddle_x": 446,
+          "ball_x": 488,
+          "ball_y": 396.8,
+          "ball_dx": 0,
+          "ball_dy": 0,
+          "numbricks": 30,
+          "numhits": 1,
+          "sha256": "bfa67be7d253807bedb912b7a021e2ee81d8347f097073beb1f3698c75a5ac1c"
+        },
+        "det_match_same_seed_input": true,
+        "diverged_diff_seed_input": true
+      },
+      "determinism_notes": "Same Game/update(dt) architecture as javascript-racer and javascript-tetris. Deterministic under fixed dt=1/60s, seeded Math.random, and virtualized Date.now; requires soundManager stub and court.reset(0)/court.resize()/ball.reset({launch:false})/ball.launchNow() initialization.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "ghewgill/puzzles",
+      "url": "https://github.com/ghewgill/puzzles",
+      "language": "C",
+      "genre": "40+ Classic Logic Puzzles Collection",
+      "stars_in_catalog": 228,
+      "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+      "license_file": "LICENCE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (/usr/bin/clang)",
+        "make (/usr/bin/make)"
+      ],
+      "host_deps_missing": [
+        "GTK/Cocoa frontend (not needed for headless STANDALONE_SOLVER or nullfe.c builds)"
+      ],
+      "smoke_status": "pass_native_build_and_deterministic",
+      "smoke_details": {
+        "compile_cmd": "clang -O2 -DSTANDALONE_SOLVER -o /tmp/open-tas-ext-batch4/puzzles_lightup_solver lightup.c random.c malloc.c misc.c dsf.c combi.c nullfe.c -lm",
+        "binary_size": "89K (Darwin arm64)",
+        "c_files_count": 66,
+        "h_files_count": 18,
+        "run1_puzzleA": {
+          "game_id": "3x3:c1aBa2a",
+          "exit_code": 0,
+          "sha256": "957a24a5ca06ab3a4954333ccc31f57f0842aef7d242fd7300e2423b257149f7"
+        },
+        "run2_puzzleA": {
+          "game_id": "3x3:c1aBa2a",
+          "exit_code": 0,
+          "sha256": "957a24a5ca06ab3a4954333ccc31f57f0842aef7d242fd7300e2423b257149f7"
+        },
+        "run3_puzzleB": {
+          "game_id": "3x3:a2aBa1c",
+          "exit_code": 0,
+          "sha256": "51dab5e32611b15ad7d626ea6472a1b5662e24cdf9f55fced1d0ef401f246476"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Native C core decoupled via nullfe.c and built-in random.c. Standalone solver compiles with zero external dependencies beyond libm and produces bit-identical ASCII solutions.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "patorjk/JavaScript-Snake",
+      "url": "https://github.com/patorjk/JavaScript-Snake",
+      "language": "JavaScript",
+      "genre": "Classic Grid Snake",
+      "stars_in_catalog": 598,
+      "commit_sha": "3243086c0badb4b4c6bedfe6d95d5a52a7caaa88",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0",
+        "npm 11.16.0"
+      ],
+      "host_deps_missing": [
+        "DOM/CSS element stubs (or headless Chromium) for snake.js board rendering",
+        "node_modules (parcel) only if bundling"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 3/3 .js files (src/js/snake.js, src/js/init.js, src/js/ai-init.js)",
+        "rng_timer_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 4,
+          "notes": "Math.random at src/js/snake.js:634; setTimeout/setInterval at src/js/snake.js:242,405,457,470"
+        },
+        "core_lines": "src/js/snake.js (1,606 lines)",
+        "ai_example_present": true
+      },
+      "determinism_notes": "Only 1 Math.random() call (food placement) and 0 Date.now()/performance.now()/rAF calls. Uses 4 DOM timers and DOM div blocks; ships with src/ai-example.html and src/js/ai-init.js.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "iamkun/tower_game",
+      "url": "https://github.com/iamkun/tower_game",
+      "language": "JavaScript",
+      "genre": "Precision Block-Stacking Game",
+      "stars_in_catalog": 1623,
+      "commit_sha": "c6fa84afe179b661fa71cf7cc8788d0c47ca2875",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "license_note": "Root LICENSE is MIT (2018 BMQB, Inc); package.json contains boilerplate ISC.",
+      "host_deps_available": [
+        "node v26.3.0",
+        "npm 11.16.0"
+      ],
+      "host_deps_missing": [
+        "node_modules (cooljs, webpack 4, babel-loader)"
+      ],
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 13/13 .js files",
+        "rng_timer_scan": {
+          "math_random": 1,
+          "date_now": 1,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1,
+          "notes": "Math.random at src/cloud.js:8 (decorative clouds); Date.now/timer in vendored assets/zepto-1.1.6.min.js:2; hardMode rope height calls engine.utils.random in src/utils.js"
+        },
+        "src_modules": [
+          "animateFuncs.js",
+          "background.js",
+          "block.js",
+          "cloud.js",
+          "constant.js",
+          "flight.js",
+          "hook.js",
+          "index.js",
+          "line.js",
+          "tutorial.js",
+          "utils.js"
+        ]
+      },
+      "determinism_notes": "Core swing/land/drop velocity equations and scoring rules in src/utils.js are pure deterministic functions of (successCount, time). Only decorative clouds call Math.random(); hardMode calls engine.utils.random.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "js13kGames/13th-floor",
+      "url": "https://github.com/js13kGames/13th-floor",
+      "language": "TypeScript",
+      "genre": "js13k Minimalist Action/Puzzle",
+      "stars_in_catalog": 47,
+      "commit_sha": "21c2274be34e97c309db0d396f4caf56fbd5f270",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0 (native TS type-stripping)",
+        "npm 11.16.0"
+      ],
+      "host_deps_missing": [
+        "node_modules (vite, typescript, roadroller, etc.)",
+        "WebGL/DOM stubs or headless Chromium"
+      ],
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 43/44 .ts/.js files (only ambient src/vite-game.d.ts failed as expected under Node type-stripping)",
+        "rng_timer_scan": {
+          "math_random": 14,
+          "date_now": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 6,
+          "notes": "Math.random across ai-nav-points.ts etc.; rAF at src/index.ts:30; timers in vite.config.ts, game.state.ts, enemy-ai.ts"
+        },
+        "subsystems": [
+          "src/core/first-person-player.ts",
+          "src/core/controls.ts",
+          "src/core/state-machine.ts",
+          "src/engine/physics/surface-collision.ts",
+          "src/ai/enemy-ai.ts",
+          "src/ai/ai-nav-points.ts"
+        ]
+      },
+      "determinism_notes": "Zero Date.now() or performance.now() calls; single requestAnimationFrame loop in src/index.ts. 14 Math.random() calls and 5 gameplay timers would need seeding/virtualization alongside WebGL stubs or headless Chromium.",
+      "integration_effort": "medium"
+    }
+  ]
+}
