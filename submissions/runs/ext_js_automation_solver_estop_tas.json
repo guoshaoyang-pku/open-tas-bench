@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "estop",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "X1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "contact-no",
+      "device": "X2"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 3,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 0,
+      "row": 1,
+      "col": 0,
+      "type": "contact-no",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 5,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:aaa7a33a5a5c0ab1466176690620168f17338676c818ac9a835202efa4d5f0a6",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.735Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Emergency Stop (easy, basics) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 3,
+    "puzzle_title": "Emergency Stop",
+    "puzzle_difficulty": "easy",
+    "puzzle_category": "basics",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 1,
+    "total_rungs": 1,
+    "total_instructions": 5,
+    "total_contacts": 4,
+    "total_coils": 1,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 2,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 1450,
+    "total_ticks": 29,
+    "scenarios_passed": 3,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Normal run with healthy E-Stop",
+        "passed": true,
+        "elapsed_ms": 450,
+        "steps_passed": 3,
+        "steps_total": 3
+      },
+      {
+        "name": "E-Stop drops the motor and blocks restart",
+        "passed": true,
+        "elapsed_ms": 650,
+        "steps_passed": 5,
+        "steps_total": 5
+      },
+      {
+        "name": "Runs again after E-Stop reset",
+        "passed": true,
+        "elapsed_ms": 350,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:8313557e8993c2bbf6d9f83844819a18b21c5dfdc2503a3bec84cbad808d3e47",
+    "run1_elapsed_ms": 0.13,
+    "double_run_elapsed_ms": 0.4,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 2,
+        "cols": 4,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "contact-nc",
+              "device": "X1"
+            },
+            {
+              "type": "contact-no",
+              "device": "X2"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ],
+          [
+            {
+              "type": "contact-no",
+              "device": "Y0"
+            },
+            null,
+            null,
+            null
+          ]
+        ],
+        "vlinks": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 1
+          }
+        ],
+        "comment": "seal-in with stop & NC e-stop"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

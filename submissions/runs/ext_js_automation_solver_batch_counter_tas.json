@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "batch-counter",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "counter",
+      "device": "C0",
+      "preset": 5
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "C0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X1"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 1,
+      "type": "coil-reset",
+      "device": "C0"
+    }
+  ],
+  "frames_or_moves": 6,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ddb64053e94bc7f2a7d7457829a8680891705e4a0ecd0e41091b4758d74a1c42",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.750Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Batch Counter (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 5,
+    "puzzle_title": "Batch Counter",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 3,
+    "total_rungs": 3,
+    "total_instructions": 6,
+    "total_contacts": 3,
+    "total_coils": 2,
+    "total_timers": 0,
+    "total_counters": 1,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 2800,
+    "total_ticks": 56,
+    "scenarios_passed": 2,
+    "scenarios_total": 2,
+    "scenarios": [
+      {
+        "name": "Fifth part latches BATCH FULL",
+        "passed": true,
+        "elapsed_ms": 1200,
+        "steps_passed": 11,
+        "steps_total": 11
+      },
+      {
+        "name": "Reset clears the count",
+        "passed": true,
+        "elapsed_ms": 1600,
+        "steps_passed": 16,
+        "steps_total": 16
+      }
+    ],
+    "actions_sha256": "sha256:94fdaa09b5a00b57f42b3524281d95bbb6f657605dfceb4044d4a901fa1b9cba",
+    "run1_elapsed_ms": 0.18,
+    "double_run_elapsed_ms": 0.5,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "counter",
+              "device": "C0",
+              "preset": 5
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "count 5 parts"
+      },
+      {
+        "id": "r1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "C0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "batch full lamp"
+      },
+      {
+        "id": "r2",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X1"
+            },
+            {
+              "type": "coil-reset",
+              "device": "C0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "reset counter"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

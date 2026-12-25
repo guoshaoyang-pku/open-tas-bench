@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "flasher",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "T1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "timer",
+      "device": "T0",
+      "preset": 10
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "T0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "timer",
+      "device": "T1",
+      "preset": 10
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "T0"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 2,
+      "type": "coil-out",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 7,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:85b1694c2cdb84a13f359c86fde75b434164b3ee70185d52d8149d3acf619a8b",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.773Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hazard Flasher (hard, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 7,
+    "puzzle_title": "Hazard Flasher",
+    "puzzle_difficulty": "hard",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 4,
+    "total_rungs": 3,
+    "total_instructions": 7,
+    "total_contacts": 4,
+    "total_coils": 1,
+    "total_timers": 2,
+    "total_counters": 0,
+    "total_wires": 1,
+    "total_vlinks": 0,
+    "pruned_elements": 1,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 5900,
+    "total_ticks": 118,
+    "scenarios_passed": 2,
+    "scenarios_total": 2,
+    "scenarios": [
+      {
+        "name": "Beacon flashes while enabled",
+        "passed": true,
+        "elapsed_ms": 3500,
+        "steps_passed": 4,
+        "steps_total": 4
+      },
+      {
+        "name": "Disabled beacon stays dark",
+        "passed": true,
+        "elapsed_ms": 2400,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:34221fcffc4dc08df487c94baa0526ac243acd6d48fbae219fb4db74070b8daa",
+    "run1_elapsed_ms": 0.2,
+    "double_run_elapsed_ms": 0.38,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 1,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "contact-nc",
+              "device": "T1"
+            },
+            {
+              "type": "timer",
+              "device": "T0",
+              "preset": 10
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "on-phase timer"
+      },
+      {
+        "id": "r1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "T0"
+            },
+            {
+              "type": "timer",
+              "device": "T1",
+              "preset": 10
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "off-phase timer"
+      },
+      {
+        "id": "r2",
+        "rows": 1,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "contact-nc",
+              "device": "T0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "hazard beacon output"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

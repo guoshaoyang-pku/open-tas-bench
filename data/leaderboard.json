@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T21:27:51+00:00",
-  "total_runs": 1723,
-  "total_envs": 427,
+  "generated_at": "2026-12-25T21:38:00+00:00",
+  "total_runs": 1785,
+  "total_envs": 433,
   "skipped_runs": 2,
   "entries": [
     {
@@ -18734,6 +18734,630 @@
         "action_encoding": "5-bit mask: bit0=W bit1=S bit2=A bit3=D bit4=Space"
       },
       "action_count": 16564
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_boxxle1_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "boxxle1_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 117,
+      "frames_or_moves": 117,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:60526912a8c454440ad915661eed1b4cfb041a59b7801b2b0f3980e0449a97e7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Boxxle-1, map=2-1_Sokoban-Boxxle-1-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "2-1_Sokoban-Boxxle-1-1.txt",
+        "collection": "Boxxle-1",
+        "map_sha256": "sha256:26c39a18595e95b849e7646c1bdce416a7e8f8b5bfed15f621830d30ceba9fc4",
+        "width": 9,
+        "height": 9,
+        "boxes": 3,
+        "solved": true,
+        "moves": 117,
+        "pushes": 31,
+        "boxes_on_goal": 3,
+        "total_boxes": 3,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.404,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 117
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_boxxle1_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "boxxle1_001",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 89,
+      "frames_or_moves": 89,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:4f847e3923f6ce806029005ea57efec63465f0d304c6c527ddd509f48e9ce92d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Boxxle-1, map=2-1_Sokoban-Boxxle-1-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "2-1_Sokoban-Boxxle-1-1.txt",
+        "collection": "Boxxle-1",
+        "map_sha256": "sha256:26c39a18595e95b849e7646c1bdce416a7e8f8b5bfed15f621830d30ceba9fc4",
+        "width": 9,
+        "height": 9,
+        "boxes": 3,
+        "solved": true,
+        "moves": 89,
+        "pushes": 31,
+        "boxes_on_goal": 3,
+        "total_boxes": 3,
+        "exact_optimal": true,
+        "expanded_nodes": 4320,
+        "solve_ms": 1.381,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 89
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_micro_cosmos_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "micro_cosmos_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 67,
+      "frames_or_moves": 67,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:c6d5f44f6dbb18e049b21ab7dc97652c6b552c4806d79cbbe1aba2085a6de41e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Micro-Cosmos, map=5-1_Sokoban-Micro-Cosmos-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "5-1_Sokoban-Micro-Cosmos-1.txt",
+        "collection": "Micro-Cosmos",
+        "map_sha256": "sha256:2888dd1dead0d4ae6a33da57222a020099b52c2bd417d54d7a95e822233318f5",
+        "width": 9,
+        "height": 7,
+        "boxes": 4,
+        "solved": true,
+        "moves": 67,
+        "pushes": 17,
+        "boxes_on_goal": 4,
+        "total_boxes": 4,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.845,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 67
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_micro_cosmos_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "micro_cosmos_001",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 49,
+      "frames_or_moves": 49,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:0a57c164393e04a88f18b4ebcf50ebe6259fdf947ef4e90d51bbaccc6782961c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Micro-Cosmos, map=5-1_Sokoban-Micro-Cosmos-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "5-1_Sokoban-Micro-Cosmos-1.txt",
+        "collection": "Micro-Cosmos",
+        "map_sha256": "sha256:2888dd1dead0d4ae6a33da57222a020099b52c2bd417d54d7a95e822233318f5",
+        "width": 9,
+        "height": 7,
+        "boxes": 4,
+        "solved": true,
+        "moves": 49,
+        "pushes": 13,
+        "boxes_on_goal": 4,
+        "total_boxes": 4,
+        "exact_optimal": true,
+        "expanded_nodes": 11136,
+        "solve_ms": 3.489,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 49
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 33,
+      "frames_or_moves": 33,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:ee727547c6ff5fbcc998477bf1d6c86dd67b31239353fff44918ec869042895b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-1_Sokoban-Microban-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-1_Sokoban-Microban-1.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:ce49431dee9df829fcef24dd2aba761d99db7de51d00fa61670ccf2feb74eea7",
+        "width": 6,
+        "height": 7,
+        "boxes": 2,
+        "solved": true,
+        "moves": 33,
+        "pushes": 8,
+        "boxes_on_goal": 2,
+        "total_boxes": 2,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.836,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 33
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_001",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 33,
+      "frames_or_moves": 33,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:ee727547c6ff5fbcc998477bf1d6c86dd67b31239353fff44918ec869042895b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-1_Sokoban-Microban-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-1_Sokoban-Microban-1.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:ce49431dee9df829fcef24dd2aba761d99db7de51d00fa61670ccf2feb74eea7",
+        "width": 6,
+        "height": 7,
+        "boxes": 2,
+        "solved": true,
+        "moves": 33,
+        "pushes": 8,
+        "boxes_on_goal": 2,
+        "total_boxes": 2,
+        "exact_optimal": true,
+        "expanded_nodes": 139,
+        "solve_ms": 0.504,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 33
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_004_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_004",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 23,
+      "frames_or_moves": 23,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:28acb0adffa7869f76b603937ce8992d8009da4abdf8156e69a80baa6e04a924",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-4_Sokoban-Microban-4.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-4_Sokoban-Microban-4.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:c0194a5a66e9a1efe3458f5ae06658ff538fa4948c423250a69fc84fbb7db7e6",
+        "width": 8,
+        "height": 6,
+        "boxes": 3,
+        "solved": true,
+        "moves": 23,
+        "pushes": 7,
+        "boxes_on_goal": 3,
+        "total_boxes": 3,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.529,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 23
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_004_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_004",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 23,
+      "frames_or_moves": 23,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:28acb0adffa7869f76b603937ce8992d8009da4abdf8156e69a80baa6e04a924",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-4_Sokoban-Microban-4.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-4_Sokoban-Microban-4.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:c0194a5a66e9a1efe3458f5ae06658ff538fa4948c423250a69fc84fbb7db7e6",
+        "width": 8,
+        "height": 6,
+        "boxes": 3,
+        "solved": true,
+        "moves": 23,
+        "pushes": 7,
+        "boxes_on_goal": 3,
+        "total_boxes": 3,
+        "exact_optimal": true,
+        "expanded_nodes": 454,
+        "solve_ms": 0.572,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 23
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_011_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_011",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 86,
+      "frames_or_moves": 86,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:f16e948ae8fe8989919bb52cb46ca22d6242153004d0cabed00c84355d125cd4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-11_Sokoban-Microban-11.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-11_Sokoban-Microban-11.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:f30a7996998c87169fa5a1a52062d371dc5ad3dfb7ed855d839a04d95da48359",
+        "width": 9,
+        "height": 8,
+        "boxes": 2,
+        "solved": true,
+        "moves": 86,
+        "pushes": 16,
+        "boxes_on_goal": 2,
+        "total_boxes": 2,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.467,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 86
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_microban_011_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "microban_011",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 78,
+      "frames_or_moves": 78,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:c14fdb9b8b0d4bf09d3e1be63b34244b42b810dd59b6ee8cdc84e979854cd242",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Microban, map=25-11_Sokoban-Microban-11.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "25-11_Sokoban-Microban-11.txt",
+        "collection": "Microban",
+        "map_sha256": "sha256:f30a7996998c87169fa5a1a52062d371dc5ad3dfb7ed855d839a04d95da48359",
+        "width": 9,
+        "height": 8,
+        "boxes": 2,
+        "solved": true,
+        "moves": 78,
+        "pushes": 16,
+        "boxes_on_goal": 2,
+        "total_boxes": 2,
+        "exact_optimal": true,
+        "expanded_nodes": 1557,
+        "solve_ms": 0.773,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 78
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_mini_cosmos_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "mini_cosmos_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 37,
+      "frames_or_moves": 37,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:2528eb5709a6c13074ca6739dd68a8f11026445731741646b62a401c02b72c1c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Mini-Cosmos, map=4-1_Sokoban-Mini-Cosmos-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "4-1_Sokoban-Mini-Cosmos-1.txt",
+        "collection": "Mini-Cosmos",
+        "map_sha256": "sha256:e4d2499bed66b13394034e9abbbdc6a64a46362561254c5fbe7426f0cb6dd043",
+        "width": 8,
+        "height": 8,
+        "boxes": 1,
+        "solved": true,
+        "moves": 37,
+        "pushes": 6,
+        "boxes_on_goal": 1,
+        "total_boxes": 1,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.312,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 37
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_mini_cosmos_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "mini_cosmos_001",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 37,
+      "frames_or_moves": 37,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:2528eb5709a6c13074ca6739dd68a8f11026445731741646b62a401c02b72c1c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Mini-Cosmos, map=4-1_Sokoban-Mini-Cosmos-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "4-1_Sokoban-Mini-Cosmos-1.txt",
+        "collection": "Mini-Cosmos",
+        "map_sha256": "sha256:e4d2499bed66b13394034e9abbbdc6a64a46362561254c5fbe7426f0cb6dd043",
+        "width": 8,
+        "height": 8,
+        "boxes": 1,
+        "solved": true,
+        "moves": 37,
+        "pushes": 6,
+        "boxes_on_goal": 1,
+        "total_boxes": 1,
+        "exact_optimal": true,
+        "expanded_nodes": 154,
+        "solve_ms": 0.533,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 37
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_original_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "original_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 267,
+      "frames_or_moves": 267,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:b312de2efbb7d5e76e95b8cc792a7e5d0b9804f2dcb731c2199ae139c1900afe",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Original-and-Extra, map=1-1_Sokoban-Original-and-Extra-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "1-1_Sokoban-Original-and-Extra-1.txt",
+        "collection": "Original-and-Extra",
+        "map_sha256": "sha256:489efea3b940fb5ea529e5f8eab1250b73ab91c7a0da952e9cdec5e219ddd142",
+        "width": 19,
+        "height": 11,
+        "boxes": 6,
+        "solved": true,
+        "moves": 267,
+        "pushes": 99,
+        "boxes_on_goal": 6,
+        "total_boxes": 6,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 3.325,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 267
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_original_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "original_001",
+      "agent_id": "upstream_super_c11",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 259,
+      "frames_or_moves": 259,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:a2b66dce666355315292c8f615f93900fa9f99b7f8722058b054809762525ed4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=Original-and-Extra, map=1-1_Sokoban-Original-and-Extra-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "1-1_Sokoban-Original-and-Extra-1.txt",
+        "collection": "Original-and-Extra",
+        "map_sha256": "sha256:489efea3b940fb5ea529e5f8eab1250b73ab91c7a0da952e9cdec5e219ddd142",
+        "width": 19,
+        "height": 11,
+        "boxes": 6,
+        "solved": true,
+        "moves": 259,
+        "pushes": 97,
+        "boxes_on_goal": 6,
+        "total_boxes": 6,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 0.573,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 259
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_tbox_001_baseline.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "tbox_001",
+      "agent_id": "baseline_portfolio_cpp20",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 288,
+      "frames_or_moves": 288,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:bf7be066d15f996f712666e2b847d55f0746a0f846d106bf502f5639e2755aab",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=TBox, map=100-1_Sokoban-TBox-1.txt, variant=baseline.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "100-1_Sokoban-TBox-1.txt",
+        "collection": "TBox",
+        "map_sha256": "sha256:533b787718e2008d191c6fa0c5543838e7499f11d97f6bb748337278403f7bde",
+        "width": 10,
+        "height": 9,
+        "boxes": 4,
+        "solved": true,
+        "moves": 288,
+        "pushes": 54,
+        "boxes_on_goal": 4,
+        "total_boxes": 4,
+        "exact_optimal": false,
+        "expanded_nodes": 0,
+        "solve_ms": 2.976,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 288
+    },
+    {
+      "run_file": "submissions/runs/ext_cpp_amanekai_sokoban_tbox_001_tas_opt.json",
+      "game_id": "ext_cpp_amanekai_sokoban",
+      "level_id": "tbox_001",
+      "agent_id": "tas_astar_exact_opt",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 210,
+      "frames_or_moves": 210,
+      "metric_label": "moves_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:8d6c3b3449ca59f73cd22ebdc1e335c1a853b74d75bc8063d3aa7371e4430422",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:04Z",
+      "notes": "AmaneKai/sokoban-solver (3259709e, MIT solver code; maps from respective authors); collection=TBox, map=100-1_Sokoban-TBox-1.txt, variant=tas_opt.",
+      "extra": {
+        "upstream_repo": "https://github.com/AmaneKai/sokoban-solver",
+        "upstream_commit": "3259709e92481386f7f5cba99cb5350255b400ce",
+        "upstream_map_file": "100-1_Sokoban-TBox-1.txt",
+        "collection": "TBox",
+        "map_sha256": "sha256:533b787718e2008d191c6fa0c5543838e7499f11d97f6bb748337278403f7bde",
+        "width": 10,
+        "height": 9,
+        "boxes": 4,
+        "solved": true,
+        "moves": 210,
+        "pushes": 54,
+        "boxes_on_goal": 4,
+        "total_boxes": 4,
+        "exact_optimal": true,
+        "expanded_nodes": 131433,
+        "solve_ms": 42.511,
+        "double_run_hash_match": true,
+        "cpp_python_replay_match": true,
+        "action_encoding": "canonical Sokoban moves: u/d/l/r (walk), U/D/L/R (push)"
+      },
+      "action_count": 210
     },
     {
       "run_file": "submissions/runs/ext_cpp_bitboardchess_basic_d4_seed42.json",
@@ -50284,6 +50908,1817 @@
       "action_count": 1368
     },
     {
+      "run_file": "submissions/runs/ext_js_automation_solver_batch_counter_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "batch-counter",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 0,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e255dc55684d03e8687fa94feefd4d5cb04612042a71b4f4bdf4c0218c7fc3f8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.748Z",
+      "notes": "Batch Counter (medium, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 5,
+        "puzzle_title": "Batch Counter",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 3,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 2800,
+        "total_ticks": 56,
+        "scenarios_passed": 0,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Fifth part latches BATCH FULL",
+            "passed": false,
+            "elapsed_ms": 1200,
+            "steps_passed": 9,
+            "steps_total": 11
+          },
+          {
+            "name": "Reset clears the count",
+            "passed": false,
+            "elapsed_ms": 1600,
+            "steps_passed": 15,
+            "steps_total": 16
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 0.3,
+        "double_run_elapsed_ms": 0.42,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_batch_counter_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "batch-counter",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 6,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ddb64053e94bc7f2a7d7457829a8680891705e4a0ecd0e41091b4758d74a1c42",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.750Z",
+      "notes": "Batch Counter (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 5,
+        "puzzle_title": "Batch Counter",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 3,
+        "total_rungs": 3,
+        "total_instructions": 6,
+        "total_contacts": 3,
+        "total_coils": 2,
+        "total_timers": 0,
+        "total_counters": 1,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 2800,
+        "total_ticks": 56,
+        "scenarios_passed": 2,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Fifth part latches BATCH FULL",
+            "passed": true,
+            "elapsed_ms": 1200,
+            "steps_passed": 11,
+            "steps_total": 11
+          },
+          {
+            "name": "Reset clears the count",
+            "passed": true,
+            "elapsed_ms": 1600,
+            "steps_passed": 16,
+            "steps_total": 16
+          }
+        ],
+        "actions_sha256": "sha256:94fdaa09b5a00b57f42b3524281d95bbb6f657605dfceb4044d4a901fa1b9cba",
+        "run1_elapsed_ms": 0.18,
+        "double_run_elapsed_ms": 0.5,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "counter",
+                  "device": "C0",
+                  "preset": 5
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "count 5 parts"
+          },
+          {
+            "id": "r1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "C0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "batch full lamp"
+          },
+          {
+            "id": "r2",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-reset",
+                  "device": "C0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "reset counter"
+          }
+        ]
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_delayed_start_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "delayed-start",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 0,
+      "frames_or_moves": 4,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3c85dae8692e1ae581368b1f2cb6cd0cae1b72da4c67d7425a9e7f97d48997f1",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.737Z",
+      "notes": "Delayed Start (medium, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 4,
+        "puzzle_title": "Delayed Start",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 2,
+        "total_instructions": 4,
+        "total_contacts": 2,
+        "total_coils": 2,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 5250,
+        "total_ticks": 105,
+        "scenarios_passed": 0,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Beacon first, then motor after 2 s",
+            "passed": false,
+            "elapsed_ms": 2600,
+            "steps_passed": 0,
+            "steps_total": 3
+          },
+          {
+            "name": "Stop drops everything",
+            "passed": false,
+            "elapsed_ms": 2650,
+            "steps_passed": 2,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:72fbd60a905264b0f03048de5ec2996200e5d2946512eef345ef6a006e680c79",
+        "run1_elapsed_ms": 0.54,
+        "double_run_elapsed_ms": 0.98,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          },
+          {
+            "id": "b1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y1"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X1->Y1"
+          }
+        ]
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_delayed_start_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "delayed-start",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 6,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:2bd02fff8ed0f6d98b33e928c4cde77cd3e04ac9870e6cfc88301ca5c05813d5",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.748Z",
+      "notes": "Delayed Start (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 4,
+        "puzzle_title": "Delayed Start",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 3,
+        "total_instructions": 6,
+        "total_contacts": 3,
+        "total_coils": 2,
+        "total_timers": 1,
+        "total_counters": 0,
+        "total_wires": 2,
+        "total_vlinks": 2,
+        "pruned_elements": 2,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 5250,
+        "total_ticks": 105,
+        "scenarios_passed": 2,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Beacon first, then motor after 2 s",
+            "passed": true,
+            "elapsed_ms": 2600,
+            "steps_passed": 3,
+            "steps_total": 3
+          },
+          {
+            "name": "Stop drops everything",
+            "passed": true,
+            "elapsed_ms": 2650,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:346602f0605d6c1fa10264581758b5e2ae794c83bf1021cd571d21f8b226596d",
+        "run1_elapsed_ms": 0.46,
+        "double_run_elapsed_ms": 0.99,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 2,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y1"
+                }
+              ],
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                null,
+                null
+              ]
+            ],
+            "vlinks": [
+              {
+                "row": 0,
+                "col": 0
+              },
+              {
+                "row": 0,
+                "col": 1
+              }
+            ],
+            "comment": "beacon doubles as sealed run latch"
+          },
+          {
+            "id": "r1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "Y1"
+                },
+                {
+                  "type": "timer",
+                  "device": "T0",
+                  "preset": 20
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "2.0s start delay timer"
+          },
+          {
+            "id": "r2",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "T0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "motor starts after delay"
+          }
+        ]
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_direct_control_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "direct-control",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3f3b050afeb64b939f8ebb07b9c0dfd6bbc7470a638b2f115a6851c32edef610",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.728Z",
+      "notes": "Direct Control (tutorial, basics) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 1,
+        "puzzle_title": "Direct Control",
+        "puzzle_difficulty": "tutorial",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 300,
+        "total_ticks": 6,
+        "scenarios_passed": 1,
+        "scenarios_total": 1,
+        "scenarios": [
+          {
+            "name": "Lamp follows the switch",
+            "passed": true,
+            "elapsed_ms": 300,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 2.28,
+        "double_run_elapsed_ms": 2.51,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_direct_control_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "direct-control",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3f3b050afeb64b939f8ebb07b9c0dfd6bbc7470a638b2f115a6851c32edef610",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.730Z",
+      "notes": "Direct Control (tutorial, basics) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 1,
+        "puzzle_title": "Direct Control",
+        "puzzle_difficulty": "tutorial",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 300,
+        "total_ticks": 6,
+        "scenarios_passed": 1,
+        "scenarios_total": 1,
+        "scenarios": [
+          {
+            "name": "Lamp follows the switch",
+            "passed": true,
+            "elapsed_ms": 300,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 0.6,
+        "double_run_elapsed_ms": 0.77,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "direct passthrough"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_estop_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "estop",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 28,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:dc2744745c6232cb8f89d14bde6729c0a3408f5dac1688f78e742c88904b4cee",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.734Z",
+      "notes": "Emergency Stop (easy, basics) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 3,
+        "puzzle_title": "Emergency Stop",
+        "puzzle_difficulty": "easy",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 1450,
+        "total_ticks": 29,
+        "scenarios_passed": 1,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Normal run with healthy E-Stop",
+            "passed": false,
+            "elapsed_ms": 450,
+            "steps_passed": 2,
+            "steps_total": 3
+          },
+          {
+            "name": "E-Stop drops the motor and blocks restart",
+            "passed": false,
+            "elapsed_ms": 650,
+            "steps_passed": 3,
+            "steps_total": 5
+          },
+          {
+            "name": "Runs again after E-Stop reset",
+            "passed": true,
+            "elapsed_ms": 350,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 0.16,
+        "double_run_elapsed_ms": 0.29,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_estop_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "estop",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 5,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:aaa7a33a5a5c0ab1466176690620168f17338676c818ac9a835202efa4d5f0a6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.735Z",
+      "notes": "Emergency Stop (easy, basics) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 3,
+        "puzzle_title": "Emergency Stop",
+        "puzzle_difficulty": "easy",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 5,
+        "total_contacts": 4,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 2,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 1450,
+        "total_ticks": 29,
+        "scenarios_passed": 3,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Normal run with healthy E-Stop",
+            "passed": true,
+            "elapsed_ms": 450,
+            "steps_passed": 3,
+            "steps_total": 3
+          },
+          {
+            "name": "E-Stop drops the motor and blocks restart",
+            "passed": true,
+            "elapsed_ms": 650,
+            "steps_passed": 5,
+            "steps_total": 5
+          },
+          {
+            "name": "Runs again after E-Stop reset",
+            "passed": true,
+            "elapsed_ms": 350,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:8313557e8993c2bbf6d9f83844819a18b21c5dfdc2503a3bec84cbad808d3e47",
+        "run1_elapsed_ms": 0.13,
+        "double_run_elapsed_ms": 0.4,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 2,
+            "cols": 4,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "X1"
+                },
+                {
+                  "type": "contact-no",
+                  "device": "X2"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ],
+              [
+                {
+                  "type": "contact-no",
+                  "device": "Y0"
+                },
+                null,
+                null,
+                null
+              ]
+            ],
+            "vlinks": [
+              {
+                "row": 0,
+                "col": 0
+              },
+              {
+                "row": 0,
+                "col": 1
+              }
+            ],
+            "comment": "seal-in with stop & NC e-stop"
+          }
+        ]
+      },
+      "action_count": 5
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_flasher_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "flasher",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 43,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:37c561570f6f3d8725b82b6bc71616a7a87ce2c2953b9dd963b2d50ffff78200",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.770Z",
+      "notes": "Hazard Flasher (hard, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 7,
+        "puzzle_title": "Hazard Flasher",
+        "puzzle_difficulty": "hard",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 5900,
+        "total_ticks": 118,
+        "scenarios_passed": 1,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Beacon flashes while enabled",
+            "passed": false,
+            "elapsed_ms": 3500,
+            "steps_passed": 2,
+            "steps_total": 4
+          },
+          {
+            "name": "Disabled beacon stays dark",
+            "passed": true,
+            "elapsed_ms": 2400,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 0.14,
+        "double_run_elapsed_ms": 0.24,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_flasher_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "flasher",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 7,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:85b1694c2cdb84a13f359c86fde75b434164b3ee70185d52d8149d3acf619a8b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.773Z",
+      "notes": "Hazard Flasher (hard, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 7,
+        "puzzle_title": "Hazard Flasher",
+        "puzzle_difficulty": "hard",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 3,
+        "total_instructions": 7,
+        "total_contacts": 4,
+        "total_coils": 1,
+        "total_timers": 2,
+        "total_counters": 0,
+        "total_wires": 1,
+        "total_vlinks": 0,
+        "pruned_elements": 1,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 5900,
+        "total_ticks": 118,
+        "scenarios_passed": 2,
+        "scenarios_total": 2,
+        "scenarios": [
+          {
+            "name": "Beacon flashes while enabled",
+            "passed": true,
+            "elapsed_ms": 3500,
+            "steps_passed": 4,
+            "steps_total": 4
+          },
+          {
+            "name": "Disabled beacon stays dark",
+            "passed": true,
+            "elapsed_ms": 2400,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:34221fcffc4dc08df487c94baa0526ac243acd6d48fbae219fb4db74070b8daa",
+        "run1_elapsed_ms": 0.2,
+        "double_run_elapsed_ms": 0.38,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 1,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "T1"
+                },
+                {
+                  "type": "timer",
+                  "device": "T0",
+                  "preset": 10
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "on-phase timer"
+          },
+          {
+            "id": "r1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "T0"
+                },
+                {
+                  "type": "timer",
+                  "device": "T1",
+                  "preset": 10
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "off-phase timer"
+          },
+          {
+            "id": "r2",
+            "rows": 1,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "T0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "hazard beacon output"
+          }
+        ]
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_run_on_timer_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "run-on-timer",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 28,
+      "frames_or_moves": 4,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:81c87fd3192edc80aafa645d20814d25a51adc9f2dcc9ef793f2132c4d665972",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.751Z",
+      "notes": "Extractor Run-On (medium, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 6,
+        "puzzle_title": "Extractor Run-On",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 2,
+        "total_instructions": 4,
+        "total_contacts": 2,
+        "total_coils": 2,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 9550,
+        "total_ticks": 191,
+        "scenarios_passed": 1,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Fan runs on for 3 s after the motor stops",
+            "passed": false,
+            "elapsed_ms": 3800,
+            "steps_passed": 2,
+            "steps_total": 5
+          },
+          {
+            "name": "No fan before the first start",
+            "passed": true,
+            "elapsed_ms": 3500,
+            "steps_passed": 1,
+            "steps_total": 1
+          },
+          {
+            "name": "Restarting cancels the run-on",
+            "passed": false,
+            "elapsed_ms": 2250,
+            "steps_passed": 1,
+            "steps_total": 6
+          }
+        ],
+        "actions_sha256": "sha256:72fbd60a905264b0f03048de5ec2996200e5d2946512eef345ef6a006e680c79",
+        "run1_elapsed_ms": 0.35,
+        "double_run_elapsed_ms": 0.7,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          },
+          {
+            "id": "b1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y1"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X1->Y1"
+          }
+        ]
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_run_on_timer_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "run-on-timer",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 8,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c8241102f3df6b3e43080e4f61b24b27ecba3435eee7a9c358f9c1f6e23a8a6d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.770Z",
+      "notes": "Extractor Run-On (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 6,
+        "puzzle_title": "Extractor Run-On",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "timers-counters",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 4,
+        "total_rungs": 3,
+        "total_instructions": 8,
+        "total_contacts": 5,
+        "total_coils": 2,
+        "total_timers": 1,
+        "total_counters": 0,
+        "total_wires": 4,
+        "total_vlinks": 4,
+        "pruned_elements": 3,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 9550,
+        "total_ticks": 191,
+        "scenarios_passed": 3,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Fan runs on for 3 s after the motor stops",
+            "passed": true,
+            "elapsed_ms": 3800,
+            "steps_passed": 5,
+            "steps_total": 5
+          },
+          {
+            "name": "No fan before the first start",
+            "passed": true,
+            "elapsed_ms": 3500,
+            "steps_passed": 1,
+            "steps_total": 1
+          },
+          {
+            "name": "Restarting cancels the run-on",
+            "passed": true,
+            "elapsed_ms": 2250,
+            "steps_passed": 6,
+            "steps_total": 6
+          }
+        ],
+        "actions_sha256": "sha256:178a47cc000bf42db990d9ef865b2963921380c97e9144b81de02427f9d060c1",
+        "run1_elapsed_ms": 0.46,
+        "double_run_elapsed_ms": 0.83,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 2,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ],
+              [
+                {
+                  "type": "contact-no",
+                  "device": "Y0"
+                },
+                null,
+                null
+              ]
+            ],
+            "vlinks": [
+              {
+                "row": 0,
+                "col": 0
+              },
+              {
+                "row": 0,
+                "col": 1
+              }
+            ],
+            "comment": "motor seal-in"
+          },
+          {
+            "id": "r1",
+            "rows": 2,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "Y0"
+                },
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y1"
+                }
+              ],
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "T0"
+                },
+                null
+              ]
+            ],
+            "vlinks": [
+              {
+                "row": 0,
+                "col": 0
+              },
+              {
+                "row": 0,
+                "col": 2
+              }
+            ],
+            "comment": "fan holds after motor stops"
+          },
+          {
+            "id": "r2",
+            "rows": 1,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "timer",
+                  "device": "T0",
+                  "preset": 30
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "3.0s run-on timer"
+          }
+        ]
+      },
+      "action_count": 12
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_seal_in_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "seal-in",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 28,
+      "frames_or_moves": 2,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0469adea8de6f55536cc112e298c31b9a4741ac25a4dabf7710a62b60bd68a16",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.732Z",
+      "notes": "Start / Stop Seal-In (easy, basics) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 2,
+        "puzzle_title": "Start / Stop Seal-In",
+        "puzzle_difficulty": "easy",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 2,
+        "total_contacts": 1,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 1150,
+        "total_ticks": 23,
+        "scenarios_passed": 1,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Start latches and seals in",
+            "passed": false,
+            "elapsed_ms": 450,
+            "steps_passed": 2,
+            "steps_total": 3
+          },
+          {
+            "name": "Stop drops the motor",
+            "passed": false,
+            "elapsed_ms": 400,
+            "steps_passed": 3,
+            "steps_total": 4
+          },
+          {
+            "name": "Motor stays off on its own",
+            "passed": true,
+            "elapsed_ms": 300,
+            "steps_passed": 1,
+            "steps_total": 1
+          }
+        ],
+        "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+        "run1_elapsed_ms": 0.3,
+        "double_run_elapsed_ms": 0.49,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          }
+        ]
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_seal_in_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "seal-in",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 4,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:9f648e711387fd04ea8bf04c1f9cec95843165351ef3f363db093d112fc441f8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.734Z",
+      "notes": "Start / Stop Seal-In (easy, basics) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 2,
+        "puzzle_title": "Start / Stop Seal-In",
+        "puzzle_difficulty": "easy",
+        "puzzle_category": "basics",
+        "process_id": "passthrough",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 1,
+        "total_rungs": 1,
+        "total_instructions": 4,
+        "total_contacts": 3,
+        "total_coils": 1,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 2,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 1150,
+        "total_ticks": 23,
+        "scenarios_passed": 3,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Start latches and seals in",
+            "passed": true,
+            "elapsed_ms": 450,
+            "steps_passed": 3,
+            "steps_total": 3
+          },
+          {
+            "name": "Stop drops the motor",
+            "passed": true,
+            "elapsed_ms": 400,
+            "steps_passed": 4,
+            "steps_total": 4
+          },
+          {
+            "name": "Motor stays off on its own",
+            "passed": true,
+            "elapsed_ms": 300,
+            "steps_passed": 1,
+            "steps_total": 1
+          }
+        ],
+        "actions_sha256": "sha256:54071c1bd746185579ffd601c5cd5f394036abc04dac38bf84a163e83e77409b",
+        "run1_elapsed_ms": 0.58,
+        "double_run_elapsed_ms": 0.7,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 2,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ],
+              [
+                {
+                  "type": "contact-no",
+                  "device": "Y0"
+                },
+                null,
+                null
+              ]
+            ],
+            "vlinks": [
+              {
+                "row": 0,
+                "col": 0
+              },
+              {
+                "row": 0,
+                "col": 1
+              }
+            ],
+            "comment": "seal-in latch with stop"
+          }
+        ]
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_two_hand_press_baseline.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "two-hand-press",
+      "agent_id": "baseline_direct_io",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 0,
+      "frames_or_moves": 4,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7cfb35b3d7dbc2aad22fc1263a06836947dcfbbaa1336c3f3cfdd97f433cd4cb",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.774Z",
+      "notes": "Two-Hand Press (medium, stations) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 10,
+        "puzzle_title": "Two-Hand Press",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "stations",
+        "process_id": "press",
+        "policy": "baseline",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 6,
+        "total_rungs": 2,
+        "total_instructions": 4,
+        "total_contacts": 2,
+        "total_coils": 2,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 0,
+        "total_vlinks": 0,
+        "pruned_elements": 0,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 3150,
+        "total_ticks": 63,
+        "scenarios_passed": 0,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Both hands complete one stroke, then it locks out",
+            "passed": false,
+            "elapsed_ms": 1900,
+            "steps_passed": 2,
+            "steps_total": 5
+          },
+          {
+            "name": "Releasing a hand retracts the ram",
+            "passed": false,
+            "elapsed_ms": 650,
+            "steps_passed": 2,
+            "steps_total": 3
+          },
+          {
+            "name": "E-stop drops the press",
+            "passed": false,
+            "elapsed_ms": 600,
+            "steps_passed": 2,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:72fbd60a905264b0f03048de5ec2996200e5d2946512eef345ef6a006e680c79",
+        "run1_elapsed_ms": 0.39,
+        "double_run_elapsed_ms": 0.54,
+        "program_rungs": [
+          {
+            "id": "b0",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X0"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X0->Y0"
+          },
+          {
+            "id": "b1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y1"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "naive X1->Y1"
+          }
+        ]
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_js_automation_solver_two_hand_press_tas.json",
+      "game_id": "ext_js_automation_solver",
+      "level_id": "two-hand-press",
+      "agent_id": "tas_synthesized_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 20,
+      "final_score": 100,
+      "frames_or_moves": 8,
+      "metric_label": "grade_score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:29641abb8836d0ca9785defb2ce3ed2f652ca1d8daa3cae4240c48903f31bc4d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:06.779Z",
+      "notes": "Two-Hand Press (medium, stations) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "CuplexUser/AutomationSolver",
+        "license": "MIT",
+        "puzzle_order": 10,
+        "puzzle_title": "Two-Hand Press",
+        "puzzle_difficulty": "medium",
+        "puzzle_category": "stations",
+        "process_id": "press",
+        "policy": "tas",
+        "valid_program": true,
+        "validation_errors": [],
+        "validation_warnings": [],
+        "max_rungs": 6,
+        "total_rungs": 3,
+        "total_instructions": 8,
+        "total_contacts": 5,
+        "total_coils": 3,
+        "total_timers": 0,
+        "total_counters": 0,
+        "total_wires": 2,
+        "total_vlinks": 0,
+        "pruned_elements": 2,
+        "grade_dt_ms": 50,
+        "total_elapsed_ms": 3150,
+        "total_ticks": 63,
+        "scenarios_passed": 3,
+        "scenarios_total": 3,
+        "scenarios": [
+          {
+            "name": "Both hands complete one stroke, then it locks out",
+            "passed": true,
+            "elapsed_ms": 1900,
+            "steps_passed": 5,
+            "steps_total": 5
+          },
+          {
+            "name": "Releasing a hand retracts the ram",
+            "passed": true,
+            "elapsed_ms": 650,
+            "steps_passed": 3,
+            "steps_total": 3
+          },
+          {
+            "name": "E-stop drops the press",
+            "passed": true,
+            "elapsed_ms": 600,
+            "steps_passed": 3,
+            "steps_total": 3
+          }
+        ],
+        "actions_sha256": "sha256:ef59a13db6a49bd7be24a4dc127905835374c1d5db5f1fd12f2e5401bf7f4cea",
+        "run1_elapsed_ms": 0.18,
+        "double_run_elapsed_ms": 0.35,
+        "program_rungs": [
+          {
+            "id": "r0",
+            "rows": 1,
+            "cols": 5,
+            "cells": [
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "contact-no",
+                  "device": "X1"
+                },
+                {
+                  "type": "contact-no",
+                  "device": "X2"
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "Y1"
+                },
+                {
+                  "type": "coil-out",
+                  "device": "Y0"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "advance on both palms, healthy estop, not done"
+          },
+          {
+            "id": "r1",
+            "rows": 1,
+            "cols": 2,
+            "cells": [
+              [
+                {
+                  "type": "contact-no",
+                  "device": "X3"
+                },
+                {
+                  "type": "coil-set",
+                  "device": "Y1"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "latch done/lamp at bottom"
+          },
+          {
+            "id": "r2",
+            "rows": 1,
+            "cols": 3,
+            "cells": [
+              [
+                {
+                  "type": "hwire",
+                  "device": ""
+                },
+                {
+                  "type": "contact-nc",
+                  "device": "X1"
+                },
+                {
+                  "type": "coil-reset",
+                  "device": "Y1"
+                }
+              ]
+            ],
+            "vlinks": [],
+            "comment": "reset done/lamp when both palms released"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
       "run_file": "submissions/runs/ext_js_ball_model_picker_baseline_noop_seed1337.json",
       "game_id": "ext_js_ball_model_picker",
       "level_id": "plinko_240hz_6pocket_ultra_virtual_score",
@@ -51710,6 +54145,966 @@
         "assets_redistributed": false
       },
       "action_count": 321
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_01_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_01",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9967,
+      "frames_or_moves": 33,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:bb11010f0c1d446a04898689a7f16e6205f0815c2b25d6350f53f8b388aa0be3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.654Z",
+      "notes": "level=1 \"The Little Yard\" (easy, 2 boxes), solved=true, moves=33 (pushes=8, blocked=0), par=33/8, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 1,
+        "level_name": "The Little Yard",
+        "difficulty": "easy",
+        "num_boxes": 2,
+        "par_moves": 33,
+        "par_pushes": 8,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 33,
+        "pushes": 8,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:cf2a2b61e93a230a39a5f12d73bab3cd109020330571e629ddb3986e6d0de96d",
+        "determinism_hash": "sha256:bb11010f0c1d446a04898689a7f16e6205f0815c2b25d6350f53f8b388aa0be3",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0031
+      },
+      "action_count": 33
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_01_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_01",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9967,
+      "frames_or_moves": 33,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:bb11010f0c1d446a04898689a7f16e6205f0815c2b25d6350f53f8b388aa0be3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.656Z",
+      "notes": "level=1 \"The Little Yard\" (easy, 2 boxes), solved=true, moves=33 (pushes=8, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=5, expanded=138, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 1,
+        "level_name": "The Little Yard",
+        "difficulty": "easy",
+        "num_boxes": 2,
+        "par_moves": 33,
+        "par_pushes": 8,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 33,
+        "pushes": 8,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:cf2a2b61e93a230a39a5f12d73bab3cd109020330571e629ddb3986e6d0de96d",
+        "determinism_hash": "sha256:bb11010f0c1d446a04898689a7f16e6205f0815c2b25d6350f53f8b388aa0be3",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 33,
+        "lower_bound_root": 5,
+        "expanded_states": 138,
+        "generated_states": 147,
+        "dead_squares_pruned": 18,
+        "freeze_pruned": 1,
+        "solve_elapsed_sec": 0.0014,
+        "moves_saved_vs_baseline": 0
+      },
+      "action_count": 33
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_03_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_03",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9959,
+      "frames_or_moves": 41,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d992d827de18b389e7eb5fc369581010c4040b3f90483b3c2ba86da77f489f76",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.663Z",
+      "notes": "level=3 \"Side Pocket\" (medium, 2 boxes), solved=true, moves=41 (pushes=13, blocked=0), par=41/13, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 3,
+        "level_name": "Side Pocket",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 41,
+        "par_pushes": 13,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 41,
+        "pushes": 13,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:36e763ded295cbe58aa095e8cc3f53a450c93aac42b4a6efa2f604fbba8e6351",
+        "determinism_hash": "sha256:d992d827de18b389e7eb5fc369581010c4040b3f90483b3c2ba86da77f489f76",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0051
+      },
+      "action_count": 41
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_03_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_03",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9959,
+      "frames_or_moves": 41,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d992d827de18b389e7eb5fc369581010c4040b3f90483b3c2ba86da77f489f76",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.665Z",
+      "notes": "level=3 \"Side Pocket\" (medium, 2 boxes), solved=true, moves=41 (pushes=13, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=11, expanded=547, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 3,
+        "level_name": "Side Pocket",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 41,
+        "par_pushes": 13,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 41,
+        "pushes": 13,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:36e763ded295cbe58aa095e8cc3f53a450c93aac42b4a6efa2f604fbba8e6351",
+        "determinism_hash": "sha256:d992d827de18b389e7eb5fc369581010c4040b3f90483b3c2ba86da77f489f76",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 41,
+        "lower_bound_root": 11,
+        "expanded_states": 547,
+        "generated_states": 596,
+        "dead_squares_pruned": 31,
+        "freeze_pruned": 3,
+        "solve_elapsed_sec": 0.002,
+        "moves_saved_vs_baseline": 0
+      },
+      "action_count": 41
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_05_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_05",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9971,
+      "frames_or_moves": 29,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c248967bcb5eed572c9d14737cbac2f4d4ff6db1ef47ba36d2d98024370e8750",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.807Z",
+      "notes": "level=5 \"Diamond\" (easy, 4 boxes), solved=true, moves=29 (pushes=6, blocked=0), par=29/6, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 5,
+        "level_name": "Diamond",
+        "difficulty": "easy",
+        "num_boxes": 4,
+        "par_moves": 29,
+        "par_pushes": 6,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 29,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 4,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:7b8d0b44ed205d026e080a623e0bf82ec4884a4ea6997f213a781292389f1ba4",
+        "determinism_hash": "sha256:c248967bcb5eed572c9d14737cbac2f4d4ff6db1ef47ba36d2d98024370e8750",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.1419
+      },
+      "action_count": 29
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_05_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_05",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9975,
+      "frames_or_moves": 25,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d6d0f236931e477c695a31bc7cd424a19cc8c3244c05cae2bda7710f9424f40b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.826Z",
+      "notes": "level=5 \"Diamond\" (easy, 4 boxes), solved=true, moves=25 (pushes=8, blocked=0, saved_vs_base=4), optimal_proven=true, lb0=4, expanded=4109, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 5,
+        "level_name": "Diamond",
+        "difficulty": "easy",
+        "num_boxes": 4,
+        "par_moves": 29,
+        "par_pushes": 6,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 25,
+        "pushes": 8,
+        "blocked_moves": 0,
+        "boxes_on_goal": 4,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:b631e43ea08b15d21a9d1b6f82ee4e75a192d0fb068d1b66acc7148d58337a21",
+        "determinism_hash": "sha256:d6d0f236931e477c695a31bc7cd424a19cc8c3244c05cae2bda7710f9424f40b",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 25,
+        "lower_bound_root": 4,
+        "expanded_states": 4109,
+        "generated_states": 5288,
+        "dead_squares_pruned": 819,
+        "freeze_pruned": 42,
+        "solve_elapsed_sec": 0.0177,
+        "moves_saved_vs_baseline": 4
+      },
+      "action_count": 25
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_06_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_06",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9857,
+      "frames_or_moves": 143,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:fe3e6849369b489dc6c6ac807534d9c36f2dd16ab584de0551e94b38140ea01d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.883Z",
+      "notes": "level=6 \"Two Chambers\" (expert, 3 boxes), solved=true, moves=143 (pushes=29, blocked=0), par=143/29, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 6,
+        "level_name": "Two Chambers",
+        "difficulty": "expert",
+        "num_boxes": 3,
+        "par_moves": 143,
+        "par_pushes": 29,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 143,
+        "pushes": 29,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:cbdc2d6ca29b88c7cb924ea5c55d708b2a84548d1994456585145f2e8733d5dd",
+        "determinism_hash": "sha256:fe3e6849369b489dc6c6ac807534d9c36f2dd16ab584de0551e94b38140ea01d",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0557
+      },
+      "action_count": 143
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_06_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_06",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9893,
+      "frames_or_moves": 107,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:4e6e9007da46d07b3740428cef006aaf72e148ec9613e4d0cf15bb4d9a44480c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:43.895Z",
+      "notes": "level=6 \"Two Chambers\" (expert, 3 boxes), solved=true, moves=107 (pushes=29, blocked=0, saved_vs_base=36), optimal_proven=true, lb0=33, expanded=6965, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 6,
+        "level_name": "Two Chambers",
+        "difficulty": "expert",
+        "num_boxes": 3,
+        "par_moves": 143,
+        "par_pushes": 29,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 107,
+        "pushes": 29,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:12b7dac5dcec3626ab0ec85fe9deafccdb9398641df71870a9f478a85a6aaec7",
+        "determinism_hash": "sha256:4e6e9007da46d07b3740428cef006aaf72e148ec9613e4d0cf15bb4d9a44480c",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 107,
+        "lower_bound_root": 33,
+        "expanded_states": 6965,
+        "generated_states": 7130,
+        "dead_squares_pruned": 467,
+        "freeze_pruned": 33,
+        "solve_elapsed_sec": 0.0114,
+        "moves_saved_vs_baseline": 36
+      },
+      "action_count": 107
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_07_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_07",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9960,
+      "frames_or_moves": 40,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a51fc72be5374b619a3144a4b607c649959c32fea57993dc13699c5c3cc75cd0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.445Z",
+      "notes": "level=7 \"Checkerboard\" (easy, 6 boxes), solved=true, moves=40 (pushes=6, blocked=0), par=40/6, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 7,
+        "level_name": "Checkerboard",
+        "difficulty": "easy",
+        "num_boxes": 6,
+        "par_moves": 40,
+        "par_pushes": 6,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 40,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 6,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:cd4923b45849cf7b6598255b24f6f3e9e03b3a4914c25de05ae6a712f74eea93",
+        "determinism_hash": "sha256:a51fc72be5374b619a3144a4b607c649959c32fea57993dc13699c5c3cc75cd0",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.5496
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_07_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_07",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9974,
+      "frames_or_moves": 26,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e656ec4952dd3f70091ba017c26a891fb55f9580ba9051560c38886d45128794",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.477Z",
+      "notes": "level=7 \"Checkerboard\" (easy, 6 boxes), solved=true, moves=26 (pushes=6, blocked=0, saved_vs_base=14), optimal_proven=true, lb0=7, expanded=12117, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 7,
+        "level_name": "Checkerboard",
+        "difficulty": "easy",
+        "num_boxes": 6,
+        "par_moves": 40,
+        "par_pushes": 6,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 26,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 6,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:d08509fb3632c7747f6bc2a13db15718859fadb43389fedaf1003d2952ee3616",
+        "determinism_hash": "sha256:e656ec4952dd3f70091ba017c26a891fb55f9580ba9051560c38886d45128794",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 26,
+        "lower_bound_root": 7,
+        "expanded_states": 12117,
+        "generated_states": 14703,
+        "dead_squares_pruned": 2477,
+        "freeze_pruned": 114,
+        "solve_elapsed_sec": 0.0315,
+        "moves_saved_vs_baseline": 14
+      },
+      "action_count": 26
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_08_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_08",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9903,
+      "frames_or_moves": 97,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e273424b3fc3d2fde29f7dc90598bbbf3b0cd41ed18f946ebcc0e554ac05cfa6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.482Z",
+      "notes": "level=8 \"The Long Way\" (expert, 2 boxes), solved=true, moves=97 (pushes=32, blocked=0), par=97/32, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 8,
+        "level_name": "The Long Way",
+        "difficulty": "expert",
+        "num_boxes": 2,
+        "par_moves": 97,
+        "par_pushes": 32,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 97,
+        "pushes": 32,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:e477e673d5199500423686c6c96b866357b14c4a5e821eaac30029e05fdcbfdc",
+        "determinism_hash": "sha256:e273424b3fc3d2fde29f7dc90598bbbf3b0cd41ed18f946ebcc0e554ac05cfa6",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0036
+      },
+      "action_count": 97
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_08_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_08",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9903,
+      "frames_or_moves": 97,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:280b123fafcaf2db755bdc300b59591c9ba517e4d35d5cefa94b991dedda6790",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.484Z",
+      "notes": "level=8 \"The Long Way\" (expert, 2 boxes), solved=true, moves=97 (pushes=32, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=5, expanded=1516, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 8,
+        "level_name": "The Long Way",
+        "difficulty": "expert",
+        "num_boxes": 2,
+        "par_moves": 97,
+        "par_pushes": 32,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 97,
+        "pushes": 32,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:7210326c68a7b43faca69a8779208eb38cff252260942dde125cfa0f8b61927d",
+        "determinism_hash": "sha256:280b123fafcaf2db755bdc300b59591c9ba517e4d35d5cefa94b991dedda6790",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 97,
+        "lower_bound_root": 5,
+        "expanded_states": 1516,
+        "generated_states": 1580,
+        "dead_squares_pruned": 58,
+        "freeze_pruned": 9,
+        "solve_elapsed_sec": 0.0018,
+        "moves_saved_vs_baseline": 0
+      },
+      "action_count": 97
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_09_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_09",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9970,
+      "frames_or_moves": 30,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f5cef3a2ea518481a95af6da6ccc0d1ca7dd7bb30c6a58142485ebd63bd83f72",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.485Z",
+      "notes": "level=9 \"Tight Corner\" (medium, 2 boxes), solved=true, moves=30 (pushes=10, blocked=0), par=30/10, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 9,
+        "level_name": "Tight Corner",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 30,
+        "par_pushes": 10,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 30,
+        "pushes": 10,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:f38a860c80d1b4f77d12306acd9ac1230fe795b1b045c7534dc3f9d1b9add2c5",
+        "determinism_hash": "sha256:f5cef3a2ea518481a95af6da6ccc0d1ca7dd7bb30c6a58142485ebd63bd83f72",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0004
+      },
+      "action_count": 30
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_09_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_09",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9970,
+      "frames_or_moves": 30,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f5cef3a2ea518481a95af6da6ccc0d1ca7dd7bb30c6a58142485ebd63bd83f72",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.485Z",
+      "notes": "level=9 \"Tight Corner\" (medium, 2 boxes), solved=true, moves=30 (pushes=10, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=6, expanded=110, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 9,
+        "level_name": "Tight Corner",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 30,
+        "par_pushes": 10,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 30,
+        "pushes": 10,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:f38a860c80d1b4f77d12306acd9ac1230fe795b1b045c7534dc3f9d1b9add2c5",
+        "determinism_hash": "sha256:f5cef3a2ea518481a95af6da6ccc0d1ca7dd7bb30c6a58142485ebd63bd83f72",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 30,
+        "lower_bound_root": 6,
+        "expanded_states": 110,
+        "generated_states": 121,
+        "dead_squares_pruned": 26,
+        "freeze_pruned": 2,
+        "solve_elapsed_sec": 0.0002,
+        "moves_saved_vs_baseline": 0
+      },
+      "action_count": 30
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_10_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_10",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9891,
+      "frames_or_moves": 109,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c6cc577c03faefb658f737b6266ade4ac8acec037a3a53f6cdcbe7ebee812dfb",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.490Z",
+      "notes": "level=10 \"The Gauntlet\" (hard, 3 boxes), solved=true, moves=109 (pushes=21, blocked=0), par=109/21, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 10,
+        "level_name": "The Gauntlet",
+        "difficulty": "hard",
+        "num_boxes": 3,
+        "par_moves": 109,
+        "par_pushes": 21,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 109,
+        "pushes": 21,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:3a49c76e3d062b3f350514017539bfb29eeec9388a4776b044a837746203a2fb",
+        "determinism_hash": "sha256:c6cc577c03faefb658f737b6266ade4ac8acec037a3a53f6cdcbe7ebee812dfb",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0045
+      },
+      "action_count": 109
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_10_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_10",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9911,
+      "frames_or_moves": 89,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ac312be120850cdb14f3b915fb033e261d41e5aa561bfa86854a6eb9ab99e3bf",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.493Z",
+      "notes": "level=10 \"The Gauntlet\" (hard, 3 boxes), solved=true, moves=89 (pushes=21, blocked=0, saved_vs_base=20), optimal_proven=true, lb0=12, expanded=1973, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 10,
+        "level_name": "The Gauntlet",
+        "difficulty": "hard",
+        "num_boxes": 3,
+        "par_moves": 109,
+        "par_pushes": 21,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 89,
+        "pushes": 21,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:ea857f9d0947e67c99b75f75605ac0617f9b075a033682b6ff1586f11e316e75",
+        "determinism_hash": "sha256:ac312be120850cdb14f3b915fb033e261d41e5aa561bfa86854a6eb9ab99e3bf",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 89,
+        "lower_bound_root": 12,
+        "expanded_states": 1973,
+        "generated_states": 2077,
+        "dead_squares_pruned": 67,
+        "freeze_pruned": 44,
+        "solve_elapsed_sec": 0.0032,
+        "moves_saved_vs_baseline": 20
+      },
+      "action_count": 89
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_14_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_14",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9949,
+      "frames_or_moves": 51,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:5d1697ff6a6dcde6ca2d6bf133efbea3189c2a526ab8f23fa6a2c2355bd0ec37",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.495Z",
+      "notes": "level=14 \"Pocket\" (medium, 2 boxes), solved=true, moves=51 (pushes=10, blocked=0), par=51/10, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 14,
+        "level_name": "Pocket",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 51,
+        "par_pushes": 10,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 51,
+        "pushes": 10,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:041f3e41ac5decb2324342eec32e02142357c7d42eafe9d8ad6a984e0ea8f575",
+        "determinism_hash": "sha256:5d1697ff6a6dcde6ca2d6bf133efbea3189c2a526ab8f23fa6a2c2355bd0ec37",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.0007
+      },
+      "action_count": 51
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_14_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_14",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9949,
+      "frames_or_moves": 51,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:bcfbd8774e1210ddd11e85e623e1483a87c60b88f0a34e9236f5ffbf0df755fa",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.495Z",
+      "notes": "level=14 \"Pocket\" (medium, 2 boxes), solved=true, moves=51 (pushes=10, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=3, expanded=152, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 14,
+        "level_name": "Pocket",
+        "difficulty": "medium",
+        "num_boxes": 2,
+        "par_moves": 51,
+        "par_pushes": 10,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 51,
+        "pushes": 10,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:8886df78a1de88d10d05405860afb1cd776971502e4af781fcb83977bd321f6d",
+        "determinism_hash": "sha256:bcfbd8774e1210ddd11e85e623e1483a87c60b88f0a34e9236f5ffbf0df755fa",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 51,
+        "lower_bound_root": 3,
+        "expanded_states": 152,
+        "generated_states": 157,
+        "dead_squares_pruned": 17,
+        "freeze_pruned": 0,
+        "solve_elapsed_sec": 0.0002,
+        "moves_saved_vs_baseline": 0
+      },
+      "action_count": 51
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_19_baseline_upstream_push_bfs.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_19",
+      "agent_id": "baseline_upstream_push_bfs",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9952,
+      "frames_or_moves": 48,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:44e0490bc5dacb7f1d6efddb4c5fbd053fb79239e03c9e837f8b495b0b513893",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.496Z",
+      "notes": "level=19 \"Lined Up\" (hard, 2 boxes), solved=true, moves=48 (pushes=20, blocked=0), par=48/20, solver=upstream_push_bfs, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 19,
+        "level_name": "Lined Up",
+        "difficulty": "hard",
+        "num_boxes": 2,
+        "par_moves": 48,
+        "par_pushes": 20,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 48,
+        "pushes": 20,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:23bf99a5e4528f849af0712d3b99e881645f3e3ca3cef863089f91f44061ce42",
+        "determinism_hash": "sha256:44e0490bc5dacb7f1d6efddb4c5fbd053fb79239e03c9e837f8b495b0b513893",
+        "double_run_match": true,
+        "solver": "upstream_push_bfs",
+        "optimal_proven": false,
+        "solve_elapsed_sec": 0.001
+      },
+      "action_count": 48
+    },
+    {
+      "run_file": "submissions/runs/ext_js_boxctl_level_19_tas_astar_move_optimal.json",
+      "game_id": "ext_js_boxctl",
+      "level_id": "level_19",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9959,
+      "frames_or_moves": 41,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:76536664d85300d687187ea467d7eec93adba317dc9627c99b27f6f55b9b0f65",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:28:44.497Z",
+      "notes": "level=19 \"Lined Up\" (hard, 2 boxes), solved=true, moves=41 (pushes=20, blocked=0, saved_vs_base=7), optimal_proven=true, lb0=4, expanded=571, rng_used=false",
+      "extra": {
+        "upstream_repo": "agayushh/boxctl",
+        "upstream_commit": "3f0d1a29",
+        "upstream_commit_full": "3f0d1a29a9006d01224ed9b4bcab3bd63d83fcc0",
+        "upstream_license": "MIT",
+        "level_file": "src/levels/campaign.ts",
+        "level_number": 19,
+        "level_name": "Lined Up",
+        "difficulty": "hard",
+        "num_boxes": 2,
+        "par_moves": 48,
+        "par_pushes": 20,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 41,
+        "pushes": 20,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:58d3bae6b2c5bd01e7547883cc2deb3c160f2a1946babd1c25ab50cef67111da",
+        "determinism_hash": "sha256:76536664d85300d687187ea467d7eec93adba317dc9627c99b27f6f55b9b0f65",
+        "double_run_match": true,
+        "solver": "astar_move_optimal_w1",
+        "weight": 1,
+        "optimal_proven": true,
+        "optimal_moves": 41,
+        "lower_bound_root": 4,
+        "expanded_states": 571,
+        "generated_states": 605,
+        "dead_squares_pruned": 34,
+        "freeze_pruned": 2,
+        "solve_elapsed_sec": 0.0007,
+        "moves_saved_vs_baseline": 7
+      },
+      "action_count": 41
     },
     {
       "run_file": "submissions/runs/ext_js_breakout_baseline_noop_seed42.json",
@@ -60895,6 +64290,264 @@
       "action_count": 1615
     },
     {
+      "run_file": "submissions/runs/ext_js_fantasy_td_default_s42_baseline_default_bot_seed42.json",
+      "game_id": "ext_js_fantasy_td",
+      "level_id": "default_s42",
+      "agent_id": "baseline_default_bot",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 474081,
+      "frames_or_moves": 15747,
+      "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + kills*100 + gold + max(0,36000-ticks)*10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:968b480579982f2da77f542eead72ff76a6bf2b67e84b1adf66e52ad2749d726",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:29:17.880Z",
+      "notes": "Upstream Bot (DEFAULT_PLAN, pauseBeforeWave=1.0s, road coverage minus crowding penalty) recorded as explicit tick-level actions.",
+      "extra": {
+        "repo_slug": "Karavayki/fantasy-tower-defense-web",
+        "license": "MIT",
+        "map_size": "20x15",
+        "total_waves": 10,
+        "step_dt": 0.016666666666666666,
+        "rng_type": "sfc32 (splitmix32 seeded)",
+        "cleared": true,
+        "status": "victory",
+        "wave_reached": 10,
+        "lives": 20,
+        "start_lives": 20,
+        "leaks": 0,
+        "kills": 215,
+        "gold": 51,
+        "ticks": 15747,
+        "time_s": 262.45,
+        "towers_built": 36,
+        "towers_surviving": 35,
+        "towers_lost": 4,
+        "airships_bought": 3,
+        "airships_surviving": 5,
+        "waves_started": 10,
+        "rejected_actions": 0,
+        "kills_by_kind": {
+          "machine_gun": 18,
+          "elf_archer": 79,
+          "crossbow": 29,
+          "rifleman": 49,
+          "artillery": 2,
+          "airship": 38
+        },
+        "solver_type": "baseline"
+      },
+      "action_count": 46
+    },
+    {
+      "run_file": "submissions/runs/ext_js_fantasy_td_default_s42_tas_spawn_speedrun_seed42.json",
+      "game_id": "ext_js_fantasy_td",
+      "level_id": "default_s42",
+      "agent_id": "tas_spawn_speedrun",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 482409,
+      "frames_or_moves": 14927,
+      "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + kills*100 + gold + max(0,36000-ticks)*10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:86af0014c2533958036d61fcea1bcdb90b9daa353c9d4efec70f291f6be94ab7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:29:20.469Z",
+      "notes": "Zero-pause spawn-camp TAS search (128 evals: 48 coarse + 80 local mutations). Opener=[elf_archer,rifleman,rifleman,machine_gun,elf_archer,artillery,elf_archer,artillery], Loop=[airship,airship,elf_archer,machine_gun].",
+      "extra": {
+        "repo_slug": "Karavayki/fantasy-tower-defense-web",
+        "license": "MIT",
+        "map_size": "20x15",
+        "total_waves": 10,
+        "step_dt": 0.016666666666666666,
+        "rng_type": "sfc32 (splitmix32 seeded)",
+        "cleared": true,
+        "status": "victory",
+        "wave_reached": 10,
+        "lives": 20,
+        "start_lives": 20,
+        "leaks": 0,
+        "kills": 215,
+        "gold": 179,
+        "ticks": 14927,
+        "time_s": 248.783333,
+        "towers_built": 25,
+        "towers_surviving": 17,
+        "towers_lost": 9,
+        "airships_bought": 9,
+        "airships_surviving": 9,
+        "waves_started": 10,
+        "rejected_actions": 0,
+        "kills_by_kind": {
+          "machine_gun": 1,
+          "elf_archer": 184,
+          "crossbow": 0,
+          "rifleman": 21,
+          "artillery": 4,
+          "airship": 5
+        },
+        "solver_type": "tas",
+        "search_evals": 128,
+        "tas_config": {
+          "opener": [
+            "elf_archer",
+            "rifleman",
+            "rifleman",
+            "machine_gun",
+            "elf_archer",
+            "artillery",
+            "elf_archer",
+            "artillery"
+          ],
+          "loop": [
+            "airship",
+            "airship",
+            "elf_archer",
+            "machine_gun"
+          ],
+          "wCov": 0.429,
+          "wEarly": 7.419,
+          "wSpawn": 0.169,
+          "wMinProg": 1.878,
+          "wCrowd": 0.271,
+          "minStartTowers": 1
+        }
+      },
+      "action_count": 35
+    },
+    {
+      "run_file": "submissions/runs/ext_js_fantasy_td_default_s99_baseline_default_bot_seed99.json",
+      "game_id": "ext_js_fantasy_td",
+      "level_id": "default_s99",
+      "agent_id": "baseline_default_bot",
+      "agent_tier": "baseline",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 473867,
+      "frames_or_moves": 15768,
+      "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + kills*100 + gold + max(0,36000-ticks)*10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:bb3235bb578dc172584bcc0f59be5401fc0a544e7a40cc7b54dcddf55f384d54",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:29:20.609Z",
+      "notes": "Upstream Bot (DEFAULT_PLAN, pauseBeforeWave=1.0s, road coverage minus crowding penalty) recorded as explicit tick-level actions.",
+      "extra": {
+        "repo_slug": "Karavayki/fantasy-tower-defense-web",
+        "license": "MIT",
+        "map_size": "20x15",
+        "total_waves": 10,
+        "step_dt": 0.016666666666666666,
+        "rng_type": "sfc32 (splitmix32 seeded)",
+        "cleared": true,
+        "status": "victory",
+        "wave_reached": 10,
+        "lives": 20,
+        "start_lives": 20,
+        "leaks": 0,
+        "kills": 215,
+        "gold": 47,
+        "ticks": 15768,
+        "time_s": 262.8,
+        "towers_built": 36,
+        "towers_surviving": 33,
+        "towers_lost": 9,
+        "airships_bought": 3,
+        "airships_surviving": 7,
+        "waves_started": 10,
+        "rejected_actions": 0,
+        "kills_by_kind": {
+          "machine_gun": 23,
+          "elf_archer": 42,
+          "crossbow": 19,
+          "rifleman": 65,
+          "artillery": 25,
+          "airship": 41
+        },
+        "solver_type": "baseline"
+      },
+      "action_count": 46
+    },
+    {
+      "run_file": "submissions/runs/ext_js_fantasy_td_default_s99_tas_spawn_speedrun_seed99.json",
+      "game_id": "ext_js_fantasy_td",
+      "level_id": "default_s99",
+      "agent_id": "tas_spawn_speedrun",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 482411,
+      "frames_or_moves": 14928,
+      "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + kills*100 + gold + max(0,36000-ticks)*10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f587a0b9ef9d893eb2ce2ad00303419951de904e06b9771d65481f43d61fb025",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:29:23.270Z",
+      "notes": "Zero-pause spawn-camp TAS search (128 evals: 48 coarse + 80 local mutations). Opener=[elf_archer,elf_archer,machine_gun,crossbow,rifleman,elf_archer,elf_archer], Loop=[crossbow,rifleman,machine_gun,rifleman,airship].",
+      "extra": {
+        "repo_slug": "Karavayki/fantasy-tower-defense-web",
+        "license": "MIT",
+        "map_size": "20x15",
+        "total_waves": 10,
+        "step_dt": 0.016666666666666666,
+        "rng_type": "sfc32 (splitmix32 seeded)",
+        "cleared": true,
+        "status": "victory",
+        "wave_reached": 10,
+        "lives": 20,
+        "start_lives": 20,
+        "leaks": 0,
+        "kills": 215,
+        "gold": 191,
+        "ticks": 14928,
+        "time_s": 248.8,
+        "towers_built": 36,
+        "towers_surviving": 21,
+        "towers_lost": 18,
+        "airships_bought": 5,
+        "airships_surviving": 7,
+        "waves_started": 10,
+        "rejected_actions": 0,
+        "kills_by_kind": {
+          "machine_gun": 0,
+          "elf_archer": 175,
+          "crossbow": 9,
+          "rifleman": 21,
+          "artillery": 0,
+          "airship": 10
+        },
+        "solver_type": "tas",
+        "search_evals": 128,
+        "tas_config": {
+          "opener": [
+            "elf_archer",
+            "elf_archer",
+            "machine_gun",
+            "crossbow",
+            "rifleman",
+            "elf_archer",
+            "elf_archer"
+          ],
+          "loop": [
+            "crossbow",
+            "rifleman",
+            "machine_gun",
+            "rifleman",
+            "airship"
+          ],
+          "wCov": 1.294,
+          "wEarly": 0.435,
+          "wSpawn": 0,
+          "wMinProg": 3.061,
+          "wCrowd": 0.976,
+          "minStartTowers": 2
+        }
+      },
+      "action_count": 46
+    },
+    {
       "run_file": "submissions/runs/ext_js_fimbulvetr_d1_rotvaettr_baseline_reactive.json",
       "game_id": "ext_js_fimbulvetr",
       "level_id": "d1_rotvaettr",
@@ -65369,6 +69022,98 @@
       "action_count": 125
     },
     {
+      "run_file": "submissions/runs/ext_js_hatetris_baseline_greedy_seed0.json",
+      "game_id": "ext_js_hatetris",
+      "level_id": "hatetris_standard_10x20_bar4",
+      "agent_id": "baseline_greedy",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 1,
+      "frames_or_moves": 487,
+      "metric_label": "Lines cleared under canonical adversarial Hatetris AI (higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:21a92a3e35a3a2a649558bd423bb674275422e26aa947b2cddf2a261057f717b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:29:30.262Z",
+      "notes": "baseline_greedy lines=1, pieces=35, moves=487, game_over=true, replay_hex_len=304",
+      "extra": {
+        "game": "hatetris",
+        "upstream_repo": "https://github.com/qntm/hatetris",
+        "upstream_commit": "ffd85f505fb3b6a6138ba89cade2e059ebcad7ca",
+        "license": "MIT",
+        "well_width": 10,
+        "well_depth": 20,
+        "bar": 4,
+        "solved": true,
+        "game_over": true,
+        "pieces_placed": 35,
+        "moves_applied": 487,
+        "piece_counts": {
+          "I": 5,
+          "J": 0,
+          "L": 0,
+          "O": 4,
+          "S": 25,
+          "T": 0,
+          "Z": 1
+        },
+        "hatetris_replay_hex": "AAAA AAAA 56AA AAAA A9AA AAAA AAA2 AAAA AAAA 80AA AAAA AAA5 6AAA AAAA 8AAA AAAA A95A AAAA AA8A AAAA AAA0 30AA AAAA AA95 6AAA AA96 AAAA AAAA AAAA A82A AAAA A802 EAAA AA80 BAAA A8AA AAAA 96A8 AAAA 82BA AAA2 BAAA 95AA DAAA A5AA AAA9 AAAA AAAA A2AA A56A EAA6 EA56 AEA6 E56A E0AA A802 AAB9 80AA A2BA 00AA 80AA",
+        "actions_sha256": "sha256:51846ec8ad1ec7c61a232921baca49dd637a7043e0a1fcd2d4324a5809f16df0",
+        "determinism_hash": "sha256:21a92a3e35a3a2a649558bd423bb674275422e26aa947b2cddf2a261057f717b",
+        "double_run_hash_match": true,
+        "agent_tier": "baseline",
+        "solve_elapsed_sec": 0.022
+      },
+      "action_count": 487
+    },
+    {
+      "run_file": "submissions/runs/ext_js_hatetris_tas_beam_search_seed0.json",
+      "game_id": "ext_js_hatetris",
+      "level_id": "hatetris_standard_10x20_bar4",
+      "agent_id": "tas_beam_search",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 20,
+      "frames_or_moves": 1158,
+      "metric_label": "Lines cleared under canonical adversarial Hatetris AI (higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:926075667e0ced933944ec698a666bb2aa215ea7909170d52a677735b338e70b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:12.791Z",
+      "notes": "tas_beam_search lines=20, pieces=85, moves=1158, game_over=true, replay_hex_len=723",
+      "extra": {
+        "game": "hatetris",
+        "upstream_repo": "https://github.com/qntm/hatetris",
+        "upstream_commit": "ffd85f505fb3b6a6138ba89cade2e059ebcad7ca",
+        "license": "MIT",
+        "well_width": 10,
+        "well_depth": 20,
+        "bar": 4,
+        "solved": true,
+        "game_over": true,
+        "pieces_placed": 85,
+        "moves_applied": 1158,
+        "piece_counts": {
+          "I": 22,
+          "J": 0,
+          "L": 1,
+          "O": 1,
+          "S": 51,
+          "T": 0,
+          "Z": 10
+        },
+        "hatetris_replay_hex": "AAAA AAAA 56AA AAAA A9AA AAAA AAA2 AAAA AAAA 95DA AAAA A00A ABAA AAAA 6AA6 AAAA A82A AAAA AAA9 5DAA AAA9 AAAA AAAA 802A ABAA AAA0 AAAA AAAA 95BA AAAA AAAA AAAA AA5A EAAA AA80 2AAA AAAA A6AA AAAA 0AAA AAAA A95D AAAA AA80 2AAA AAAA 8AAA AAAA 802A AAAA A80A EAAA AA95 AAAA AAA6 AAAA AA95 AAAA AA2A AAAA AA5A AAAA 2A9A AAA8 02AB AAAA 82AB AAAA A2AA AAAA 00AE AAAA 02AA AAAA AAAA A95A DAAA AA02 AAAA A95A EAAA A8AA AAAA 5AEA AAAA AAAA A95B 6AAA A6BA AA96 BAAA 00AA BAAA 56B6 AA82 AAAA A95A EAA8 AAEA A5AE AA80 AAAA AA57 6AAA AEA8 02AA AAA9 6ABA A56B AAAA AA02 AA6A 802A AEAA 2AA8 0ABB EEAA 56AA A802 AAAA 82AA A5AA AA6A A95B 6A56 BA00 AAAA 9AAA AA80 AA9A 00AA AA0A AA2A 80C2 AAAA A03E CABA 95B6 A5AE ABE8 02AA 96B8 AA56 B680 AAA",
+        "actions_sha256": "sha256:18213b7e1312a43daccec9263bff5e41fadaed62e0b0511890f91ec1805f2795",
+        "determinism_hash": "sha256:926075667e0ced933944ec698a666bb2aa215ea7909170d52a677735b338e70b",
+        "double_run_hash_match": true,
+        "agent_tier": "tas",
+        "solve_elapsed_sec": 42.493
+      },
+      "action_count": 1158
+    },
+    {
       "run_file": "submissions/runs/ext_js_hayao_js_lumen_baseline_greedy_seed42.json",
       "game_id": "ext_js_hayao_js_lumen",
       "level_id": "lumen_6x6_band1800_exact3",
@@ -68028,6 +71773,230 @@
         "actions_sha256": "sha256:bce8b371b9e2ccc039ce8378747770e5529582fb24f8c9403ad7f54ab6f8ecdd"
       },
       "action_count": 2868
+    },
+    {
+      "run_file": "submissions/runs/ext_js_kaiju_pinball_city-90s_s42_baseline.json",
+      "game_id": "ext_js_kaiju_pinball",
+      "level_id": "city-90s",
+      "agent_id": "baseline_reactive_flippers_v1",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 120,
+      "final_score": 18816,
+      "frames_or_moves": 5072,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f4732d5a16716878f3af2fd83fd08165c75a39ad1380542a331953ea97ea5cb0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:32Z",
+      "notes": "",
+      "extra": {
+        "policy": "baseline",
+        "upstream_repo": "jimmerioles/kaiju-pinball",
+        "score": 18816,
+        "ticks": 5072,
+        "time_s": 42.2667,
+        "time_left_s": 49.85,
+        "blocks_destroyed": 48,
+        "total_blocks": 64,
+        "total_bumpers": 3,
+        "bumper_hits": 0,
+        "pad_hits": 7,
+        "flipper_hits": 20,
+        "max_combo": 5,
+        "best_multiplier": 2.25,
+        "best_chain": 19,
+        "balls_saved": 0,
+        "balls_lost": 3,
+        "balls_left": 0,
+        "state": "ended",
+        "final_ball_pos": [
+          4.6529,
+          0.66,
+          15.2268
+        ],
+        "actions_sha256": "sha256:6bfce354eeb6bb485c3ff06e7f75d87018aeb26915594e19a24e6768ce333a42"
+      },
+      "action_count": 5072
+    },
+    {
+      "run_file": "submissions/runs/ext_js_kaiju_pinball_city-90s_s99_baseline.json",
+      "game_id": "ext_js_kaiju_pinball",
+      "level_id": "city-90s",
+      "agent_id": "baseline_reactive_flippers_v1",
+      "agent_tier": "baseline",
+      "rng_seed": 99,
+      "tick_rate_hz": 120,
+      "final_score": 32746,
+      "frames_or_moves": 3613,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c177e6e355d84516ad58abba5f3a39175c132b06138bf05d1b670de17078dd76",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:39Z",
+      "notes": "",
+      "extra": {
+        "policy": "baseline",
+        "upstream_repo": "jimmerioles/kaiju-pinball",
+        "score": 32746,
+        "ticks": 3613,
+        "time_s": 30.1083,
+        "time_left_s": 62.0083,
+        "blocks_destroyed": 53,
+        "total_blocks": 68,
+        "total_bumpers": 6,
+        "bumper_hits": 1,
+        "pad_hits": 4,
+        "flipper_hits": 6,
+        "max_combo": 5,
+        "best_multiplier": 2.25,
+        "best_chain": 31,
+        "balls_saved": 0,
+        "balls_lost": 3,
+        "balls_left": 0,
+        "state": "ended",
+        "final_ball_pos": [
+          4.5051,
+          0.66,
+          15.204
+        ],
+        "actions_sha256": "sha256:d6667a8cc82d51c3cdb3cb3032114e28e0a5ee6f852520fdedbf8eb59097df52"
+      },
+      "action_count": 3613
+    },
+    {
+      "run_file": "submissions/runs/ext_js_kaiju_pinball_city-90s_s42_tas.json",
+      "game_id": "ext_js_kaiju_pinball",
+      "level_id": "city-90s",
+      "agent_id": "tas_bumper_hunt_chunk_opt_v1",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 120,
+      "final_score": 109423,
+      "frames_or_moves": 10800,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3e7ac160f6ba7ebff70443b69b300c9e766e034e4c9aec758aed93ed4db266de",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:39Z",
+      "notes": "",
+      "extra": {
+        "policy": "tas",
+        "upstream_repo": "jimmerioles/kaiju-pinball",
+        "score": 109423,
+        "ticks": 10800,
+        "time_s": 90,
+        "time_left_s": 1.0583,
+        "blocks_destroyed": 64,
+        "total_blocks": 64,
+        "total_bumpers": 3,
+        "bumper_hits": 1,
+        "pad_hits": 30,
+        "flipper_hits": 13,
+        "max_combo": 17,
+        "best_multiplier": 5.25,
+        "best_chain": 47,
+        "balls_saved": 0,
+        "balls_lost": 1,
+        "balls_left": 2,
+        "state": "playing",
+        "final_ball_pos": [
+          -6.352,
+          0.66,
+          -7.8427
+        ],
+        "actions_sha256": "sha256:82cb80a075cd73ccce7bc957e2d7568c3237f6b7547102c27d712f2c8dfffedf",
+        "baseline_score": 18816,
+        "delta_score_vs_baseline": 90607,
+        "score_ratio_vs_baseline": 5.82,
+        "search_evals": 1180,
+        "best_params": {
+          "flipZ": 13.5,
+          "flipMinVz": -3.9645183494016516,
+          "flipMidOverlap": 0.406947153031826,
+          "flipCooldown": 14,
+          "saveZ": 13.238465623538941,
+          "saveTargetX": 0.1420614581946283,
+          "leadT": 0.007386375890783959,
+          "deadzone": 0.05771358527126723,
+          "padWeight": 19.47368068630435,
+          "bumperWeight": 25.843767297696324,
+          "blockWeight": 9.931488773462362,
+          "fragileMult": 2.181187908315566,
+          "onlyAhead": true,
+          "defaultTargetX": -2.520763342214748,
+          "oscAmp": 0,
+          "oscFreq": 0.11298095254205166
+        }
+      },
+      "action_count": 10800
+    },
+    {
+      "run_file": "submissions/runs/ext_js_kaiju_pinball_city-90s_s99_tas.json",
+      "game_id": "ext_js_kaiju_pinball",
+      "level_id": "city-90s",
+      "agent_id": "tas_bumper_hunt_chunk_opt_v1",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 120,
+      "final_score": 120180,
+      "frames_or_moves": 10800,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:6eb40cd2c1884a1b0a41f166855bdf918cf9236f51f6c72a1d757b7c1268cd5f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T21:30:46Z",
+      "notes": "",
+      "extra": {
+        "policy": "tas",
+        "upstream_repo": "jimmerioles/kaiju-pinball",
+        "score": 120180,
+        "ticks": 10800,
+        "time_s": 90,
+        "time_left_s": 0,
+        "blocks_destroyed": 68,
+        "total_blocks": 68,
+        "total_bumpers": 6,
+        "bumper_hits": 2,
+        "pad_hits": 29,
+        "flipper_hits": 14,
+        "max_combo": 14,
+        "best_multiplier": 4.5,
+        "best_chain": 47,
+        "balls_saved": 0,
+        "balls_lost": 0,
+        "balls_left": 3,
+        "state": "ended",
+        "final_ball_pos": [
+          -2.6073,
+          0.66,
+          0.5608
+        ],
+        "actions_sha256": "sha256:198cf82de7ae8e2e5fe851b3f93d63776b5dc2658711319108f7de11dd47ff65",
+        "baseline_score": 32746,
+        "delta_score_vs_baseline": 87434,
+        "score_ratio_vs_baseline": 3.67,
+        "search_evals": 1180,
+        "best_params": {
+          "flipZ": 11.258076264883858,
+          "flipMinVz": -5.922112406929955,
+          "flipMidOverlap": 1.6640637506265195,
+          "flipCooldown": 8,
+          "saveZ": 11.085756415384822,
+          "saveTargetX": -3.4186001176945866,
+          "leadT": 0.2808169447933324,
+          "deadzone": 0.14063409878872338,
+          "padWeight": 4.051621803967282,
+          "bumperWeight": 6.0169004377909,
+          "blockWeight": 7.550366154825315,
+          "fragileMult": 1.289561243937351,
+          "onlyAhead": false,
+          "defaultTargetX": -2.3907301340252163,
+          "oscAmp": 0.5921842180844397,
+          "oscFreq": 0.05426902674790472
+        }
+      },
+      "action_count": 10800
     },
     {
       "run_file": "submissions/runs/ext_js_kaios_frogger_baseline_noop_seed42.json",

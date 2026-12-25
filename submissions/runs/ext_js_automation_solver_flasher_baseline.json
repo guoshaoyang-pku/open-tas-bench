@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "flasher",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 2,
+  "final_score": 43,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:37c561570f6f3d8725b82b6bc71616a7a87ce2c2953b9dd963b2d50ffff78200",
+  "agent_id": "baseline_direct_io",
+  "verified_at": "2026-12-25T21:30:06.770Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Hazard Flasher (hard, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 7,
+    "puzzle_title": "Hazard Flasher",
+    "puzzle_difficulty": "hard",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "baseline",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 4,
+    "total_rungs": 1,
+    "total_instructions": 2,
+    "total_contacts": 1,
+    "total_coils": 1,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 5900,
+    "total_ticks": 118,
+    "scenarios_passed": 1,
+    "scenarios_total": 2,
+    "scenarios": [
+      {
+        "name": "Beacon flashes while enabled",
+        "passed": false,
+        "elapsed_ms": 3500,
+        "steps_passed": 2,
+        "steps_total": 4
+      },
+      {
+        "name": "Disabled beacon stays dark",
+        "passed": true,
+        "elapsed_ms": 2400,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+    "run1_elapsed_ms": 0.14,
+    "double_run_elapsed_ms": 0.24,
+    "program_rungs": [
+      {
+        "id": "b0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X0->Y0"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

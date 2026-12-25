@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "two-hand-press",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-no",
+      "device": "X1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "contact-no",
+      "device": "X2"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 3,
+      "type": "contact-nc",
+      "device": "Y1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 4,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X3"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "coil-set",
+      "device": "Y1"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "X1"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 2,
+      "type": "coil-reset",
+      "device": "Y1"
+    }
+  ],
+  "frames_or_moves": 8,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:29641abb8836d0ca9785defb2ce3ed2f652ca1d8daa3cae4240c48903f31bc4d",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.779Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Two-Hand Press (medium, stations) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 10,
+    "puzzle_title": "Two-Hand Press",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "stations",
+    "process_id": "press",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 6,
+    "total_rungs": 3,
+    "total_instructions": 8,
+    "total_contacts": 5,
+    "total_coils": 3,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 2,
+    "total_vlinks": 0,
+    "pruned_elements": 2,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 3150,
+    "total_ticks": 63,
+    "scenarios_passed": 3,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Both hands complete one stroke, then it locks out",
+        "passed": true,
+        "elapsed_ms": 1900,
+        "steps_passed": 5,
+        "steps_total": 5
+      },
+      {
+        "name": "Releasing a hand retracts the ram",
+        "passed": true,
+        "elapsed_ms": 650,
+        "steps_passed": 3,
+        "steps_total": 3
+      },
+      {
+        "name": "E-stop drops the press",
+        "passed": true,
+        "elapsed_ms": 600,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:ef59a13db6a49bd7be24a4dc127905835374c1d5db5f1fd12f2e5401bf7f4cea",
+    "run1_elapsed_ms": 0.18,
+    "double_run_elapsed_ms": 0.35,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 1,
+        "cols": 5,
+        "cells": [
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "contact-no",
+              "device": "X1"
+            },
+            {
+              "type": "contact-no",
+              "device": "X2"
+            },
+            {
+              "type": "contact-nc",
+              "device": "Y1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "advance on both palms, healthy estop, not done"
+      },
+      {
+        "id": "r1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X3"
+            },
+            {
+              "type": "coil-set",
+              "device": "Y1"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "latch done/lamp at bottom"
+      },
+      {
+        "id": "r2",
+        "rows": 1,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "contact-nc",
+              "device": "X1"
+            },
+            {
+              "type": "coil-reset",
+              "device": "Y1"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "reset done/lamp when both palms released"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

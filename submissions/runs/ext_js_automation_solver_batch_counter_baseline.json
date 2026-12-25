@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "batch-counter",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 2,
+  "final_score": 0,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:e255dc55684d03e8687fa94feefd4d5cb04612042a71b4f4bdf4c0218c7fc3f8",
+  "agent_id": "baseline_direct_io",
+  "verified_at": "2026-12-25T21:30:06.748Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Batch Counter (medium, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 5,
+    "puzzle_title": "Batch Counter",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "baseline",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 3,
+    "total_rungs": 1,
+    "total_instructions": 2,
+    "total_contacts": 1,
+    "total_coils": 1,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 2800,
+    "total_ticks": 56,
+    "scenarios_passed": 0,
+    "scenarios_total": 2,
+    "scenarios": [
+      {
+        "name": "Fifth part latches BATCH FULL",
+        "passed": false,
+        "elapsed_ms": 1200,
+        "steps_passed": 9,
+        "steps_total": 11
+      },
+      {
+        "name": "Reset clears the count",
+        "passed": false,
+        "elapsed_ms": 1600,
+        "steps_passed": 15,
+        "steps_total": 16
+      }
+    ],
+    "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+    "run1_elapsed_ms": 0.3,
+    "double_run_elapsed_ms": 0.42,
+    "program_rungs": [
+      {
+        "id": "b0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X0->Y0"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "delayed-start",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "X1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "coil-out",
+      "device": "Y1"
+    },
+    {
+      "rung": 0,
+      "row": 1,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "Y1"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "timer",
+      "device": "T0",
+      "preset": 20
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "T0"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 6,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2bd02fff8ed0f6d98b33e928c4cde77cd3e04ac9870e6cfc88301ca5c05813d5",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.748Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Delayed Start (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 4,
+    "puzzle_title": "Delayed Start",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 4,
+    "total_rungs": 3,
+    "total_instructions": 6,
+    "total_contacts": 3,
+    "total_coils": 2,
+    "total_timers": 1,
+    "total_counters": 0,
+    "total_wires": 2,
+    "total_vlinks": 2,
+    "pruned_elements": 2,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 5250,
+    "total_ticks": 105,
+    "scenarios_passed": 2,
+    "scenarios_total": 2,
+    "scenarios": [
+      {
+        "name": "Beacon first, then motor after 2 s",
+        "passed": true,
+        "elapsed_ms": 2600,
+        "steps_passed": 3,
+        "steps_total": 3
+      },
+      {
+        "name": "Stop drops everything",
+        "passed": true,
+        "elapsed_ms": 2650,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:346602f0605d6c1fa10264581758b5e2ae794c83bf1021cd571d21f8b226596d",
+    "run1_elapsed_ms": 0.46,
+    "double_run_elapsed_ms": 0.99,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 2,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "contact-nc",
+              "device": "X1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y1"
+            }
+          ],
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            null,
+            null
+          ]
+        ],
+        "vlinks": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 1
+          }
+        ],
+        "comment": "beacon doubles as sealed run latch"
+      },
+      {
+        "id": "r1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "Y1"
+            },
+            {
+              "type": "timer",
+              "device": "T0",
+              "preset": 20
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "2.0s start delay timer"
+      },
+      {
+        "id": "r2",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "T0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "motor starts after delay"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

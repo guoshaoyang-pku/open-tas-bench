@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "run-on-timer",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "X1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 0,
+      "row": 1,
+      "col": 0,
+      "type": "contact-no",
+      "device": "Y0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "Y0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 2,
+      "type": "coil-out",
+      "device": "Y1"
+    },
+    {
+      "rung": 1,
+      "row": 1,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 1,
+      "row": 1,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "T0"
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 0,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 1,
+      "type": "hwire",
+      "device": ""
+    },
+    {
+      "rung": 2,
+      "row": 0,
+      "col": 2,
+      "type": "timer",
+      "device": "T0",
+      "preset": 30
+    }
+  ],
+  "frames_or_moves": 8,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c8241102f3df6b3e43080e4f61b24b27ecba3435eee7a9c358f9c1f6e23a8a6d",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.770Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Extractor Run-On (medium, timers-counters) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 6,
+    "puzzle_title": "Extractor Run-On",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 4,
+    "total_rungs": 3,
+    "total_instructions": 8,
+    "total_contacts": 5,
+    "total_coils": 2,
+    "total_timers": 1,
+    "total_counters": 0,
+    "total_wires": 4,
+    "total_vlinks": 4,
+    "pruned_elements": 3,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 9550,
+    "total_ticks": 191,
+    "scenarios_passed": 3,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Fan runs on for 3 s after the motor stops",
+        "passed": true,
+        "elapsed_ms": 3800,
+        "steps_passed": 5,
+        "steps_total": 5
+      },
+      {
+        "name": "No fan before the first start",
+        "passed": true,
+        "elapsed_ms": 3500,
+        "steps_passed": 1,
+        "steps_total": 1
+      },
+      {
+        "name": "Restarting cancels the run-on",
+        "passed": true,
+        "elapsed_ms": 2250,
+        "steps_passed": 6,
+        "steps_total": 6
+      }
+    ],
+    "actions_sha256": "sha256:178a47cc000bf42db990d9ef865b2963921380c97e9144b81de02427f9d060c1",
+    "run1_elapsed_ms": 0.46,
+    "double_run_elapsed_ms": 0.83,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 2,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "contact-nc",
+              "device": "X1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ],
+          [
+            {
+              "type": "contact-no",
+              "device": "Y0"
+            },
+            null,
+            null
+          ]
+        ],
+        "vlinks": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 1
+          }
+        ],
+        "comment": "motor seal-in"
+      },
+      {
+        "id": "r1",
+        "rows": 2,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "Y0"
+            },
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "coil-out",
+              "device": "Y1"
+            }
+          ],
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "contact-nc",
+              "device": "T0"
+            },
+            null
+          ]
+        ],
+        "vlinks": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 2
+          }
+        ],
+        "comment": "fan holds after motor stops"
+      },
+      {
+        "id": "r2",
+        "rows": 1,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "hwire",
+              "device": ""
+            },
+            {
+              "type": "timer",
+              "device": "T0",
+              "preset": 30
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "3.0s run-on timer"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

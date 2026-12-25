@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "run-on-timer",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X1"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y1"
+    }
+  ],
+  "frames_or_moves": 4,
+  "final_score": 28,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:81c87fd3192edc80aafa645d20814d25a51adc9f2dcc9ef793f2132c4d665972",
+  "agent_id": "baseline_direct_io",
+  "verified_at": "2026-12-25T21:30:06.751Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Extractor Run-On (medium, timers-counters) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 6,
+    "puzzle_title": "Extractor Run-On",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "timers-counters",
+    "process_id": "passthrough",
+    "policy": "baseline",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 4,
+    "total_rungs": 2,
+    "total_instructions": 4,
+    "total_contacts": 2,
+    "total_coils": 2,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 9550,
+    "total_ticks": 191,
+    "scenarios_passed": 1,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Fan runs on for 3 s after the motor stops",
+        "passed": false,
+        "elapsed_ms": 3800,
+        "steps_passed": 2,
+        "steps_total": 5
+      },
+      {
+        "name": "No fan before the first start",
+        "passed": true,
+        "elapsed_ms": 3500,
+        "steps_passed": 1,
+        "steps_total": 1
+      },
+      {
+        "name": "Restarting cancels the run-on",
+        "passed": false,
+        "elapsed_ms": 2250,
+        "steps_passed": 1,
+        "steps_total": 6
+      }
+    ],
+    "actions_sha256": "sha256:72fbd60a905264b0f03048de5ec2996200e5d2946512eef345ef6a006e680c79",
+    "run1_elapsed_ms": 0.35,
+    "double_run_elapsed_ms": 0.7,
+    "program_rungs": [
+      {
+        "id": "b0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X0->Y0"
+      },
+      {
+        "id": "b1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y1"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X1->Y1"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

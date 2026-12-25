@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "estop",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 2,
+  "final_score": 28,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:dc2744745c6232cb8f89d14bde6729c0a3408f5dac1688f78e742c88904b4cee",
+  "agent_id": "baseline_direct_io",
+  "verified_at": "2026-12-25T21:30:06.734Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Emergency Stop (easy, basics) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 3,
+    "puzzle_title": "Emergency Stop",
+    "puzzle_difficulty": "easy",
+    "puzzle_category": "basics",
+    "process_id": "passthrough",
+    "policy": "baseline",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 1,
+    "total_rungs": 1,
+    "total_instructions": 2,
+    "total_contacts": 1,
+    "total_coils": 1,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 1450,
+    "total_ticks": 29,
+    "scenarios_passed": 1,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Normal run with healthy E-Stop",
+        "passed": false,
+        "elapsed_ms": 450,
+        "steps_passed": 2,
+        "steps_total": 3
+      },
+      {
+        "name": "E-Stop drops the motor and blocks restart",
+        "passed": false,
+        "elapsed_ms": 650,
+        "steps_passed": 3,
+        "steps_total": 5
+      },
+      {
+        "name": "Runs again after E-Stop reset",
+        "passed": true,
+        "elapsed_ms": 350,
+        "steps_passed": 3,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:56b73679e5aed0a4a9c931db93f525247200654fe4fff9e65e82b651c86bb224",
+    "run1_elapsed_ms": 0.16,
+    "double_run_elapsed_ms": 0.29,
+    "program_rungs": [
+      {
+        "id": "b0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X0->Y0"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

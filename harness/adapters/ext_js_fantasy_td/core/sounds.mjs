@@ -1,0 +1,27 @@
+export const SOUND_NAMES = [
+    "shotMg",
+    "shotArrow",
+    "shotBolt",
+    "shotRifle",
+    "shotCannon",
+    "shotAirship",
+    "hit",
+    "boom",
+    "pop",
+    "bomberBlast",
+    "laser",
+    "towerLost",
+    "airshipBoom",
+    "airshipClone",
+    "leak",
+    "build",
+    "nope",
+    "select",
+    "waveStart",
+    "waveClear",
+    "pause",
+    "unpause",
+    "gameover",
+    "victory"
+];
+export const MAX_QUEUED = 24;

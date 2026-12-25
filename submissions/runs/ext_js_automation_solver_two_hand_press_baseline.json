@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "two-hand-press",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X1"
+    },
+    {
+      "rung": 1,
+      "row": 0,
+      "col": 1,
+      "type": "coil-out",
+      "device": "Y1"
+    }
+  ],
+  "frames_or_moves": 4,
+  "final_score": 0,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7cfb35b3d7dbc2aad22fc1263a06836947dcfbbaa1336c3f3cfdd97f433cd4cb",
+  "agent_id": "baseline_direct_io",
+  "verified_at": "2026-12-25T21:30:06.774Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Two-Hand Press (medium, stations) baseline. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 10,
+    "puzzle_title": "Two-Hand Press",
+    "puzzle_difficulty": "medium",
+    "puzzle_category": "stations",
+    "process_id": "press",
+    "policy": "baseline",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 6,
+    "total_rungs": 2,
+    "total_instructions": 4,
+    "total_contacts": 2,
+    "total_coils": 2,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 0,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 3150,
+    "total_ticks": 63,
+    "scenarios_passed": 0,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Both hands complete one stroke, then it locks out",
+        "passed": false,
+        "elapsed_ms": 1900,
+        "steps_passed": 2,
+        "steps_total": 5
+      },
+      {
+        "name": "Releasing a hand retracts the ram",
+        "passed": false,
+        "elapsed_ms": 650,
+        "steps_passed": 2,
+        "steps_total": 3
+      },
+      {
+        "name": "E-stop drops the press",
+        "passed": false,
+        "elapsed_ms": 600,
+        "steps_passed": 2,
+        "steps_total": 3
+      }
+    ],
+    "actions_sha256": "sha256:72fbd60a905264b0f03048de5ec2996200e5d2946512eef345ef6a006e680c79",
+    "run1_elapsed_ms": 0.39,
+    "double_run_elapsed_ms": 0.54,
+    "program_rungs": [
+      {
+        "id": "b0",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X0->Y0"
+      },
+      {
+        "id": "b1",
+        "rows": 1,
+        "cols": 2,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y1"
+            }
+          ]
+        ],
+        "vlinks": [],
+        "comment": "naive X1->Y1"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}

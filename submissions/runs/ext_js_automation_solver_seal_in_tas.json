@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_automation_solver",
+  "commit_sha": "52728372e742dda5df371c19c7e8d800228115a1",
+  "level_id": "seal-in",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 0,
+      "type": "contact-no",
+      "device": "X0"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 1,
+      "type": "contact-nc",
+      "device": "X1"
+    },
+    {
+      "rung": 0,
+      "row": 0,
+      "col": 2,
+      "type": "coil-out",
+      "device": "Y0"
+    },
+    {
+      "rung": 0,
+      "row": 1,
+      "col": 0,
+      "type": "contact-no",
+      "device": "Y0"
+    }
+  ],
+  "frames_or_moves": 4,
+  "final_score": 100,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9f648e711387fd04ea8bf04c1f9cec95843165351ef3f363db093d112fc441f8",
+  "agent_id": "tas_synthesized_optimal",
+  "verified_at": "2026-12-25T21:30:06.734Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Start / Stop Seal-In (easy, basics) tas. Double-run verified via upstream gradeProgram() on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "CuplexUser/AutomationSolver",
+    "license": "MIT",
+    "puzzle_order": 2,
+    "puzzle_title": "Start / Stop Seal-In",
+    "puzzle_difficulty": "easy",
+    "puzzle_category": "basics",
+    "process_id": "passthrough",
+    "policy": "tas",
+    "valid_program": true,
+    "validation_errors": [],
+    "validation_warnings": [],
+    "max_rungs": 1,
+    "total_rungs": 1,
+    "total_instructions": 4,
+    "total_contacts": 3,
+    "total_coils": 1,
+    "total_timers": 0,
+    "total_counters": 0,
+    "total_wires": 0,
+    "total_vlinks": 2,
+    "pruned_elements": 0,
+    "grade_dt_ms": 50,
+    "total_elapsed_ms": 1150,
+    "total_ticks": 23,
+    "scenarios_passed": 3,
+    "scenarios_total": 3,
+    "scenarios": [
+      {
+        "name": "Start latches and seals in",
+        "passed": true,
+        "elapsed_ms": 450,
+        "steps_passed": 3,
+        "steps_total": 3
+      },
+      {
+        "name": "Stop drops the motor",
+        "passed": true,
+        "elapsed_ms": 400,
+        "steps_passed": 4,
+        "steps_total": 4
+      },
+      {
+        "name": "Motor stays off on its own",
+        "passed": true,
+        "elapsed_ms": 300,
+        "steps_passed": 1,
+        "steps_total": 1
+      }
+    ],
+    "actions_sha256": "sha256:54071c1bd746185579ffd601c5cd5f394036abc04dac38bf84a163e83e77409b",
+    "run1_elapsed_ms": 0.58,
+    "double_run_elapsed_ms": 0.7,
+    "program_rungs": [
+      {
+        "id": "r0",
+        "rows": 2,
+        "cols": 3,
+        "cells": [
+          [
+            {
+              "type": "contact-no",
+              "device": "X0"
+            },
+            {
+              "type": "contact-nc",
+              "device": "X1"
+            },
+            {
+              "type": "coil-out",
+              "device": "Y0"
+            }
+          ],
+          [
+            {
+              "type": "contact-no",
+              "device": "Y0"
+            },
+            null,
+            null
+          ]
+        ],
+        "vlinks": [
+          {
+            "row": 0,
+            "col": 0
+          },
+          {
+            "row": 0,
+            "col": 1
+          }
+        ],
+        "comment": "seal-in latch with stop"
+      }
+    ]
+  },
+  "metric_label": "grade_score"
+}
