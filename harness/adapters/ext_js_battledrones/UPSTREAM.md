@@ -1,0 +1,22 @@
+# Upstream Provenance — `ext_js_battledrones`
+
+- **Repository**: `https://github.com/simonw/battledrones`
+- **License**: Apache-2.0 (`LICENSE`)
+- **Commit**: `ca4f13b3` (Batch 37)
+- **Upstream test suite**: 1,566/1,568 tests (78/79 files; 2 failures in `portraits.test.ts` due to excluded `public/assets`)
+- **Simulation engine**: 10 Hz fixed-tick Web RTS (`src/sim/sim.ts`, `setup.ts`, `checksum.ts`, `rand.ts` murmur-style hash RNG, AI commander, fog-of-war, powers, objectives).
+- **Decoupled modules bundled unmodified into `core.mjs` via `esbuild`**:
+  - `src/sim/setup.ts` (`setupWorld`)
+  - `src/sim/sim.ts` (`step`)
+  - `src/sim/checksum.ts` (`worldHash`)
+  - `src/sim/ai/commander.ts` (`createAiState`, `tickAi`, `STRATEGIES`, `DIFFICULTY`)
+  - `src/sim/balance.ts` (`TICK_RATE`, `UNITS`, `BUILDINGS`, `POWERS`, `ECONOMY`)
+  - `src/sim/maps.ts` (`MAPS`, `mapById`)
+  - `src/sim/openers.ts` (`OPENER_IDS`, `OPENERS`, `pickAiOpener`, `applyOpener`)
+  - `src/sim/placement.ts` (`placementBlocker`)
+  - `src/sim/fog.ts` (`isVisible`, `isExplored`, `knownBuildings`)
+  - `src/sim/world.ts` (`isResource`, `tileIndex`, `inBounds`, `buildingCenter`, `hqOf`, `dist`, `passable`, `moveClassOf`, `nearestDropOff`)
+  - `src/sim/sides.ts` (`otherSide`, `sidesOf`)
+- **Determinism notes**: Step loop is pure deterministic (`src/sim/rand.ts` hash). Explicit `strategy` is always passed to `createAiState(...)` to bypass the optional `Math.random()` default at `commander.ts:260`.
+- **Rules integrity**: Zero alterations to upstream game rules, unit stats, economy, pathing, fog-of-war, or combat math. All actions are legal `Command` objects passed to `step(w, commands)`.
+- **Benchmark configuration**: Map `riverlands` (56×56), symmetric openers (`industry` vs `industry`), opponent `ai:balanced:normal` (`seed ^ 0x9e3779b9`), seeds `42` and `99`. Double-run replay verification re-simulates strictly from recorded `actions` JSON arrays.

@@ -130,6 +130,12 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         return True
     if str(extra.get("over") or "").lower() == "done":
         return True
+    if (
+        entry.get("game_id") == "ext_js_battledrones"
+        and str(extra.get("winner") or "").lower() == "blue"
+        and extra.get("enemy_hq_hp") == 0
+    ):
+        return True
     metrics = extra.get("metrics") if isinstance(extra.get("metrics"), dict) else {}
     if metrics.get("cleared") is False or metrics.get("solved") is False or metrics.get("won") is False:
         return False

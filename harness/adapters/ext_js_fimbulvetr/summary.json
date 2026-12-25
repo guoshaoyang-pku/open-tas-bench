@@ -1,0 +1,109 @@
+{
+  "game_id": "ext_js_fimbulvetr",
+  "commit": "6e2b2d46",
+  "verified_at": "2026-12-25T19:40:16.229Z",
+  "rows": [
+    {
+      "scenario": "d1_rotvaettr",
+      "region": "myrkvidr",
+      "dungeon": "Rótarhellir",
+      "boss": "rotvaettr",
+      "baseline": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 1599,
+        "seconds": 26.65,
+        "hp": "2/16",
+        "boss_hp": "0/24",
+        "determinism_hash": "sha256:2206b8d8b1e435c1fa335c85079abd16abe9cea92c9f5e8c9482f0c02cf9cfd3",
+        "actions_sha256": "sha256:c37ec3e99ebe12518a65bb9b3a9c81897417419acd23cc0746631392603dcdf6",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d1_rotvaettr_baseline_reactive.json"
+      },
+      "tas": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 1062,
+        "seconds": 17.7,
+        "hp": "12/16",
+        "boss_hp": "0/24",
+        "best_config": "ord=201_roll=true_d=20_sg=8",
+        "search_evals": 96,
+        "search_ms": 3429,
+        "determinism_hash": "sha256:b7d0d53c6b8d876fc6c3ed0c651ab1c0e1bb9870980c878ee93d1e9e21e914e8",
+        "actions_sha256": "sha256:0a06c3477c8e728a81ba6b7ac9231b774a55067642a7cc92e19c8b5c1897201f",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d1_rotvaettr_tas_optimal.json"
+      },
+      "delta_ticks": -537
+    },
+    {
+      "scenario": "d2_lindormr",
+      "region": "myrland",
+      "dungeon": "Sökkva Kvern",
+      "boss": "lindormr",
+      "baseline": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 1001,
+        "seconds": 16.6833,
+        "hp": "14/24",
+        "boss_hp": "0/24",
+        "determinism_hash": "sha256:b68e293f3f3b14613e55ab43c55e2a7f15450219f8f716d3b1da5bedb8e3bcc7",
+        "actions_sha256": "sha256:1d243f3a677e264f91884f042c6ed02fcb8e17ff5283206b87515fed6c2f9d71",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d2_lindormr_baseline_reactive.json"
+      },
+      "tas": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 783,
+        "seconds": 13.05,
+        "hp": "22/24",
+        "boss_hp": "0/24",
+        "best_config": "bd=30_roll=true_d=32_sg=8",
+        "search_evals": 96,
+        "search_ms": 1513,
+        "determinism_hash": "sha256:3d70d463687cdb8098559cf392f5226b75e2f91e293cd41e02882855880d1ff5",
+        "actions_sha256": "sha256:13299378289602fc4f68560b0eb59a2d57e769f4f8eab7fd5715aac08701ab41",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d2_lindormr_tas_optimal.json"
+      },
+      "delta_ticks": -218
+    },
+    {
+      "scenario": "d3_haugkonungr",
+      "region": "haugar",
+      "dungeon": "Konungshaugr",
+      "boss": "haugkonungr",
+      "baseline": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 1555,
+        "seconds": 25.9167,
+        "hp": "2/28",
+        "boss_hp": "0/24",
+        "determinism_hash": "sha256:bebbe5dbab612368fb32c25367c2ec6645aaa6ba62e053dc828156315eac52b4",
+        "actions_sha256": "sha256:ef87c1d5aa4cada82852946b4bed4b487f0baec9f646fe2ff9021e9fad92c750",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d3_haugkonungr_baseline_reactive.json"
+      },
+      "tas": {
+        "cleared": true,
+        "deaths": 0,
+        "ticks": 880,
+        "seconds": 14.6667,
+        "hp": "16/28",
+        "boss_hp": "0/24",
+        "best_config": "bait=88_roll=false_d=32_sg=8",
+        "search_evals": 96,
+        "search_ms": 1934,
+        "determinism_hash": "sha256:207a87c251a0bca90844a48ecb1c978e71a0b44f4b151f8ba53c84291e66a8b7",
+        "actions_sha256": "sha256:212f2fe231882be80c5cdacd3d52e774ab1a3fcf614e65b7aa895416e646761a",
+        "verified_double_run": true,
+        "file": "/tmp/open-tas-ext-batch37-work/runs/ext_js_fimbulvetr_d3_haugkonungr_tas_optimal.json"
+      },
+      "delta_ticks": -675
+    }
+  ]
+}
