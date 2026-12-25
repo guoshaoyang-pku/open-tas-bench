@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_molecular_pinball",
+  "commit_sha": "96d64c5cc2f9533a49f1c7919265c6d4dec1b472",
+  "level_id": "level_5_tas",
+  "rng_seed": 4078,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "action": "launch",
+      "angle": -0.317447,
+      "power": 11.11626,
+      "placed": [
+        {
+          "id": "pb_0",
+          "type": "bumper",
+          "x": 349.838888,
+          "y": 250.864532
+        }
+      ]
+    }
+  ],
+  "final_score": 158,
+  "frames_or_moves": 225,
+  "metric_label": "molecular_pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0ee504f6600f08e74860f5e814322b14fb5f361eda0143880beadc75a6970637",
+  "agent_id": "tas_physics_chem_search",
+  "verified_at": "2026-12-25T22:09:12.945Z",
+  "verified_double_run": true,
+  "notes": "niket-sharma/MolecularPinball headless TS level=level_5 (Hot Zone, easy) policy=tas 60Hz (solved=true, exit=true, matched=true, shattered=false, mol=ethene/ethene, placed=1). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "niket-sharma/MolecularPinball",
+    "license": "MIT",
+    "level": "level_5",
+    "title": "Hot Zone",
+    "difficulty": "easy",
+    "policy": "tas",
+    "solved": true,
+    "exit_reached": true,
+    "molecule_matched": true,
+    "shattered": false,
+    "start_molecule": "ethanol",
+    "target_molecule": "ethene",
+    "final_molecule": "ethene",
+    "transforms": 1,
+    "optimal_transformations": 1,
+    "placed_count": 1,
+    "stars": 3,
+    "par_score": 85,
+    "score_breakdown": {
+      "targetReached": 100,
+      "transformBonus": 15,
+      "efficiencyBonus": 25,
+      "speedBonus": 18,
+      "invalidPenalty": 0,
+      "shatterPenalty": 0,
+      "placementEconomy": 0,
+      "totalReward": 158
+    },
+    "angle": -0.317447,
+    "power": 11.11626,
+    "final_temp": 378,
+    "final_ke": 37.57412,
+    "min_exit_dist": 32.544905,
+    "search_evals": 2974,
+    "actions_sha256": "sha256:2a32c7a0769a5b39c5da48e0459a4eea24114677e78d845cd29d0efea5c2379d",
+    "state_sha256": "sha256:ca6054d7e96516f4aa9926a46c390ed9bddef2d3bb49a1e6bda7bc74f27f8dc2",
+    "run1_ms": 1,
+    "run2_ms": 0,
+    "independent_replay_verified": true
+  }
+}

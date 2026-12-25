@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_reverse_minesweeper",
+  "commit_sha": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "level_id": "preset_box_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "open",
+      "cell": 0,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "flag",
+      "cell": 31,
+      "x": 3,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 32,
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 33,
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 34,
+      "x": 6,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 35,
+      "x": 7,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 36,
+      "x": 8,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 37,
+      "x": 9,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 38,
+      "x": 10,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 45,
+      "x": 3,
+      "y": 3
+    },
+    {
+      "type": "flag",
+      "cell": 52,
+      "x": 10,
+      "y": 3
+    },
+    {
+      "type": "flag",
+      "cell": 59,
+      "x": 3,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 66,
+      "x": 10,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 73,
+      "x": 3,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 80,
+      "x": 10,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 87,
+      "x": 3,
+      "y": 6
+    },
+    {
+      "type": "flag",
+      "cell": 94,
+      "x": 10,
+      "y": 6
+    },
+    {
+      "type": "flag",
+      "cell": 101,
+      "x": 3,
+      "y": 7
+    },
+    {
+      "type": "flag",
+      "cell": 108,
+      "x": 10,
+      "y": 7
+    },
+    {
+      "type": "flag",
+      "cell": 115,
+      "x": 3,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 116,
+      "x": 4,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 117,
+      "x": 5,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 118,
+      "x": 6,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 119,
+      "x": 7,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 120,
+      "x": 8,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 121,
+      "x": 9,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 122,
+      "x": 10,
+      "y": 8
+    }
+  ],
+  "final_score": 112,
+  "frames_or_moves": 27,
+  "metric_label": "safe_cells_opened (higher is better; zero-guess logic deduction, 0 mines exploded)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f23066cbf13aad1d59523ebde98c62a66bf956798cc44e0a8dfb647a767e17da",
+  "agent_id": "baseline_tier1_single_cell",
+  "verified_at": "2026-12-25T22:08:53.834Z",
+  "verified_double_run": true,
+  "notes": "Reverse Minesweeper Studio 'Walled Box 14x12 (T4 mine-count)' (baseline). Double-run & unmodified game.ts replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+    "upstream_version": "1.0.0",
+    "license": "MIT",
+    "scenario_id": "preset_box",
+    "scenario_name": "Walled box",
+    "scenario_source": "preset:box",
+    "policy": "baseline",
+    "board_width": 14,
+    "board_height": 12,
+    "total_cells": 168,
+    "mine_count": 26,
+    "safe_cells_total": 142,
+    "safe_cells_opened": 112,
+    "safe_cells_pct": 78.87,
+    "flags_placed": 26,
+    "solved": false,
+    "game_status": "playing",
+    "exploded_cell": -1,
+    "start_cell": 0,
+    "start_xy": [
+      0,
+      0
+    ],
+    "action_count": 27,
+    "open_actions": 1,
+    "chord_actions": 0,
+    "flag_actions": 26,
+    "max_tier_used": 1,
+    "solver_meta": {
+      "solved": false,
+      "maxTier": 1,
+      "maxTierLabel": "Single-cell rules",
+      "steps": 27,
+      "stuck": 0,
+      "sealed": 0,
+      "aborted": false
+    },
+    "actions_sha256": "sha256:046d17ed2898d24f7965d1c32fed9366322279563422aa5827a00ab1b107d345",
+    "state_sha256": "sha256:c07be43bd046dbf0fb6bd2d8aa9d4112f523c9a413989cdc2d7f1b013c33f346",
+    "double_run_elapsed_ms": 4
+  }
+}

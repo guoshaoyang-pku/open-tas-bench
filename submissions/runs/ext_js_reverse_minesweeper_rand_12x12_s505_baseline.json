@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_reverse_minesweeper",
+  "commit_sha": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "level_id": "rand_12x12_s505_baseline",
+  "rng_seed": 505,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "open",
+      "cell": 7,
+      "x": 7,
+      "y": 0
+    },
+    {
+      "type": "flag",
+      "cell": 30,
+      "x": 6,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 35,
+      "x": 11,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 68,
+      "x": 8,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 81,
+      "x": 9,
+      "y": 6
+    },
+    {
+      "type": "open",
+      "cell": 42,
+      "x": 6,
+      "y": 3
+    },
+    {
+      "type": "open",
+      "cell": 54,
+      "x": 6,
+      "y": 4
+    },
+    {
+      "type": "open",
+      "cell": 80,
+      "x": 8,
+      "y": 6
+    },
+    {
+      "type": "open",
+      "cell": 28,
+      "x": 4,
+      "y": 2
+    },
+    {
+      "type": "open",
+      "cell": 29,
+      "x": 5,
+      "y": 2
+    },
+    {
+      "type": "open",
+      "cell": 40,
+      "x": 4,
+      "y": 3
+    },
+    {
+      "type": "open",
+      "cell": 52,
+      "x": 4,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 64,
+      "x": 4,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 76,
+      "x": 4,
+      "y": 6
+    }
+  ],
+  "final_score": 46,
+  "frames_or_moves": 14,
+  "metric_label": "safe_cells_opened (higher is better; zero-guess logic deduction, 0 mines exploded)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:fefff43866ce5a840853b9c8b74010e7747a73a7714ee3731ebad2c943f69f4b",
+  "agent_id": "baseline_tier1_single_cell",
+  "verified_at": "2026-12-25T22:08:53.834Z",
+  "verified_double_run": true,
+  "notes": "Reverse Minesweeper Studio 'Random 12x12 s505 (T4 mine-count)' (baseline). Double-run & unmodified game.ts replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+    "upstream_version": "1.0.0",
+    "license": "MIT",
+    "scenario_id": "rand_12x12_s505",
+    "scenario_name": "Random 12x12 (d=0.16, s=505)",
+    "scenario_source": "randomBoard(12,12,0.16,505)",
+    "policy": "baseline",
+    "board_width": 12,
+    "board_height": 12,
+    "total_cells": 144,
+    "mine_count": 21,
+    "safe_cells_total": 123,
+    "safe_cells_opened": 46,
+    "safe_cells_pct": 37.4,
+    "flags_placed": 6,
+    "solved": false,
+    "game_status": "playing",
+    "exploded_cell": -1,
+    "start_cell": 7,
+    "start_xy": [
+      7,
+      0
+    ],
+    "action_count": 14,
+    "open_actions": 8,
+    "chord_actions": 0,
+    "flag_actions": 6,
+    "max_tier_used": 1,
+    "solver_meta": {
+      "solved": false,
+      "maxTier": 1,
+      "maxTierLabel": "Single-cell rules",
+      "steps": 14,
+      "stuck": 0,
+      "sealed": 0,
+      "aborted": false
+    },
+    "actions_sha256": "sha256:0c66237a041254ddc8aec249503197d6564474f4849ed72bb2bd336f947e8563",
+    "state_sha256": "sha256:3bda11680c38213d41fa69396a351a73626d22eaf415812630525f9ccfc5de27",
+    "double_run_elapsed_ms": 2
+  }
+}

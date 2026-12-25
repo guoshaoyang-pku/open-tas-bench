@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_molecular_pinball",
+  "commit_sha": "96d64c5cc2f9533a49f1c7919265c6d4dec1b472",
+  "level_id": "level_8_tas",
+  "rng_seed": 7105,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "action": "launch",
+      "angle": -0.558526,
+      "power": 15.171075,
+      "placed": [
+        {
+          "id": "p_cat_0",
+          "type": "catalyst",
+          "x": 116.875545,
+          "y": 197.373187,
+          "catalystDefId": "dehydrator"
+        },
+        {
+          "id": "p_cat_1",
+          "type": "catalyst",
+          "x": 513.34519,
+          "y": 185.678782,
+          "catalystDefId": "halogenator"
+        }
+      ]
+    }
+  ],
+  "final_score": 184,
+  "frames_or_moves": 98,
+  "metric_label": "molecular_pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3e279bd6e55bd482e50376b2b07e97e37c4489f482a8383b8e7c306f33880dfd",
+  "agent_id": "tas_physics_chem_search",
+  "verified_at": "2026-12-25T22:09:13.543Z",
+  "verified_double_run": true,
+  "notes": "niket-sharma/MolecularPinball headless TS level=level_8 (Two-Step, medium) policy=tas 60Hz (solved=true, exit=true, matched=true, shattered=false, mol=chloroethane/chloroethane, placed=2). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "niket-sharma/MolecularPinball",
+    "license": "MIT",
+    "level": "level_8",
+    "title": "Two-Step",
+    "difficulty": "medium",
+    "policy": "tas",
+    "solved": true,
+    "exit_reached": true,
+    "molecule_matched": true,
+    "shattered": false,
+    "start_molecule": "ethanol",
+    "target_molecule": "chloroethane",
+    "final_molecule": "chloroethane",
+    "transforms": 2,
+    "optimal_transformations": 2,
+    "placed_count": 2,
+    "stars": 3,
+    "par_score": 130,
+    "score_breakdown": {
+      "targetReached": 100,
+      "transformBonus": 30,
+      "efficiencyBonus": 25,
+      "speedBonus": 19,
+      "invalidPenalty": 0,
+      "shatterPenalty": 0,
+      "placementEconomy": 10,
+      "totalReward": 184
+    },
+    "angle": -0.558526,
+    "power": 15.171075,
+    "final_temp": 300,
+    "final_ke": 97.825211,
+    "min_exit_dist": 42.120069,
+    "search_evals": 515,
+    "actions_sha256": "sha256:c61b109979144b30b4192b3567da5e68289c25ebb118569029480ce1b2412a62",
+    "state_sha256": "sha256:75a7471bfe8c496b8b026b30ba47ed39838f7c09fbc16cd45656fa4a52bdd498",
+    "run1_ms": 0,
+    "run2_ms": 0,
+    "independent_replay_verified": true
+  }
+}

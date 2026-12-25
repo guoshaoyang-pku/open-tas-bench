@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_reverse_minesweeper",
+  "commit_sha": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "level_id": "rand_12x12_s1073_baseline",
+  "rng_seed": 1073,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "open",
+      "cell": 10,
+      "x": 10,
+      "y": 0
+    },
+    {
+      "type": "flag",
+      "cell": 8,
+      "x": 8,
+      "y": 0
+    },
+    {
+      "type": "flag",
+      "cell": 20,
+      "x": 8,
+      "y": 1
+    },
+    {
+      "type": "open",
+      "cell": 32,
+      "x": 8,
+      "y": 2
+    },
+    {
+      "type": "open",
+      "cell": 33,
+      "x": 9,
+      "y": 2
+    },
+    {
+      "type": "open",
+      "cell": 34,
+      "x": 10,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 35,
+      "x": 11,
+      "y": 2
+    },
+    {
+      "type": "open",
+      "cell": 44,
+      "x": 8,
+      "y": 3
+    },
+    {
+      "type": "open",
+      "cell": 45,
+      "x": 9,
+      "y": 3
+    }
+  ],
+  "final_score": 25,
+  "frames_or_moves": 9,
+  "metric_label": "safe_cells_opened (higher is better; zero-guess logic deduction, 0 mines exploded)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3b0e17b9c542b343b8382830cd20124474d572fed9dba068572857724ff7a4c8",
+  "agent_id": "baseline_tier1_single_cell",
+  "verified_at": "2026-12-25T22:08:53.834Z",
+  "verified_double_run": true,
+  "notes": "Reverse Minesweeper Studio 'Random 12x12 s1073 (T3 frontier)' (baseline). Double-run & unmodified game.ts replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+    "upstream_version": "1.0.0",
+    "license": "MIT",
+    "scenario_id": "rand_12x12_s1073",
+    "scenario_name": "Random 12x12 (d=0.19, s=1073)",
+    "scenario_source": "randomBoard(12,12,0.19,1073)",
+    "policy": "baseline",
+    "board_width": 12,
+    "board_height": 12,
+    "total_cells": 144,
+    "mine_count": 28,
+    "safe_cells_total": 116,
+    "safe_cells_opened": 25,
+    "safe_cells_pct": 21.55,
+    "flags_placed": 3,
+    "solved": false,
+    "game_status": "playing",
+    "exploded_cell": -1,
+    "start_cell": 10,
+    "start_xy": [
+      10,
+      0
+    ],
+    "action_count": 9,
+    "open_actions": 6,
+    "chord_actions": 0,
+    "flag_actions": 3,
+    "max_tier_used": 1,
+    "solver_meta": {
+      "solved": false,
+      "maxTier": 1,
+      "maxTierLabel": "Single-cell rules",
+      "steps": 9,
+      "stuck": 0,
+      "sealed": 0,
+      "aborted": false
+    },
+    "actions_sha256": "sha256:1bed3011276e5129aee7ffb33527763b52f3ebd4b09cbbe4390c7a3b90f98583",
+    "state_sha256": "sha256:2c0648ec18f3b18c56e05a9a709fa9172fa7bfbfa365fd6742a7290515990113",
+    "double_run_elapsed_ms": 7
+  }
+}

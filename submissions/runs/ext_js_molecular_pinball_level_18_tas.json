@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_molecular_pinball",
+  "commit_sha": "96d64c5cc2f9533a49f1c7919265c6d4dec1b472",
+  "level_id": "level_18_tas",
+  "rng_seed": 17195,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "action": "launch",
+      "angle": 0.472086,
+      "power": 11.817856,
+      "placed": [
+        {
+          "id": "p_cat_0",
+          "type": "catalyst",
+          "x": 362.373277,
+          "y": 528.822705,
+          "catalystDefId": "dehydrator"
+        },
+        {
+          "id": "p_cat_1",
+          "type": "catalyst",
+          "x": 558.158722,
+          "y": 518.450231,
+          "catalystDefId": "halogenator"
+        },
+        {
+          "id": "p_cat_2",
+          "type": "catalyst",
+          "x": 706.508022,
+          "y": 388.757491,
+          "catalystDefId": "nucleophile"
+        }
+      ]
+    }
+  ],
+  "final_score": 245,
+  "frames_or_moves": 74,
+  "metric_label": "molecular_pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f03dbca00b45b3ae20389b31f15835fad200da6cade4e868226f367b661b66d6",
+  "agent_id": "tas_physics_chem_search",
+  "verified_at": "2026-12-25T22:09:19.292Z",
+  "verified_double_run": true,
+  "notes": "niket-sharma/MolecularPinball headless TS level=level_18 (Chaos Theory, expert) policy=tas 60Hz (solved=true, exit=true, matched=true, shattered=false, mol=ethanenitrile/ethanenitrile, placed=3). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "niket-sharma/MolecularPinball",
+    "license": "MIT",
+    "level": "level_18",
+    "title": "Chaos Theory",
+    "difficulty": "expert",
+    "policy": "tas",
+    "solved": true,
+    "exit_reached": true,
+    "molecule_matched": true,
+    "shattered": false,
+    "start_molecule": "ethanol",
+    "target_molecule": "ethanenitrile",
+    "final_molecule": "ethanenitrile",
+    "transforms": 3,
+    "optimal_transformations": 3,
+    "placed_count": 3,
+    "stars": 3,
+    "par_score": 200,
+    "score_breakdown": {
+      "targetReached": 100,
+      "transformBonus": 45,
+      "efficiencyBonus": 25,
+      "speedBonus": 20,
+      "invalidPenalty": 0,
+      "shatterPenalty": 0,
+      "placementEconomy": 55,
+      "totalReward": 245
+    },
+    "angle": 0.472086,
+    "power": 11.817856,
+    "final_temp": 300,
+    "final_ke": 55.762769,
+    "min_exit_dist": 32.197807,
+    "search_evals": 495,
+    "actions_sha256": "sha256:b35d047009aa537dc2c778ce3521c1ff81da9192ffd72e148a04b1dda4c8a5cb",
+    "state_sha256": "sha256:7094529d4e658dfca7e8a41ab81ac70b7637550893829bd4dc73d1d89bd452de",
+    "run1_ms": 0,
+    "run2_ms": 0,
+    "independent_replay_verified": true
+  }
+}

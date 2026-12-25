@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_reverse_minesweeper",
+  "commit_sha": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "level_id": "preset_arrow_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "open",
+      "cell": 0,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "final_score": 155,
+  "frames_or_moves": 1,
+  "metric_label": "safe_cells_opened (higher is better; zero-guess logic deduction, 0 mines exploded)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4e61f12f18a2e183bdf2d7489c7981907d38c239c398007eb7cac0a347344cea",
+  "agent_id": "baseline_tier1_single_cell",
+  "verified_at": "2026-12-25T22:08:53.834Z",
+  "verified_double_run": true,
+  "notes": "Reverse Minesweeper Studio 'Arrow 16x12 (T0 opening)' (baseline). Double-run & unmodified game.ts replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+    "upstream_version": "1.0.0",
+    "license": "MIT",
+    "scenario_id": "preset_arrow",
+    "scenario_name": "Arrow",
+    "scenario_source": "preset:arrow",
+    "policy": "baseline",
+    "board_width": 16,
+    "board_height": 12,
+    "total_cells": 192,
+    "mine_count": 37,
+    "safe_cells_total": 155,
+    "safe_cells_opened": 155,
+    "safe_cells_pct": 100,
+    "flags_placed": 0,
+    "solved": true,
+    "game_status": "won",
+    "exploded_cell": -1,
+    "start_cell": 0,
+    "start_xy": [
+      0,
+      0
+    ],
+    "action_count": 1,
+    "open_actions": 1,
+    "chord_actions": 0,
+    "flag_actions": 0,
+    "max_tier_used": 0,
+    "solver_meta": {
+      "solved": true,
+      "maxTier": 0,
+      "maxTierLabel": "Opening",
+      "steps": 1,
+      "stuck": 0,
+      "sealed": 0,
+      "aborted": false
+    },
+    "actions_sha256": "sha256:1d5242a00b50b870e485009620020d659e1a33fae1de8b4a95ae769d5e0e5268",
+    "state_sha256": "sha256:f0aca16058ae525967096e39674c8c5ae7c4dbc56bf6ec70f081c086363904f4",
+    "double_run_elapsed_ms": 3
+  }
+}

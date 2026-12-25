@@ -1,0 +1,296 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_reverse_minesweeper",
+  "commit_sha": "fba71059199d4dd4d9877f164747ebe0724645cb",
+  "level_id": "preset_hi_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "open",
+      "cell": 0,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "flag",
+      "cell": 34,
+      "x": 2,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 38,
+      "x": 6,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 41,
+      "x": 9,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 42,
+      "x": 10,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 43,
+      "x": 11,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 44,
+      "x": 12,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 45,
+      "x": 13,
+      "y": 2
+    },
+    {
+      "type": "flag",
+      "cell": 50,
+      "x": 2,
+      "y": 3
+    },
+    {
+      "type": "flag",
+      "cell": 54,
+      "x": 6,
+      "y": 3
+    },
+    {
+      "type": "flag",
+      "cell": 59,
+      "x": 11,
+      "y": 3
+    },
+    {
+      "type": "flag",
+      "cell": 66,
+      "x": 2,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 70,
+      "x": 6,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 75,
+      "x": 11,
+      "y": 4
+    },
+    {
+      "type": "flag",
+      "cell": 82,
+      "x": 2,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 83,
+      "x": 3,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 84,
+      "x": 4,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 85,
+      "x": 5,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 86,
+      "x": 6,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 91,
+      "x": 11,
+      "y": 5
+    },
+    {
+      "type": "flag",
+      "cell": 98,
+      "x": 2,
+      "y": 6
+    },
+    {
+      "type": "flag",
+      "cell": 102,
+      "x": 6,
+      "y": 6
+    },
+    {
+      "type": "flag",
+      "cell": 107,
+      "x": 11,
+      "y": 6
+    },
+    {
+      "type": "flag",
+      "cell": 114,
+      "x": 2,
+      "y": 7
+    },
+    {
+      "type": "flag",
+      "cell": 118,
+      "x": 6,
+      "y": 7
+    },
+    {
+      "type": "flag",
+      "cell": 123,
+      "x": 11,
+      "y": 7
+    },
+    {
+      "type": "flag",
+      "cell": 130,
+      "x": 2,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 134,
+      "x": 6,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 137,
+      "x": 9,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 138,
+      "x": 10,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 139,
+      "x": 11,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 140,
+      "x": 12,
+      "y": 8
+    },
+    {
+      "type": "flag",
+      "cell": 141,
+      "x": 13,
+      "y": 8
+    },
+    {
+      "type": "chord",
+      "cell": 23,
+      "x": 7,
+      "y": 1
+    },
+    {
+      "type": "chord",
+      "cell": 151,
+      "x": 7,
+      "y": 9
+    },
+    {
+      "type": "chord",
+      "cell": 40,
+      "x": 8,
+      "y": 2
+    },
+    {
+      "type": "chord",
+      "cell": 136,
+      "x": 8,
+      "y": 8
+    },
+    {
+      "type": "chord",
+      "cell": 57,
+      "x": 9,
+      "y": 3
+    }
+  ],
+  "final_score": 160,
+  "frames_or_moves": 38,
+  "metric_label": "safe_cells_opened (higher is better; zero-guess logic deduction, 0 mines exploded)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:81d39218fbae92205c932063a241805c4f54483157406e9e3421c04dcdf8eaeb",
+  "agent_id": "tas_exact_tiered_chord_solver",
+  "verified_at": "2026-12-25T22:08:53.834Z",
+  "verified_double_run": true,
+  "notes": "Reverse Minesweeper Studio 'HI 16x12 (T1 single-cell)' (tas). Double-run & unmodified game.ts replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "pisan-labs/reverse-minesweeper-studio",
+    "upstream_version": "1.0.0",
+    "license": "MIT",
+    "scenario_id": "preset_hi",
+    "scenario_name": "HI",
+    "scenario_source": "preset:hi",
+    "policy": "tas",
+    "board_width": 16,
+    "board_height": 12,
+    "total_cells": 192,
+    "mine_count": 32,
+    "safe_cells_total": 160,
+    "safe_cells_opened": 160,
+    "safe_cells_pct": 100,
+    "flags_placed": 32,
+    "solved": true,
+    "game_status": "won",
+    "exploded_cell": -1,
+    "start_cell": 0,
+    "start_xy": [
+      0,
+      0
+    ],
+    "action_count": 38,
+    "open_actions": 1,
+    "chord_actions": 5,
+    "flag_actions": 32,
+    "max_tier_used": 1,
+    "solver_meta": {
+      "solved": true,
+      "maxTier": 1,
+      "maxTierLabel": "Single-cell rules",
+      "steps": 5,
+      "stuck": 0,
+      "sealed": 0,
+      "aborted": false,
+      "decidedByTier": {
+        "0": 136,
+        "1": 56,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    "actions_sha256": "sha256:67c2034225f6cc31b746b65d28081842b709c864b00c1cb418436081c9394893",
+    "state_sha256": "sha256:2c0a5ffe695d78f6b19909f1063d1a7790173bb1dca6e754404114dc1e1e4f9d",
+    "double_run_elapsed_ms": 1
+  }
+}
