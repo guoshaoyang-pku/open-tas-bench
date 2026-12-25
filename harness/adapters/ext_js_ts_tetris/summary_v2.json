@@ -1,0 +1,102 @@
+{
+  "game_id": "ext_js_ts_tetris",
+  "upstream_repo": "https://github.com/Chienwei82/ts-tetris",
+  "commit_sha": "8b74d58eaed3c40bf4db156835e241ecbf83796f",
+  "upstream_license": "MIT (LICENSE)",
+  "upstream_version": "1.0.0",
+  "level_id": "classic_300p",
+  "piece_horizon": 300,
+  "tick_rate_hz": 60,
+  "agent_id": "tas_v2_cpp_beam6000_tspin_pc",
+  "seeds": [
+    42,
+    99,
+    1337
+  ],
+  "runs": [
+    {
+      "file": "ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed42.json",
+      "agent_id": "tas_v2_cpp_beam6000_tspin_pc",
+      "seed": 42,
+      "outcome": "piece_cap",
+      "pieces": 300,
+      "lines": 119,
+      "level": 12,
+      "final_score": 455000,
+      "clears": {
+        "single": 42,
+        "double": 34,
+        "triple": 3,
+        "tetris": 0
+      },
+      "tetrises": 0,
+      "tspins_full": 38,
+      "tspins_mini": 3,
+      "perfect_clears": 17,
+      "max_b2b": 2,
+      "max_combo": 4,
+      "holds": 118,
+      "actions": 2158,
+      "double_run_ok": true,
+      "determinism_hash": "sha256:d0f15cc67518a877c9ecd11d304cd381c0cd8cfa454e723b78fc43e5c7fb719d",
+      "actions_sha256": "sha256:f73de83d3ccb7eafd27c0517be9b20401720f2d07387a2690372a8ef4c622998",
+      "state_sha256": "sha256:c00b88587cf0444ab06c7f42fc3aef1b3285f72f32747010cb57ed8f4b08c55e"
+    },
+    {
+      "file": "ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed99.json",
+      "agent_id": "tas_v2_cpp_beam6000_tspin_pc",
+      "seed": 99,
+      "outcome": "piece_cap",
+      "pieces": 300,
+      "lines": 119,
+      "level": 12,
+      "final_score": 461286,
+      "clears": {
+        "single": 34,
+        "double": 41,
+        "triple": 1,
+        "tetris": 0
+      },
+      "tetrises": 0,
+      "tspins_full": 41,
+      "tspins_mini": 0,
+      "perfect_clears": 18,
+      "max_b2b": 1,
+      "max_combo": 2,
+      "holds": 99,
+      "actions": 2326,
+      "double_run_ok": true,
+      "determinism_hash": "sha256:d1595ea1808077d99f0f57610799cdb97da6354047ea83f551043f4108924859",
+      "actions_sha256": "sha256:9653741ee4c62131e3a1f0d5f55da12fb7d88a3511153336011240d1ba562c98",
+      "state_sha256": "sha256:14478bd3b816bcc0b18de5283e945609bdd4b87c9909076eedc8a388a71978df"
+    },
+    {
+      "file": "ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed1337.json",
+      "agent_id": "tas_v2_cpp_beam6000_tspin_pc",
+      "seed": 1337,
+      "outcome": "piece_cap",
+      "pieces": 300,
+      "lines": 120,
+      "level": 13,
+      "final_score": 474665,
+      "clears": {
+        "single": 40,
+        "double": 37,
+        "triple": 2,
+        "tetris": 0
+      },
+      "tetrises": 0,
+      "tspins_full": 42,
+      "tspins_mini": 0,
+      "perfect_clears": 16,
+      "max_b2b": 2,
+      "max_combo": 2,
+      "holds": 103,
+      "actions": 2192,
+      "double_run_ok": true,
+      "determinism_hash": "sha256:18ac9c5101adf143d55f1024ceb515343522a10698994d6787141c4c1b476b23",
+      "actions_sha256": "sha256:a9271d203e1dc31e62eec09292c04641826d217e5885ed94f5af1b6cf3d445c6",
+      "state_sha256": "sha256:9040f558c63ab139e0c48a4518110eff48cf3df990990476c09a62daa766f515"
+    }
+  ]
+}

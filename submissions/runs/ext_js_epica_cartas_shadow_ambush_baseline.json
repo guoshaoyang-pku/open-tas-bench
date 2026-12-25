@@ -1,0 +1,956 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_epica_cartas",
+  "commit_sha": "815b42881130489ed930b8028f3cdf56f5f87fd2",
+  "level_id": "shadow_ambush",
+  "rng_seed": 256,
+  "tick_rate_hz": 1,
+  "actions": [
+    {
+      "step": 0,
+      "turn": 1,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 7,
+        "zona": 4,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 1,
+      "turn": 1,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 2,
+      "turn": 1,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 3,
+      "turn": 1,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 4,
+      "turn": 2,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 29,
+        "zona": 2,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 5,
+      "turn": 2,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 6,
+      "turn": 2,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 29,
+        "objetivo": -1
+      }
+    },
+    {
+      "step": 7,
+      "turn": 2,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 8,
+      "turn": 2,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 9,
+      "turn": 3,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 11,
+        "zona": 3,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 10,
+      "turn": 3,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 11,
+      "turn": 3,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 7,
+        "objetivo": 29
+      }
+    },
+    {
+      "step": 12,
+      "turn": 3,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 11,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 13,
+      "turn": 3,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 14,
+      "turn": 3,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 15,
+      "turn": 4,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 32,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 16,
+      "turn": 4,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 17,
+      "turn": 4,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 32,
+        "objetivo": 7
+      }
+    },
+    {
+      "step": 18,
+      "turn": 4,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 19,
+      "turn": 4,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 20,
+      "turn": 5,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 3,
+        "zona": 2,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 21,
+      "turn": 5,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 4,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 22,
+      "turn": 5,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 23,
+      "turn": 5,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 4,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 24,
+      "turn": 5,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 3,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 25,
+      "turn": 5,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 11,
+        "objetivo": 32
+      }
+    },
+    {
+      "step": 26,
+      "turn": 5,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 27,
+      "turn": 5,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 28,
+      "turn": 6,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 23,
+        "zona": 0,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 29,
+      "turn": 6,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 30,
+      "turn": 6,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 32,
+        "objetivo": 4
+      }
+    },
+    {
+      "step": 31,
+      "turn": 6,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 32,
+      "turn": 6,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 33,
+      "turn": 7,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 14,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 34,
+      "turn": 7,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 19,
+        "zona": -1,
+        "objetivos": [
+          32
+        ]
+      }
+    },
+    {
+      "step": 35,
+      "turn": 7,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 36,
+      "turn": 7,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 3,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 37,
+      "turn": 7,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 38,
+      "turn": 7,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 39,
+      "turn": 8,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 31,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 40,
+      "turn": 8,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 36,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 41,
+      "turn": 8,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 42,
+      "turn": 8,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 31,
+        "objetivo": 14
+      }
+    },
+    {
+      "step": 43,
+      "turn": 8,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 44,
+      "turn": 8,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 45,
+      "turn": 9,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 8,
+        "zona": 0,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 46,
+      "turn": 9,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 10,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 47,
+      "turn": 9,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 48,
+      "turn": 9,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 3,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 49,
+      "turn": 9,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 11,
+        "objetivo": 31
+      }
+    },
+    {
+      "step": 50,
+      "turn": 9,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 8,
+        "objetivo": 31
+      }
+    },
+    {
+      "step": 51,
+      "turn": 9,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 52,
+      "turn": 9,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 53,
+      "turn": 10,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 38,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 54,
+      "turn": 10,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 39,
+        "zona": 0,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 55,
+      "turn": 10,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 34,
+        "zona": -1,
+        "objetivos": [
+          11
+        ]
+      }
+    },
+    {
+      "step": 56,
+      "turn": 10,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 57,
+      "turn": 10,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 23,
+        "objetivo": 8
+      }
+    },
+    {
+      "step": 58,
+      "turn": 10,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 59,
+      "turn": 10,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 60,
+      "turn": 11,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 18,
+        "zona": -1,
+        "objetivos": [
+          23
+        ]
+      }
+    },
+    {
+      "step": 61,
+      "turn": 11,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 1,
+        "zona": 4,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 62,
+      "turn": 11,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 63,
+      "turn": 11,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 11,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 64,
+      "turn": 11,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 1,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 65,
+      "turn": 11,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 8,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 66,
+      "turn": 11,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 10,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 67,
+      "turn": 11,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 68,
+      "turn": 11,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 69,
+      "turn": 12,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 26,
+        "zona": 1,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 70,
+      "turn": 12,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 22,
+        "zona": 2,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 71,
+      "turn": 12,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 72,
+      "turn": 12,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 26,
+        "objetivo": -1
+      }
+    },
+    {
+      "step": 73,
+      "turn": 12,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 74,
+      "turn": 12,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 75,
+      "turn": 13,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 5,
+        "zona": 0,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 76,
+      "turn": 13,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 77,
+      "turn": 13,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 11,
+        "objetivo": 26
+      }
+    },
+    {
+      "step": 78,
+      "turn": 13,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 5,
+        "objetivo": -2
+      }
+    },
+    {
+      "step": 79,
+      "turn": 13,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 80,
+      "turn": 13,
+      "actor": 0,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 81,
+      "turn": 14,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "jugar",
+        "id": 24,
+        "zona": 3,
+        "objetivos": []
+      }
+    },
+    {
+      "step": 82,
+      "turn": 14,
+      "actor": 1,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 83,
+      "turn": 14,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 24,
+        "objetivo": 1
+      }
+    },
+    {
+      "step": 84,
+      "turn": 14,
+      "actor": 1,
+      "phase": "batalla",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 85,
+      "turn": 14,
+      "actor": 1,
+      "phase": "principal2",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 86,
+      "turn": 15,
+      "actor": 0,
+      "phase": "principal1",
+      "action": {
+        "tipo": "pasar"
+      }
+    },
+    {
+      "step": 87,
+      "turn": 15,
+      "actor": 0,
+      "phase": "batalla",
+      "action": {
+        "tipo": "atacar",
+        "id": 5,
+        "objetivo": -2
+      }
+    }
+  ],
+  "frames_or_moves": 88,
+  "final_score": 1245,
+  "higher_is_better": true,
+  "determinism_hash": "sha256:be75deb2e760a423a6e91f5062bdbb1cf923c23b217f61eb1a84a5502f566c71",
+  "agent_id": "upstream_ia_baseline",
+  "verified_at": "2026-12-25T22:30:37.516Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Shadow & Poison Ambush (baseline). Side 0 won on turn 15 (HP 17/22 vs 0/22). Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "AruberutoKun/EPICA-CARTAS-ENGINE",
+    "license": "MIT",
+    "scenario_title": "Shadow & Poison Ambush",
+    "scenario_description": "Stealth, Flying, Ranged, and Poison duel against the sombra trap profile.",
+    "policy": "baseline",
+    "perfil_ia": "sombra",
+    "winner": 0,
+    "turn": 15,
+    "player_hp": 17,
+    "player_max_hp": 22,
+    "enemy_hp": 0,
+    "enemy_max_hp": 22,
+    "player_actions": 49,
+    "enemy_actions": 39,
+    "tas_search_turns": 0,
+    "beam_width": 0,
+    "rollout_top_k": 0,
+    "actions_sha256": "sha256:18620a86b47e2d58f3878f91563cf0c631150ada6baacb2728d908726f6a6455",
+    "state_sha256": "sha256:0d3969a02079307e8766ae98ac62c955c66c96b5994eb56aa0a6e1589adadb6e",
+    "double_run_verified": true,
+    "replay_verified": true,
+    "run1_elapsed_ms": 6.6,
+    "run2_elapsed_ms": 6.7
+  },
+  "metric_label": "duel_score"
+}

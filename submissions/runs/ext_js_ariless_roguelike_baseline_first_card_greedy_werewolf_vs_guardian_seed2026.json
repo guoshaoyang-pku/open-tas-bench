@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ariless_roguelike",
+  "commit_sha": "c2591c3b1c7cc7b22d600f5bd1ab1209dd54fa36",
+  "level_id": "werewolf_vs_guardian",
+  "rng_seed": 2026,
+  "tick_rate_hz": 1,
+  "actions": [
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "END",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "END",
+    "END",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy"
+  ],
+  "final_score": 11200,
+  "frames_or_moves": 12,
+  "metric_label": "combat_score (win=+10000 + 100*hero_hp - 150*turns; loss=-20*enemy_hp + 5*hero_hp; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f5d530f21906753bd12925744bf9b195a32dcaf9af5a47dc0353c2e1450cad2c",
+  "actions_sha256": "sha256:464a357d48420f9436aec561e4652288d9b04e4fcad2cf1c6a22f3c0edcc38ab",
+  "state_sha256": "sha256:3a47e1ebc1408fcf9012a651692d3cead2435a01bebd8f041f9e92ef24a5b391",
+  "agent_id": "baseline_first_card_greedy",
+  "verified_at": "2026-12-25T22:30:03.173Z",
+  "verified_double_run": true,
+  "notes": "MIT Ariless/roguelike-engine (c2591c3b1c); unmodified src/ TypeScript core transformed to zero-dep ESM via Node v22 stripTypeScriptTypes (mode: transform); Mulberry32 PRNG seeded per run. Greedy baseline: plays the first affordable card in hand targeting the first living enemy each turn until out of energy or stunned.",
+  "extra": {
+    "upstream_repo": "https://github.com/Ariless/roguelike-engine",
+    "upstream_license": "MIT (LICENSE)",
+    "hero_class": "werewolf",
+    "enemy_type": "guardian",
+    "outcome": "hero_wins",
+    "winner": "hero",
+    "solved": true,
+    "turns": 4,
+    "hero_hp_final": 18,
+    "hero_max_hp": 28,
+    "hero_state_final": "alive",
+    "enemies_final": [
+      {
+        "id": "enemy",
+        "enemyType": "guardian",
+        "hp": 0,
+        "maxHp": 35,
+        "state": "dead"
+      }
+    ],
+    "event_count": 21,
+    "elapsed_ms": 0,
+    "actions_sha256": "sha256:464a357d48420f9436aec561e4652288d9b04e4fcad2cf1c6a22f3c0edcc38ab",
+    "state_sha256": "sha256:3a47e1ebc1408fcf9012a651692d3cead2435a01bebd8f041f9e92ef24a5b391",
+    "determinism_hash": "sha256:f5d530f21906753bd12925744bf9b195a32dcaf9af5a47dc0353c2e1450cad2c",
+    "verified_double_run": true
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ariless_roguelike",
+  "commit_sha": "c2591c3b1c7cc7b22d600f5bd1ab1209dd54fa36",
+  "level_id": "paladin_vs_necromancer",
+  "rng_seed": 99,
+  "tick_rate_hz": 1,
+  "actions": [
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "righteous_strike@e0",
+    "END",
+    "righteous_strike@e0",
+    "righteous_strike@e0",
+    "righteous_strike@e0",
+    "END",
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "END",
+    "stubborn_recovery",
+    "stubborn_recovery",
+    "righteous_strike@skeleton-1",
+    "END",
+    "stubborn_recovery",
+    "stubborn_recovery",
+    "righteous_strike@skeleton-1"
+  ],
+  "final_score": 12250,
+  "frames_or_moves": 19,
+  "metric_label": "combat_score (win=+10000 + 100*hero_hp - 150*turns; loss=-20*enemy_hp + 5*hero_hp; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:36e2acb65b9ed8bef39ab7ffb91d135aa41c9e7384e9ee2eb0656818012784f7",
+  "actions_sha256": "sha256:fa9e54e29fc7a71e34db52ca84cd103dbff336a98c5e636a6ad56a5bdc6a5c11",
+  "state_sha256": "sha256:3a51f9ec3488f2915183af612d50e1e95bd09d600da60bebb0ff441c641ae27d",
+  "agent_id": "tas_beam_planner",
+  "verified_at": "2026-12-25T22:30:03.173Z",
+  "verified_double_run": true,
+  "notes": "MIT Ariless/roguelike-engine (c2591c3b1c); unmodified src/ TypeScript core transformed to zero-dep ESM via Node v22 stripTypeScriptTypes (mode: transform); Mulberry32 PRNG seeded per run. Turn-level beam search (width=48, intra-turn DFS cap=140) optimizing victory, remaining HP, and minimum turns via exact forward replay.",
+  "extra": {
+    "upstream_repo": "https://github.com/Ariless/roguelike-engine",
+    "upstream_license": "MIT (LICENSE)",
+    "hero_class": "paladin",
+    "enemy_type": "necromancer",
+    "outcome": "hero_wins",
+    "winner": "hero",
+    "solved": true,
+    "turns": 5,
+    "hero_hp_final": 30,
+    "hero_max_hp": 30,
+    "hero_state_final": "alive",
+    "enemies_final": [
+      {
+        "id": "e0",
+        "enemyType": "goblin",
+        "hp": 0,
+        "maxHp": 20,
+        "state": "dead"
+      },
+      {
+        "id": "e1",
+        "enemyType": "necromancer",
+        "hp": 0,
+        "maxHp": 25,
+        "state": "dead"
+      },
+      {
+        "id": "skeleton-1",
+        "enemyType": "skeleton",
+        "hp": 0,
+        "maxHp": 8,
+        "state": "dead"
+      }
+    ],
+    "event_count": 32,
+    "elapsed_ms": 2618,
+    "actions_sha256": "sha256:fa9e54e29fc7a71e34db52ca84cd103dbff336a98c5e636a6ad56a5bdc6a5c11",
+    "state_sha256": "sha256:3a51f9ec3488f2915183af612d50e1e95bd09d600da60bebb0ff441c641ae27d",
+    "determinism_hash": "sha256:36e2acb65b9ed8bef39ab7ffb91d135aa41c9e7384e9ee2eb0656818012784f7",
+    "verified_double_run": true
+  }
+}

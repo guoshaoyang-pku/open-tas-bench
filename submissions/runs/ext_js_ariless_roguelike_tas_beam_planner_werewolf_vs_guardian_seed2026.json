@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ariless_roguelike",
+  "commit_sha": "c2591c3b1c7cc7b22d600f5bd1ab1209dd54fa36",
+  "level_id": "werewolf_vs_guardian",
+  "rng_seed": 2026,
+  "tick_rate_hz": 1,
+  "actions": [
+    "pack_sense@enemy",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "END",
+    "stalk@enemy",
+    "stalk@enemy",
+    "stalk@enemy",
+    "END",
+    "END",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "lunar_strike@enemy",
+    "END"
+  ],
+  "final_score": 12200,
+  "frames_or_moves": 13,
+  "metric_label": "combat_score (win=+10000 + 100*hero_hp - 150*turns; loss=-20*enemy_hp + 5*hero_hp; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4941e1760e3179e11630e8acaf46a2ecc5cb4517df3d2d5a47a89969a07a3c8f",
+  "actions_sha256": "sha256:fb07e4e8674a7198252122c14460a4284e4ea55a6f866a4c827383a5729843c1",
+  "state_sha256": "sha256:de568d6e2fbf5cf690ac3e70c0ab537c7d9cbb8f779843cbf3981505590ee03d",
+  "agent_id": "tas_beam_planner",
+  "verified_at": "2026-12-25T22:30:03.173Z",
+  "verified_double_run": true,
+  "notes": "MIT Ariless/roguelike-engine (c2591c3b1c); unmodified src/ TypeScript core transformed to zero-dep ESM via Node v22 stripTypeScriptTypes (mode: transform); Mulberry32 PRNG seeded per run. Turn-level beam search (width=48, intra-turn DFS cap=140) optimizing victory, remaining HP, and minimum turns via exact forward replay.",
+  "extra": {
+    "upstream_repo": "https://github.com/Ariless/roguelike-engine",
+    "upstream_license": "MIT (LICENSE)",
+    "hero_class": "werewolf",
+    "enemy_type": "guardian",
+    "outcome": "hero_wins",
+    "winner": "hero",
+    "solved": true,
+    "turns": 4,
+    "hero_hp_final": 28,
+    "hero_max_hp": 28,
+    "hero_state_final": "alive",
+    "enemies_final": [
+      {
+        "id": "enemy",
+        "enemyType": "guardian",
+        "hp": 0,
+        "maxHp": 35,
+        "state": "dead"
+      }
+    ],
+    "event_count": 26,
+    "elapsed_ms": 833,
+    "actions_sha256": "sha256:fb07e4e8674a7198252122c14460a4284e4ea55a6f866a4c827383a5729843c1",
+    "state_sha256": "sha256:de568d6e2fbf5cf690ac3e70c0ab537c7d9cbb8f779843cbf3981505590ee03d",
+    "determinism_hash": "sha256:4941e1760e3179e11630e8acaf46a2ecc5cb4517df3d2d5a47a89969a07a3c8f",
+    "verified_double_run": true
+  }
+}

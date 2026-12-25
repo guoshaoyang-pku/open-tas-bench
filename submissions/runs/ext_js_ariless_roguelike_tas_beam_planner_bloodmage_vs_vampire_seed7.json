@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ariless_roguelike",
+  "commit_sha": "c2591c3b1c7cc7b22d600f5bd1ab1209dd54fa36",
+  "level_id": "bloodmage_vs_vampire",
+  "rng_seed": 7,
+  "tick_rate_hz": 1,
+  "actions": [
+    "open_the_wound@enemy",
+    "open_the_wound@enemy",
+    "open_the_wound@enemy",
+    "END",
+    "chaos_bolt",
+    "chaos_bolt",
+    "END"
+  ],
+  "final_score": 11600,
+  "frames_or_moves": 7,
+  "metric_label": "combat_score (win=+10000 + 100*hero_hp - 150*turns; loss=-20*enemy_hp + 5*hero_hp; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d91cc10b1534c78dc0911156e4638eca6509caea19e66cab165da3b109b96456",
+  "actions_sha256": "sha256:eabc82465f5c305f26794f9b0e61cee55cb5564a873c7dd0678063ee520f0b2b",
+  "state_sha256": "sha256:3cb5db5e442ce74c8f9a90f7537a544e06731ebf91ce05c60bc48fb8788a948c",
+  "agent_id": "tas_beam_planner",
+  "verified_at": "2026-12-25T22:30:03.173Z",
+  "verified_double_run": true,
+  "notes": "MIT Ariless/roguelike-engine (c2591c3b1c); unmodified src/ TypeScript core transformed to zero-dep ESM via Node v22 stripTypeScriptTypes (mode: transform); Mulberry32 PRNG seeded per run. Turn-level beam search (width=48, intra-turn DFS cap=140) optimizing victory, remaining HP, and minimum turns via exact forward replay.",
+  "extra": {
+    "upstream_repo": "https://github.com/Ariless/roguelike-engine",
+    "upstream_license": "MIT (LICENSE)",
+    "hero_class": "bloodmage",
+    "enemy_type": "vampire",
+    "outcome": "hero_wins",
+    "winner": "hero",
+    "solved": true,
+    "turns": 2,
+    "hero_hp_final": 19,
+    "hero_max_hp": 25,
+    "hero_state_final": "alive",
+    "enemies_final": [
+      {
+        "id": "enemy",
+        "enemyType": "vampire",
+        "hp": 0,
+        "maxHp": 30,
+        "state": "dead"
+      }
+    ],
+    "event_count": 14,
+    "elapsed_ms": 193,
+    "actions_sha256": "sha256:eabc82465f5c305f26794f9b0e61cee55cb5564a873c7dd0678063ee520f0b2b",
+    "state_sha256": "sha256:3cb5db5e442ce74c8f9a90f7537a544e06731ebf91ce05c60bc48fb8788a948c",
+    "determinism_hash": "sha256:d91cc10b1534c78dc0911156e4638eca6509caea19e66cab165da3b109b96456",
+    "verified_double_run": true
+  }
+}

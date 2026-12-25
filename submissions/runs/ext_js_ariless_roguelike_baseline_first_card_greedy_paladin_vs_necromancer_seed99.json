@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ariless_roguelike",
+  "commit_sha": "c2591c3b1c7cc7b22d600f5bd1ab1209dd54fa36",
+  "level_id": "paladin_vs_necromancer",
+  "rng_seed": 99,
+  "tick_rate_hz": 1,
+  "actions": [
+    "righteous_strike@e0",
+    "righteous_strike@e0",
+    "righteous_strike@e0",
+    "END",
+    "righteous_strike@e0",
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "END",
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "righteous_strike@e1",
+    "END",
+    "righteous_strike@skeleton-1",
+    "righteous_strike@skeleton-1"
+  ],
+  "final_score": 10800,
+  "frames_or_moves": 14,
+  "metric_label": "combat_score (win=+10000 + 100*hero_hp - 150*turns; loss=-20*enemy_hp + 5*hero_hp; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:333d929077c5859e2f1354220dff14a3763d3b842f92e25ced4936e7b743732a",
+  "actions_sha256": "sha256:56e7adbdd2380d1e857e2c1e84dbd573dfd847acd4d2325149efb5ac7286e3b0",
+  "state_sha256": "sha256:cc59e33d54def7b026e837cff3813e32d86d17d04713399c646a2f71cecc0ec4",
+  "agent_id": "baseline_first_card_greedy",
+  "verified_at": "2026-12-25T22:30:03.173Z",
+  "verified_double_run": true,
+  "notes": "MIT Ariless/roguelike-engine (c2591c3b1c); unmodified src/ TypeScript core transformed to zero-dep ESM via Node v22 stripTypeScriptTypes (mode: transform); Mulberry32 PRNG seeded per run. Greedy baseline: plays the first affordable card in hand targeting the first living enemy each turn until out of energy or stunned.",
+  "extra": {
+    "upstream_repo": "https://github.com/Ariless/roguelike-engine",
+    "upstream_license": "MIT (LICENSE)",
+    "hero_class": "paladin",
+    "enemy_type": "necromancer",
+    "outcome": "hero_wins",
+    "winner": "hero",
+    "solved": true,
+    "turns": 4,
+    "hero_hp_final": 14,
+    "hero_max_hp": 30,
+    "hero_state_final": "alive",
+    "enemies_final": [
+      {
+        "id": "e0",
+        "enemyType": "goblin",
+        "hp": 0,
+        "maxHp": 20,
+        "state": "dead"
+      },
+      {
+        "id": "e1",
+        "enemyType": "necromancer",
+        "hp": 0,
+        "maxHp": 25,
+        "state": "dead"
+      },
+      {
+        "id": "skeleton-1",
+        "enemyType": "skeleton",
+        "hp": 0,
+        "maxHp": 8,
+        "state": "dead"
+      }
+    ],
+    "event_count": 24,
+    "elapsed_ms": 0,
+    "actions_sha256": "sha256:56e7adbdd2380d1e857e2c1e84dbd573dfd847acd4d2325149efb5ac7286e3b0",
+    "state_sha256": "sha256:cc59e33d54def7b026e837cff3813e32d86d17d04713399c646a2f71cecc0ec4",
+    "determinism_hash": "sha256:333d929077c5859e2f1354220dff14a3763d3b842f92e25ced4936e7b743732a",
+    "verified_double_run": true
+  }
+}
