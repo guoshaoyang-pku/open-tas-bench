@@ -1,0 +1,137 @@
+{
+  "game_id": "ext_js_asteroidal_lander",
+  "upstream_repo": "benburrill/asteroidal-lander",
+  "commit_sha": "27b6a87d55e0201db4649b3fcf32346eeee2ca99",
+  "license": "MIT",
+  "tick_rate_hz": 60,
+  "dt_ms": 16.666666666666668,
+  "generated_at": "2026-12-25T16:53:10.546Z",
+  "results": [
+    {
+      "file": "ext_js_asteroidal_lander_baseline_noop_seed42.json",
+      "outcome": "timeout",
+      "landed": false,
+      "crashed": false,
+      "cool_spot": false,
+      "pad_idx": -1,
+      "damage": 0,
+      "ticks": 2400,
+      "time_elapsed_ms": 40000,
+      "remaining_fuel_pct": 100,
+      "fuel_used_pct": 0,
+      "impact_velocity": 0,
+      "final_speed": 0,
+      "final_omega": 0,
+      "final_align_dot": 0,
+      "final_pos": [
+        6312.9394,
+        -1661.1025
+      ],
+      "final_vel": [
+        0.054601,
+        0.207336
+      ],
+      "final_theta": 6.015695,
+      "determinism_hash": "sha256:874e66651c492966f3ed4921a4af9da5b0e013b3fccd2078a118981877a2672d",
+      "trace_len": 2400,
+      "agent_id": "baseline_noop",
+      "seed": 42,
+      "bit_exact": true
+    },
+    {
+      "file": "ext_js_asteroidal_lander_baseline_retro_pd_seed42.json",
+      "outcome": "crash_hard_impact",
+      "landed": false,
+      "crashed": true,
+      "cool_spot": false,
+      "pad_idx": -1,
+      "damage": 100,
+      "ticks": 3244,
+      "time_elapsed_ms": 54066.67,
+      "remaining_fuel_pct": 0,
+      "fuel_used_pct": 100,
+      "impact_velocity": 0.14964406,
+      "final_speed": 0.07180165,
+      "final_omega": 0.001534,
+      "final_align_dot": 0.999992,
+      "final_pos": [
+        1190.3415,
+        -4572.3068
+      ],
+      "final_vel": [
+        0.044815,
+        0.056099
+      ],
+      "final_theta": 4.967778,
+      "determinism_hash": "sha256:fc3917fd950e3781b678bf794e81a387b599965af018c5f35c3c21fca2d6d20c",
+      "trace_len": 3244,
+      "agent_id": "baseline_retro_pd",
+      "seed": 42,
+      "bit_exact": true
+    },
+    {
+      "file": "ext_js_asteroidal_lander_tas_fuel_opt_seed42.json",
+      "outcome": "landed_cool_spot",
+      "landed": true,
+      "crashed": false,
+      "cool_spot": true,
+      "pad_idx": 160,
+      "damage": 0,
+      "ticks": 2391,
+      "time_elapsed_ms": 39850,
+      "remaining_fuel_pct": 61.3444,
+      "fuel_used_pct": 38.6556,
+      "impact_velocity": 0.04680246,
+      "final_speed": 0.00001498,
+      "final_omega": 1.8634e-7,
+      "final_align_dot": 1,
+      "final_pos": [
+        1351.9361,
+        -4009.3379
+      ],
+      "final_vel": [
+        0.000011,
+        -0.00001
+      ],
+      "final_theta": 5.042125,
+      "determinism_hash": "sha256:26cf5519cb87e50e09eb9ed50fc272901b56ec78f6a47a512bc31acdc778735d",
+      "trace_len": 2391,
+      "agent_id": "tas_traj_opt_mpc",
+      "seed": 42,
+      "search_time_ms": 1914,
+      "bit_exact": true
+    },
+    {
+      "file": "ext_js_asteroidal_lander_tas_fuel_opt_seed99.json",
+      "outcome": "landed_cool_spot",
+      "landed": true,
+      "crashed": false,
+      "cool_spot": true,
+      "pad_idx": 158,
+      "damage": 0,
+      "ticks": 1998,
+      "time_elapsed_ms": 33300,
+      "remaining_fuel_pct": 63.3661,
+      "fuel_used_pct": 36.6339,
+      "impact_velocity": 0.04414852,
+      "final_speed": 0.00002276,
+      "final_omega": -3.8549e-7,
+      "final_align_dot": 1,
+      "final_pos": [
+        1463.8879,
+        -5427.5539
+      ],
+      "final_vel": [
+        -0.00001,
+        -0.000021
+      ],
+      "final_theta": 4.979194,
+      "determinism_hash": "sha256:2af25910c3bb637399db7ea3dc53c98f224cdc4c43f73d9e9e44b82483ab4ac0",
+      "trace_len": 1998,
+      "agent_id": "tas_traj_opt_mpc",
+      "seed": 99,
+      "search_time_ms": 1683,
+      "bit_exact": true
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_twang",
+  "commit_sha": "5d8f7f953c0f986bba9fc54540dd275bcd263be0",
+  "level_id": "daily_classic_g15",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        1,
+        4,
+        3,
+        5,
+        11,
+        8,
+        12,
+        7
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        2,
+        9,
+        17
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        10,
+        20,
+        18,
+        19
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        14,
+        26,
+        27,
+        23,
+        25,
+        6,
+        22,
+        13,
+        16
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        15,
+        30,
+        29,
+        28
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        32,
+        35,
+        34,
+        31,
+        33,
+        24,
+        21,
+        37,
+        36
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        40,
+        38,
+        42,
+        41
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "pick",
+      "id": "echo"
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        39,
+        48,
+        49
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        45,
+        51,
+        55,
+        53
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        47,
+        60,
+        54,
+        44,
+        43,
+        59,
+        50,
+        57
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        46,
+        64,
+        58,
+        62,
+        61,
+        63
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        52,
+        68,
+        69,
+        66,
+        67
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        75,
+        56,
+        73,
+        72,
+        71,
+        74,
+        70,
+        65
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        77,
+        79,
+        76
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        78,
+        86,
+        84,
+        82,
+        88,
+        85,
+        83,
+        81
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        80,
+        90,
+        89,
+        92,
+        91,
+        93,
+        87
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "pick",
+      "id": "slack"
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        97,
+        98,
+        96,
+        95
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        99,
+        102,
+        106
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        104,
+        100,
+        107,
+        108,
+        109,
+        111,
+        94,
+        110,
+        101
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        112,
+        116,
+        113,
+        114,
+        115,
+        103
+      ]
+    }
+  ],
+  "final_score": 772380,
+  "frames_or_moves": 0,
+  "metric_label": "total_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:11060a57d68055b29733d2a766f1ef665334b8f8735df40115c30c425b57dab7",
+  "agent_id": "tas_beam_physics_timing",
+  "verified_at": "2026-12-25T16:57:56.603Z",
+  "verified_double_run": true,
+  "notes": "Beam search (width=128, topK=20) over Pareto-optimal empty/slack-1 convex polygons, pearl/joker valuation, perk branching, and exact 60Hz beat/together snap timing.",
+  "extra": {
+    "upstream_repo": "JohannesRabauer/twang",
+    "license": "MIT",
+    "mode": "daily",
+    "kind": "classic",
+    "goals_unlocked": 15,
+    "snaps": 20,
+    "choruses": 2,
+    "verse_reached": 2,
+    "in_time": 20,
+    "best_streak": 20,
+    "perfect_bands": 9,
+    "together_snaps": 5,
+    "perks_chosen": [
+      "echo",
+      "slack"
+    ],
+    "over": "done",
+    "snap_events": [
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 7200,
+        "mult": 2,
+        "dot": 1,
+        "beat": true,
+        "groove": 1,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 30,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 240,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": true,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 162000,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 1,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 480,
+        "mult": 12,
+        "dot": 4,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": true,
+        "chorus": 2,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 5
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 135000,
+        "mult": 15,
+        "dot": 5,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 3,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 600,
+        "mult": 15,
+        "dot": 5,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 4,
+        "began": false,
+        "ended": true,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 60,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 120,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 21600,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 6,
+        "shape": 6,
+        "pts": 7200,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": true,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 5,
+        "shape": 5,
+        "pts": 1800,
+        "mult": 15,
+        "dot": 5,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 1,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 64800,
+        "mult": 18,
+        "dot": 6,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 2,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 180,
+        "mult": 18,
+        "dot": 6,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 3,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 129600,
+        "mult": 18,
+        "dot": 6,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 4,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 7,
+        "shape": 7,
+        "pts": 21600,
+        "mult": 18,
+        "dot": 6,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 5,
+        "began": false,
+        "ended": true,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 240,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 30,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 216000,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 2,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 6,
+        "shape": 6,
+        "pts": 3600,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      }
+    ]
+  }
+}

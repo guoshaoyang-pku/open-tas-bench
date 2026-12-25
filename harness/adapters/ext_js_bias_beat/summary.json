@@ -1,0 +1,299 @@
+{
+  "game_id": "ext_js_bias_beat",
+  "repo": "Cliftan/bias-beat",
+  "commit_sha": "55dbc58f1b445182fcd3782d0f2e3ec323d0a9dd",
+  "license": "MIT",
+  "tick_rate_hz": 120,
+  "verified_at": "2026-12-25T16:57:00.094Z",
+  "all_deterministic": true,
+  "runs": [
+    {
+      "file": "ext_js_bias_beat_tutorial_1_baseline_s0.json",
+      "level_id": "tutorial-1",
+      "keys": 4,
+      "bpm": 90,
+      "seed": 0,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 61,
+      "total_holds": 0,
+      "score": 51092,
+      "accuracy": 82.38,
+      "grade": "B",
+      "max_combo": 25,
+      "counts": {
+        "Marvelous": 31,
+        "Perfect": 10,
+        "Great": 15,
+        "Good": 0,
+        "Bad": 0,
+        "Miss": 5
+      },
+      "hold_stats": {
+        "completed": 0,
+        "broken": 0,
+        "missed": 0,
+        "ticks": 0
+      },
+      "timing": {
+        "max_abs_error_ms": 100,
+        "mean_abs_error_ms": 34.04
+      },
+      "ticks": 6029,
+      "actions_count": 112,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:9c77ad06584f40d49489caf20f89978ae282ee685bac4c41c58d00a8e7f2b70a"
+    },
+    {
+      "file": "ext_js_bias_beat_tutorial_1_tas_s0.json",
+      "level_id": "tutorial-1",
+      "keys": 4,
+      "bpm": 90,
+      "seed": 0,
+      "agent_id": "tas_marvelous_120hz",
+      "total_notes": 61,
+      "total_holds": 0,
+      "score": 64782,
+      "accuracy": 100,
+      "grade": "SS",
+      "max_combo": 61,
+      "counts": {
+        "Marvelous": 61,
+        "Perfect": 0,
+        "Great": 0,
+        "Good": 0,
+        "Bad": 0,
+        "Miss": 0
+      },
+      "hold_stats": {
+        "completed": 0,
+        "broken": 0,
+        "missed": 0,
+        "ticks": 0
+      },
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "ticks": 6029,
+      "actions_count": 122,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:f013d6b8ae8e059010a26f36f211f3b90bc0d062cba672f49945bfb591c57718"
+    },
+    {
+      "file": "ext_js_bias_beat_tutorial_2_baseline_s0.json",
+      "level_id": "tutorial-2",
+      "keys": 4,
+      "bpm": 100,
+      "seed": 0,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 60,
+      "total_holds": 8,
+      "score": 57243,
+      "accuracy": 85.08,
+      "grade": "B",
+      "max_combo": 26,
+      "counts": {
+        "Marvelous": 28,
+        "Perfect": 15,
+        "Great": 13,
+        "Good": 1,
+        "Bad": 0,
+        "Miss": 3
+      },
+      "hold_stats": {
+        "completed": 6,
+        "broken": 1,
+        "missed": 1,
+        "ticks": 72
+      },
+      "timing": {
+        "max_abs_error_ms": 108,
+        "mean_abs_error_ms": 34.93
+      },
+      "ticks": 6014,
+      "actions_count": 114,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:5baf7ccc6162eea8f445197955bf74c79517206a6e7a444ed004bb34517029c2"
+    },
+    {
+      "file": "ext_js_bias_beat_tutorial_2_tas_s0.json",
+      "level_id": "tutorial-2",
+      "keys": 4,
+      "bpm": 100,
+      "seed": 0,
+      "agent_id": "tas_marvelous_120hz",
+      "total_notes": 60,
+      "total_holds": 8,
+      "score": 70816,
+      "accuracy": 100,
+      "grade": "SS",
+      "max_combo": 68,
+      "counts": {
+        "Marvelous": 60,
+        "Perfect": 0,
+        "Great": 0,
+        "Good": 0,
+        "Bad": 0,
+        "Miss": 0
+      },
+      "hold_stats": {
+        "completed": 8,
+        "broken": 0,
+        "missed": 0,
+        "ticks": 82
+      },
+      "timing": {
+        "max_abs_error_ms": 0,
+        "mean_abs_error_ms": 0
+      },
+      "ticks": 6014,
+      "actions_count": 120,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:169fb05933cf7352bd4cc1d9cda119179d139e7dd5483e1978da48fd440726da"
+    },
+    {
+      "file": "ext_js_bias_beat_tutorial_3_baseline_s0.json",
+      "level_id": "tutorial-3",
+      "keys": 7,
+      "bpm": 112,
+      "seed": 0,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 104,
+      "total_holds": 3,
+      "score": 88574,
+      "accuracy": 81.06,
+      "grade": "B",
+      "max_combo": 38,
+      "counts": {
+        "Marvelous": 35,
+        "Perfect": 31,
+        "Great": 30,
+        "Good": 1,
+        "Bad": 0,
+        "Miss": 7
+      },
+      "hold_stats": {
+        "completed": 2,
+        "broken": 1,
+        "missed": 0,
+        "ticks": 37
+      },
+      "timing": {
+        "max_abs_error_ms": 106,
+        "mean_abs_error_ms": 37.24
+      },
+      "ticks": 6409,
+      "actions_count": 194,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:b0dc3285832684ba31aaaef05bc85f79787dae5998d25949a57bb4cd7f12c357"
+    },
+    {
+      "file": "ext_js_bias_beat_tutorial_3_tas_s0.json",
+      "level_id": "tutorial-3",
+      "keys": 7,
+      "bpm": 112,
+      "seed": 0,
+      "agent_id": "tas_marvelous_120hz",
+      "total_notes": 104,
+      "total_holds": 3,
+      "score": 117848,
+      "accuracy": 100,
+      "grade": "SS",
+      "max_combo": 107,
+      "counts": {
+        "Marvelous": 104,
+        "Perfect": 0,
+        "Great": 0,
+        "Good": 0,
+        "Bad": 0,
+        "Miss": 0
+      },
+      "hold_stats": {
+        "completed": 3,
+        "broken": 0,
+        "missed": 0,
+        "ticks": 39
+      },
+      "timing": {
+        "max_abs_error_ms": 4,
+        "mean_abs_error_ms": 2.37
+      },
+      "ticks": 6409,
+      "actions_count": 208,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:3d9ef011d980c5475cc594526f69416314f863c9887382d739a573cf878057a0"
+    },
+    {
+      "file": "ext_js_bias_beat_autochart_4k_s42_baseline_s42.json",
+      "level_id": "autochart_4k_s42",
+      "keys": 4,
+      "bpm": 140,
+      "seed": 42,
+      "agent_id": "baseline_noisy_fixed",
+      "total_notes": 158,
+      "total_holds": 10,
+      "score": 135108,
+      "accuracy": 81.27,
+      "grade": "B",
+      "max_combo": 41,
+      "counts": {
+        "Marvelous": 59,
+        "Perfect": 48,
+        "Great": 35,
+        "Good": 3,
+        "Bad": 0,
+        "Miss": 13
+      },
+      "hold_stats": {
+        "completed": 6,
+        "broken": 4,
+        "missed": 0,
+        "ticks": 30
+      },
+      "timing": {
+        "max_abs_error_ms": 101,
+        "mean_abs_error_ms": 36.39
+      },
+      "ticks": 3709,
+      "actions_count": 290,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:afa90ec108ff19a777a1a5ea7e2f1c510beae67048814e322c2b75b5b9889beb"
+    },
+    {
+      "file": "ext_js_bias_beat_autochart_4k_s42_tas_s42.json",
+      "level_id": "autochart_4k_s42",
+      "keys": 4,
+      "bpm": 140,
+      "seed": 42,
+      "agent_id": "tas_marvelous_120hz",
+      "total_notes": 158,
+      "total_holds": 10,
+      "score": 191028,
+      "accuracy": 100,
+      "grade": "SS",
+      "max_combo": 168,
+      "counts": {
+        "Marvelous": 158,
+        "Perfect": 0,
+        "Great": 0,
+        "Good": 0,
+        "Bad": 0,
+        "Miss": 0
+      },
+      "hold_stats": {
+        "completed": 10,
+        "broken": 0,
+        "missed": 0,
+        "ticks": 38
+      },
+      "timing": {
+        "max_abs_error_ms": 4,
+        "mean_abs_error_ms": 2.37
+      },
+      "ticks": 3709,
+      "actions_count": 316,
+      "verified_double_run": true,
+      "determinism_hash": "sha256:ca055a0c0866083e3acdd0c866619444f30de5c6b64c01798fb1b419c0a71d61"
+    }
+  ]
+}

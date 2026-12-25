@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_twang",
+  "commit_sha": "5d8f7f953c0f986bba9fc54540dd275bcd263be0",
+  "level_id": "daily_classic_g15",
+  "rng_seed": 20261225,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        10,
+        4,
+        6,
+        7,
+        2,
+        12,
+        1,
+        5
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        13,
+        15,
+        14,
+        9,
+        3
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        8,
+        19,
+        21,
+        18
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        24,
+        23,
+        20,
+        22,
+        16,
+        27,
+        11,
+        17,
+        26
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        25,
+        28,
+        32,
+        30
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        35,
+        37,
+        36,
+        34,
+        33
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        44,
+        29,
+        41,
+        43,
+        31,
+        40,
+        42,
+        39
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "pick",
+      "id": "echo"
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        45,
+        49,
+        48,
+        38
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        46,
+        51,
+        54,
+        53,
+        55
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        47,
+        59,
+        60,
+        50,
+        58,
+        61,
+        57
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        52,
+        63,
+        66
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        65,
+        72,
+        71,
+        69,
+        64,
+        67,
+        68,
+        56,
+        62
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        74,
+        70,
+        73,
+        75,
+        77
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        76,
+        81,
+        80,
+        78,
+        79,
+        82,
+        83
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        88,
+        89,
+        86,
+        87
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        95,
+        90,
+        96,
+        93,
+        85,
+        92,
+        94,
+        84,
+        91
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "pick",
+      "id": "big"
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        101,
+        98,
+        97,
+        100
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        106,
+        105,
+        103,
+        109,
+        107,
+        104,
+        102
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        112,
+        110,
+        99
+      ]
+    },
+    {
+      "tick": 0,
+      "op": "select_and_snap",
+      "ids": [
+        116,
+        118,
+        115,
+        117,
+        111,
+        120,
+        113,
+        114,
+        108
+      ]
+    }
+  ],
+  "final_score": 1102050,
+  "frames_or_moves": 0,
+  "metric_label": "total_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ce76ac3af2df0b8db79565e4ed34e5c84c267d4bd1500bdacf21e78d7597e124",
+  "agent_id": "tas_beam_physics_timing",
+  "verified_at": "2026-12-25T16:58:08.288Z",
+  "verified_double_run": true,
+  "notes": "Beam search (width=128, topK=20) over Pareto-optimal empty/slack-1 convex polygons, pearl/joker valuation, perk branching, and exact 60Hz beat/together snap timing.",
+  "extra": {
+    "upstream_repo": "JohannesRabauer/twang",
+    "license": "MIT",
+    "mode": "daily",
+    "kind": "classic",
+    "goals_unlocked": 15,
+    "snaps": 20,
+    "choruses": 2,
+    "verse_reached": 2,
+    "in_time": 20,
+    "best_streak": 20,
+    "perfect_bands": 8,
+    "together_snaps": 5,
+    "perks_chosen": [
+      "big",
+      "echo"
+    ],
+    "over": "done",
+    "snap_events": [
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 7200,
+        "mult": 2,
+        "dot": 1,
+        "beat": true,
+        "groove": 1,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 5,
+        "shape": 5,
+        "pts": 720,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 240,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": true,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 81000,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 1,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 480,
+        "mult": 12,
+        "dot": 4,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 2,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 5,
+        "shape": 5,
+        "pts": 1440,
+        "mult": 12,
+        "dot": 4,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": true,
+        "chorus": 3,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 3
+      },
+      {
+        "tick": 0,
+        "n": 8,
+        "shape": 8,
+        "pts": 108000,
+        "mult": 15,
+        "dot": 5,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 4,
+        "began": false,
+        "ended": true,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 120,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 5,
+        "shape": 5,
+        "pts": 720,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 7,
+        "shape": 7,
+        "pts": 7200,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 90,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": true,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 270000,
+        "mult": 15,
+        "dot": 5,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 1,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 5,
+        "shape": 5,
+        "pts": 4320,
+        "mult": 18,
+        "dot": 6,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": true,
+        "chorus": 2,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 6
+      },
+      {
+        "tick": 0,
+        "n": 7,
+        "shape": 7,
+        "pts": 50400,
+        "mult": 21,
+        "dot": 7,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 3,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 840,
+        "mult": 21,
+        "dot": 7,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 4,
+        "began": false,
+        "ended": false,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 378000,
+        "mult": 21,
+        "dot": 7,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 5,
+        "began": false,
+        "ended": true,
+        "fresh": false,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 4,
+        "shape": 4,
+        "pts": 240,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 1,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 7,
+        "shape": 7,
+        "pts": 28800,
+        "mult": 3,
+        "dot": 1,
+        "beat": true,
+        "groove": 2,
+        "pearls": 2,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 3,
+        "shape": 3,
+        "pts": 240,
+        "mult": 6,
+        "dot": 2,
+        "beat": true,
+        "groove": 2,
+        "pearls": 2,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      },
+      {
+        "tick": 0,
+        "n": 9,
+        "shape": 9,
+        "pts": 162000,
+        "mult": 9,
+        "dot": 3,
+        "beat": true,
+        "groove": 2,
+        "pearls": 0,
+        "joker": false,
+        "chorus": 0,
+        "began": false,
+        "ended": false,
+        "fresh": true,
+        "extra": 0
+      }
+    ]
+  }
+}
