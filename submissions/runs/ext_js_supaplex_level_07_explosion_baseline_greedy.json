@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_supaplex",
+  "commit_sha": "d8ddeb630ecc",
+  "level_id": "level_07_explosion",
+  "rng_seed": 0,
+  "tick_rate_hz": 20,
+  "actions": [
+    "D",
+    "D",
+    "R",
+    "R",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U",
+    "U"
+  ],
+  "final_score": 14,
+  "frames_or_moves": 14,
+  "metric_label": "ticks_to_clear",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:4478aa6c5f3468f6a939c4ae463e5241da813e612be6079f076cdcff63177fa3",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-25T18:28:59.710Z",
+  "verified_double_run": true,
+  "notes": "Static 4-dir BFS toward nearest infotron then base (ignores portals and dynamic hazards).",
+  "extra": {
+    "level_index": 6,
+    "level_name": "Explosion",
+    "level_cleared": false,
+    "infotrons_collected": 1,
+    "infotrons_total": 2,
+    "electrons_deposited": 0,
+    "deaths": 1,
+    "game_score": 100,
+    "ticks": 14,
+    "moves": 7,
+    "actions_sha256": "sha256:f9a284d17567ecc7b1dc3eb8aa684f3db7c157cceb15a5fb710dd01b77d7a4c3",
+    "final_murphy_pos": {
+      "x": 4,
+      "y": 1
+    },
+    "final_tiles_sha256": "sha256:f84f69684d96418a01df2616a45344db4eefb06297d0e0c5f387c2ec565f949f"
+  }
+}

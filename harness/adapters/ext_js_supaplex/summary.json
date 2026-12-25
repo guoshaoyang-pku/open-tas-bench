@@ -1,0 +1,121 @@
+{
+  "game_id": "ext_js_supaplex",
+  "commit_sha": "d8ddeb630ecc",
+  "generated_at": "2026-12-25T18:28:59.677Z",
+  "tick_rate_hz": 20,
+  "action_space": [
+    "U",
+    "D",
+    "L",
+    "R",
+    "N"
+  ],
+  "note": "Upstream core implements 4-way movement and wait (no snap action).",
+  "levels": [
+    {
+      "level_index": 0,
+      "level_id": "level_01_first_steps",
+      "level_name": "First Steps",
+      "baseline": {
+        "file": "submissions/runs/ext_js_supaplex_level_01_first_steps_baseline_greedy.json",
+        "cleared": true,
+        "deaths": 0,
+        "infotrons": "4/4",
+        "ticks": 36,
+        "game_score": 1400,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:81958b73f8b3827eacb4adf86c0f2a50ffe12ae63ed0fb4e2a1dd80470ce1804",
+        "actions_sha256": "sha256:ec2e71bc1f5853c5919d7ab08efc7e9512f3d09908eb60b160af0ad293c87f59"
+      },
+      "tas": {
+        "file": "submissions/runs/ext_js_supaplex_level_01_first_steps_tas_astar_optimal.json",
+        "cleared": true,
+        "deaths": 0,
+        "infotrons": "4/4",
+        "ticks": 32,
+        "game_score": 1400,
+        "expanded_nodes": 30,
+        "solve_ms": 7,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:8a60a4b30113d098c2ad578e657718b356c1ab4baae1d449c04af815d2b08592",
+        "actions_sha256": "sha256:d9e38495357a8e8937e7d340176e3f19389c38bedd0e30525d4a5302b0f063bf"
+      },
+      "delta": {
+        "ticks": -4,
+        "pct": -11.1,
+        "cleared_gain": false,
+        "deaths_avoided": 0
+      }
+    },
+    {
+      "level_index": 5,
+      "level_id": "level_06_portals",
+      "level_name": "Portals",
+      "baseline": {
+        "file": "submissions/runs/ext_js_supaplex_level_06_portals_baseline_greedy.json",
+        "cleared": true,
+        "deaths": 0,
+        "infotrons": "2/2",
+        "ticks": 42,
+        "game_score": 1200,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:2898671cb6953e9bbbf9fd133f9ec750c3df95aa097921a6876aaec42b51e0f8",
+        "actions_sha256": "sha256:e832d01363034bb4a2cff48eacdfe9561434d280c753b253c91146b844a2bb6f"
+      },
+      "tas": {
+        "file": "submissions/runs/ext_js_supaplex_level_06_portals_tas_astar_optimal.json",
+        "cleared": true,
+        "deaths": 0,
+        "infotrons": "2/2",
+        "ticks": 32,
+        "game_score": 1200,
+        "expanded_nodes": 32,
+        "solve_ms": 9,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:2ce3f652c2c6a51f31f7e865cea819dd54726e0df1a8d6adee56228e6863c4ba",
+        "actions_sha256": "sha256:336fa7d3ab0c0cd5235c27c4a845fe503b9fba26f6d25af1b0024d16bca11ecf"
+      },
+      "delta": {
+        "ticks": -10,
+        "pct": -23.8,
+        "cleared_gain": false,
+        "deaths_avoided": 0
+      }
+    },
+    {
+      "level_index": 6,
+      "level_id": "level_07_explosion",
+      "level_name": "Explosion",
+      "baseline": {
+        "file": "submissions/runs/ext_js_supaplex_level_07_explosion_baseline_greedy.json",
+        "cleared": false,
+        "deaths": 1,
+        "infotrons": "1/2",
+        "ticks": 14,
+        "game_score": 100,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:4478aa6c5f3468f6a939c4ae463e5241da813e612be6079f076cdcff63177fa3",
+        "actions_sha256": "sha256:f9a284d17567ecc7b1dc3eb8aa684f3db7c157cceb15a5fb710dd01b77d7a4c3"
+      },
+      "tas": {
+        "file": "submissions/runs/ext_js_supaplex_level_07_explosion_tas_astar_optimal.json",
+        "cleared": true,
+        "deaths": 0,
+        "infotrons": "2/2",
+        "ticks": 50,
+        "game_score": 1200,
+        "expanded_nodes": 71,
+        "solve_ms": 18,
+        "verified_double_run": true,
+        "determinism_hash": "sha256:e119b67690dac217c2b58f95c8f3835ace89116192ab3e36a58904ee747a1664",
+        "actions_sha256": "sha256:e62fb0409a995e90efa36e18b39c72a7a47798f6b43523cf945b437e40bb5eb9"
+      },
+      "delta": {
+        "ticks": null,
+        "pct": null,
+        "cleared_gain": true,
+        "deaths_avoided": 1
+      }
+    }
+  ]
+}

@@ -76,6 +76,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         or extra.get("cleared_target") is False
         or extra.get("won") is False
         or extra.get("win") is False
+        or extra.get("player1_won") is False
         or extra.get("goalMet") is False
         or extra.get("summit_reached") is False
     ):
@@ -87,6 +88,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         "cleared_target",
         "won",
         "win",
+        "player1_won",
         "goalMet",
         "summit_reached",
         "won_2048",

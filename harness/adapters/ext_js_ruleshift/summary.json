@@ -1,0 +1,305 @@
+{
+  "game_id": "ext_js_ruleshift",
+  "commit_sha": "d72a59f88e25",
+  "upstream_repo": "https://github.com/Jeevan-0508/ruleshift",
+  "upstream_license": "MIT",
+  "tick_rate_hz": 10,
+  "verified_at": "2026-12-25T18:28:36.719Z",
+  "all_double_run_verified": true,
+  "levels": [
+    {
+      "level_id": "w1-l1",
+      "level_name": "First Contact",
+      "width": 6,
+      "height": 5,
+      "rng_seed": 100001,
+      "rules_count": 1,
+      "upstream_bfs_optimal_moves": 7,
+      "upstream_bfs_states_explored": 52,
+      "solvers": {
+        "baseline_greedy_direct": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 10,
+          "respawns": 1,
+          "deaths": 1,
+          "total_actions": 11,
+          "events_count": 16,
+          "states_explored": 10,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:8260e3adadbe1dc137a7fcec1d01299dd76b1b377e7793747b2da3fa8a36d683",
+          "actions_sha256": "sha256:634a4b020731dd30777e77175c95dbe51789fd0413ba4b5d7b906d81810b7063",
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RESPAWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l1_baseline_greedy_direct_seed100001.json"
+        },
+        "baseline_rule_blind": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 7,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 7,
+          "events_count": 8,
+          "states_explored": 7,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:a0f8549f389c4412535ed1190fc676ef359eb4531cea1156d282daba5fb1884a",
+          "actions_sha256": "sha256:5487ff0a486be5d9080ba100d5757971ebdced0694cccf537677f10c18230b1a",
+          "actions": [
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l1_baseline_rule_blind_seed100001.json"
+        },
+        "tas_rule_aware_astar": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 7,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 7,
+          "events_count": 9,
+          "states_explored": 22,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:9c9d112db1115ed1553543d75182df41763093ec00d3877000aaaa11e3f0214b",
+          "actions_sha256": "sha256:630e109ca4925ab6e4c35e4e8386b8731562fbbb6fc4a0a641e4c603427f33f0",
+          "actions": [
+            "RIGHT",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l1_tas_rule_aware_astar_seed100001.json"
+        }
+      },
+      "delta_vs_greedy_direct": {
+        "actions_saved": 4,
+        "moves_saved": 3,
+        "deaths_avoided": 1
+      },
+      "delta_vs_rule_blind": {
+        "actions_saved": 0,
+        "moves_saved": 0,
+        "deaths_avoided": 0
+      }
+    },
+    {
+      "level_id": "w1-l2",
+      "level_name": "The Green Door",
+      "width": 7,
+      "height": 5,
+      "rng_seed": 100002,
+      "rules_count": 2,
+      "upstream_bfs_optimal_moves": 6,
+      "upstream_bfs_states_explored": 36,
+      "solvers": {
+        "baseline_greedy_direct": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 6,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 6,
+          "events_count": 10,
+          "states_explored": 6,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:04b2c11204a5e7fb1c7e8edb4bde4d148ca74813d5b9ebba348ddb67a13e99cc",
+          "actions_sha256": "sha256:825fb0b16b096dcf666b75e9a75cfdd5426c502dfed7934eb1786b297dc4b3cc",
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l2_baseline_greedy_direct_seed100002.json"
+        },
+        "baseline_rule_blind": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 10,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 10,
+          "events_count": 11,
+          "states_explored": 10,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:c6b10307b6baf8f7f0432ea5bb6e4da1b1a9a71236f325f05928eebe30507f02",
+          "actions_sha256": "sha256:382b0fb8ab0376d3a6b44b8f7846a6935bfef6512838f519ea8443f30da25d94",
+          "actions": [
+            "UP",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l2_baseline_rule_blind_seed100002.json"
+        },
+        "tas_rule_aware_astar": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 6,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 6,
+          "events_count": 10,
+          "states_explored": 7,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:04b2c11204a5e7fb1c7e8edb4bde4d148ca74813d5b9ebba348ddb67a13e99cc",
+          "actions_sha256": "sha256:825fb0b16b096dcf666b75e9a75cfdd5426c502dfed7934eb1786b297dc4b3cc",
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "DOWN",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w1-l2_tas_rule_aware_astar_seed100002.json"
+        }
+      },
+      "delta_vs_greedy_direct": {
+        "actions_saved": 0,
+        "moves_saved": 0,
+        "deaths_avoided": 0
+      },
+      "delta_vs_rule_blind": {
+        "actions_saved": 4,
+        "moves_saved": 4,
+        "deaths_avoided": 0
+      }
+    },
+    {
+      "level_id": "w2-l1",
+      "level_name": "Second Chances",
+      "width": 7,
+      "height": 6,
+      "rng_seed": 100003,
+      "rules_count": 3,
+      "upstream_bfs_optimal_moves": 8,
+      "upstream_bfs_states_explored": 49,
+      "solvers": {
+        "baseline_greedy_direct": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 11,
+          "respawns": 1,
+          "deaths": 1,
+          "total_actions": 12,
+          "events_count": 18,
+          "states_explored": 11,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:d3333fb01541c7751b64d1929459a88b1f4cd2af58712bbefe876978bca9636e",
+          "actions_sha256": "sha256:84eba7c7d8492f0944f11744101365b100d953109c36c80145822a9ab859902a",
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RESPAWN",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w2-l1_baseline_greedy_direct_seed100003.json"
+        },
+        "baseline_rule_blind": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 8,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 8,
+          "events_count": 9,
+          "states_explored": 8,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:d190a5d27b40f9d00836ac87fc66c0fa87d9bf4e4f1a5c84e9363d3c15b9b1d7",
+          "actions_sha256": "sha256:82875f5a850068d110dde7e396207819d2c00c955e3dac9a968ab7adea79fd05",
+          "actions": [
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w2-l1_baseline_rule_blind_seed100003.json"
+        },
+        "tas_rule_aware_astar": {
+          "solved": true,
+          "outcome": "GOAL",
+          "moves": 8,
+          "respawns": 0,
+          "deaths": 0,
+          "total_actions": 8,
+          "events_count": 9,
+          "states_explored": 17,
+          "verified_double_run": true,
+          "upstream_replay_ok": true,
+          "determinism_hash": "sha256:8704722a7c08748fa49c0e77a4d3d541a19d1769c13e44f40ccf0ec6105b9a2b",
+          "actions_sha256": "sha256:965144057bfdc4ebdb777f68cb53499d180d375248e66167cf5581f58d6e0ad8",
+          "actions": [
+            "RIGHT",
+            "RIGHT",
+            "UP",
+            "RIGHT",
+            "RIGHT",
+            "DOWN",
+            "RIGHT",
+            "RIGHT"
+          ],
+          "file": "ext_js_ruleshift_w2-l1_tas_rule_aware_astar_seed100003.json"
+        }
+      },
+      "delta_vs_greedy_direct": {
+        "actions_saved": 4,
+        "moves_saved": 3,
+        "deaths_avoided": 1
+      },
+      "delta_vs_rule_blind": {
+        "actions_saved": 0,
+        "moves_saved": 0,
+        "deaths_avoided": 0
+      }
+    }
+  ]
+}
