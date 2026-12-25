@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_clear_field",
+  "commit_sha": "edd9b1a4d2144e4f626f76995b7e27ad8b761635",
+  "level_id": "standard-9x9-10m",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R:4:4",
+    "R:0:0",
+    "R:0:1",
+    "R:0:2",
+    "R:0:3"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 5,
+  "metric_label": "moves (lower is better on win; cleared=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7ceae1da59e4ca7ed18cf16490c2324ec962991cab43176ecfad56b13364f8b0",
+  "agent_id": "baseline-rowmajor",
+  "verified_at": "2026-12-25T09:20:25.656Z",
+  "verified_double_run": true,
+  "notes": "Deterministic row-major baseline starting at (4,4) on 9x9 10-mine board (seed=42): status=lost, safe_revealed=60/71, moves=5.",
+  "extra": {
+    "upstream_repo": "kereszteszsolt/clear-field",
+    "upstream_url": "https://github.com/kereszteszsolt/clear-field",
+    "upstream_license": "MIT",
+    "board": {
+      "rows": 9,
+      "columns": 9,
+      "mines": 10,
+      "total_safe": 71
+    },
+    "status": "lost",
+    "won": false,
+    "safe_revealed_count": 60,
+    "revealed_count": 70,
+    "flagged_count": 0,
+    "moves": 5,
+    "elapsed_ms": 1.037,
+    "verified_double_run_hashes": [
+      "7ceae1da59e4ca7ed18cf16490c2324ec962991cab43176ecfad56b13364f8b0",
+      "7ceae1da59e4ca7ed18cf16490c2324ec962991cab43176ecfad56b13364f8b0"
+    ],
+    "policy": "baseline_rowmajor"
+  }
+}
