@@ -1,0 +1,90 @@
+{
+  "game_id": "ext_js_tiny_platformer_speedrun",
+  "base_game_id": "ext_js_tiny_platformer",
+  "title": "JavaScript Tiny Platformer Speedrun (all 8 treasures, 0 deaths)",
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tiny-platformer",
+  "commit_sha": "50cbd06c410efe768b7c76f4458387a194130339",
+  "upstream_license": "MIT",
+  "level_id": "tiny_platformer_all_treasure_0death_fast",
+  "tick_rate_hz": 60,
+  "seed": 42,
+  "baseline_reference": {
+    "replay_file": "submissions/runs/ext_js_tiny_platformer_tas_beam_all_treasure_seed42.json",
+    "ticks": 1626,
+    "seconds": 27.1,
+    "final_score": 79874
+  },
+  "best_run": {
+    "replay_file": "submissions/runs/ext_js_tiny_platformer_speedrun_tas_speedrun_seed42.json",
+    "route_name": "A_wp34_39_w600_s06",
+    "segment_log": [
+      "T0:38t",
+      "T1:58t",
+      "wp(34,39):193t",
+      "T5:76t",
+      "T7:189t",
+      "wp(45,15):238t",
+      "T2:79t",
+      "wp(42,10):81t",
+      "T3:85t",
+      "wp(42,10):100t",
+      "T4:85t",
+      "T6:259t"
+    ],
+    "solved": true,
+    "ticks": 1481,
+    "seconds": 24.68,
+    "tick_delta_vs_1626": -145,
+    "final_score": 80019,
+    "score_delta_vs_79874": 145,
+    "collected": 8,
+    "killed": 3,
+    "deaths": 0,
+    "rng_calls": 0,
+    "actions_sha256": "sha256:fcee5f9fcffac7accb6766be8cd4f17c267019ecaa7fd6152f961a7dcb7b1bb5",
+    "determinism_hash": "sha256:e88d82ecc40e75a65a035ed625a3af75ae964858dc2739455bc15bf589436c42",
+    "verified_double_run": true,
+    "elapsed_sec": 0.0115,
+    "search_elapsed_sec": 13.878
+  },
+  "best_by_ticks": {
+    "label": "A_wp34_39_w600_s06",
+    "ticks": 1481,
+    "killed": 3,
+    "score": 80019,
+    "segLog": [
+      "T0:38t",
+      "T1:58t",
+      "wp(34,39):193t",
+      "T5:76t",
+      "T7:189t",
+      "wp(45,15):238t",
+      "T2:79t",
+      "wp(42,10):81t",
+      "T3:85t",
+      "wp(42,10):100t",
+      "T4:85t",
+      "T6:259t"
+    ]
+  },
+  "best_by_score": {
+    "label": "E_wp34_39_directT4_w600",
+    "ticks": 1494,
+    "killed": 5,
+    "score": 81006,
+    "segLog": [
+      "T0:38t",
+      "T1:58t",
+      "wp(34,39):193t",
+      "T5:76t",
+      "T7:189t",
+      "wp(45,15):238t",
+      "T2:79t",
+      "wp(42,10):81t",
+      "T3:85t",
+      "T4:197t",
+      "T6:260t"
+    ]
+  },
+  "generated_at": "2026-12-25T14:30:34Z"
+}

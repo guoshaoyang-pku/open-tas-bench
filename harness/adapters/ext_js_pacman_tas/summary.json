@@ -1,0 +1,78 @@
+{
+  "game_id": "ext_js_pacman",
+  "adapter_variant": "ext_js_pacman_tas",
+  "level_file": "res/levels/level3.txt",
+  "level_id": "level3_6ghosts_full_clear_0death",
+  "solver_config": {
+    "blockPx": 1.25,
+    "predSteps": 1,
+    "ppTrig": 9,
+    "scaredBuffer": 75,
+    "eps": 4
+  },
+  "seed_divergence_verified": true,
+  "baseline_comparison": {
+    "prior_agent": "scripted_bfs_avoid",
+    "seed42": {
+      "dots_eaten": 14,
+      "dots_total": 69,
+      "death_tick": 1003,
+      "score": 3200
+    },
+    "seed99": {
+      "dots_eaten": 6,
+      "dots_total": 69,
+      "death_tick": 438,
+      "score": 600
+    }
+  },
+  "generated_at": "2026-12-25T14:29:27.904Z",
+  "runs": [
+    {
+      "name": "bfs_rollout_tas_seed42",
+      "agent_id": "bfs_rollout_tas",
+      "rng_seed": 42,
+      "replay_file": "submissions/runs/ext_js_pacman_tas_bfs_rollout_tas_seed42.json",
+      "solved": false,
+      "end_reason": "tick_cap",
+      "death_tick": null,
+      "frames_or_moves": 1400,
+      "final_score": 6100,
+      "dead": false,
+      "won": false,
+      "dots_total": 69,
+      "dots_eaten": 55,
+      "dots_remaining": 14,
+      "pellets_eaten": 3,
+      "ghosts_eaten": 3,
+      "lives_remaining": 2,
+      "actions_sha256": "sha256:5bbaff8f5aface52cd03488187593e1d9ac12965e21b6bc0a54a7e913817f939",
+      "determinism_hash": "sha256:c4165205872ef4355d2352b09dae409da9a24ca0674d074af4f8b0ded8314079",
+      "verified_double_run": true,
+      "elapsed_sec": 0.071
+    },
+    {
+      "name": "bfs_rollout_tas_seed99",
+      "agent_id": "bfs_rollout_tas",
+      "rng_seed": 99,
+      "replay_file": "submissions/runs/ext_js_pacman_tas_bfs_rollout_tas_seed99.json",
+      "solved": false,
+      "end_reason": "tick_cap",
+      "death_tick": null,
+      "frames_or_moves": 1400,
+      "final_score": 7000,
+      "dead": false,
+      "won": false,
+      "dots_total": 69,
+      "dots_eaten": 56,
+      "dots_remaining": 13,
+      "pellets_eaten": 3,
+      "ghosts_eaten": 7,
+      "lives_remaining": 2,
+      "actions_sha256": "sha256:6fb14e12e603a0a147231526cc638adff9e9469df3b90789011305817a9a6fa7",
+      "determinism_hash": "sha256:992ccd49ee7d0f87f429376e2210b989f8696985ba35002dfc6f79b87ff72c4b",
+      "verified_double_run": true,
+      "elapsed_sec": 0.057
+    }
+  ]
+}

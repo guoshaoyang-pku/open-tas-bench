@@ -1,0 +1,302 @@
+{
+  "generated_at": "2026-12-25T06:30:00-08:00",
+  "batch": 21,
+  "category": "pure_true_tas",
+  "clone_root": "/tmp/open-tas-ext-batch21",
+  "host": {
+    "hostname": "MacBook-Pro-3.local",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "Python 3.14.7",
+      "node": "v26.3.0",
+      "clang": "Apple clang version 15.0.0 (clang-1500.3.9.4)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15",
+    "batch16",
+    "batch17",
+    "batch18",
+    "batch19",
+    "batch20"
+  ],
+  "dedup_audit": {
+    "known_repo_slugs_checked": 308,
+    "sources": [
+      "data/*.json",
+      "harness/adapters/external_smoke*.json"
+    ],
+    "note": "batches 18-20 JSON files were not present in harness/adapters/ on this host; deduplicated against all 308 repo slugs present across data/*.json and all external_smoke*.json files.",
+    "duplicates_found": 0
+  },
+  "backup_candidates_not_selected": [
+    {
+      "repo": "Nyuke235/Touhou-Tales-of-Danmaku",
+      "url": "https://github.com/Nyuke235/Touhou-Tales-of-Danmaku",
+      "commit_sha": "166d57edb42e7bf1ec4a6b70bc62e51ae733ce9c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "note": "Cloned cleanly (2/2 .js passed node --check, 0 Math.random() in .js files); held as unused backup because it uses TypeScript + Vite + Tauri and WXFffff666/stg-game already covers bullet-hell danmaku."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "jcaldwell-labs/tario",
+      "url": "https://github.com/jcaldwell-labs/tario",
+      "language": "C99",
+      "genre": "Precision ASCII Side-Scrolling Platformer (Fixed 60 FPS, Coyote Time, Jump Buffer, Variable Jump Height)",
+      "commit_sha": "391cdd616ff295a63a64883bc42790a25ecfd235",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0",
+        "libc / libm"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c99 -D_POSIX_C_SOURCE=200809L -Iinclude passed on 7/7 src/*.c files",
+        "build": "make succeeded cleanly (0 warnings, -Wall -Wextra -std=c99) producing 37064-byte arm64 Mach-O binary 'tario'",
+        "unit_tests": "make test passed 12/12 tests (player, level, render suites)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "time": 1,
+          "clock_gettime": 1,
+          "gettimeofday": 0,
+          "sleep": 1
+        },
+        "headless_determinism_test": "180-frame fixed-dt (1/60s) C driver linking build/player.o directly; hashed position, velocity, on_ground, coyote_timer, jump_buffer_timer, and anim_state every 30 frames.",
+        "run1_trace_a_sha256": "4f6d4705a7d071e19271134bb1a4a76433ae1416b703bb1584a36a21ca2ae4bf",
+        "run2_trace_a_sha256": "4f6d4705a7d071e19271134bb1a4a76433ae1416b703bb1584a36a21ca2ae4bf",
+        "run3_trace_b_sha256": "3f51eecec352798f8e5600c14c209846eba8ed41f65e4c26960b14963be4f376",
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "true_tas_fit": "excellent"
+      }
+    },
+    {
+      "repo": "ZazaGdev/night-rally",
+      "url": "https://github.com/ZazaGdev/night-rally",
+      "language": "JavaScript",
+      "genre": "Custom-Physics 120 Hz Night Rally Racer (4-Wheel Rigid-Body, Seeded Stages, Quantized Input Replay)",
+      "commit_sha": "53938e3e8af0fa0f9cc7a5b9d014ea293bc2288d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "npm packages (only needed for Vite/rendering tests; pure src/handling + src/stage run natively in Node ESM)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 239/239 .js/.mjs files (excluding node_modules/.git/dist)",
+        "rng_clock_scan": {
+          "Math.random": 0,
+          "Date.now": 0,
+          "new Date": 0,
+          "performance.now": 30,
+          "requestAnimationFrame": 1,
+          "timers": 10
+        },
+        "headless_determinism_test": "Direct Node ESM import of src/stage/stage.js (createStage(12345)) and src/handling/car.js (stepCar at DT=1/120s, defaultParams()); 600 steps hashing (x,y,z,vx,vy,vz,speed) every 120 steps.",
+        "run1_trace_a_sha256": "463b76e3b6be77f097328dc389e933019a50a453b1f18d0edc1608eb3d6ab416",
+        "run1_trace_a_final": "600:5.891048,0.382428,-27.157872|-2.024395,0.009508,2.002802|2.847715",
+        "run2_trace_a_sha256": "463b76e3b6be77f097328dc389e933019a50a453b1f18d0edc1608eb3d6ab416",
+        "run3_trace_b_sha256": "3bf7697b24be3d4188a00978c539aee7e0bc8b542c603a0302285e241d6604de",
+        "run3_trace_b_final": "600:-8.754807,0.412669,-33.665616|0.002036,-0.000018,-0.008563|0.008801",
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "true_tas_fit": "excellent"
+      }
+    },
+    {
+      "repo": "jplenio/skybobble",
+      "url": "https://github.com/jplenio/skybobble",
+      "language": "JavaScript",
+      "genre": "One-Button Rhythm & Timing Game (19 Modular Vanilla JS Files, Canvas + Web Audio Synth)",
+      "commit_sha": "676f1d81173ccfbed1400baf5d56f851323a9f89",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 19/19 .js files",
+        "rng_clock_scan": {
+          "Math.random": 68,
+          "Date.now": 1,
+          "new Date": 2,
+          "performance.now": 0,
+          "requestAnimationFrame": 1,
+          "timers": 3
+        },
+        "headless_determinism_test": "120-frame Node VM loop loading index.html init script + all 19 src/**/*.js modules with seeded LCG Math.random (seed=12345), mocked Date (+16ms/frame), Canvas/DOM/WebAudio stubs; driving GameLoop.startGame() + GameLoop.loop(now).",
+        "run1_trace_a": {
+          "drawCalls": 42735,
+          "rngCalls": 579,
+          "finalSeed": 3691887446,
+          "birdY": 265.5104,
+          "sha256": "c00d5446127963d047b624a9d39d9dc09a9bdf533d100efa385c9ff4e59c45e0"
+        },
+        "run2_trace_a": {
+          "drawCalls": 42735,
+          "rngCalls": 579,
+          "finalSeed": 3691887446,
+          "birdY": 265.5104,
+          "sha256": "c00d5446127963d047b624a9d39d9dc09a9bdf533d100efa385c9ff4e59c45e0"
+        },
+        "run3_trace_b": {
+          "drawCalls": 40905,
+          "rngCalls": 567,
+          "finalSeed": 2074371610,
+          "birdY": 982.3846,
+          "sha256": "b50da3e82582f04045999e1631afa42b6035649163ef4cebae1601b3b5d54387"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "true_tas_fit": "good"
+      }
+    },
+    {
+      "repo": "Tombarr/kaios-frogger",
+      "url": "https://github.com/Tombarr/kaios-frogger",
+      "language": "JavaScript",
+      "genre": "Retro Arcade Frogger Speedrun (HTML5 Canvas, Timing-Exact Lane Crossing)",
+      "commit_sha": "b8bce62cbeea05727a754d8daa22e21342079fbc",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (scripts/main.js)",
+        "rng_clock_scan": {
+          "Math.random": 1,
+          "Date.now": 0,
+          "new Date": 2,
+          "performance.now": 0,
+          "requestAnimationFrame": 3,
+          "timers": 9
+        },
+        "headless_determinism_test": "120-frame Node VM rAF + deterministic setInterval driver (every 4 frames) with Canvas/DOM/Audio stubs and keydown Arrow inputs (no Enter pause toggle).",
+        "run1_trace_a": {
+          "drawCalls": 1763,
+          "rngCalls": 0,
+          "finalSeed": 12345,
+          "sha256": "3a58f94bb5b9fa739e09dd3be48865aee3415e08f459dca12ce67b91b4591696"
+        },
+        "run2_trace_a": {
+          "drawCalls": 1763,
+          "rngCalls": 0,
+          "finalSeed": 12345,
+          "sha256": "3a58f94bb5b9fa739e09dd3be48865aee3415e08f459dca12ce67b91b4591696"
+        },
+        "run3_trace_b": {
+          "drawCalls": 1763,
+          "rngCalls": 0,
+          "finalSeed": 12345,
+          "sha256": "bde7ed2575f7f81b7544e38e8697f18b1130fbaba42934e0a8d13115b6048cf5"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "true_tas_fit": "good"
+      }
+    },
+    {
+      "repo": "WXFffff666/stg-game",
+      "url": "https://github.com/WXFffff666/stg-game",
+      "language": "TypeScript / JavaScript",
+      "genre": "Bullet-Hell Danmaku STG (Star Domain STG, Endless Waves, Boss Patterns, 200+ Skills)",
+      "commit_sha": "5b8418b9e06469cc95b8fa3dbd08bfb2fbd4820f",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "npm devDependencies (typescript ^5.8.3, vite ^6.3.5, vite-plugin-pwa ^0.21.2) for full src/*.ts build"
+      ],
+      "smoke_status": "partial_needs_vite_tsc_build",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 207/208 .js/.mjs files (1 comment typo in tools/patch-sandbox-config-gates.mjs:89)",
+        "verify_script_check": "node tools/verify-dodge.mjs runs natively in Node without npm install and verifies skill cooldown/duration invariants",
+        "rng_clock_scan": {
+          "Math.random": 239,
+          "Date.now": 46,
+          "new Date": 5,
+          "performance.now": 34,
+          "requestAnimationFrame": 23,
+          "timers": 79
+        },
+        "headless_determinism_feasibility": "Feasible after Vite/tsc bundle build + seeding Math.random/Date.now/performance.now (239 Math.random call sites across codebase).",
+        "deterministic_double_run": null,
+        "input_sensitive": null,
+        "true_tas_fit": "moderate_after_rng_seed_and_build"
+      }
+    },
+    {
+      "repo": "mrigankad/saltline",
+      "url": "https://github.com/mrigankad/saltline",
+      "language": "HTML / JavaScript (Three.js WebGL)",
+      "genre": "Cel-Shaded Arcade Physics Time-Trial Racer (Single-File index.html, 3 Tracks, Drift/Boost, Ghost Replay)",
+      "commit_sha": "1ec73a93b18b8cf470c4c7a427a9e779fdafbe11",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Local Three.js r158 (loaded via CDN https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js) and WebGL / headless browser"
+      ],
+      "smoke_status": "pass_syntax_needs_threejs_webgl",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 extracted inline <script> block from index.html (693 lines total)",
+        "rng_clock_scan": {
+          "Math.random": 18,
+          "Date.now": 0,
+          "new Date": 0,
+          "performance.now": 2,
+          "requestAnimationFrame": 2,
+          "timers": 4
+        },
+        "headless_determinism_feasibility": "High feasibility via headless Chromium + Playwright with seeded Math.random/performance.now and local Three.js r158 mirror (single-file architecture, built-in ghost recording).",
+        "deterministic_double_run": null,
+        "input_sensitive": null,
+        "true_tas_fit": "good_with_webgl_or_three_stub"
+      }
+    }
+  ]
+}
