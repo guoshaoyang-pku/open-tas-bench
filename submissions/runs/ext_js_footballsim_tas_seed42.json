@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_footballsim",
+  "commit_sha": "ea35bbd3",
+  "level_id": "full_match_20k_this_vs_that",
+  "rng_seed": 42,
+  "tick_rate_hz": 100,
+  "actions": [
+    "t=0:formation:4-2-4-narrow",
+    "t=0:tempo:attack",
+    "t=10000:formation:2-4-4",
+    "t=15000:formation:5-4-1-compact",
+    "t=15000:tempo:defend"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 20000,
+  "metric_label": "goal_diff",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b60dff99806d590a7faf969f8bc0e17f0d53f680e45120aff62eeb08e6ddc584",
+  "agent_id": "tas_tactical_formation_sub_solver",
+  "verified_at": "2026-12-25T20:00:27.336Z",
+  "verified_double_run": true,
+  "notes": "TAS tactical search (138 candidates): 4-2-4-narrow (attack@0) -> HT:2-4-4 + shift_low_15k. Only legal formations, tempo shouts, and <=3 baseline-skill bench subs; zero stat/physics edits.",
+  "extra": {
+    "actions_sha256": "sha256:c3d45e3f4acf0a95bd091ced864682419ecfb12bf42baf117e4ad5c9b0dcfe61",
+    "ko_team": "ThisTeam",
+    "ht_score": [
+      0,
+      0
+    ],
+    "goals_for": 1,
+    "goals_against": 0,
+    "goal_diff": 1,
+    "result": "win",
+    "our_shots": {
+      "total": 10,
+      "on": 1,
+      "off": 9
+    },
+    "opp_shots": {
+      "total": 11,
+      "on": 0,
+      "off": 11
+    },
+    "our_corners": 0,
+    "opp_corners": 0,
+    "our_freekicks": 0,
+    "opp_freekicks": 1,
+    "our_penalties": 0,
+    "opp_penalties": 0,
+    "our_fouls": 1,
+    "opp_fouls": 0,
+    "subs_used": 0,
+    "applied_subs": [],
+    "avg_fitness_end": 28.3,
+    "half_ticks": 10000,
+    "total_ticks": 20000
+  }
+}

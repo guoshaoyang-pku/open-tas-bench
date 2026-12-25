@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_parlour",
+  "commit_sha": "e0e38e96",
+  "level_id": "freecell_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 1,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 3,
+        "card": "D3",
+        "to": 0
+      }
+    },
+    {
+      "i": 2,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "S12",
+        "to": 1
+      }
+    },
+    {
+      "i": 3,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 5,
+        "card": "H11",
+        "to": 1
+      }
+    }
+  ],
+  "final_score": 999,
+  "frames_or_moves": 4,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7b1a341ba38c741102b93d06b577d77a823ec66c5360e2850e5069978ad7a91f",
+  "agent_id": "parlour_hint_greedy_v1",
+  "verified_at": "2026-12-25T20:04:21.002Z",
+  "verified_double_run": true,
+  "notes": "FreeCell seed 99 baseline greedy hintFor bot (no_hint, 1/52 foundation cards, 4 moves).",
+  "extra": {
+    "subgame": "freecell",
+    "variant": "baseline",
+    "state_hash": "a09ec2e1",
+    "actions_sha256": "sha256:342a421364cb39ffb29bfd9104a1abfc6d841b9f07678a104bf56e66d3e99926",
+    "solved": false,
+    "won": false,
+    "foundation_cards": 1,
+    "stop_reason": "no_hint"
+  }
+}

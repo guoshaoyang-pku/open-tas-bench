@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_parlour",
+  "commit_sha": "e0e38e96",
+  "level_id": "klondike_s42_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 1,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 2,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 3,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 4,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 5,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 6,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 7,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 8,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 9,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 10,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 3
+      }
+    },
+    {
+      "i": 11,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 12,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 13,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 14,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 1
+      }
+    },
+    {
+      "i": 15,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "S10",
+        "to": 1
+      }
+    },
+    {
+      "i": 16,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 17,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 18,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 19,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 20,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 21,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 22,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 1
+      }
+    },
+    {
+      "i": 23,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 24,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 25,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 26,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 0
+      }
+    },
+    {
+      "i": 27,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 0
+      }
+    },
+    {
+      "i": 28,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 29,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 30,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 31,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 32,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 33,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 34,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 1
+      }
+    },
+    {
+      "i": 35,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "D7",
+        "to": 1
+      }
+    },
+    {
+      "i": 36,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 37,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 38,
+      "s": 0,
+      "m": "stock.recycle",
+      "p": null
+    },
+    {
+      "i": 39,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 40,
+      "s": 0,
+      "m": "waste.toTableau",
+      "p": {
+        "to": 4
+      }
+    },
+    {
+      "i": 41,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 42,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 43,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 44,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 45,
+      "s": 0,
+      "m": "waste.toFoundation",
+      "p": null
+    },
+    {
+      "i": 46,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 47,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 48,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 49,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 50,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 51,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 52,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 53,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 54,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    },
+    {
+      "i": 55,
+      "s": 0,
+      "m": "stock.draw",
+      "p": null
+    }
+  ],
+  "final_score": 992,
+  "frames_or_moves": 56,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:537487853ddada0c836b81e6b3e966f54b26148a35885e61c1162dee936cdae0",
+  "agent_id": "parlour_hint_greedy_v1",
+  "verified_at": "2026-12-25T20:04:21.002Z",
+  "verified_double_run": true,
+  "notes": "Klondike draw-1 seed 42 baseline greedy hintFor bot (no_hint, 8/52 foundation cards, 56 moves).",
+  "extra": {
+    "subgame": "klondike",
+    "variant": "baseline",
+    "state_hash": "40b83f42",
+    "actions_sha256": "sha256:f1d9fb495c40cc31358f37d9eba0641000a2a9fb0ad108114241a5cbaffe608d",
+    "solved": false,
+    "won": false,
+    "draw_count": 1,
+    "foundation_cards": 8,
+    "stop_reason": "no_hint"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-12-25T20:04:00Z",
+  "batch": 39,
+  "clone_root": "/tmp/open-tas-ext-batch39",
+  "fetch_note": "Lightweight git clone --depth 1 --single-branch on MacBook-Pro-3.local -> slim tarballs (excluding .git, node_modules, *.mp4, *.mov, *.avi, *.webm) scp to pro5kvrdma2:/tmp/open-tas-ext-batch39 -> Mac temp dir and tarballs deleted immediately. All installs, builds, tests, double-run determinism smoke checks, and RNG/DOM audits executed on pro5kvrdma2 (nice -n 10, zero GPU, never touched pro5kvrdma6).",
+  "host": "pro5kvrdma2",
+  "host_smoke_executed": true,
+  "node_version_path": "/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node",
+  "compiler_toolchain": "g++ 11.4.0 / gcc 11.4.0 / Python 3.10.12 (no cmake, no cargo, no pytest on host)",
+  "dedup_baseline": {
+    "unique_existing_identifiers_count": 386,
+    "note": "Checked against data/games.json and all prior external_smoke_batch*.json files. Strictly excluded Snake and duplicates."
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "soham2008xyz/cs2-clone",
+      "url": "https://github.com/soham2008xyz/cs2-clone",
+      "language": "TypeScript",
+      "genre": "CS2D 2D top-down tactical shooter (@cs2d/shared 60 Hz deterministic simulation: movement, combat, economy, grenades, 3 maps)",
+      "commit_sha": "2372c670f8b7b462a5bfb1d58563c143a71c0784",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22.24.0", "npm-10.9.9", "vitest", "tsc"],
+      "host_deps_missing": ["node>=24 (root engines warning only; @cs2d/shared works under Node v22.24.0 with --engine-strict=false)"],
+      "sim_core_paths": ["packages/shared/src/"],
+      "rng_clock_coupling": "CLEAN: 0 RNG/clock/DOM hits in packages/shared/src/ (single grep match is JSDoc comment 'window.' in map/mirage.ts:38).",
+      "smoke_status": "PASS_CORE",
+      "smoke_details": "npm install --ignore-scripts --engine-strict=false --workspace=@cs2d/shared (84 pkgs, 1s); tsc --noEmit (exit 0); vitest run (13/13 files, 206 passed, 0 failed in 466ms)."
+    },
+    {
+      "rank": 2,
+      "repo": "kusum-bhattarai/Clash-Royale-Clone",
+      "url": "https://github.com/kusum-bhattarai/Clash-Royale-Clone",
+      "language": "C++20",
+      "genre": "headless Clash Royale simulation library (data-driven cards, A* and flow-field pathfinding, strategic AI)",
+      "commit_sha": "11f872cd41165506f5dde8737ed136384383dc72",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["g++ 11.4.0 (-std=c++20)"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["include/", "src/core/", "src/path/", "src/sim/", "src/ai/"],
+      "rng_clock_coupling": "CLEAN: 0 rand()/srand()/random_device/time()/chrono hits in src/core, src/sim, src/path, src/ai.",
+      "smoke_status": "PASS",
+      "smoke_details": "Compiled headless core + examples/headless_match.cpp via g++ -std=c++20 -O2 (zero CMake/deps); 120s match double-run EXACT_EQ PASS (seed 2024: player one after 120s, P1 7000, P2 5168, P1 decisions: 9 defensive, 3 offensive)."
+    },
+    {
+      "rank": 3,
+      "repo": "tetsuya-dev-jp/jev-pacman",
+      "url": "https://github.com/tetsuya-dev-jp/jev-pacman",
+      "language": "TypeScript",
+      "genre": "deterministic Pac-Man engine (lib/game/) with pathfinding, observation, and controller modules",
+      "commit_sha": "e364d2eed5a1674ad4ed28c48e5c7c104b44296c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22.24.0", "npm-10.9.9", "vitest", "tsc"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["lib/game/"],
+      "rng_clock_coupling": "CLEAN: 0 real Math.random/Date.now/performance.now hits in lib/game/ (2 matches are comments); 1 DOM call isolated in lib/game/render.ts:84.",
+      "smoke_status": "PASS",
+      "smoke_details": "npm install --ignore-scripts (65 pkgs, 3s); tsc --noEmit (exit 0); vitest run (9/11 files passed, 2 skipped live API tests, 92 passed, 0 failed, 3 skipped in 599ms)."
+    },
+    {
+      "rank": 4,
+      "repo": "mreinhofferxd-pixel/Ghostline2DRacerRL",
+      "url": "https://github.com/mreinhofferxd-pixel/Ghostline2DRacerRL",
+      "language": "Python",
+      "genre": "deterministic 2D top-down time-trial racing simulation with ghost replay & drift physics",
+      "commit_sha": "bb3d1c5376170c1625db9fc329ff09618806dc6c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["python3 3.10.12"],
+      "host_deps_missing": ["pygame-ce (rendering only)", "pytest (not installed; core ran directly)"],
+      "sim_core_paths": ["momentum_lab/core/", "momentum_lab/tracks/", "momentum_lab/replay/"],
+      "rng_clock_coupling": "CLEAN: 0 real random/time/pygame imports in momentum_lab/core/, tracks/, replay/ (matches are docstrings only).",
+      "smoke_status": "PASS_CORE",
+      "smoke_details": "Zero-dep Python 3.10.12 double-run smoke over 600 scripted drift+steer ticks: EXACT_EQ PASS (state_hash: 57d45210dcf32fad)."
+    },
+    {
+      "rank": 5,
+      "repo": "fchange/tetris_for_laya",
+      "url": "https://github.com/fchange/tetris_for_laya",
+      "language": "Python",
+      "genre": "deterministic single-step Tetris engine with snapshot/preview API",
+      "commit_sha": "700826f410805e65087e0fa713d8ef28ed40a7bb",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["python3 3.10.12"],
+      "host_deps_missing": ["rich (UI only)", "pytest (not installed; core ran directly)"],
+      "sim_core_paths": ["src/tetris_for_laya/game.py"],
+      "rng_clock_coupling": "CLEAN: per-game random.Random(seed) (src/tetris_for_laya/game.py:131); 0 clock/UI coupling.",
+      "smoke_status": "PASS_CORE",
+      "smoke_details": "Zero-dep Python 3.10.12 double-run smoke over 150 steps (seed=42): EXACT_EQ PASS (score=28, lines=0, game_over=False)."
+    },
+    {
+      "rank": 6,
+      "repo": "h8man/Load-n-Lock",
+      "url": "https://github.com/h8man/Load-n-Lock",
+      "language": "C++17",
+      "genre": "Sokoban puzzle game with decoupled C++17 game logic core",
+      "commit_sha": "17feb4bea20e42ea3b43b042dd4cf5ae5fbf25c7",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["g++ 11.4.0 (-std=c++17)"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/GameLogic.cpp", "src/game/GameLogic.h"],
+      "rng_clock_coupling": "CLEAN: 0 rand()/srand()/random_device/time()/chrono/raylib hits in src/game/.",
+      "smoke_status": "PASS_CORE",
+      "smoke_details": "Standalone compile g++ -std=c++17 -O2 -c src/game/GameLogic.cpp -I src -> GameLogic.o COMPILE: OK."
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "danjdewhurst/simwren",
+      "commit_sha": "29d3bc67ffd4e0c076d48c8ef3ff55a649971583",
+      "license": "MIT",
+      "language": "TypeScript",
+      "reason": "Requires Node >= 24 (engines.node) and typescript@^7.0.2; host pro5kvrdma2 runs Node v22.24.0."
+    },
+    {
+      "repo": "comp110/formula110",
+      "commit_sha": "3c9160492385a76451d0a21a5ef875ec2c767782",
+      "license": "MIT",
+      "language": "Python",
+      "reason": "racing/physics/engine.py requires panda3d.bullet / panda3d.core (not installed on pro5kvrdma2)."
+    },
+    {
+      "repo": "jeremystevens/pure-python-game-engine",
+      "commit_sha": "4f96c14aadca3cc440891d12aa0de973bafe5604",
+      "license": "MIT",
+      "language": "Python",
+      "reason": "engine/core/window.py imports tkinter (not installed on pro5kvrdma2); unittest errored (33 errors)."
+    },
+    {
+      "repo": "bnomei/moirai",
+      "commit_sha": "3eff7add8a871cc2c84ad70f3e0e49edea51aaf6",
+      "license": "MIT",
+      "language": "Rust",
+      "reason": "Cargo/Rust crate; no cargo toolchain installed on pro5kvrdma2."
+    },
+    {
+      "repo": "js13kGames/technicolor-tilt",
+      "commit_sha": "83cdab2a8e08e8a4733f7c558fd37b3363249e9a",
+      "license": "UNSPECIFIED",
+      "language": "TypeScript",
+      "reason": "No LICENSE file or license declaration in package.json/README.md."
+    },
+    {
+      "repo": "KaustubhLall/ai-bomber",
+      "commit_sha": "2083abdf849f15272d4478b97fc20d22e9202fc3",
+      "license": "UNSPECIFIED",
+      "language": "C17",
+      "reason": "No LICENSE file or license mention in README.md."
+    },
+    {
+      "repo": "yanzhao77/silent-depth",
+      "reason": "Shallow clone exceeded 96M mid-fetch; aborted to keep transfer lightweight."
+    },
+    {
+      "repo": "francoomichaeltech/four-oh-four",
+      "reason": "GitHub repository not found during clone."
+    },
+    {
+      "repo": "BadCodesGG/pixel-forge",
+      "reason": "Duplicate of existing baseline repo."
+    },
+    {
+      "repo": "Guisardo/arkanoid-multiplayer",
+      "reason": "Duplicate of existing baseline repo."
+    },
+    {
+      "repo": "VictorZakharov/supaplex-deepseek-v4-f",
+      "reason": "Duplicate of existing baseline repo."
+    }
+  ]
+}

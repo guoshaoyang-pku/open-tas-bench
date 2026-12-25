@@ -1,0 +1,711 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_parlour",
+  "commit_sha": "e0e38e96",
+  "level_id": "freecell_s42_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 7,
+        "to": 0
+      }
+    },
+    {
+      "i": 1,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 7,
+        "card": "D12",
+        "to": 4
+      }
+    },
+    {
+      "i": 2,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 3,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 4,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 5,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 5,
+        "to": 1
+      }
+    },
+    {
+      "i": 6,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 5,
+        "to": 2
+      }
+    },
+    {
+      "i": 7,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 8,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 9,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 10,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 11,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 1,
+        "to": 0
+      }
+    },
+    {
+      "i": 12,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 13,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 0,
+        "to": 3
+      }
+    },
+    {
+      "i": 14,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 15,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 16,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 3,
+        "to": 3
+      }
+    },
+    {
+      "i": 17,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 6,
+        "card": "H10",
+        "to": 3
+      }
+    },
+    {
+      "i": 18,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 6,
+        "card": "C8",
+        "to": 5
+      }
+    },
+    {
+      "i": 19,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 6,
+        "card": "S10",
+        "to": 2
+      }
+    },
+    {
+      "i": 20,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 21,
+      "s": 0,
+      "m": "cell.toTableau",
+      "p": {
+        "from": 2,
+        "to": 0
+      }
+    },
+    {
+      "i": 22,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 5,
+        "card": "H9",
+        "to": 2
+      }
+    },
+    {
+      "i": 23,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "S13",
+        "to": 5
+      }
+    },
+    {
+      "i": 24,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 4,
+        "to": 2
+      }
+    },
+    {
+      "i": 25,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "S9",
+        "to": 3
+      }
+    },
+    {
+      "i": 26,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 27,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 28,
+      "s": 0,
+      "m": "cell.toTableau",
+      "p": {
+        "from": 3,
+        "to": 3
+      }
+    },
+    {
+      "i": 29,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 1,
+        "to": 3
+      }
+    },
+    {
+      "i": 30,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 31,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 32,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 33,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 34,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 3,
+        "card": "C11",
+        "to": 5
+      }
+    },
+    {
+      "i": 35,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 36,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 1,
+        "card": "H8",
+        "to": 4
+      }
+    },
+    {
+      "i": 37,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 38,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 39,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "H11",
+        "to": 0
+      }
+    },
+    {
+      "i": 40,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "C6",
+        "to": 1
+      }
+    },
+    {
+      "i": 41,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "C7",
+        "to": 5
+      }
+    },
+    {
+      "i": 42,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 43,
+      "s": 0,
+      "m": "cell.toTableau",
+      "p": {
+        "from": 0,
+        "to": 2
+      }
+    },
+    {
+      "i": 44,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 3,
+        "to": 0
+      }
+    },
+    {
+      "i": 45,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 3,
+        "card": "C9",
+        "to": 2
+      }
+    },
+    {
+      "i": 46,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 47,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 48,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 49,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 50,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 51,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 52,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 53,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 54,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 0,
+        "card": "D13",
+        "to": 1
+      }
+    },
+    {
+      "i": 55,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 0,
+        "card": "H13",
+        "to": 3
+      }
+    },
+    {
+      "i": 56,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 57,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 58,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 59,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 60,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 61,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 62,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 63,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 64,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 65,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 66,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 67,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 68,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 69,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 70,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 71,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 72,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 73,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 74,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 75,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 76,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 77,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 78,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    }
+  ],
+  "final_score": 79,
+  "frames_or_moves": 79,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c23c6d61edab2cd8a6cbc23dd0f822351a73be2c0546ef25b36ad2e8b32cec45",
+  "agent_id": "parlour_tas_solver_found_heavy",
+  "verified_at": "2026-12-25T20:04:21.002Z",
+  "verified_double_run": true,
+  "notes": "FreeCell seed 42 TAS multi-profile solver sweep (found_heavy, 74833 nodes, 79 moves, 52/52 foundation).",
+  "extra": {
+    "subgame": "freecell",
+    "variant": "tas",
+    "state_hash": "ede9d2d7",
+    "actions_sha256": "sha256:fde8dd40afaf0534d357e9e3e9e093cb0f4e11c2b96784be6024bfb945bd3648",
+    "solved": true,
+    "won": true,
+    "foundation_cards": 52,
+    "solver_profile": "found_heavy",
+    "solver_nodes": 74833,
+    "baseline_delta": {
+      "baseline_won": false,
+      "baseline_moves": 2,
+      "baseline_foundation_cards": 0,
+      "tas_moves": 79,
+      "move_delta": 77
+    }
+  }
+}

@@ -136,6 +136,17 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         and extra.get("enemy_hq_hp") == 0
     ):
         return True
+    if (
+        entry.get("game_id") == "ext_js_ecsia"
+        and extra.get("survived_90s") is True
+        and extra.get("boss_down") is True
+    ):
+        return True
+    if (
+        entry.get("game_id") == "ext_js_footballsim"
+        and str(extra.get("result") or "").lower() == "win"
+    ):
+        return True
     metrics = extra.get("metrics") if isinstance(extra.get("metrics"), dict) else {}
     if metrics.get("cleared") is False or metrics.get("solved") is False or metrics.get("won") is False:
         return False

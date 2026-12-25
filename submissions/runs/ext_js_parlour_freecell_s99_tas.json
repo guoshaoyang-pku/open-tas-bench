@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_parlour",
+  "commit_sha": "e0e38e96",
+  "level_id": "freecell_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 1,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 0,
+        "to": 0
+      }
+    },
+    {
+      "i": 2,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 7,
+        "card": "C6",
+        "to": 0
+      }
+    },
+    {
+      "i": 3,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 7,
+        "to": 1
+      }
+    },
+    {
+      "i": 4,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 7,
+        "card": "D5",
+        "to": 0
+      }
+    },
+    {
+      "i": 5,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 6,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 1,
+        "to": 2
+      }
+    },
+    {
+      "i": 7,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 8,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 9,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 10,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 1,
+        "to": 3
+      }
+    },
+    {
+      "i": 11,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 12,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 13,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 14,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 15,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 16,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 3,
+        "card": "S8",
+        "to": 2
+      }
+    },
+    {
+      "i": 17,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 3,
+        "card": "S10",
+        "to": 5
+      }
+    },
+    {
+      "i": 18,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 19,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "H9",
+        "to": 5
+      }
+    },
+    {
+      "i": 20,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 0,
+        "card": "H7",
+        "to": 5
+      }
+    },
+    {
+      "i": 21,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 22,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 23,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "D10",
+        "to": 3
+      }
+    },
+    {
+      "i": 24,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 2,
+        "to": 1
+      }
+    },
+    {
+      "i": 25,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 26,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 27,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 2,
+        "card": "S3",
+        "to": 7
+      }
+    },
+    {
+      "i": 28,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 29,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 30,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 31,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 32,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 33,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 34,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 5,
+        "card": "H11",
+        "to": 4
+      }
+    },
+    {
+      "i": 35,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 36,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 37,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 6,
+        "to": 0
+      }
+    },
+    {
+      "i": 38,
+      "s": 0,
+      "m": "tableau.toCell",
+      "p": {
+        "from": 6,
+        "to": 1
+      }
+    },
+    {
+      "i": 39,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 6,
+        "card": "C13",
+        "to": 1
+      }
+    },
+    {
+      "i": 40,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 41,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 42,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 43,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 44,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 45,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 46,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "S12",
+        "to": 6
+      }
+    },
+    {
+      "i": 47,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 48,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 49,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 4,
+        "card": "C9",
+        "to": 7
+      }
+    },
+    {
+      "i": 50,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 51,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 4
+      }
+    },
+    {
+      "i": 52,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 53,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 54,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 7
+      }
+    },
+    {
+      "i": 55,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 56,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 57,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 58,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 59,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 60,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 61,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 62,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 3
+      }
+    },
+    {
+      "i": 63,
+      "s": 0,
+      "m": "tableau.move",
+      "p": {
+        "from": 0,
+        "card": "D12",
+        "to": 2
+      }
+    },
+    {
+      "i": 64,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 0
+      }
+    },
+    {
+      "i": 65,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 66,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 67,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 6
+      }
+    },
+    {
+      "i": 68,
+      "s": 0,
+      "m": "cell.toFoundation",
+      "p": {
+        "from": 2
+      }
+    },
+    {
+      "i": 69,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 1
+      }
+    },
+    {
+      "i": 70,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    },
+    {
+      "i": 71,
+      "s": 0,
+      "m": "tableau.toFoundation",
+      "p": {
+        "from": 5
+      }
+    }
+  ],
+  "final_score": 72,
+  "frames_or_moves": 72,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:e5e77f8a68482c1b967d6de14a7b82e79001bb635f9b792d0e7468b266451185",
+  "agent_id": "parlour_tas_solver_depth_8",
+  "verified_at": "2026-12-25T20:04:21.002Z",
+  "verified_double_run": true,
+  "notes": "FreeCell seed 99 TAS multi-profile solver sweep (depth_8, 25284 nodes, 72 moves, 52/52 foundation).",
+  "extra": {
+    "subgame": "freecell",
+    "variant": "tas",
+    "state_hash": "46e3fa1c",
+    "actions_sha256": "sha256:5e7b3f77c8881e5b5b721f6036f2924aa4602855470d4cf923d94c12e8ded575",
+    "solved": true,
+    "won": true,
+    "foundation_cards": 52,
+    "solver_profile": "depth_8",
+    "solver_nodes": 25284,
+    "baseline_delta": {
+      "baseline_won": false,
+      "baseline_moves": 4,
+      "baseline_foundation_cards": 1,
+      "tas_moves": 72,
+      "move_delta": 68
+    }
+  }
+}

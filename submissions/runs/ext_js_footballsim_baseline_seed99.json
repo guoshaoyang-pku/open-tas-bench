@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_footballsim",
+  "commit_sha": "ea35bbd3",
+  "level_id": "full_match_20k_this_vs_that",
+  "rng_seed": 99,
+  "tick_rate_hz": 100,
+  "actions": [
+    "t=0:formation:4-4-2"
+  ],
+  "final_score": -2,
+  "frames_or_moves": 20000,
+  "metric_label": "goal_diff",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a2c920fdbba16748f327964995ffb89d4d861b754a31691af983444e52c6b664",
+  "agent_id": "baseline_442_default",
+  "verified_at": "2026-12-25T20:00:31.727Z",
+  "verified_double_run": true,
+  "notes": "Baseline: default team1.json (ThisTeam) 4-4-2 vs team2.json (ThatTeam), no halftime shifts, no tempo shouts, no substitutions.",
+  "extra": {
+    "actions_sha256": "sha256:cc21508e9a9c50482b3302d3e06b182fdb296931137cb667cfeb1e41d95f936c",
+    "ko_team": "ThisTeam",
+    "ht_score": [
+      0,
+      1
+    ],
+    "goals_for": 0,
+    "goals_against": 2,
+    "goal_diff": -2,
+    "result": "loss",
+    "our_shots": {
+      "total": 13,
+      "on": 4,
+      "off": 9
+    },
+    "opp_shots": {
+      "total": 13,
+      "on": 5,
+      "off": 8
+    },
+    "our_corners": 0,
+    "opp_corners": 0,
+    "our_freekicks": 2,
+    "opp_freekicks": 0,
+    "our_penalties": 0,
+    "opp_penalties": 1,
+    "our_fouls": 0,
+    "opp_fouls": 0,
+    "subs_used": 0,
+    "applied_subs": [],
+    "avg_fitness_end": 28.1,
+    "half_ticks": 10000,
+    "total_ticks": 20000
+  }
+}
