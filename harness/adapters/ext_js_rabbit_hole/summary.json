@@ -1,0 +1,123 @@
+{
+  "game_id": "ext_js_rabbit_hole",
+  "upstream_repo": "brennengreen/rabbit-hole",
+  "upstream_license": "MIT",
+  "commit_sha": "da3819c8529330bb809588757d9fcadaa4f98dfd",
+  "tick_rate_hz": 120,
+  "rooms": [
+    {
+      "room_id": "room_1_lead",
+      "baseline": {
+        "file": "ext_js_rabbit_hole_room_1_lead_baseline_naive_descent_seed42.json",
+        "won": false,
+        "ticks": 3600,
+        "deaths": 0,
+        "sources": 0,
+        "score": -3600,
+        "determinism_hash": "sha256:303ee0b8ff9a520efd5e2d9c80bde57c4a1981ee5b2c1f03fb626a45202c26d7",
+        "actions_sha256": "sha256:1140718b8d68f93a97c4cc132989ca39066d2e372f22dfada6ca75427da2836c",
+        "double_run_match": true
+      },
+      "tas": {
+        "file": "ext_js_rabbit_hole_room_1_lead_tas_beam_speedrun_seed42.json",
+        "won": true,
+        "ticks": 448,
+        "deaths": 0,
+        "sources": 1,
+        "score": 100052,
+        "determinism_hash": "sha256:1b57687dca68b8e12dfa43249d3d86d85708e5270b16bd5fd9a2bea1910e598f",
+        "actions_sha256": "sha256:1f82cf80b7e346ba98a4adc494ec42156566eacafbebf534113d15e69a47d411",
+        "double_run_match": true,
+        "search_elapsed_sec": 1.321
+      }
+    },
+    {
+      "room_id": "room_2_mechanics",
+      "baseline": {
+        "file": "ext_js_rabbit_hole_room_2_mechanics_baseline_naive_descent_seed42.json",
+        "won": false,
+        "ticks": 3600,
+        "deaths": 5,
+        "sources": 0,
+        "score": -253600,
+        "determinism_hash": "sha256:7cca45cb6867427fded0c4b3e14bd4e78dfd6b193ab59c5c6e4a8a28566e9a06",
+        "actions_sha256": "sha256:0a5db65ae4e1e8e650a097ddeaa1a19ac2517ee6e8b259e017a34c40d1fb58a1",
+        "double_run_match": true
+      },
+      "tas": {
+        "file": "ext_js_rabbit_hole_room_2_mechanics_tas_beam_speedrun_seed42.json",
+        "won": true,
+        "ticks": 552,
+        "deaths": 0,
+        "sources": 0,
+        "score": 99448,
+        "determinism_hash": "sha256:5a585af618e2c997d993cd8a611fdf4a622cbd143cb0e4b7fc489fc8a11990b4",
+        "actions_sha256": "sha256:d7a9a8418e7e1bdb02aa02e04f8a8b06a61f51ae45f5dd3c49687f439c66214d",
+        "double_run_match": true,
+        "search_elapsed_sec": 1.7984
+      }
+    },
+    {
+      "room_id": "room_3_multi_section",
+      "baseline": {
+        "file": "ext_js_rabbit_hole_room_3_multi_section_baseline_naive_descent_seed42.json",
+        "won": false,
+        "ticks": 3600,
+        "deaths": 9,
+        "sources": 0,
+        "score": -453600,
+        "determinism_hash": "sha256:29a4799c670d7f32a0d7d589cb7fcc3406819d64e30ff9ec44b065ee75294d3b",
+        "actions_sha256": "sha256:0ea5e5e1f79017766f6f37b2a14769e460185a52109e6a415a9478daa84e150e",
+        "double_run_match": true
+      },
+      "tas": {
+        "file": "ext_js_rabbit_hole_room_3_multi_section_tas_beam_speedrun_seed42.json",
+        "won": true,
+        "ticks": 486,
+        "deaths": 0,
+        "sources": 0,
+        "score": 99514,
+        "determinism_hash": "sha256:c6d444f2a558f34877e19b2a8721ac2700fef0d7ad01c50eb2c1c8e9a553bfe9",
+        "actions_sha256": "sha256:37c6e74c365b94208c0d9f8487df906c86356563de0952cff253b4484ab27706",
+        "double_run_match": true,
+        "search_elapsed_sec": 3.5322
+      }
+    },
+    {
+      "room_id": "room_4_gauntlet",
+      "baseline": {
+        "file": "ext_js_rabbit_hole_room_4_gauntlet_baseline_naive_descent_seed42.json",
+        "won": false,
+        "ticks": 3600,
+        "deaths": 17,
+        "sources": 1,
+        "score": -853100,
+        "determinism_hash": "sha256:f76665698d8ac812e5f271682235cac8706353777eb49cd3a200d4afa0120860",
+        "actions_sha256": "sha256:ed719af6c1924b892ddbfd267222b8af36c4d66ca9a428839d1a5f51622a439f",
+        "double_run_match": true
+      },
+      "tas": {
+        "file": "ext_js_rabbit_hole_room_4_gauntlet_tas_beam_speedrun_seed42.json",
+        "won": true,
+        "ticks": 449,
+        "deaths": 0,
+        "sources": 0,
+        "score": 99551,
+        "determinism_hash": "sha256:fd58c396d7f6a0f6c8c2796855140f6e0ec783571bbd73a42f80ec96ad723999",
+        "actions_sha256": "sha256:c5dae7fb886a0fad80f6dc706c9ed2b140154ffc6b4372946d42364e5f492ecb",
+        "double_run_match": true,
+        "search_elapsed_sec": 3.4137
+      }
+    }
+  ],
+  "generated_files": [
+    "ext_js_rabbit_hole_room_1_lead_baseline_naive_descent_seed42.json",
+    "ext_js_rabbit_hole_room_1_lead_tas_beam_speedrun_seed42.json",
+    "ext_js_rabbit_hole_room_2_mechanics_baseline_naive_descent_seed42.json",
+    "ext_js_rabbit_hole_room_2_mechanics_tas_beam_speedrun_seed42.json",
+    "ext_js_rabbit_hole_room_3_multi_section_baseline_naive_descent_seed42.json",
+    "ext_js_rabbit_hole_room_3_multi_section_tas_beam_speedrun_seed42.json",
+    "ext_js_rabbit_hole_room_4_gauntlet_baseline_naive_descent_seed42.json",
+    "ext_js_rabbit_hole_room_4_gauntlet_tas_beam_speedrun_seed42.json"
+  ]
+}

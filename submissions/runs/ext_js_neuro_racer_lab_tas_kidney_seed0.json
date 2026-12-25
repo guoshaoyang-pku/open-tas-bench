@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_neuro_racer_lab",
+  "commit_sha": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "level_id": "kidney",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      8,
+      127,
+      127
+    ],
+    [
+      8,
+      0,
+      127
+    ],
+    [
+      4,
+      -64,
+      48
+    ],
+    [
+      4,
+      -64,
+      127
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      0,
+      48
+    ],
+    [
+      8,
+      127,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      -127,
+      25
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      -32,
+      48
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      -32,
+      48
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      8,
+      127,
+      48
+    ],
+    [
+      4,
+      -96,
+      48
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      -127,
+      127
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      -64,
+      48
+    ],
+    [
+      8,
+      64,
+      127
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      127,
+      -127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      12,
+      127,
+      -32
+    ],
+    [
+      60,
+      127,
+      127
+    ],
+    [
+      4,
+      -79,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      4,
+      -127,
+      127
+    ],
+    [
+      4,
+      127,
+      -32
+    ],
+    [
+      8,
+      -127,
+      127
+    ],
+    [
+      4,
+      -32,
+      48
+    ],
+    [
+      4,
+      48,
+      127
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      24,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      8,
+      96,
+      127
+    ],
+    [
+      4,
+      127,
+      -32
+    ],
+    [
+      4,
+      127,
+      -127
+    ],
+    [
+      8,
+      127,
+      127
+    ],
+    [
+      16,
+      127,
+      25
+    ],
+    [
+      4,
+      96,
+      127
+    ],
+    [
+      3,
+      127,
+      127
+    ]
+  ],
+  "final_score": 279,
+  "frames_or_moves": 279,
+  "metric_label": "lap_ticks",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:0bcfc6424ca78ae1e63a7e76179201535a627d65c0e60ae4a9bc8cd4966213b2",
+  "agent_id": "mpc_beam_trajopt_tas",
+  "verified_at": "2026-12-25T17:07:57.553Z",
+  "verified_double_run": true,
+  "notes": "Two-stage safety-first MPC beam search + local trajectory optimization (coordinate descent). RLE-encoded quantized inputs [ticks, steer_q127, throttle_q127]. Double-run verified via unmodified upstream stepCar().",
+  "extra": {
+    "track": "kidney",
+    "track_length_px": 2763.077,
+    "track_width_px": 124,
+    "outcome": "lap",
+    "completed": true,
+    "crashes": 0,
+    "ticks": 279,
+    "lap_ticks": 279,
+    "lap_time_s": 4.65,
+    "ref_lap_ticks": 294,
+    "ref_lap_time_s": 4.9,
+    "progress_px": 2764.514,
+    "progress_ratio": 1,
+    "avg_speed_px_per_tick": 9.3704,
+    "max_speed_px_per_tick": 9.8,
+    "min_clearance_px": 7.001,
+    "wall_proximity_ticks": 114,
+    "wall_penalty": 17.6074,
+    "fitness": 22426.725,
+    "rle_segments": 43,
+    "mpc_initial_lap_ticks": 289,
+    "trajopt_improvements": 4,
+    "centerline_ref_lap_ticks": null,
+    "centerline_ref_crashes": 1,
+    "speedup_vs_ref_pct": 5.1
+  }
+}

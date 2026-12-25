@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_neuro_racer_lab",
+  "commit_sha": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "level_id": "technical",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      70,
+      0,
+      127
+    ]
+  ],
+  "final_score": 0.104621,
+  "frames_or_moves": 70,
+  "metric_label": "progress_ratio",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ed2fb64fef354915f5d5ac84b1606d9141bc1ca36f3b30e968378b55a05eb89d",
+  "agent_id": "full_throttle_baseline",
+  "verified_at": "2026-12-25T17:07:57.556Z",
+  "verified_double_run": true,
+  "notes": "RLE-encoded quantized inputs [ticks, steer_q127, throttle_q127]. Double-run verified via unmodified upstream stepCar().",
+  "extra": {
+    "track": "technical",
+    "track_length_px": 6122.783,
+    "track_width_px": 124,
+    "outcome": "crashed",
+    "completed": false,
+    "crashes": 1,
+    "ticks": 70,
+    "lap_ticks": null,
+    "lap_time_s": null,
+    "ref_lap_ticks": 650,
+    "ref_lap_time_s": 10.833333,
+    "progress_px": 640.569,
+    "progress_ratio": 0.104621,
+    "avg_speed_px_per_tick": 9.2866,
+    "max_speed_px_per_tick": 9.8,
+    "min_clearance_px": 9.711,
+    "wall_proximity_ticks": 6,
+    "wall_penalty": 0.7567,
+    "fitness": 924.205,
+    "rle_segments": 1
+  }
+}

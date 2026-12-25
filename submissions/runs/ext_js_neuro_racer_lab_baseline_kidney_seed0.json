@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_neuro_racer_lab",
+  "commit_sha": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "level_id": "kidney",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      32,
+      0,
+      127
+    ]
+  ],
+  "final_score": 0.09445,
+  "frames_or_moves": 32,
+  "metric_label": "progress_ratio",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:02fea7164185710e5b26d8bdf72e68ee5eac2b3b3034c3c10f225f397a374add",
+  "agent_id": "full_throttle_baseline",
+  "verified_at": "2026-12-25T17:07:56.688Z",
+  "verified_double_run": true,
+  "notes": "RLE-encoded quantized inputs [ticks, steer_q127, throttle_q127]. Double-run verified via unmodified upstream stepCar().",
+  "extra": {
+    "track": "kidney",
+    "track_length_px": 2763.077,
+    "track_width_px": 124,
+    "outcome": "crashed",
+    "completed": false,
+    "crashes": 1,
+    "ticks": 32,
+    "lap_ticks": null,
+    "lap_time_s": null,
+    "ref_lap_ticks": 294,
+    "ref_lap_time_s": 4.9,
+    "progress_px": 260.971,
+    "progress_ratio": 0.09445,
+    "avg_speed_px_per_tick": 8.6573,
+    "max_speed_px_per_tick": 9.8,
+    "min_clearance_px": 9.946,
+    "wall_proximity_ticks": 3,
+    "wall_penalty": 0.4503,
+    "fitness": 412.369,
+    "rle_segments": 1
+  }
+}

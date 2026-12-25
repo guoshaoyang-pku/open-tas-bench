@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_neuro_racer_lab",
+  "commit_sha": "e9ff8a81d339c9d15411b041873470e84e1d8226",
+  "level_id": "oval",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      16,
+      127,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      4,
+      -64,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      0,
+      48
+    ],
+    [
+      8,
+      127,
+      48
+    ],
+    [
+      4,
+      -127,
+      25
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      0,
+      48
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      8,
+      0,
+      48
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      0,
+      48
+    ],
+    [
+      4,
+      -127,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      12,
+      127,
+      127
+    ],
+    [
+      4,
+      127,
+      64
+    ],
+    [
+      2,
+      -8,
+      64
+    ],
+    [
+      2,
+      -32,
+      48
+    ],
+    [
+      4,
+      -127,
+      127
+    ],
+    [
+      4,
+      -32,
+      48
+    ],
+    [
+      8,
+      127,
+      127
+    ],
+    [
+      4,
+      -127,
+      25
+    ],
+    [
+      4,
+      64,
+      127
+    ],
+    [
+      4,
+      109,
+      25
+    ],
+    [
+      4,
+      96,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      96,
+      127
+    ],
+    [
+      4,
+      96,
+      48
+    ],
+    [
+      64,
+      127,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      -64,
+      48
+    ],
+    [
+      4,
+      -127,
+      127
+    ],
+    [
+      4,
+      -32,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      8,
+      127,
+      48
+    ],
+    [
+      4,
+      -127,
+      25
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      -64,
+      48
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      -8,
+      127
+    ],
+    [
+      4,
+      -72,
+      127
+    ],
+    [
+      4,
+      32,
+      48
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      4,
+      112,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      33,
+      127
+    ],
+    [
+      4,
+      0,
+      127
+    ],
+    [
+      4,
+      96,
+      48
+    ],
+    [
+      4,
+      32,
+      127
+    ],
+    [
+      4,
+      96,
+      127
+    ],
+    [
+      4,
+      88,
+      0
+    ],
+    [
+      4,
+      127,
+      0
+    ],
+    [
+      4,
+      56,
+      0
+    ],
+    [
+      4,
+      127,
+      -32
+    ],
+    [
+      4,
+      32,
+      48
+    ],
+    [
+      4,
+      127,
+      127
+    ],
+    [
+      4,
+      127,
+      48
+    ],
+    [
+      4,
+      32,
+      127
+    ],
+    [
+      8,
+      127,
+      127
+    ],
+    [
+      1,
+      116,
+      25
+    ]
+  ],
+  "final_score": 341,
+  "frames_or_moves": 341,
+  "metric_label": "lap_ticks",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:c7cff3c5e6a1cfe4555934f9548aad09d82151696c4d56acc4fce2dba211f9c9",
+  "agent_id": "mpc_beam_trajopt_tas",
+  "verified_at": "2026-12-25T17:07:56.687Z",
+  "verified_double_run": true,
+  "notes": "Two-stage safety-first MPC beam search + local trajectory optimization (coordinate descent). RLE-encoded quantized inputs [ticks, steer_q127, throttle_q127]. Double-run verified via unmodified upstream stepCar().",
+  "extra": {
+    "track": "oval",
+    "track_length_px": 3543.194,
+    "track_width_px": 124,
+    "outcome": "lap",
+    "completed": true,
+    "crashes": 0,
+    "ticks": 341,
+    "lap_ticks": 341,
+    "lap_time_s": 5.683333,
+    "ref_lap_ticks": 364,
+    "ref_lap_time_s": 6.066667,
+    "progress_px": 3549.492,
+    "progress_ratio": 1,
+    "avg_speed_px_per_tick": 9.6882,
+    "max_speed_px_per_tick": 9.8,
+    "min_clearance_px": 6.255,
+    "wall_proximity_ticks": 225,
+    "wall_penalty": 40.4121,
+    "fitness": 23472.031,
+    "rle_segments": 62,
+    "mpc_initial_lap_ticks": 349,
+    "trajopt_improvements": 5,
+    "centerline_ref_lap_ticks": 363,
+    "centerline_ref_crashes": 0,
+    "speedup_vs_ref_pct": 6.32
+  }
+}

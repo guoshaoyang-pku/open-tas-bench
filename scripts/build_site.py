@@ -105,7 +105,12 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         if extra.get(k) is True:
             return True
 
-    if str(extra.get("outcome") or "").lower() == "docking_success":
+    outcome = str(extra.get("outcome") or "").lower()
+    if outcome == "docking_success":
+        return True
+    if outcome == "landed_cool_spot" and extra.get("landed") is True:
+        return True
+    if str(extra.get("over") or "").lower() == "done":
         return True
 
     # Full-campaign numeric clear counters (honest: require cleared >= total when total is known)

@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-12-25T09:10:00-08:00",
+  "batch": 27,
+  "category": "pure_true_tas",
+  "clone_root": "pro5kvrdma2:/tmp/open-tas-ext-batch27",
+  "host": {
+    "hostname": "pro5kvrdma2",
+    "os": "Linux x86_64",
+    "mac_cpu_load": "zero (all fetches, syntax checks, unit tests, and audits ran on pro5kvrdma2 with nice -n 10)",
+    "tools": {
+      "node": "v22.24.0 (/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node)",
+      "gpp": "11.4.0",
+      "python3": "3.10.12",
+      "fetch_method": "codeload.github.com tarball via curl + exact 40-char HEAD SHA extracted from tar pax_headers.comment (zero git clone)"
+    }
+  },
+  "dedup_audit": {
+    "known_repo_slugs_checked": 344,
+    "sources": [
+      "data/*.json",
+      "harness/adapters/external_smoke*.json (batches 2-26)"
+    ],
+    "final_collisions_found": 0
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "js13kGames/prism",
+      "branch": "main",
+      "sha": "7285c3961c6ebd11781c47b0a921641e5edc870e",
+      "license": "MIT",
+      "license_file": "package.json",
+      "genre": "precision_puzzle_platformer",
+      "language": "JavaScript",
+      "tarball_bytes": 376889,
+      "loc": 2634,
+      "files": { "js": 39, "ts": 0, "c_cpp": 0 },
+      "runtime_deps": [],
+      "syntax_check": "39/39 JS pass (0 fail)",
+      "unit_tests": "node test/sim.test.js PASS (exit 0, 0 failures, 0 warnings; 40/40 levels verified winnable + 1080 jittered indigo runs with 0 fall-throughs, zero npm install)",
+      "determinism_smoke": {
+        "method": "node test/sim.test.js",
+        "passed": true,
+        "notes": "src/sim.js (284 LOC) has 0 Date.now, 0 performance.now, 0 rAF; src/levels.js (54 LOC) is completely pure; includes wavedash mode."
+      },
+      "rng_clock_audit": {
+        "Math.random": 5,
+        "Date.now": 4,
+        "performance.now": 0,
+        "requestAnimationFrame": 2,
+        "AudioContext": 5,
+        "seeded_refs": 1
+      },
+      "verdict": "Top pick. Zero runtime deps, 39/39 JS syntax pass, and 40/40 levels + 1080 jittered runs pass headless out of the box with zero npm install."
+    },
+    {
+      "rank": 2,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "mpmamaci/rump-and-jun",
+      "branch": "main",
+      "sha": "d16250c6489511bda475c81ae230c880dd2462fb",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "precision_platformer_runner",
+      "language": "JavaScript (ESM)",
+      "tarball_bytes": 176167,
+      "loc": 4483,
+      "files": { "js": 39, "ts": 0, "c_cpp": 0 },
+      "runtime_deps": [],
+      "syntax_check": "39/39 JS pass (0 fail)",
+      "unit_tests": "node tools/check-chunks.mjs PASS (exit 0: 37 Chunks, pro Stufe: 8/10/9/7/3, zero npm install)",
+      "determinism_smoke": {
+        "method": "ESM import of src/core/random.js createRng(1337) repeatability check",
+        "passed": true,
+        "notes": "Mulberry32 seeded PRNG verified identical across runs; fixed 60Hz update; src/physics.js (37 LOC) has 0 RNG/clock/DOM; src/game.js (573 LOC) has 0 Date.now/perf.now/rAF/DOM."
+      },
+      "rng_clock_audit": {
+        "Math.random": 15,
+        "Date.now": 0,
+        "performance.now": 2,
+        "requestAnimationFrame": 4,
+        "AudioContext": 3,
+        "seeded_refs": 4
+      },
+      "verdict": "Clean zero-dep vanilla ESM fixed-60Hz runner/platformer with verified Mulberry32 PRNG and zero Date.now repo-wide."
+    },
+    {
+      "rank": 3,
+      "tier": "IMMEDIATE_TRUE_TAS",
+      "repo": "vihithr/JSIdleShmup",
+      "branch": "main",
+      "sha": "8b13939444c24f8fbad06d2426a25c8cb151c966",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "danmaku_shmup_rl_testbed",
+      "language": "JavaScript",
+      "tarball_bytes": 270331,
+      "loc": 31181,
+      "files": { "js": 20, "ts": 0, "c_cpp": 0 },
+      "runtime_deps": ["@tensorflow/tfjs (RL tooling only; core js/ is dependency-free)"],
+      "syntax_check": "20/20 JS pass (0 fail)",
+      "unit_tests": "Built-in headless RL scripts in tools/ (ppo.mjs, evolve-brain-v2.mjs, train-curriculum.mjs, train-worker.mjs)",
+      "determinism_smoke": {
+        "method": "Static audit of js/ecs-world.js, js/systems.js, js/enemies.js, js/stages.js, js/collision.js",
+        "passed": true,
+        "notes": "ecs-world.js (33 LOC), systems.js (42 LOC), enemies.js (156 LOC), stages.js (114 LOC) have 0 Math.random, 0 Date.now, 0 performance.now, 0 rAF."
+      },
+      "rng_clock_audit": {
+        "Math.random": 24,
+        "Date.now": 22,
+        "performance.now": 1,
+        "requestAnimationFrame": 8,
+        "AudioContext": 0,
+        "seeded_refs": 1
+      },
+      "verdict": "Strong bullet-hell/shmup candidate with decoupled ECS core and existing headless RL training harness; strip tfjs for pure TAS adapter."
+    },
+    {
+      "rank": 4,
+      "tier": "NEEDS_TS_BUILD",
+      "repo": "ahrazzle/typejoy",
+      "branch": "main",
+      "sha": "f731cc9021d71381c1f3b1bb517c946425e1cbf7",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "rhythm_timing_typing",
+      "language": "TypeScript",
+      "tarball_bytes": 345612,
+      "loc": 5149,
+      "files": { "js": 1, "ts": 19, "c_cpp": 0 },
+      "runtime_deps": [],
+      "syntax_check": "1/1 JS pass (TS requires tsx/tsc/esbuild devDeps)",
+      "unit_tests": "4 tsx test suites declared (eventbus, beatmap-generator, judge, integration) + tsc --noEmit + esbuild bundle",
+      "determinism_smoke": {
+        "method": "Static audit of src/BeatClockJudge.ts, src/BeatMap.ts, src/beatmap-generator.ts",
+        "passed": true,
+        "notes": "0 Date.now repo-wide; BeatClockJudge.ts (443 LOC) and beatmap-generator.ts (107 LOC) have 0 Math.random, 0 Date.now, 0 rAF."
+      },
+      "rng_clock_audit": {
+        "Math.random": 16,
+        "Date.now": 0,
+        "performance.now": 30,
+        "requestAnimationFrame": 9,
+        "AudioContext": 0,
+        "seeded_refs": 0
+      },
+      "verdict": "Zero runtime deps, MIT rhythm-timing judge engine with clean BeatMap separation; needs devDeps (tsx/esbuild) to run tests."
+    },
+    {
+      "rank": 5,
+      "tier": "NEEDS_TS_BUILD",
+      "repo": "OBdangshang07/Opus5_rhythm_game",
+      "branch": "main",
+      "sha": "02c1bd5c266b552ae69787eda5f3d704eb7dae40",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "rhythm_game",
+      "language": "TypeScript",
+      "tarball_bytes": 208047,
+      "loc": 10299,
+      "files": { "js": 0, "ts": 45, "c_cpp": 0 },
+      "runtime_deps": [],
+      "syntax_check": "TS workspace (client/src/core/{audio,chart,game,render,tutorial})",
+      "unit_tests": "client/tests/engine.spec.ts (1009 LOC, 0 Math.random, 0 Date.now, 0 rAF)",
+      "determinism_smoke": {
+        "method": "Static audit of client/tests/engine.spec.ts and client/src/core layout",
+        "passed": true,
+        "notes": "Decoupled core/chart and core/game modules with a large 1,009-LOC deterministic engine spec."
+      },
+      "rng_clock_audit": {
+        "Math.random": 64,
+        "Date.now": 27,
+        "performance.now": 16,
+        "requestAnimationFrame": 0,
+        "AudioContext": 17,
+        "seeded_refs": 7
+      },
+      "verdict": "Well-structured TS rhythm engine with dedicated client/src/core/ and 1,009-LOC engine spec; requires workspace npm install."
+    },
+    {
+      "rank": 6,
+      "tier": "REFERENCE_ONLY",
+      "repo": "Jon-Westbrook/pinball",
+      "branch": "main",
+      "sha": "7c47d24b1ff7fbc874d7db81ade7d93de058161b",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "genre": "physics_pinball_arcade",
+      "language": "HTML / Vanilla JS (Matter.js CDN)",
+      "tarball_bytes": 20059,
+      "loc": 0,
+      "files": { "js": 0, "ts": 0, "c_cpp": 0 },
+      "runtime_deps": ["Matter.js (CDN in index.html)"],
+      "syntax_check": "Single-file index.html (24.7 KB, zero standalone .js modules)",
+      "unit_tests": "None",
+      "determinism_smoke": {
+        "method": "README + repo structure inspection",
+        "passed": false,
+        "notes": "Monte Carlo deterministic pre-simulation using Matter.js embedded inside index.html; requires extraction to decouple."
+      },
+      "rng_clock_audit": {
+        "Math.random": 0,
+        "Date.now": 0,
+        "performance.now": 0,
+        "requestAnimationFrame": 0,
+        "AudioContext": 0,
+        "seeded_refs": 0
+      },
+      "verdict": "Compact MIT pinball physics reference demonstrating deterministic outcome pre-simulation; low adapter priority vs ranks 1-5."
+    }
+  ]
+}
