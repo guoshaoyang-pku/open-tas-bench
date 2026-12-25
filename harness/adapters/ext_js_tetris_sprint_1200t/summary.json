@@ -1,0 +1,114 @@
+{
+  "game_id": "ext_js_tetris_sprint_1200t",
+  "level_id": "sprint-40l-1200t",
+  "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+  "commit_sha": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+  "reused_adapter": "harness/adapters/ext_js_tetris/adapter.js",
+  "solver": {
+    "agent_id": "beam2_sprint_1200t",
+    "beam_width": 32,
+    "lookahead_plies": 2,
+    "uses_preview_piece": true,
+    "exact_placement_tick_sim": true,
+    "adaptive_phases": [
+      "normal_sprint",
+      "danger_recovery",
+      "finish_line"
+    ],
+    "weights": {
+      "cleared": 18,
+      "aggregateHeight": 1.2,
+      "holes": -18,
+      "bumpiness": -2,
+      "rowTransitions": -1.6,
+      "colTransitions": -4.2,
+      "wellSums": -1.2,
+      "maxHeightPenaltyStart": 13,
+      "maxHeightPenalty": -35,
+      "cliffHeight": 15,
+      "cliffPenalty": -500,
+      "dangerH": 15,
+      "dangerClearBonus": 30,
+      "placementTicks": -10,
+      "dangerPlacementTicksScale": 0.4,
+      "finishLineBonus": 40,
+      "nearTargetRows": 10
+    }
+  },
+  "target": {
+    "type": "high_speed_40l_sprint",
+    "target_rows": 40,
+    "max_ticks": 1200,
+    "tick_rate_hz": 60,
+    "zero_top_out": true
+  },
+  "baseline_reference": {
+    "adapter": "ext_js_tetris_sprint_1400t",
+    "agent_id": "beam2_sprint",
+    "beam_width": 24,
+    "seed42_ticks": 1354,
+    "seed99_ticks": 1333
+  },
+  "seeds": [
+    42,
+    99
+  ],
+  "total_runs": 2,
+  "solved_runs": 1,
+  "all_double_run_verified": true,
+  "verified_at": "2026-12-25T11:11:12.490Z",
+  "runs": [
+    {
+      "agent_id": "beam2_sprint_1200t",
+      "agent_tier": "solver",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_js_tetris_sprint_1200t_beam2_sprint_1200t_seed42.json",
+      "solved": false,
+      "rows_cleared": 35,
+      "target_rows": 40,
+      "game_score": 4620,
+      "pieces_locked": 112,
+      "avg_ticks_per_piece": 10.71,
+      "ticks": 1200,
+      "max_ticks": 1200,
+      "top_out_tick": null,
+      "end_reason": "tick_cap",
+      "playing": true,
+      "uncapped_finish_reference": {
+        "rows_cleared": 41,
+        "ticks": 1341,
+        "pieces_locked": 128,
+        "end_reason": "solved"
+      },
+      "determinism_hash": "sha256:966dd501d72ceaef093179c4c06aca090b9938ed7ddbccd50e2434e81e1bcbf7",
+      "verified_double_run": true,
+      "elapsed_sec": 0.3955
+    },
+    {
+      "agent_id": "beam2_sprint_1200t",
+      "agent_tier": "solver",
+      "seed": 99,
+      "replay_file": "submissions/runs/ext_js_tetris_sprint_1200t_beam2_sprint_1200t_seed99.json",
+      "solved": true,
+      "rows_cleared": 40,
+      "target_rows": 40,
+      "game_score": 5230,
+      "pieces_locked": 123,
+      "avg_ticks_per_piece": 9.72,
+      "ticks": 1196,
+      "max_ticks": 1200,
+      "top_out_tick": null,
+      "end_reason": "solved",
+      "playing": true,
+      "uncapped_finish_reference": {
+        "rows_cleared": 40,
+        "ticks": 1196,
+        "pieces_locked": 123,
+        "end_reason": "solved"
+      },
+      "determinism_hash": "sha256:aa049d719e9753f5a87e4b6862a0c160d092bec2b8db6aa38b89c3b1a589418b",
+      "verified_double_run": true,
+      "elapsed_sec": 0.39
+    }
+  ]
+}

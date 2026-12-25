@@ -1,0 +1,288 @@
+{
+  "generated_at": "2026-12-25T03:07:30-08:00",
+  "batch": 16,
+  "clone_root": "/tmp/open-tas-ext-batch16",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "Python 3.14.7",
+      "node": "v26.3.0",
+      "clang": "Apple clang version 15.0.0 (clang-1500.3.9.4)",
+      "clang++": "Apple clang version 15.0.0 (clang-1500.3.9.4)",
+      "zig": "not installed"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15"
+  ],
+  "backup_candidates_not_selected": [
+    {
+      "repo": "patrikpentikainen/space-shooter",
+      "commit_sha": "7059efd4315ce42b6764915f03e273b7a4c3c159",
+      "license": "MIT",
+      "note": "Cloned cleanly with root LICENSE as backup; unused because all 6 primary candidates passed clone, license, and dedup checks."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "sen-ltd/gomoku-ai",
+      "url": "https://github.com/sen-ltd/gomoku-ai",
+      "language": "JavaScript",
+      "genre": "15x15 Gomoku AI (Minimax + Alpha-Beta + Move Ordering)",
+      "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 6/6 .js files",
+        "unit_tests": "node --test tests/*.test.js passed 42/42 (12 suites, 0 fail, 1646.158ms)",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed direct ES module import of src/gomoku.js + src/ai.js calling getAIMove(board, WHITE, 'hard') on two distinct 4-in-a-row threat positions; SHA-256 computed over JSON.stringify(move) only.",
+        "run1_pos_a_vertical_threat": {
+          "move": [6, 7],
+          "sha256": "946ec11a25d8ec678f5b4ed3ceb77c3f2ff2fbabe01e03070c3cc2f60dc619cb"
+        },
+        "run2_pos_a_vertical_threat": {
+          "move": [6, 7],
+          "sha256": "946ec11a25d8ec678f5b4ed3ceb77c3f2ff2fbabe01e03070c3cc2f60dc619cb"
+        },
+        "run3_pos_b_horizontal_threat": {
+          "move": [4, 3],
+          "sha256": "f5cab1cd0e1bb451c2bcdb4962b4beb71f90575bf48aa4024fa815890d9ef882"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "1liale/BitboardChess",
+      "url": "https://github.com/1liale/BitboardChess",
+      "language": "C++",
+      "genre": "Magic Bitboard Chess Engine (C++17 + Alpha-Beta + optional NNUE)",
+      "commit_sha": "145848ebd4e5934c34826d43f681aba425e50560",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang++ 15.0.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang++ -fsyntax-only -std=c++17 -Isrc passed on 15/15 .cpp/.cc files",
+        "build": "Compiled cleanly to /tmp/open-tas-ext-batch16/_bitboardchess_bin (185232 bytes, arm64 Mach-O) with clang++ -std=c++17 -O2 -Isrc src/*.cpp src/*.cc src/nnue/*.cpp -lpthread",
+        "rng_clock_scan": {
+          "rand": 2,
+          "srand": 2,
+          "mt19937": 0,
+          "random_device": 0,
+          "chrono": 3,
+          "time": 2,
+          "clock": 0,
+          "sleep": 0
+        },
+        "headless_cli_test": "Passed headless stdin replay against compiled binary using 'game human sequential' mode.",
+        "run1_e2e4": {
+          "rc": 0,
+          "stdout_bytes": 653,
+          "sha256": "50950fd81da3a678fc7c762255c67510293571ed7a71e5c995ee6d460bb08c5a"
+        },
+        "run2_e2e4": {
+          "rc": 0,
+          "stdout_bytes": 653,
+          "sha256": "50950fd81da3a678fc7c762255c67510293571ed7a71e5c995ee6d460bb08c5a"
+        },
+        "run3_d2d4": {
+          "rc": 0,
+          "stdout_bytes": 647,
+          "sha256": "3b51058cb8ea6e6153ce33452f5ead0e8b6c88c79064301d839a1a86f890adc6"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "7affer/asteroids-html5",
+      "url": "https://github.com/7affer/asteroids-html5",
+      "language": "JavaScript",
+      "genre": "Arcade Asteroids Shooter (HTML5 Canvas)",
+      "commit_sha": "ae7ac445c8a48292313e09a22f6def15c8a3d57e",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Audio stubs and play_multi_sound no-op for headless rAF loop"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 3/3 .js files (underscore.js, sounds.js, script.js)",
+        "rng_clock_scan": {
+          "math_random": 27,
+          "date_now": 0,
+          "new_date": 4,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 5
+        },
+        "headless_vm_test": "Passed 120-frame Node VM rAF loop calling init() with seeded LCG Math.random (seed=12345), mocked Date (+16ms/frame), Canvas/DOM/Audio stubs, and play_multi_sound no-op.",
+        "run1_trace_a_thrust_fire": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 195,
+          "drawCalls": 5579,
+          "finalSeed": 3150413782,
+          "sha256": "22b070d9d7c2c9d9d17b3606f65ce5ca2bd239d2d944827f2bbe0de67f2ab93e"
+        },
+        "run2_trace_a_thrust_fire": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 195,
+          "drawCalls": 5579,
+          "finalSeed": 3150413782,
+          "sha256": "22b070d9d7c2c9d9d17b3606f65ce5ca2bd239d2d944827f2bbe0de67f2ab93e"
+        },
+        "run3_trace_b_aim_fire": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 229,
+          "drawCalls": 6241,
+          "finalSeed": 3204328984,
+          "sha256": "867a0ab4eabe63edbeeb7f9abd86f140753e7e8766775ff3556e753c7d02099b"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true
+      }
+    },
+    {
+      "repo": "victorqribeiro/towerDefense",
+      "url": "https://github.com/victorqribeiro/towerDefense",
+      "language": "JavaScript",
+      "genre": "Tower Defense (Vanilla HTML5 Canvas)",
+      "commit_sha": "32267a82d2777b566338304ddf6d997c07b0ed31",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Real map/texture assets and browser DOM pipeline for texture.onload"
+      ],
+      "smoke_status": "pass_syntax_requires_browser_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 19/19 .js files",
+        "rng_clock_scan": {
+          "math_random": 10,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 9,
+          "request_animation_frame": 3,
+          "timers": 2
+        },
+        "headless_vm_test": "All 16 core <script> files loaded cleanly in Node VM; async texture.onload callback threw TypeError: Cannot read properties of undefined (reading 'length') at js/main.js:73:35 with mocked empty fetch() JSON.",
+        "deterministic_double_run": null,
+        "input_sensitive": null
+      }
+    },
+    {
+      "repo": "Jafnee/Generic-Space-Shooter",
+      "url": "https://github.com/Jafnee/Generic-Space-Shooter",
+      "language": "JavaScript",
+      "genre": "Side-Scrolling Space Shooter (HTML5 Canvas + RequireJS AMD)",
+      "commit_sha": "c4763e722bacaaaa0af40f77527937e86734f1f5",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "RequireJS AMD loader + browser DOM/Canvas/Howler/localStorage environment"
+      ],
+      "smoke_status": "pass_syntax_requires_browser_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 17/17 .js files",
+        "rng_clock_scan": {
+          "math_random": 7,
+          "date_now": 1,
+          "new_date": 2,
+          "performance_now": 0,
+          "request_animation_frame": 5,
+          "timers": 12
+        },
+        "notes": "Entrypoint js/main.js uses RequireJS define() AMD modules (js/require.js data-main='js/main') with Howler audio, Mousetrap, and localStorageManager.",
+        "deterministic_double_run": null,
+        "input_sensitive": null
+      }
+    },
+    {
+      "repo": "jabolcni/Lambergar",
+      "url": "https://github.com/jabolcni/Lambergar",
+      "language": "C/Zig",
+      "genre": "Fast Bitboard Chess Engine (Zig + Fathom C tablebases)",
+      "commit_sha": "ef59e8c4b102473749027ef0299298aaedcdd80d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0"
+      ],
+      "host_deps_missing": [
+        "zig compiler (primary engine source is src/*.zig; Makefile invokes zig build)",
+        "windows.h (for src/windows_large_pages.c)"
+      ],
+      "smoke_status": "fail_missing_zig_toolchain",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 0/4 .c files (src/fathom/tbchess.c, tbprobe.c, tbshim.c failed on unknown type name 'int32_t'; src/windows_large_pages.c failed on missing 'windows.h'). Core engine is Zig (src/*.zig), and zig is not installed on Mac.lan.",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "time": 0,
+          "gettimeofday": 0,
+          "clock": 0,
+          "sleep_usleep": 0
+        },
+        "deterministic_double_run": null,
+        "position_sensitive": null
+      }
+    }
+  ]
+}

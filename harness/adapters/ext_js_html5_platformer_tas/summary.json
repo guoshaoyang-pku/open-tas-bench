@@ -1,0 +1,55 @@
+{
+  "game_id": "ext_js_html5_platformer_tas",
+  "base_game_id": "ext_js_html5_platformer",
+  "title": "Platform Pillage (HTML5_Platformer) — Physics Waypoint TAS",
+  "upstream_repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+  "commit_sha": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+  "upstream_license": "MIT",
+  "level_id": "platform_pillage_l0_all_items_clear_fast",
+  "clear_target": {
+    "level_id": "platform_pillage_l0_all_items_clear_fast",
+    "require_demo_complete": true,
+    "require_wings": true,
+    "require_cross": true,
+    "min_score": 10800,
+    "require_no_death": true,
+    "max_ticks": 1200
+  },
+  "tick_rate_hz": 60,
+  "seeds": [
+    42
+  ],
+  "upstream_uses_math_random": false,
+  "generated_at": "2026-12-25T11:08:54Z",
+  "runs": [
+    {
+      "name": "physics_waypoint_tas_seed42",
+      "agent_id": "physics_waypoint_tas",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_js_html5_platformer_tas_physics_waypoint_tas_seed42.json",
+      "solved": true,
+      "final_score": 10800,
+      "demo_complete": true,
+      "game_over": false,
+      "alive_end": true,
+      "first_death_tick": null,
+      "wings_collected": true,
+      "wings_tick": 604,
+      "cross_collected": true,
+      "cross_tick": 765,
+      "hoverjump_unlocked": true,
+      "final_x": 3408,
+      "final_y": 386.5,
+      "max_x": 3408,
+      "goal_x": 3406,
+      "progress_pct": 100,
+      "frames_or_moves": 848,
+      "rng_calls": 0,
+      "planner_ms": 48,
+      "actions_sha256": "sha256:b37bd6f6318b5addd03728862737a06d21881b33379065d4e270dd780a0647ae",
+      "determinism_hash": "sha256:0b7b9bdce0da75d6d87a360c6dce92f749084ee2ed973f9f9f182566c5553033",
+      "verified_double_run": true,
+      "elapsed_sec": 0.132
+    }
+  ]
+}
