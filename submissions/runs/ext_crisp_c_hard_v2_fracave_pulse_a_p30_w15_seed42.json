@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_fracave",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      15,
+      1
+    ],
+    [
+      30,
+      15,
+      1
+    ],
+    [
+      60,
+      15,
+      1
+    ],
+    [
+      90,
+      15,
+      1
+    ],
+    [
+      120,
+      15,
+      1
+    ],
+    [
+      150,
+      15,
+      1
+    ],
+    [
+      180,
+      15,
+      1
+    ],
+    [
+      210,
+      15,
+      1
+    ],
+    [
+      240,
+      15,
+      1
+    ],
+    [
+      270,
+      15,
+      1
+    ],
+    [
+      300,
+      15,
+      1
+    ]
+  ],
+  "final_score": 5.0,
+  "frames_or_moves": 324,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:522f9f7f7ac98782271c55a43b5822c893d30951664827dea3c5839bbc90d29e",
+  "agent_id": "pulse_a_p30_w15",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gameFracave.c, binary=harness/adapters/ext_crisp_c_b2/bin/fracave); clear_rule: score >= 50 OR survive 3600 frames (game_over == false); solved=False; death_tick=324. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 324,
+    "clear_rule": "score >= 50 OR survive 3600 frames (game_over == false)",
+    "target_score": 50.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      150
+    ],
+    "draw_calls": 37954,
+    "seed99_hash": "sha256:f53817bbb460ce8c98bcd445cb540c9d7da101185be40bfb7818197a35f51925",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/fracave"
+  }
+}

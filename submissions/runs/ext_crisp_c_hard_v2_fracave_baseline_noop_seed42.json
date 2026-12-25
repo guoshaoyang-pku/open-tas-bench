@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_fracave",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 4.0,
+  "frames_or_moves": 1113,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f5c1171d7cb37913a1a76d52070fbdeddd2af061d06a51bec7e3116e0f950c25",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gameFracave.c, binary=harness/adapters/ext_crisp_c_b2/bin/fracave); clear_rule: score >= 50 OR survive 3600 frames (game_over == false); solved=False; death_tick=1113. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 1113,
+    "clear_rule": "score >= 50 OR survive 3600 frames (game_over == false)",
+    "target_score": 50.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      150
+    ],
+    "draw_calls": 128600,
+    "seed99_hash": "sha256:6cb3c7634147e222c3cea0bcbfe552419345def96fc33ad43364907af187892e",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/fracave"
+  }
+}

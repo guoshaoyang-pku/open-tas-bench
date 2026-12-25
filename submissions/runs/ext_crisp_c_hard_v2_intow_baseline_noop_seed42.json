@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_intow",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 73,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:90ba6e7e9a908603bc139587f00030b2938c25b63a847eeabad264bbad69ef70",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gameInTow.c, binary=harness/adapters/ext_crisp_c_b3/bin/intow); clear_rule: score >= 25 OR survive 3600 frames (game_over == false); solved=False; death_tick=73. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 73,
+    "clear_rule": "score >= 25 OR survive 3600 frames (game_over == false)",
+    "target_score": 25.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      200,
+      100
+    ],
+    "draw_calls": 1122,
+    "seed99_hash": "sha256:66eb8bbacd0a1c422bc848210fc7006b4102d17e8db984ec10027889403167d2",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b3/bin/intow"
+  }
+}

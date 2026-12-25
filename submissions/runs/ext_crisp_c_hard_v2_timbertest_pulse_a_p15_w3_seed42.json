@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_timbertest",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      15,
+      3,
+      1
+    ],
+    [
+      30,
+      3,
+      1
+    ],
+    [
+      45,
+      3,
+      1
+    ],
+    [
+      60,
+      3,
+      1
+    ],
+    [
+      75,
+      3,
+      1
+    ],
+    [
+      90,
+      3,
+      1
+    ],
+    [
+      105,
+      3,
+      1
+    ],
+    [
+      120,
+      3,
+      1
+    ],
+    [
+      135,
+      3,
+      1
+    ],
+    [
+      150,
+      3,
+      1
+    ],
+    [
+      165,
+      3,
+      1
+    ],
+    [
+      180,
+      3,
+      1
+    ],
+    [
+      195,
+      3,
+      1
+    ],
+    [
+      210,
+      3,
+      1
+    ],
+    [
+      225,
+      3,
+      1
+    ],
+    [
+      240,
+      3,
+      1
+    ],
+    [
+      255,
+      3,
+      1
+    ],
+    [
+      270,
+      3,
+      1
+    ],
+    [
+      285,
+      3,
+      1
+    ]
+  ],
+  "final_score": 18.0,
+  "frames_or_moves": 294,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:5de7f4017ffed14296bb1a0e44e2626fa9ad4a301b41f75009870d7b29b7cf89",
+  "agent_id": "pulse_a_p15_w3",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gameTimberTest.c, binary=harness/adapters/ext_crisp_c_b3/bin/timbertest); clear_rule: score >= 100 OR survive 3600 frames (game_over == false); solved=False; death_tick=294. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 294,
+    "clear_rule": "score >= 100 OR survive 3600 frames (game_over == false)",
+    "target_score": 100.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 4095,
+    "seed99_hash": "sha256:fa3240ca1e592841643a9d3070215552b6f3bc704d95648bbe4f7eb7e2d9c58c",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b3/bin/timbertest"
+  }
+}

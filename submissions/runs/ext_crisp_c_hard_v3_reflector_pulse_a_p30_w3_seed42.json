@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v3_reflector",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      30,
+      3,
+      1
+    ],
+    [
+      60,
+      3,
+      1
+    ],
+    [
+      90,
+      3,
+      1
+    ],
+    [
+      120,
+      3,
+      1
+    ],
+    [
+      150,
+      3,
+      1
+    ],
+    [
+      180,
+      3,
+      1
+    ],
+    [
+      210,
+      3,
+      1
+    ],
+    [
+      240,
+      3,
+      1
+    ],
+    [
+      270,
+      3,
+      1
+    ],
+    [
+      300,
+      3,
+      1
+    ],
+    [
+      330,
+      3,
+      1
+    ],
+    [
+      360,
+      3,
+      1
+    ],
+    [
+      390,
+      3,
+      1
+    ],
+    [
+      420,
+      3,
+      1
+    ],
+    [
+      450,
+      3,
+      1
+    ],
+    [
+      480,
+      3,
+      1
+    ],
+    [
+      510,
+      3,
+      1
+    ],
+    [
+      540,
+      3,
+      1
+    ],
+    [
+      570,
+      3,
+      1
+    ],
+    [
+      600,
+      3,
+      1
+    ],
+    [
+      630,
+      3,
+      1
+    ],
+    [
+      660,
+      3,
+      1
+    ],
+    [
+      690,
+      3,
+      1
+    ],
+    [
+      720,
+      3,
+      1
+    ]
+  ],
+  "final_score": 6.0,
+  "frames_or_moves": 729,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:df0fdad25ec7954c58f96f96d91424070e0a26b3660db2419d60c8dfd1089c78",
+  "agent_id": "pulse_a_p30_w3",
+  "verified_at": "2026-12-25T09:51:59Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v3 strict benchmark (src/games/gameReflector.c, binary=harness/adapters/ext_crisp_c_b3/bin/reflector); clear_rule: score >= 25 (survival-only disabled; idle noop survives 3600f at score 0); solved=False; death_tick=729. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 729,
+    "clear_rule": "score >= 25 (survival-only disabled; idle noop survives 3600f at score 0)",
+    "target_score": 25.0,
+    "target_survive_frames": null,
+    "allow_survive_clear": false,
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 24164,
+    "seed99_hash": "sha256:164c530f635c890b152db24db359989cd010b4a7b4b63ad077e3275a00b9155d",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b3/bin/reflector"
+  }
+}

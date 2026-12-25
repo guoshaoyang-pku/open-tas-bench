@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_learn_to_code_cat",
+  "commit_sha": "ce49bf0b2c727d2a372c2be389851c90ccc1350a",
+  "level_id": "l1",
+  "rng_seed": 42,
+  "tick_rate_hz": 2,
+  "actions": [
+    "START_GAME",
+    "START_CAT",
+    "STEP",
+    "STEP",
+    "STEP",
+    "STEP",
+    "STEP"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 5,
+  "metric_label": "puzzle_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0889aa072167dff59ed9f8228fd8a45ed757e3afb8c2652fcc4b4f09d00e3b5f",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:48:00.937Z",
+  "verified_double_run": true,
+  "notes": "Baseline places 0 blocks; cat starts at (45,45) dir=1 and fails (Cat went off the screen!).",
+  "extra": {
+    "solved": false,
+    "game_over": true,
+    "game_over_reason": "Cat went off the screen!",
+    "cat_start": [
+      45,
+      45,
+      1
+    ],
+    "cat_end": [
+      50,
+      45,
+      1
+    ],
+    "goal": [
+      2,
+      2
+    ],
+    "user_blocks_placed": 0,
+    "steps_executed": 5,
+    "min_manhattan_dist_to_goal": 86,
+    "final_manhattan_dist_to_goal": 91,
+    "math_random_calls": 8
+  }
+}

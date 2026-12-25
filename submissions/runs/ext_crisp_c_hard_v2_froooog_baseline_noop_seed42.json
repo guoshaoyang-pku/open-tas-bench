@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_froooog",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 381,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2d6bdc093de3b6088d4b8f37833f246e57cb1ec77b2b84ece6e54f88993ec60c",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gameFroooog.c, binary=harness/adapters/ext_crisp_c_b2/bin/froooog); clear_rule: score >= 25 OR survive 3600 frames (game_over == false); solved=False; death_tick=381. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 381,
+    "clear_rule": "score >= 25 OR survive 3600 frames (game_over == false)",
+    "target_score": 25.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 11800,
+    "seed99_hash": "sha256:27de54bbe28e5125eec14a954372597536d34de5a362c72004f6e2af1f79f85e",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/froooog"
+  }
+}

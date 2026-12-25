@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v2_pakupaku",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      15,
+      3,
+      1
+    ],
+    [
+      30,
+      3,
+      1
+    ],
+    [
+      45,
+      3,
+      1
+    ],
+    [
+      60,
+      3,
+      1
+    ],
+    [
+      75,
+      3,
+      1
+    ],
+    [
+      90,
+      3,
+      1
+    ]
+  ],
+  "final_score": 4.0,
+  "frames_or_moves": 95,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:90c97fa5646bcea47a166abc87738c20885bb31377b1d39ab24b022a2d4ade4c",
+  "agent_id": "pulse_a_p15_w3",
+  "verified_at": "2026-12-25T09:50:08Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v2 strict benchmark (src/games/gamePakuPaku.c, binary=harness/adapters/ext_crisp_c/bin/pakupaku); clear_rule: score >= 100 OR survive 3600 frames (game_over == false); solved=False; death_tick=95. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 95,
+    "clear_rule": "score >= 100 OR survive 3600 frames (game_over == false)",
+    "target_score": 100.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      50
+    ],
+    "draw_calls": 2444,
+    "seed99_hash": "sha256:1779cb087009f269cc3c3ed5b9106692106cd3fd90c79fa442b6f835b44802fc",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c/bin/pakupaku"
+  }
+}

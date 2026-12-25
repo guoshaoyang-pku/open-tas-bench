@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v3_balltour",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      45,
+      4,
+      1
+    ],
+    [
+      90,
+      4,
+      1
+    ],
+    [
+      135,
+      4,
+      1
+    ],
+    [
+      180,
+      4,
+      1
+    ],
+    [
+      225,
+      4,
+      1
+    ],
+    [
+      270,
+      4,
+      1
+    ],
+    [
+      315,
+      4,
+      1
+    ],
+    [
+      360,
+      4,
+      1
+    ],
+    [
+      405,
+      4,
+      1
+    ],
+    [
+      450,
+      4,
+      1
+    ],
+    [
+      495,
+      4,
+      1
+    ],
+    [
+      540,
+      4,
+      1
+    ],
+    [
+      585,
+      4,
+      1
+    ],
+    [
+      630,
+      4,
+      1
+    ]
+  ],
+  "final_score": 9.0,
+  "frames_or_moves": 637,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:54ff623848b9ff6371a0c33b7863b990c706dceff3817334b70cfd5265be03dd",
+  "agent_id": "pulse_a_p45_w4",
+  "verified_at": "2026-12-25T09:51:59Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v3 strict benchmark (src/games/gameBallTour.c, binary=harness/adapters/ext_crisp_c/bin/balltour); clear_rule: score >= 50 OR survive 3600 frames (game_over == false); solved=False; death_tick=637. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 637,
+    "clear_rule": "score >= 50 OR survive 3600 frames (game_over == false)",
+    "target_score": 50.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 8520,
+    "seed99_hash": "sha256:01c13256e456a118642e67716561bed89c40f6250ead5e948e35d491fff8ee4d",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c/bin/balltour"
+  }
+}

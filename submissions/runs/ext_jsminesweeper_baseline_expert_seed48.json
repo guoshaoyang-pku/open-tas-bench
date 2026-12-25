@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_jsminesweeper",
+  "commit_sha": "27eb1d09cf6ca06f8a0a160b596a916056f13d44",
+  "level_id": "expert-30x16-99m",
+  "rng_seed": 48,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R:8:15",
+    "R:0:0",
+    "R:0:1",
+    "R:0:2",
+    "R:0:3"
+  ],
+  "final_score": 27,
+  "frames_or_moves": 5,
+  "metric_label": "safe_cells_revealed (max=381; higher is better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:38110fd359534a3b95e897ec90496e71e9742ea2a3502bb0e75991b54d6bd270",
+  "agent_id": "baseline-rowmajor",
+  "verified_at": "2026-12-25T09:46:44.524Z",
+  "verified_double_run": true,
+  "notes": "Deterministic row-major baseline starting at (8,15) on Expert 30x16 99-mine board (seed=48): status=lost, solved=false, safe_revealed=27/381, moves=5.",
+  "extra": {
+    "upstream_repo": "aymanbagabas/jsminesweeper",
+    "upstream_url": "https://github.com/aymanbagabas/jsminesweeper",
+    "upstream_license": "MIT",
+    "board": {
+      "width": 30,
+      "height": 16,
+      "mines": 99,
+      "total_cells": 480,
+      "total_safe": 381
+    },
+    "status": "lost",
+    "solved": false,
+    "won": false,
+    "safe_revealed_count": 27,
+    "revealed_count": 28,
+    "flagged_count": 0,
+    "exploded_cell": {
+      "row": 0,
+      "col": 3
+    },
+    "moves": 5,
+    "elapsed_ms": 6.249,
+    "verified_double_run_hashes": [
+      "38110fd359534a3b95e897ec90496e71e9742ea2a3502bb0e75991b54d6bd270",
+      "38110fd359534a3b95e897ec90496e71e9742ea2a3502bb0e75991b54d6bd270"
+    ],
+    "policy": "baseline_rowmajor",
+    "stuck": false
+  }
+}

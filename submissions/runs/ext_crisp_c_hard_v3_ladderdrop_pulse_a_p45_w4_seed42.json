@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v3_ladderdrop",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      45,
+      4,
+      1
+    ],
+    [
+      90,
+      4,
+      1
+    ],
+    [
+      135,
+      4,
+      1
+    ],
+    [
+      180,
+      4,
+      1
+    ],
+    [
+      225,
+      4,
+      1
+    ],
+    [
+      270,
+      4,
+      1
+    ],
+    [
+      315,
+      4,
+      1
+    ],
+    [
+      360,
+      4,
+      1
+    ],
+    [
+      405,
+      4,
+      1
+    ],
+    [
+      450,
+      4,
+      1
+    ],
+    [
+      495,
+      4,
+      1
+    ],
+    [
+      540,
+      4,
+      1
+    ]
+  ],
+  "final_score": 21.0,
+  "frames_or_moves": 552,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a6e1c09717aabd194707ee312bb9ebeb303b58ec4e304f82b88e9bcebdf47867",
+  "agent_id": "pulse_a_p45_w4",
+  "verified_at": "2026-12-25T09:51:59Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v3 strict benchmark (src/games/gameLadderDrop.c, binary=harness/adapters/ext_crisp_c_b3/bin/ladderdrop); clear_rule: score >= 100 OR survive 3600 frames (game_over == false); solved=False; death_tick=552. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 552,
+    "clear_rule": "score >= 100 OR survive 3600 frames (game_over == false)",
+    "target_score": 100.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 36652,
+    "seed99_hash": "sha256:82a1d1a5a2b39e3882c889611f7ef249f5a282550b26894c2fd4be76922292ee",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b3/bin/ladderdrop"
+  }
+}

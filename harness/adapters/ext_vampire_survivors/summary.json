@@ -1,0 +1,92 @@
+{
+  "game_id": "ext_vampire_survivors",
+  "upstream_repo": "https://github.com/ricardo-foundry/canvas-vampire-survivors",
+  "commit_sha": "e616704889e57efc9c1f49098786a95c364008d3",
+  "upstream_license": "MIT",
+  "stage_id": "crypt",
+  "difficulty": "nightmare",
+  "level_id": "crypt_nightmare_reaper_clear",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "max_ticks_budget": 15600,
+  "win_condition": "Survive 260 seconds (15,600 ticks @ 60 Hz, past the 240s Reaper boss spawn) on Sunken Crypt (Nightmare: 1.75x HP, 1.5x DMG, 1.6x spawn, ranged mages from t=0s) with HP > 0.",
+  "generated_at": "2026-12-25T09:52:51.516Z",
+  "runs": [
+    {
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "replay_file": "submissions/runs/ext_vampire_survivors_baseline_noop_seed42.json",
+      "solved": false,
+      "end_reason": "death",
+      "time_survived_sec": 15.933,
+      "wave_label": "Opening",
+      "death_tick": 956,
+      "frames_or_moves": 956,
+      "kills": 0,
+      "level": 1,
+      "hp": 0,
+      "max_hp": 100,
+      "final_score": 105,
+      "weapons": [
+        {
+          "id": "whip",
+          "level": 1
+        }
+      ],
+      "passives": {},
+      "max_enemies_active": 21,
+      "actions_sha256": "sha256:009540e2ab6a237892c1ec601c5a2283bab04f605ea5413b695b801d0dad7ad9",
+      "determinism_hash": "sha256:a26a6968fdda39484ce33a76e3ec74958e118f2a482fb0616ee8ec6007563bd2",
+      "verified_double_run": true,
+      "elapsed_sec": 0.009
+    },
+    {
+      "agent_id": "scripted_kiting_upgrade",
+      "agent_tier": "scripted",
+      "replay_file": "submissions/runs/ext_vampire_survivors_scripted_kiting_seed42.json",
+      "solved": false,
+      "end_reason": "death",
+      "time_survived_sec": 236.317,
+      "wave_label": "Vanguard",
+      "death_tick": 14179,
+      "frames_or_moves": 14179,
+      "kills": 67,
+      "level": 9,
+      "hp": 0,
+      "max_hp": 120,
+      "final_score": 2077,
+      "weapons": [
+        {
+          "id": "whip",
+          "level": 1
+        },
+        {
+          "id": "soul_drain",
+          "level": 1
+        },
+        {
+          "id": "garlic",
+          "level": 1
+        },
+        {
+          "id": "orbit",
+          "level": 1
+        },
+        {
+          "id": "frost_nova",
+          "level": 1
+        }
+      ],
+      "passives": {
+        "recovery": 2,
+        "damage_reduction": 1,
+        "max_hp": 1
+      },
+      "max_enemies_active": 44,
+      "actions_sha256": "sha256:c93278f2f1d79f3b2a99064b5363b382cedf9f9fcef6df073160f1920443ec96",
+      "determinism_hash": "sha256:086a664246ff5e1f5cb6da17c844eb6777fe0610b1fd0dec333de1be545acba7",
+      "verified_double_run": true,
+      "elapsed_sec": 0.183
+    }
+  ]
+}

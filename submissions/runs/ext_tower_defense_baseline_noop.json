@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_tower_defense",
+  "commit_sha": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+  "level_id": "wave_120_clear_lives_gt_0",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    "START",
+    "WAIT:2305",
+    "START",
+    "WAIT:2293",
+    "START",
+    "WAIT:1927"
+  ],
+  "final_score": 2,
+  "frames_or_moves": 6525,
+  "metric_label": "waves_cleared",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1542593e60664f8c4abb012230c59b3ae2e7b853d772d1566c929502037ca9ab",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:52:21.987Z",
+  "verified_double_run": true,
+  "notes": "No-op baseline (0 towers) against strict hard target: clear 120 waves with lives > 0.",
+  "extra": {
+    "upstream_repo": "gamelabz/html5-game-tower-defense",
+    "upstream_url": "https://github.com/gamelabz/html5-game-tower-defense",
+    "license": "MIT",
+    "target_wave": 120,
+    "solved": false,
+    "wave_reached": 3,
+    "waves_cleared": 2,
+    "first_leak_wave": 1,
+    "lives_left": 0,
+    "money_left": 100,
+    "towers_built": 0,
+    "over": true,
+    "message": "Base destroyed!",
+    "active_enemies_at_end": 10,
+    "action_count": 6
+  }
+}

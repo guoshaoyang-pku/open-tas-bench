@@ -1,0 +1,95 @@
+{
+  "game_id": "ext_html_dungeon_crawl",
+  "upstream_repo": "https://github.com/ericmaddox/html-dungeon-crawl",
+  "commit_sha": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+  "level_id": "floor5_coins50_clear",
+  "target": {
+    "level": 5,
+    "coins": 50,
+    "max_ticks": 1500
+  },
+  "seed_divergence": {
+    "seed_a": 42,
+    "seed_b": 99,
+    "hash_a": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+    "hash_b": "sha256:401752f8464fa67a3f32e22da4eeda216ae50e3e9f1689a72204a1e782c54d0c",
+    "diverged": true,
+    "seed_b_extra": {
+      "solved": false,
+      "end_reason": "max_ticks",
+      "target_level": 5,
+      "target_coins": 50,
+      "max_ticks": 1500,
+      "final_level": 2,
+      "max_level": 2,
+      "final_hp": 6,
+      "final_atk": 4,
+      "final_coins": 0,
+      "max_coins": 0,
+      "enemies_slain": 13,
+      "chests_opened": 3,
+      "potions_used": 0,
+      "death_tick": null,
+      "dungeon_name": "Grave within Withered Grace",
+      "trace_sha256": "390f13d5ed2e668e41c60595f4a38a7c7ab494dd7fce2a5d62564a995b4a6887"
+    }
+  },
+  "runs": [
+    {
+      "agent_id": "baseline_noop",
+      "file": "submissions/runs/ext_html_dungeon_crawl_baseline_noop_seed42.json",
+      "solved": false,
+      "end_reason": "max_ticks",
+      "frames_or_moves": 1500,
+      "final_score": 0,
+      "determinism_hash": "sha256:a0a1a2262d2257cdcbe7d1142fa357b0d6b1c67874bce3c82a6176ef8f3bbd46",
+      "extra": {
+        "solved": false,
+        "end_reason": "max_ticks",
+        "target_level": 5,
+        "target_coins": 50,
+        "max_ticks": 1500,
+        "final_level": 1,
+        "max_level": 1,
+        "final_hp": 12,
+        "final_atk": 3,
+        "final_coins": 0,
+        "max_coins": 0,
+        "enemies_slain": 0,
+        "chests_opened": 0,
+        "potions_used": 0,
+        "death_tick": null,
+        "dungeon_name": "Catacombs below Ashen Thrones",
+        "trace_sha256": "57eddefcc519279daa66d0e831095bc453e89962724b4f327fc18ea80ac67cab"
+      }
+    },
+    {
+      "agent_id": "scripted_fog_explorer",
+      "file": "submissions/runs/ext_html_dungeon_crawl_scripted_fog_explorer_seed42.json",
+      "solved": false,
+      "end_reason": "max_ticks",
+      "frames_or_moves": 1500,
+      "final_score": 328,
+      "determinism_hash": "sha256:070ab3c3b7395994cd01ed4a3dd39edea56d3b6b0c378149b2118efdaef118fa",
+      "extra": {
+        "solved": false,
+        "end_reason": "max_ticks",
+        "target_level": 5,
+        "target_coins": 50,
+        "max_ticks": 1500,
+        "final_level": 4,
+        "max_level": 4,
+        "final_hp": 12,
+        "final_atk": 3,
+        "final_coins": 28,
+        "max_coins": 28,
+        "enemies_slain": 11,
+        "chests_opened": 4,
+        "potions_used": 0,
+        "death_tick": null,
+        "dungeon_name": "Sanctum of Crimson Echoes",
+        "trace_sha256": "6f7668faf0d5af9c8bca53497b7c3744954b4440254b76288113cbbd5e49c14b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "generated_at": "2026-12-25T01:55:00-08:00",
+  "batch": 9,
+  "clone_root": "/tmp/open-tas-ext-batch9",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "kernel": "Darwin 25.5.0 RELEASE_ARM64_T6050",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang version 15.0.0 (/usr/bin/clang)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8"
+  ],
+  "repos": [
+    {
+      "repo": "ricardo-foundry/canvas-vampire-survivors",
+      "url": "https://github.com/ricardo-foundry/canvas-vampire-survivors",
+      "language": "JavaScript",
+      "genre": "Roguelike Bullet-Heaven Survivor (HTML5 Canvas)",
+      "commit_sha": "e616704889e57efc9c1f49098786a95c364008d3",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Playwright browser for scripts/runtime-smoke.js; zero runtime deps for core modules & node --test"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 47/47 .js files",
+        "unit_tests": "node --test test/*.test.js: 277/279 passed, 2 failed (date-pruning assertions in test/stages_daily.test.js under 2026-12-25 host clock)",
+        "rng_clock_scan": {
+          "math_random": 42,
+          "date_now": 15,
+          "new_date": 21,
+          "performance_now": 24,
+          "request_animation_frame": 2,
+          "timers": 19
+        },
+        "headless_determinism_test": "Passed via Node ESM importing src/daily.js (dailyChallenge / dailySeed)",
+        "run1_2026_12_25": {
+          "seed": 2919516116,
+          "stage": "tundra",
+          "bossOffset": -43,
+          "sha256": "a397cf0907e0b6e38b839b6daadab2812ec3f4571f32bb413be3d8ed792f0ecb"
+        },
+        "run2_2026_12_25": {
+          "seed": 2919516116,
+          "stage": "tundra",
+          "bossOffset": -43,
+          "sha256": "a397cf0907e0b6e38b839b6daadab2812ec3f4571f32bb413be3d8ed792f0ecb"
+        },
+        "run3_2026_12_26": {
+          "seed": 3946524419,
+          "stage": "tundra",
+          "bossOffset": -8,
+          "sha256": "7224d8f09ca4c020319ca2130963a84fed61462dc578f03b8b750b752be4bdc2"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "gamelabz/html5-game-tower-defense",
+      "url": "https://github.com/gamelabz/html5-game-tower-defense",
+      "language": "JavaScript",
+      "genre": "Tower Defense (HTML5 Canvas)",
+      "commit_sha": "8caa9483da02a1c729ae1bf54f38e7fa158c5783",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM stubs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (game.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed in Node VM placing 3 towers, clicking start, and stepping 300 rAF frames at 16.6667ms",
+        "run1_seed42": {
+          "frames": 300,
+          "draw_calls": 65593,
+          "rng_calls": 0,
+          "money": "34",
+          "lives": "20",
+          "wave": "1",
+          "sha256": "09008e660da124c8fbfe19bd4bdfc403f7c53a7ecbb26830a77adaa295fecda6"
+        },
+        "run2_seed42": {
+          "frames": 300,
+          "draw_calls": 65593,
+          "rng_calls": 0,
+          "money": "34",
+          "lives": "20",
+          "wave": "1",
+          "sha256": "09008e660da124c8fbfe19bd4bdfc403f7c53a7ecbb26830a77adaa295fecda6"
+        },
+        "run3_seed99": {
+          "frames": 300,
+          "draw_calls": 65593,
+          "rng_calls": 0,
+          "money": "34",
+          "lives": "20",
+          "wave": "1",
+          "sha256": "09008e660da124c8fbfe19bd4bdfc403f7c53a7ecbb26830a77adaa295fecda6"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": false
+      }
+    },
+    {
+      "repo": "ericmaddox/html-dungeon-crawl",
+      "url": "https://github.com/ericmaddox/html-dungeon-crawl",
+      "language": "JavaScript",
+      "genre": "Procedural Roguelite Dungeon Crawler (HTML5 Canvas)",
+      "commit_sha": "aa58f6dcbc8c50b2e306b03db708486cf6e1d101",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM stubs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 extracted inline script (/tmp/open-tas-ext-batch9/_dungeon_inline.js)",
+        "rng_clock_scan": {
+          "math_random": 3,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed in Node VM clicking startBtn, sending 8 scripted Arrow key inputs, and stepping 60 rAF frames with seeded LCG Math.random",
+        "run1_seed42": {
+          "frames": 60,
+          "draw_calls": 226011,
+          "rng_calls": 136,
+          "level": 1,
+          "game_seed": 252345174,
+          "hp": 12,
+          "pos": [1, 2],
+          "enemies": 15,
+          "sha256": "516bde69f6df20af22cd646b01b835dee5b98d65a866e25c03d39a9f419d315a"
+        },
+        "run2_seed42": {
+          "frames": 60,
+          "draw_calls": 226011,
+          "rng_calls": 136,
+          "level": 1,
+          "game_seed": 252345174,
+          "hp": 12,
+          "pos": [1, 2],
+          "enemies": 15,
+          "sha256": "516bde69f6df20af22cd646b01b835dee5b98d65a866e25c03d39a9f419d315a"
+        },
+        "run3_seed99": {
+          "frames": 60,
+          "draw_calls": 229062,
+          "rng_calls": 181,
+          "level": 1,
+          "game_seed": 274435663,
+          "hp": 12,
+          "pos": [3, 1],
+          "enemies": 15,
+          "sha256": "3e3987f8703f4d4d85c324ac3b3fbb334e9420038c6928bd942fa4c53dc7e197"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "selenebun/bullethell",
+      "url": "https://github.com/selenebun/bullethell",
+      "language": "JavaScript",
+      "genre": "Bullet-Hell Danmaku Shmup (p5.js / HTML5 Canvas)",
+      "commit_sha": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser / p5.js DOM runtime (uses bundled scripts/lib/p5.min.js)"
+      ],
+      "smoke_status": "pass_syntax_requires_p5_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 23/23 .js files",
+        "rng_clock_scan": {
+          "math_random": 10,
+          "date_now": 3,
+          "new_date": 7,
+          "performance_now": 3,
+          "request_animation_frame": 1,
+          "timers": 9
+        },
+        "headless_vm_test": "Skipped (requires p5.js browser DOM runtime)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "EdwardDunn/Platform-Game",
+      "url": "https://github.com/EdwardDunn/Platform-Game",
+      "language": "JavaScript",
+      "genre": "HTML5 Canvas Platformer",
+      "commit_sha": "5b35d6ab05eea6aefa8afa6c5c23eece85f1a9e2",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "dedup_note": "Substring 'platform-game' appears only as a generic genre tag in data/games.json; EdwardDunn/Platform-Game is absent.",
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser DOM / timer harness (uses setInterval/setTimeout, 0 rAF)"
+      ],
+      "smoke_status": "pass_syntax_requires_dom_timers",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (Game.js)",
+        "rng_clock_scan": {
+          "math_random": 6,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 5
+        },
+        "headless_vm_test": "Skipped (timer-driven DOM platformer)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "atenaraeisi/terminal-rogue",
+      "url": "https://github.com/atenaraeisi/terminal-rogue",
+      "language": "C",
+      "genre": "Multi-Floor Procedural Roguelike (ncurses)",
+      "commit_sha": "d9af3a4196bb956cdd22b3dd41a79588aef6c6e1",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang version 15.0.0"
+      ],
+      "host_deps_missing": [
+        "Linux GCC / ncursesw (menu.c:124:13 triggers clang C11 'expected expression' error)"
+      ],
+      "smoke_status": "partial_clang_syntax_gcc_ext",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=gnu11 -Wno-deprecated-non-prototype passed on 7/8 .c files (auth.c, create_map.c, game.c, main.c, save_load.c, scoreboard.c, startup.c); menu.c:124:13 failed with error: expected expression",
+        "rng_clock_scan": {
+          "rand": 93,
+          "srand": 1,
+          "time": 10,
+          "sleep": 57,
+          "getch": 31
+        },
+        "headless_vm_test": "Skipped due to menu.c clang syntax error and ncursesw dependency",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    }
+  ]
+}

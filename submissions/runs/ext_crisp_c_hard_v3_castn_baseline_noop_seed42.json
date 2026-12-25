@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v3_castn",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 2116,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9ec41e422f03a1daa8ea8c62965cea2de1d9ffa47b9d5cb7fcfcef96ec29f310",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:51:59Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v3 strict benchmark (src/games/gameCastN.c, binary=harness/adapters/ext_crisp_c_b2/bin/castn); clear_rule: score >= 25 OR survive 3600 frames (game_over == false); solved=False; death_tick=2116. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 2116,
+    "clear_rule": "score >= 25 OR survive 3600 frames (game_over == false)",
+    "target_score": 25.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      150,
+      100
+    ],
+    "draw_calls": 148509,
+    "seed99_hash": "sha256:3ca27e1b48fe5f48861f8b2d0abef7411c3caebe18f14922eeda513ceb0d7abd",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/castn"
+  }
+}

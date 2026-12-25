@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_v3_castn",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      45,
+      4,
+      1
+    ],
+    [
+      90,
+      4,
+      1
+    ],
+    [
+      135,
+      4,
+      1
+    ],
+    [
+      180,
+      4,
+      1
+    ],
+    [
+      225,
+      4,
+      1
+    ],
+    [
+      270,
+      4,
+      1
+    ],
+    [
+      315,
+      4,
+      1
+    ],
+    [
+      360,
+      4,
+      1
+    ],
+    [
+      405,
+      4,
+      1
+    ],
+    [
+      450,
+      4,
+      1
+    ],
+    [
+      495,
+      4,
+      1
+    ],
+    [
+      540,
+      4,
+      1
+    ],
+    [
+      585,
+      4,
+      1
+    ],
+    [
+      630,
+      4,
+      1
+    ],
+    [
+      675,
+      4,
+      1
+    ],
+    [
+      720,
+      4,
+      1
+    ],
+    [
+      765,
+      4,
+      1
+    ],
+    [
+      810,
+      4,
+      1
+    ],
+    [
+      855,
+      4,
+      1
+    ],
+    [
+      900,
+      4,
+      1
+    ],
+    [
+      945,
+      4,
+      1
+    ],
+    [
+      990,
+      4,
+      1
+    ],
+    [
+      1035,
+      4,
+      1
+    ],
+    [
+      1080,
+      4,
+      1
+    ],
+    [
+      1125,
+      4,
+      1
+    ],
+    [
+      1170,
+      4,
+      1
+    ],
+    [
+      1215,
+      4,
+      1
+    ],
+    [
+      1260,
+      4,
+      1
+    ],
+    [
+      1305,
+      4,
+      1
+    ],
+    [
+      1350,
+      4,
+      1
+    ],
+    [
+      1395,
+      4,
+      1
+    ],
+    [
+      1440,
+      4,
+      1
+    ],
+    [
+      1485,
+      4,
+      1
+    ],
+    [
+      1530,
+      4,
+      1
+    ],
+    [
+      1575,
+      4,
+      1
+    ],
+    [
+      1620,
+      4,
+      1
+    ],
+    [
+      1665,
+      4,
+      1
+    ],
+    [
+      1710,
+      4,
+      1
+    ],
+    [
+      1755,
+      4,
+      1
+    ],
+    [
+      1800,
+      4,
+      1
+    ],
+    [
+      1845,
+      4,
+      1
+    ],
+    [
+      1890,
+      4,
+      1
+    ],
+    [
+      1935,
+      4,
+      1
+    ],
+    [
+      1980,
+      4,
+      1
+    ],
+    [
+      2025,
+      4,
+      1
+    ],
+    [
+      2070,
+      4,
+      1
+    ],
+    [
+      2115,
+      4,
+      1
+    ],
+    [
+      2160,
+      4,
+      1
+    ]
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 2201,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0f4ac773956f1e809d25c7b67de64303e78f7f0ba8f41d3f74c14fdb5408d587",
+  "agent_id": "pulse_a_p45_w4",
+  "verified_at": "2026-12-25T09:51:59Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard_v3 strict benchmark (src/games/gameCastN.c, binary=harness/adapters/ext_crisp_c_b2/bin/castn); clear_rule: score >= 25 OR survive 3600 frames (game_over == false); solved=False; death_tick=2201. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "solved": false,
+    "cleared": false,
+    "death_tick": 2201,
+    "clear_rule": "score >= 25 OR survive 3600 frames (game_over == false)",
+    "target_score": 25.0,
+    "target_survive_frames": 3600,
+    "allow_survive_clear": true,
+    "game_over": true,
+    "view": [
+      150,
+      100
+    ],
+    "draw_calls": 236819,
+    "seed99_hash": "sha256:2f45adb5e5d5ca2525e8405b4266b695397314690b810551e8956077a718b7d1",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/castn"
+  }
+}
