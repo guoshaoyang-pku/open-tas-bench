@@ -1,0 +1,17 @@
+{
+  "game_id": "ext_js_nape_js",
+  "source_repo": "NewKrok/nape-js",
+  "license": "MIT",
+  "commit_sha": "b6b0e867a670ed8678446a91bc281c66500d8a9d",
+  "engine_version": "3.43.5",
+  "tick_rate_hz": 60,
+  "space_deterministic": true,
+  "scenarios": [
+    "hill_climb_sprint",
+    "catapult_target_course",
+    "rube_goldberg_relay"
+  ],
+  "seeds": [42, 99],
+  "solvers": ["baseline", "tas"],
+  "entrypoint": "run_adapter.mjs"
+}

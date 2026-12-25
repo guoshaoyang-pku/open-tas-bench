@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_scenoco_three_td",
+  "commit_sha": "b3e893a7",
+  "level_id": "meadow_8waves",
+  "rng_seed": 42,
+  "tick_rate_hz": 30,
+  "actions": [
+    {
+      "f": 0,
+      "cmds": [
+        {
+          "type": "next_wave"
+        },
+        {
+          "type": "build",
+          "pad": 0,
+          "kind": "archer"
+        },
+        {
+          "type": "build",
+          "pad": 2,
+          "kind": "archer"
+        },
+        {
+          "type": "build",
+          "pad": 5,
+          "kind": "archer"
+        }
+      ]
+    },
+    {
+      "f": 191,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 0
+        }
+      ]
+    },
+    {
+      "f": 1008,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 6,
+          "kind": "cannon"
+        }
+      ]
+    },
+    {
+      "f": 1653,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 7,
+          "kind": "archer"
+        }
+      ]
+    },
+    {
+      "f": 1904,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 2
+        }
+      ]
+    },
+    {
+      "f": 2378,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 8,
+          "kind": "archer"
+        }
+      ]
+    },
+    {
+      "f": 2825,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 12,
+          "kind": "archer"
+        }
+      ]
+    },
+    {
+      "f": 3206,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 14,
+          "kind": "cannon"
+        }
+      ]
+    },
+    {
+      "f": 3756,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 5
+        }
+      ]
+    },
+    {
+      "f": 4001,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 13,
+          "kind": "archer"
+        }
+      ]
+    }
+  ],
+  "final_score": 8574,
+  "frames_or_moves": 7834,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9acf0dae9f1e46474d7e662e054ec4f8c1c03e39878336c1c3dd137461e73a0e",
+  "actions_sha256": "sha256:7a13163dd5e52b158ca4a8ec587d665a97e15e1b141300dacf3107ed365d4b54",
+  "agent_id": "baseline_archer_pads",
+  "verified_at": "2026-12-25T19:30:59.615Z",
+  "verified_double_run": true,
+  "notes": "Double-run verified headless simulation of RomaRogov/scenoco-three (b3e893a7) td (baseline, seed=42)",
+  "extra": {
+    "tier": "baseline",
+    "game": "td",
+    "solved": true,
+    "end_reason": "victory",
+    "solve_time_ms": 35,
+    "actions_sha256": "sha256:7a13163dd5e52b158ca4a8ec587d665a97e15e1b141300dacf3107ed365d4b54",
+    "frame": 7834,
+    "phase": "won",
+    "endReason": "victory",
+    "lives": 8,
+    "gold": 464,
+    "kills": 111,
+    "wave": 8,
+    "score": 8574,
+    "towers": 9
+  }
+}

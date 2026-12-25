@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_scenoco_three_td",
+  "commit_sha": "b3e893a7",
+  "level_id": "meadow_8waves",
+  "rng_seed": 99,
+  "tick_rate_hz": 30,
+  "actions": [
+    {
+      "f": 0,
+      "cmds": [
+        {
+          "type": "next_wave"
+        },
+        {
+          "type": "build",
+          "pad": 12,
+          "kind": "mage"
+        },
+        {
+          "type": "build",
+          "pad": 8,
+          "kind": "mage"
+        }
+      ]
+    },
+    {
+      "f": 807,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 15,
+          "kind": "frost"
+        }
+      ]
+    },
+    {
+      "f": 1662,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 12
+        }
+      ]
+    },
+    {
+      "f": 1977,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 8
+        }
+      ]
+    },
+    {
+      "f": 2965,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 5,
+          "kind": "cannon"
+        }
+      ]
+    },
+    {
+      "f": 3109,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 15
+        }
+      ]
+    },
+    {
+      "f": 3851,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 12
+        }
+      ]
+    },
+    {
+      "f": 4537,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 8
+        }
+      ]
+    },
+    {
+      "f": 4924,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 5
+        }
+      ]
+    },
+    {
+      "f": 5365,
+      "cmds": [
+        {
+          "type": "upgrade",
+          "pad": 5
+        }
+      ]
+    },
+    {
+      "f": 5763,
+      "cmds": [
+        {
+          "type": "build",
+          "pad": 2,
+          "kind": "mage"
+        }
+      ]
+    }
+  ],
+  "final_score": 10284,
+  "frames_or_moves": 6541,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4894b83c84601c62ffc244ffaa92c342d45875e675ea1b7f6674ac2cad463235",
+  "actions_sha256": "sha256:251de7659a3ab4594d7eb701a18619acc0b12573bfe82ac22f179f2be594289e",
+  "agent_id": "tas_coverage_synergy",
+  "verified_at": "2026-12-25T19:30:59.615Z",
+  "verified_double_run": true,
+  "notes": "Double-run verified headless simulation of RomaRogov/scenoco-three (b3e893a7) td (tas, seed=99)",
+  "extra": {
+    "tier": "tas",
+    "game": "td",
+    "solved": true,
+    "end_reason": "victory",
+    "solve_time_ms": 48,
+    "actions_sha256": "sha256:251de7659a3ab4594d7eb701a18619acc0b12573bfe82ac22f179f2be594289e",
+    "frame": 6541,
+    "phase": "won",
+    "endReason": "victory",
+    "lives": 16,
+    "gold": 154,
+    "kills": 113,
+    "wave": 8,
+    "score": 10284,
+    "towers": 5
+  }
+}
