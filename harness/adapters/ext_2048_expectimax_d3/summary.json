@@ -1,0 +1,82 @@
+{
+  "game_id": "ext_2048_expectimax_d3",
+  "upstream_repo": "https://github.com/gabrielecirulli/2048",
+  "commit_sha": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+  "upstream_license": "MIT",
+  "reused_adapter": "harness/adapters/ext_2048/adapter.js (read-only)",
+  "level_id": "standard-4x4-target-4096",
+  "solver": {
+    "agent_id": "expectimax_d3_bitboard_tt",
+    "search_depth": 3,
+    "search_structure": "max -> chance -> max -> chance -> max -> chance -> eval (3 full player-chance turns, cprob>=1e-4 pruning)",
+    "transposition_table": "1,048,576-entry open-addressed generation-stamped typed-array TT (keyed on 64-bit board + depth)",
+    "board_representation": "4 x 16-bit row integers (4-bit tile exponents 0..15) with 65536-entry Uint16Array/Float64Array lookup tables",
+    "heuristic": "tuned row+col lookup + rotation-invariant corner & 8-symmetry snake gradient: empty (270), merges (700), monotonicity^4 (-47), smoothness^1.5 (0, disabled after ablation), sum^3.5 (-11), corner_max (50*r^2), snake (0, disabled after ablation), lost_penalty (200000)"
+  },
+  "win_condition": {
+    "description": "Strict hard clear target: reach the 4096 tile on standard 4x4 2048 (keepPlayingAfterWin=true, max_moves=20000). Honest solved=false whenever 4096 is not reached.",
+    "target_tile": 4096,
+    "keep_playing_after_win": true,
+    "max_moves_budget": 20000
+  },
+  "seeds": [
+    42,
+    99
+  ],
+  "tick_rate_hz": 0,
+  "generated_at": "2026-12-25T11:00:14.275Z",
+  "runs": [
+    {
+      "name": "expectimax_d3_seed42",
+      "agent_id": "expectimax_d3_bitboard_tt",
+      "agent_tier": "solver",
+      "policy": "expectimax_d3_bitboard_tt",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_2048_expectimax_d3_seed42.json",
+      "solved": true,
+      "end_reason": "target_4096_reached",
+      "solve_move": 1883,
+      "won_2048": true,
+      "over": false,
+      "max_tile": 4096,
+      "final_score": 44444,
+      "frames_or_moves": 1883,
+      "empty_cells": 7,
+      "nodes_evaluated": 17574110,
+      "nodes_per_sec": 34062792,
+      "tt_hits": 2368709,
+      "pruned_branches": 13035,
+      "actions_sha256": "sha256:80e6646c681318400dcfde6c8e0469ae678563e9831bab8a9cabb84b001dbe05",
+      "determinism_hash": "sha256:136bff2dac0798ceb250aa7377e910127d023c99a64d799d8f84aa81b087ff74",
+      "verified_double_run": true,
+      "elapsed_sec": 0.5159,
+      "throughput_moves_per_sec": 3649.7
+    },
+    {
+      "name": "expectimax_d3_seed99",
+      "agent_id": "expectimax_d3_bitboard_tt",
+      "agent_tier": "solver",
+      "policy": "expectimax_d3_bitboard_tt",
+      "seed": 99,
+      "replay_file": "submissions/runs/ext_2048_expectimax_d3_seed99.json",
+      "solved": true,
+      "end_reason": "target_4096_reached",
+      "solve_move": 1992,
+      "won_2048": true,
+      "over": false,
+      "max_tile": 4096,
+      "final_score": 46104,
+      "frames_or_moves": 1992,
+      "empty_cells": 7,
+      "nodes_evaluated": 18463608,
+      "nodes_per_sec": 38588371,
+      "tt_hits": 2524588,
+      "pruned_branches": 8873,
+      "actions_sha256": "sha256:8296321756c295219d4fff44cdcaaf25d1305226f7fc51f6cc951ec8097b1fd2",
+      "determinism_hash": "sha256:edb028fd050c0bb3427d6c5a5d462cf778e198a688395ca7a66ad0fba2fff48d",
+      "verified_double_run": true,
+      "elapsed_sec": 0.4785,
+      "throughput_moves_per_sec": 4163.22
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:57:08+00:00",
-  "total_runs": 629,
-  "total_envs": 238,
+  "generated_at": "2026-12-25T11:08:18+00:00",
+  "total_runs": 672,
+  "total_envs": 256,
   "skipped_runs": 0,
   "entries": [
     {
@@ -3964,6 +3964,695 @@
       "action_count": 4
     },
     {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_atlas_shrank_l6_baseline.json",
+      "game_id": "ext-ps-hard-v6-atlas-shrank",
+      "level_id": "level-6",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:3483d4d28a735c38a4219746e9497aba033e9c799d120c50abe1f489cb4089a4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:33.034Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up,action]x8, 40 moves) on unmodified src/demo/atlas shrank.txt level 6.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/atlas shrank.txt",
+        "game_name": "Atlas Shrank (late stage, atlas shrank.txt)",
+        "game_author": "James Noeckel",
+        "level_index": 6,
+        "win_condition": "all Exit on Player",
+        "grid_size": "15x10",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:42ec81be63f614416eaedccac54fb2b6d9403029e4040f898c299ebb63279e25",
+        "run1_ms": 39.652,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_atlas_shrank_l6_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-atlas-shrank",
+      "level_id": "level-6",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 1,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:c3c1c8f0dbef6451e4ce1e0fa46ceb6ab96239d0da9c6313cd024907070fdc0a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:33.839Z",
+      "notes": "Exact BFS solution within strict 35000-node budget on unmodified src/demo/atlas shrank.txt level 6 (expanded 4284 nodes, visited 4741 states in 793.009ms).",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/atlas shrank.txt",
+        "game_name": "Atlas Shrank (late stage, atlas shrank.txt)",
+        "game_author": "James Noeckel",
+        "level_index": 6,
+        "win_condition": "all Exit on Player",
+        "grid_size": "15x10",
+        "solved": true,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:ad1fa643377abd451d502bda3dac5582f048b3fbbcd5c558bbdc851330929999",
+        "run1_ms": 5.896,
+        "policy": "bfs_budgeted",
+        "status": "solved",
+        "termination_reason": "win_condition_met",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 4284,
+        "solver_visited_states": 4741,
+        "solver_elapsed_ms": 793.009,
+        "action_names": [
+          "right",
+          "left",
+          "action",
+          "left",
+          "left",
+          "left",
+          "left",
+          "action",
+          "left",
+          "right",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "left",
+          "right",
+          "action",
+          "left",
+          "left",
+          "right",
+          "action",
+          "right",
+          "right",
+          "left",
+          "left",
+          "left",
+          "right",
+          "action",
+          "right",
+          "right",
+          "right",
+          "action",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right",
+          "right"
+        ]
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_bouncers_l5_baseline.json",
+      "game_id": "ext-ps-hard-v6-bouncers",
+      "level_id": "level-5",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:941ecc887ef4d927adb9748bd84e9b1545f6d44d527eb3d28f551d47f04a8327",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:33.955Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up,action]x8, 40 moves) on unmodified src/demo/bouncers.txt level 5.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/bouncers.txt",
+        "game_name": "Bouncers (late stage, bouncers.txt)",
+        "game_author": "Tyler Glaiel",
+        "level_index": 5,
+        "win_condition": "no MovingBall",
+        "grid_size": "12x9",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:ef76b1ce0ea31904b9621c0475381b415c3893d54ad9e429c8d410b235037555",
+        "run1_ms": 33.285,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_bouncers_l5_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-bouncers",
+      "level_id": "level-5",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 0,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:763bdafc9b3ede771d4f4ae821c38536e5fcefae8129d872276a76b12659bdcd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:35.448Z",
+      "notes": "Strictly budgeted BFS (35000-node cap, maxDepth=150) terminated with budget_exceeded on unmodified src/demo/bouncers.txt level 5 (expanded 35000 nodes, visited 85956 states in 1487.247ms). No winning replay claimed.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/bouncers.txt",
+        "game_name": "Bouncers (late stage, bouncers.txt)",
+        "game_author": "Tyler Glaiel",
+        "level_index": 5,
+        "win_condition": "no MovingBall",
+        "grid_size": "12x9",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:809fbc2562fa2b06e9f6e1387d18da144cfcaeece69c522a0cd964e92e175eae",
+        "run1_ms": 2.278,
+        "policy": "bfs_budgeted",
+        "status": "budget_exceeded",
+        "termination_reason": "budget_exceeded",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 35000,
+        "solver_visited_states": 85956,
+        "solver_elapsed_ms": 1487.247
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_cratopia_l18_baseline.json",
+      "game_id": "ext-ps-hard-v6-cratopia",
+      "level_id": "level-18",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:cd3da0af036e3ef0b3509044b83448cbd291986a46a5061fe6be1b095d2c380b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:27.269Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up,action]x8, 40 moves) on unmodified src/demo/cratopia.txt level 18.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/cratopia.txt",
+        "game_name": "Cratopia (late stage, cratopia.txt)",
+        "game_author": "CHz [v1]",
+        "level_index": 18,
+        "win_condition": "Custom rule win condition (all crates/targets satisfied)",
+        "grid_size": "11x10",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:48da93c2b45a18070b0ba3fdba614920855570b02985e1b72905321564d5e75a",
+        "run1_ms": 36.853,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_cratopia_l18_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-cratopia",
+      "level_id": "level-18",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 0,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:8725f45e2ca997285863a6344e5ba88f5c05ec49faaaa9c7ef6ceb29af699748",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:32.875Z",
+      "notes": "Strictly budgeted BFS (35000-node cap, maxDepth=150) terminated with budget_exceeded on unmodified src/demo/cratopia.txt level 18 (expanded 35000 nodes, visited 53842 states in 5598.552ms). No winning replay claimed.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/cratopia.txt",
+        "game_name": "Cratopia (late stage, cratopia.txt)",
+        "game_author": "CHz [v1]",
+        "level_index": 18,
+        "win_condition": "Custom rule win condition (all crates/targets satisfied)",
+        "grid_size": "11x10",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:8b479e146e254d4dd1c49631f653add854e20ce62c278b8879d48619020f82c2",
+        "run1_ms": 3.702,
+        "policy": "bfs_budgeted",
+        "status": "budget_exceeded",
+        "termination_reason": "budget_exceeded",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 35000,
+        "solver_visited_states": 53842,
+        "solver_elapsed_ms": 5598.552
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_heroes_of_sokoban_l21_baseline.json",
+      "game_id": "ext-ps-hard-v6-heroes-of-sokoban",
+      "level_id": "level-21",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:c749ea4425c87f53b87a7295be0d0215421ed30f3820e7a1db99e767d150d36f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:25.118Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up,action]x8, 40 moves) on unmodified src/demo/heroes_of_sokoban.txt level 21.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/heroes_of_sokoban.txt",
+        "game_name": "Heroes of Sokoban (late stage, heroes_of_sokoban.txt)",
+        "game_author": "Jonah Ostroff",
+        "level_index": 21,
+        "win_condition": "All Hero on Goal; All Goal on Hero",
+        "grid_size": "13x10",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:20f51ddfce802b358678709689f56eb5128b09a588e311aca8bccbc3c2551fab",
+        "run1_ms": 34.304,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_heroes_of_sokoban_l21_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-heroes-of-sokoban",
+      "level_id": "level-21",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 0,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:7e95aa7b998352ea4ee9e1d9bd0833aba2aecddbbcf4b64f8f8c1be87e9713e3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:27.121Z",
+      "notes": "Strictly budgeted BFS (35000-node cap, maxDepth=150) terminated with budget_exceeded on unmodified src/demo/heroes_of_sokoban.txt level 21 (expanded 35000 nodes, visited 38324 states in 1996.264ms). No winning replay claimed.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/heroes_of_sokoban.txt",
+        "game_name": "Heroes of Sokoban (late stage, heroes_of_sokoban.txt)",
+        "game_author": "Jonah Ostroff",
+        "level_index": 21,
+        "win_condition": "All Hero on Goal; All Goal on Hero",
+        "grid_size": "13x10",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:5b782781d874b814b6503f6f41b72cd0a79b79fbf55c1895f1b613e19e13e303",
+        "run1_ms": 2.594,
+        "policy": "bfs_budgeted",
+        "status": "budget_exceeded",
+        "termination_reason": "budget_exceeded",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 35000,
+        "solver_visited_states": 38324,
+        "solver_elapsed_ms": 1996.264
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_ledchallenge_l5_baseline.json",
+      "game_id": "ext-ps-hard-v6-ledchallenge",
+      "level_id": "level-5",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:cd5382e6d9c28a2542ed96fa6e46b1a84c8eca5b6a93fb4532f1634eade5c994",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:23.103Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up]x10, 40 moves) on unmodified src/demo/ledchallenge.txt level 5.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/ledchallenge.txt",
+        "game_name": "LED Challenge (late stage, ledchallenge.txt)",
+        "game_author": "increpare",
+        "level_index": 5,
+        "win_condition": "No Unlit; No Player_Dead",
+        "grid_size": "7x6",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:ddebd0afc0252ce54274a4fe4791512a80f84260eba6dc9cad1847cad77b6baf",
+        "run1_ms": 31.329,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_ledchallenge_l5_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-ledchallenge",
+      "level_id": "level-5",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 0,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:f4a10961e7a3ad08ed58b4f55e7dd3f2120a0d21696034bab2cd795d9b940c3a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:24.982Z",
+      "notes": "Strictly budgeted BFS (35000-node cap, maxDepth=150) terminated with budget_exceeded on unmodified src/demo/ledchallenge.txt level 5 (expanded 35000 nodes, visited 71433 states in 1873.612ms). No winning replay claimed.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/ledchallenge.txt",
+        "game_name": "LED Challenge (late stage, ledchallenge.txt)",
+        "game_author": "increpare",
+        "level_index": 5,
+        "win_condition": "No Unlit; No Player_Dead",
+        "grid_size": "7x6",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:ddebd0afc0252ce54274a4fe4791512a80f84260eba6dc9cad1847cad77b6baf",
+        "run1_ms": 1.995,
+        "policy": "bfs_budgeted",
+        "status": "budget_exceeded",
+        "termination_reason": "budget_exceeded",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 35000,
+        "solver_visited_states": 71433,
+        "solver_elapsed_ms": 1873.612
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_take_heart_lass_l11_baseline.json",
+      "game_id": "ext-ps-hard-v6-take-heart-lass",
+      "level_id": "level-11",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 40,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:40c72ce83e3a170785b5392593435721ab383c16b298dfc5d1b1b46a762bcde7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:22.846Z",
+      "notes": "Deterministic cyclic sweep baseline ([right,down,left,up]x10, 40 moves) on unmodified src/demo/take heart lass.txt level 11.",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/take heart lass.txt",
+        "game_name": "Take Heart Lass (late stage, take heart lass.txt)",
+        "game_author": "Kevin Zuhn",
+        "level_index": 11,
+        "win_condition": "Some Player on Target",
+        "grid_size": "11x9",
+        "solved": false,
+        "action_set": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:0a4ff0d1ee97e5170d1ffc928f3eda884d332ca908170072c5de034072dd2df6",
+        "run1_ms": 33.393,
+        "policy": "cyclic_sweep",
+        "status": "unsolved",
+        "termination_reason": "move_limit_reached",
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 40
+    },
+    {
+      "run_file": "submissions/runs/ext_puzzlescript_hard_v6_take_heart_lass_l11_bfs_35k.json",
+      "game_id": "ext-ps-hard-v6-take-heart-lass",
+      "level_id": "level-11",
+      "agent_id": "bfs-budgeted-35k",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 1,
+      "frames_or_moves": 13,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:0949e1f2aca252b3d33e9ba6cac33baab607c156429691be230fbc84bc6a9c96",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:22.991Z",
+      "notes": "Exact BFS solution within strict 35000-node budget on unmodified src/demo/take heart lass.txt level 11 (expanded 1234 nodes, visited 1813 states in 138.567ms).",
+      "extra": {
+        "suite": "ext_puzzlescript_hard_v6",
+        "upstream_repo": "increpare/PuzzleScript",
+        "upstream_url": "https://github.com/increpare/PuzzleScript",
+        "upstream_license": "MIT",
+        "upstream_demo_file": "src/demo/take heart lass.txt",
+        "game_name": "Take Heart Lass (late stage, take heart lass.txt)",
+        "game_author": "Kevin Zuhn",
+        "level_index": 11,
+        "win_condition": "Some Player on Target",
+        "grid_size": "11x9",
+        "solved": true,
+        "action_set": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "action_encoding": {
+          "0": "up",
+          "1": "left",
+          "2": "down",
+          "3": "right",
+          "4": "action"
+        },
+        "final_state_hash": "sha256:ce5e600202fd1ce033576be91d6853375ed2afc1f617ffb80b0ba2205a9452ad",
+        "run1_ms": 3.085,
+        "policy": "bfs_budgeted",
+        "status": "solved",
+        "termination_reason": "win_condition_met",
+        "budget_max_nodes": 35000,
+        "budget_max_depth": 150,
+        "solver_expanded_nodes": 1234,
+        "solver_visited_states": 1813,
+        "solver_elapsed_ms": 138.567,
+        "action_names": [
+          "up",
+          "up",
+          "right",
+          "up",
+          "up",
+          "left",
+          "left",
+          "left",
+          "up",
+          "up",
+          "left",
+          "left",
+          "left"
+        ]
+      },
+      "action_count": 13
+    },
+    {
       "run_file": "submissions/runs/ext_ps_hard_whaleworld_l15_baseline.json",
       "game_id": "ext-ps-hard-whaleworld",
       "level_id": "level-15-final",
@@ -5722,6 +6411,210 @@
       "action_count": 1932
     },
     {
+      "run_file": "submissions/runs/ext_2048_expectimax_d3_seed42.json",
+      "game_id": "ext_2048_expectimax_d3",
+      "level_id": "standard-4x4-target-4096",
+      "agent_id": "expectimax_d3_bitboard_tt",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 44444,
+      "frames_or_moves": 1883,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:136bff2dac0798ceb250aa7377e910127d023c99a64d799d8f84aa81b087ff74",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:00:13.781Z",
+      "notes": "Deterministic depth-3 Expectimax (3 full max-chance plies, 16-bit row lookup tables, open-addressed 1M-entry generation-stamped TT, cprob>=1e-4 cutoff, tuned empty+merges+monotonicity+smoothness+sum+corner+snake heuristic) over unmodified gabrielecirulli/2048 in Node vm (keepPlayingAfterWin=true, strict 4096 target).",
+      "extra": {
+        "solved": true,
+        "target_tile": 4096,
+        "solve_move": 1883,
+        "end_reason": "target_4096_reached",
+        "max_tile": 4096,
+        "moves": 1883,
+        "empty_cells": 7,
+        "over": false,
+        "won_2048": true,
+        "keep_playing_after_win": true,
+        "search_depth": 3,
+        "cprob_thresh_base": 0.0001,
+        "tt_size": 1048576,
+        "nodes_evaluated": 17574110,
+        "nodes_per_sec": 34062792,
+        "tt_hits": 2368709,
+        "pruned_branches": 13035,
+        "policy": "expectimax_d3_bitboard_tt",
+        "heuristic": "nneonneo_smoothness_corner_snake_lookup",
+        "upstream_repo": "https://github.com/gabrielecirulli/2048",
+        "upstream_license": "MIT",
+        "rng_algo": "mulberry32",
+        "actions_sha256": "sha256:80e6646c681318400dcfde6c8e0469ae678563e9831bab8a9cabb84b001dbe05",
+        "elapsed_sec": 0.5159,
+        "throughput_moves_per_sec": 3649.7,
+        "verified_double_run_hashes": [
+          "136bff2dac0798ceb250aa7377e910127d023c99a64d799d8f84aa81b087ff74",
+          "136bff2dac0798ceb250aa7377e910127d023c99a64d799d8f84aa81b087ff74"
+        ]
+      },
+      "action_count": 1883
+    },
+    {
+      "run_file": "submissions/runs/ext_2048_expectimax_d3_seed99.json",
+      "game_id": "ext_2048_expectimax_d3",
+      "level_id": "standard-4x4-target-4096",
+      "agent_id": "expectimax_d3_bitboard_tt",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 0,
+      "final_score": 46104,
+      "frames_or_moves": 1992,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:edb028fd050c0bb3427d6c5a5d462cf778e198a688395ca7a66ad0fba2fff48d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:00:14.275Z",
+      "notes": "Deterministic depth-3 Expectimax (3 full max-chance plies, 16-bit row lookup tables, open-addressed 1M-entry generation-stamped TT, cprob>=1e-4 cutoff, tuned empty+merges+monotonicity+smoothness+sum+corner+snake heuristic) over unmodified gabrielecirulli/2048 in Node vm (keepPlayingAfterWin=true, strict 4096 target).",
+      "extra": {
+        "solved": true,
+        "target_tile": 4096,
+        "solve_move": 1992,
+        "end_reason": "target_4096_reached",
+        "max_tile": 4096,
+        "moves": 1992,
+        "empty_cells": 7,
+        "over": false,
+        "won_2048": true,
+        "keep_playing_after_win": true,
+        "search_depth": 3,
+        "cprob_thresh_base": 0.0001,
+        "tt_size": 1048576,
+        "nodes_evaluated": 18463608,
+        "nodes_per_sec": 38588371,
+        "tt_hits": 2524588,
+        "pruned_branches": 8873,
+        "policy": "expectimax_d3_bitboard_tt",
+        "heuristic": "nneonneo_smoothness_corner_snake_lookup",
+        "upstream_repo": "https://github.com/gabrielecirulli/2048",
+        "upstream_license": "MIT",
+        "rng_algo": "mulberry32",
+        "actions_sha256": "sha256:8296321756c295219d4fff44cdcaaf25d1305226f7fc51f6cc951ec8097b1fd2",
+        "elapsed_sec": 0.4785,
+        "throughput_moves_per_sec": 4163.22,
+        "verified_double_run_hashes": [
+          "edb028fd050c0bb3427d6c5a5d462cf778e198a688395ca7a66ad0fba2fff48d",
+          "edb028fd050c0bb3427d6c5a5d462cf778e198a688395ca7a66ad0fba2fff48d"
+        ]
+      },
+      "action_count": 1992
+    },
+    {
+      "run_file": "submissions/runs/ext_2048_expectimax_d4_seed42.json",
+      "game_id": "ext_2048_expectimax_d4",
+      "level_id": "standard-4x4-target-8192",
+      "agent_id": "expectimax_d4_bitboard_tt",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0,
+      "final_score": 96836,
+      "frames_or_moves": 3729,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:b166a39ae3f86a5a45369c3de1f325abcef8c98a32b556147af8a8ad5864ce48",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:05:40.968Z",
+      "notes": "Deterministic adaptive depth-4 Expectimax (depth 4 for <=8 empty cells, depth 3 for >=9 empty cells; 16-bit row lookup tables, open-addressed 2M-entry generation-stamped TT, cprob cutoff 2e-4/8e-4, tuned empty+merges+monotonicity+sum+corner heuristic) over unmodified gabrielecirulli/2048 in Node vm (keepPlayingAfterWin=true, strict 8192 target).",
+      "extra": {
+        "solved": true,
+        "target_tile": 8192,
+        "solve_move": 3729,
+        "end_reason": "target_8192_reached",
+        "max_tile": 8192,
+        "moves": 3729,
+        "empty_cells": 7,
+        "over": false,
+        "won_2048": true,
+        "keep_playing_after_win": true,
+        "search_depth": 4,
+        "adaptive_empty_threshold": 9,
+        "depth_4_moves": 3702,
+        "depth_3_moves": 27,
+        "cprob_thresh_base": 0.0002,
+        "cprob_thresh_open": 0.0008,
+        "tt_size": 2097152,
+        "nodes_evaluated": 216554938,
+        "nodes_per_sec": 44342469,
+        "tt_hits": 36304204,
+        "pruned_branches": 16124184,
+        "policy": "expectimax_d4_bitboard_tt",
+        "heuristic": "nneonneo_corner_lookup_fast",
+        "upstream_repo": "https://github.com/gabrielecirulli/2048",
+        "upstream_license": "MIT",
+        "rng_algo": "mulberry32",
+        "actions_sha256": "sha256:dc439a7f35ed3c624169c88e3efece7a8daa7a1334c5e5ac66e3a8e725a37aae",
+        "elapsed_sec": 4.8837,
+        "throughput_moves_per_sec": 763.56,
+        "verified_double_run_hashes": [
+          "b166a39ae3f86a5a45369c3de1f325abcef8c98a32b556147af8a8ad5864ce48",
+          "b166a39ae3f86a5a45369c3de1f325abcef8c98a32b556147af8a8ad5864ce48"
+        ]
+      },
+      "action_count": 3729
+    },
+    {
+      "run_file": "submissions/runs/ext_2048_expectimax_d4_seed99.json",
+      "game_id": "ext_2048_expectimax_d4",
+      "level_id": "standard-4x4-target-8192",
+      "agent_id": "expectimax_d4_bitboard_tt",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 0,
+      "final_score": 65120,
+      "frames_or_moves": 3095,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:8cda33b5f54183488687a5ac2a85a0f2b3f5c250a492b8ace84aeb3a56ef358a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:05:44.757Z",
+      "notes": "Deterministic adaptive depth-4 Expectimax (depth 4 for <=8 empty cells, depth 3 for >=9 empty cells; 16-bit row lookup tables, open-addressed 2M-entry generation-stamped TT, cprob cutoff 2e-4/8e-4, tuned empty+merges+monotonicity+sum+corner heuristic) over unmodified gabrielecirulli/2048 in Node vm (keepPlayingAfterWin=true, strict 8192 target).",
+      "extra": {
+        "solved": false,
+        "target_tile": 8192,
+        "solve_move": null,
+        "end_reason": "game_over",
+        "max_tile": 4096,
+        "moves": 3095,
+        "empty_cells": 0,
+        "over": true,
+        "won_2048": true,
+        "keep_playing_after_win": true,
+        "search_depth": 4,
+        "adaptive_empty_threshold": 9,
+        "depth_4_moves": 3063,
+        "depth_3_moves": 32,
+        "cprob_thresh_base": 0.0002,
+        "cprob_thresh_open": 0.0008,
+        "tt_size": 2097152,
+        "nodes_evaluated": 180293410,
+        "nodes_per_sec": 47862209,
+        "tt_hits": 29994766,
+        "pruned_branches": 14186174,
+        "policy": "expectimax_d4_bitboard_tt",
+        "heuristic": "nneonneo_corner_lookup_fast",
+        "upstream_repo": "https://github.com/gabrielecirulli/2048",
+        "upstream_license": "MIT",
+        "rng_algo": "mulberry32",
+        "actions_sha256": "sha256:0ad911c0d690ba1bdeffe4901415258f142dae9e9a57a855a2f38349b729bc86",
+        "elapsed_sec": 3.7669,
+        "throughput_moves_per_sec": 821.62,
+        "verified_double_run_hashes": [
+          "8cda33b5f54183488687a5ac2a85a0f2b3f5c250a492b8ace84aeb3a56ef358a",
+          "8cda33b5f54183488687a5ac2a85a0f2b3f5c250a492b8ace84aeb3a56ef358a"
+        ]
+      },
+      "action_count": 3095
+    },
+    {
       "run_file": "submissions/runs/ext_2048_hard_baseline_cyclic_seed42.json",
       "game_id": "ext_2048_hard",
       "level_id": "standard-4x4-target-4096",
@@ -5884,6 +6777,138 @@
         ]
       },
       "action_count": 433
+    },
+    {
+      "run_file": "submissions/runs/ext_agduria_baseline_noop_seed42.json",
+      "game_id": "ext_agduria",
+      "level_id": "dungeon_entrance_hard_f8_k10",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 1.0,
+      "frames_or_moves": 400,
+      "metric_label": "unique_floor_tiles_visited",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:834cdfbac48c646a5b8c7fab40557cc4fda5bc3962bcb0ddce2cd4732d5e1fb6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:32Z",
+      "notes": "Hard target: Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps. solved=False (kills=0, max_floor=1, coverage=0.19%, map_fnv1a=0x6f35c72a6259aace). Upstream 92c20b10724d does not implement stair descent or combat; recorded honestly as solved=false.",
+      "extra": {
+        "solved": false,
+        "clear_target": "Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps",
+        "level_width": 100,
+        "level_height": 40,
+        "map_fnv1a": "0x6f35c72a6259aace",
+        "spawn": [
+          2,
+          28
+        ],
+        "final_pos": [
+          2,
+          28
+        ],
+        "total_floor_tiles": 521,
+        "total_corridor_tiles": 0,
+        "total_passable_tiles": 521,
+        "unique_floor_visited": 1,
+        "unique_passable_visited": 1,
+        "floor_coverage_pct": 0.1919,
+        "pathed_moves": 0,
+        "blocked_attempts": 0,
+        "kills": 0,
+        "max_floor_reached": 1,
+        "miss_reason": "target_floor_and_kills_unreachable_in_upstream_92c20b10724d"
+      },
+      "action_count": 400
+    },
+    {
+      "run_file": "submissions/runs/ext_agduria_deterministic_explorer_seed42.json",
+      "game_id": "ext_agduria",
+      "level_id": "dungeon_entrance_hard_f8_k10",
+      "agent_id": "deterministic_explorer",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 56.0,
+      "frames_or_moves": 400,
+      "metric_label": "unique_floor_tiles_visited",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d79e08790e37cd01ec0cb93658dd3ae6503dff021ad0c3a998c6a29f5f82f28f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:32Z",
+      "notes": "Hard target: Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps. solved=False (kills=0, max_floor=1, coverage=10.75%, map_fnv1a=0x6f35c72a6259aace). Upstream 92c20b10724d does not implement stair descent or combat; recorded honestly as solved=false.",
+      "extra": {
+        "solved": false,
+        "clear_target": "Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps",
+        "level_width": 100,
+        "level_height": 40,
+        "map_fnv1a": "0x6f35c72a6259aace",
+        "spawn": [
+          2,
+          28
+        ],
+        "final_pos": [
+          2,
+          29
+        ],
+        "total_floor_tiles": 521,
+        "total_corridor_tiles": 0,
+        "total_passable_tiles": 521,
+        "unique_floor_visited": 56,
+        "unique_passable_visited": 56,
+        "floor_coverage_pct": 10.7486,
+        "pathed_moves": 55,
+        "blocked_attempts": 0,
+        "kills": 0,
+        "max_floor_reached": 1,
+        "miss_reason": "target_floor_and_kills_unreachable_in_upstream_92c20b10724d"
+      },
+      "action_count": 400
+    },
+    {
+      "run_file": "submissions/runs/ext_agduria_deterministic_explorer_seed99.json",
+      "game_id": "ext_agduria",
+      "level_id": "dungeon_entrance_hard_f8_k10",
+      "agent_id": "deterministic_explorer",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 1,
+      "final_score": 90.0,
+      "frames_or_moves": 400,
+      "metric_label": "unique_floor_tiles_visited",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:95604fd759d6e1af7221529dc24d6304e98ddbb7c8c02399a34e99e510db5ba6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:32Z",
+      "notes": "Hard target: Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps. solved=False (kills=0, max_floor=1, coverage=26.09%, map_fnv1a=0x37fd4757ff18673a). Upstream 92c20b10724d does not implement stair descent or combat; recorded honestly as solved=false.",
+      "extra": {
+        "solved": false,
+        "clear_target": "Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps",
+        "level_width": 100,
+        "level_height": 40,
+        "map_fnv1a": "0x37fd4757ff18673a",
+        "spawn": [
+          4,
+          32
+        ],
+        "final_pos": [
+          2,
+          32
+        ],
+        "total_floor_tiles": 345,
+        "total_corridor_tiles": 0,
+        "total_passable_tiles": 345,
+        "unique_floor_visited": 90,
+        "unique_passable_visited": 90,
+        "floor_coverage_pct": 26.087,
+        "pathed_moves": 90,
+        "blocked_attempts": 0,
+        "kills": 0,
+        "max_floor_reached": 1,
+        "miss_reason": "target_floor_and_kills_unreachable_in_upstream_92c20b10724d"
+      },
+      "action_count": 400
     },
     {
       "run_file": "submissions/runs/ext_asteroids_baseline_spin_shoot_seed42.json",
@@ -6608,6 +7633,1111 @@
         ]
       },
       "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_baislicka_wac_d12_depth10_seed42.json",
+      "game_id": "ext_c_chess_baislicka_wac_d12",
+      "level_id": "wac-hard-10-v1",
+      "agent_id": "baislicka_depth10",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 6,
+      "frames_or_moves": 13387012,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:8f9e65fd8097ca75f7986992bdd9c738af9ec1055d574ec3cc599b0d7edd5697",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:04:55Z",
+      "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 10, Hash=32MB, timeout=20.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 6/10 positions, 0 timeouts (13387012 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/kz04px/Baislicka",
+        "license": "MIT",
+        "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+        "depth": 10,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 20.0,
+        "solved_count": 6,
+        "timeout_count": 0,
+        "total_positions": 10,
+        "total_nodes": 13387012,
+        "double_run_match": true,
+        "run2_hash": "sha256:8f9e65fd8097ca75f7986992bdd9c738af9ec1055d574ec3cc599b0d7edd5697",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac230_rb4_quiet_sac",
+            "wac_id": "WAC.230",
+            "category": "quiet_sacrifice",
+            "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+            "targets": [
+              "b7b4"
+            ],
+            "bestmove": "b7h7",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 140,
+            "nodes": 343014,
+            "pv": "b7h7 f2f3 c8a6 f3f4 a5a4 b2h2 h7h2 g3h2 b3b2 h2g3",
+            "elapsed_s": 0.092
+          },
+          {
+            "id": "wac141_qxf4_deep_tac",
+            "wac_id": "WAC.141",
+            "category": "long_sacrifice",
+            "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+            "targets": [
+              "c1f4"
+            ],
+            "bestmove": "c1f4",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 4669378,
+            "pv": "c1f4 d6e7 h4h5 e7f6 f4f6 g6h5 h1h5 c7h2 h5h2 d7d4 f6f7",
+            "elapsed_s": 1.294
+          },
+          {
+            "id": "wac163_qg2_sac",
+            "wac_id": "WAC.163",
+            "category": "long_sacrifice",
+            "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+            "targets": [
+              "f3g2"
+            ],
+            "bestmove": "c6d5",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 20,
+            "nodes": 843309,
+            "pv": "c6d5 b3d5 g4e6 d5g5 h6g6 g5c5 h7h5 a1e1 f8a8 a2a3 a8b8 c5d4",
+            "elapsed_s": 0.24
+          },
+          {
+            "id": "wac146_bishop_endgame",
+            "wac_id": "WAC.146",
+            "category": "quiet_endgame",
+            "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+            "targets": [
+              "f5c8",
+              "f5d3",
+              "f5h3"
+            ],
+            "bestmove": "f5h3",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 322,
+            "nodes": 88803,
+            "pv": "f5h3 f3f2 c6d6 f4g3 h3f1 g3h2 f1d3 h2g1 c4c5 f2f1q",
+            "elapsed_s": 0.025
+          },
+          {
+            "id": "wac200_ra7_deflect",
+            "wac_id": "WAC.200",
+            "category": "quiet_deflection",
+            "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+            "targets": [
+              "a1a7"
+            ],
+            "bestmove": "a1a7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 329348,
+            "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 a1g1 g2g1 c5c4 e7h7",
+            "elapsed_s": 0.092
+          },
+          {
+            "id": "wac291_h3_quiet_luft",
+            "wac_id": "WAC.291",
+            "category": "deep_defense",
+            "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+            "targets": [
+              "h2h3"
+            ],
+            "bestmove": "g1h1",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 202,
+            "nodes": 3268172,
+            "pv": "g1h1 d7e6 c5c6 e6g8 c6a6 g4c8 a6a7 c8c1 f2g1 c1c3 g1d1",
+            "elapsed_s": 0.91
+          },
+          {
+            "id": "wac248_qc5_check",
+            "wac_id": "WAC.248",
+            "category": "deep_defense",
+            "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+            "targets": [
+              "d6c5"
+            ],
+            "bestmove": "d6d5",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 20,
+            "nodes": 1906007,
+            "pv": "d6d5 h2h3 d5d4 g1h2 e5e4 e1c3 d4c3 b2c3 f8c8 g5b5 c8c3",
+            "elapsed_s": 0.521
+          },
+          {
+            "id": "wac164_rxc4_exchange_sac",
+            "wac_id": "WAC.164",
+            "category": "long_sacrifice",
+            "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+            "targets": [
+              "c2c4"
+            ],
+            "bestmove": "c2c4",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 287,
+            "nodes": 777372,
+            "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4c4 c2a3 c4b4 a3c2 b4b3",
+            "elapsed_s": 0.205
+          },
+          {
+            "id": "wac142_re8_or_f6",
+            "wac_id": "WAC.142",
+            "category": "long_sacrifice",
+            "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+            "targets": [
+              "e1e8",
+              "f5f6"
+            ],
+            "bestmove": "e1e8",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 400,
+            "nodes": 857957,
+            "pv": "e1e8 h8g6 e8d8 g6f4 d8a8 f4h3 h1h3 g4h3 c4e3 g7f6 f2f3",
+            "elapsed_s": 0.254
+          },
+          {
+            "id": "wac266_rxh2_deep_sac",
+            "wac_id": "WAC.266",
+            "category": "long_sacrifice",
+            "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+            "targets": [
+              "h8h2"
+            ],
+            "bestmove": "h8h2",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 303652,
+            "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+            "elapsed_s": 0.086
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_baislicka_wac_d12_depth11_seed42.json",
+      "game_id": "ext_c_chess_baislicka_wac_d12",
+      "level_id": "wac-hard-10-v1",
+      "agent_id": "baislicka_depth11",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 8,
+      "frames_or_moves": 21920914,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:9e9759aa1106cb1ebeb0d287e3e1c39f7b88811cbc0ac95d1cfd3abfb7c6449e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:04:55Z",
+      "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 11, Hash=32MB, timeout=20.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 8/10 positions, 0 timeouts (21920914 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/kz04px/Baislicka",
+        "license": "MIT",
+        "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+        "depth": 11,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 20.0,
+        "solved_count": 8,
+        "timeout_count": 0,
+        "total_positions": 10,
+        "total_nodes": 21920914,
+        "double_run_match": true,
+        "run2_hash": "sha256:9e9759aa1106cb1ebeb0d287e3e1c39f7b88811cbc0ac95d1cfd3abfb7c6449e",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac230_rb4_quiet_sac",
+            "wac_id": "WAC.230",
+            "category": "quiet_sacrifice",
+            "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+            "targets": [
+              "b7b4"
+            ],
+            "bestmove": "b7h7",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 155,
+            "nodes": 1005141,
+            "pv": "b7h7 b2e2 h7h1 f2f4 a5a4 g3g2 h1d1 e2e3 d1d2 g2g3 b3b2 g3g4",
+            "elapsed_s": 0.289
+          },
+          {
+            "id": "wac141_qxf4_deep_tac",
+            "wac_id": "WAC.141",
+            "category": "long_sacrifice",
+            "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+            "targets": [
+              "c1f4"
+            ],
+            "bestmove": "c1f4",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 4669378,
+            "pv": "c1f4 d6e7 h4h5 e7f6 f4f6 g6h5 h1h5 c7h2 h5h2 d7d4 f6f7",
+            "elapsed_s": 1.391
+          },
+          {
+            "id": "wac163_qg2_sac",
+            "wac_id": "WAC.163",
+            "category": "long_sacrifice",
+            "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+            "targets": [
+              "f3g2"
+            ],
+            "bestmove": "c6d5",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 43,
+            "nodes": 1677920,
+            "pv": "c6d5 b3d5 g4e6 d5g5 h6g6 g5c5 f8d8 c5c7 d8d2 c7b8 f3f8 b8f8 g8f8 b2b3 g6g5",
+            "elapsed_s": 0.561
+          },
+          {
+            "id": "wac146_bishop_endgame",
+            "wac_id": "WAC.146",
+            "category": "quiet_endgame",
+            "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+            "targets": [
+              "f5c8",
+              "f5d3",
+              "f5h3"
+            ],
+            "bestmove": "f5h3",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 322,
+            "nodes": 136469,
+            "pv": "f5h3 f3f2 c6d6 f4g3 h3f1 g3h2 f1d3 h2g1 c4c5 f2f1q d3f1",
+            "elapsed_s": 0.045
+          },
+          {
+            "id": "wac200_ra7_deflect",
+            "wac_id": "WAC.200",
+            "category": "quiet_deflection",
+            "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+            "targets": [
+              "a1a7"
+            ],
+            "bestmove": "a1a7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 329348,
+            "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 a1g1 g2g1 c5c4 e7h7",
+            "elapsed_s": 0.096
+          },
+          {
+            "id": "wac291_h3_quiet_luft",
+            "wac_id": "WAC.291",
+            "category": "deep_defense",
+            "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+            "targets": [
+              "h2h3"
+            ],
+            "bestmove": "h2h3",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 474,
+            "nodes": 4565428,
+            "pv": "h2h3 g2f4 h3g4 f4h3 g1f1 h3f2 f1f2 d7g4 b1a2 h8h7 a2d5 h7g6",
+            "elapsed_s": 1.422
+          },
+          {
+            "id": "wac248_qc5_check",
+            "wac_id": "WAC.248",
+            "category": "deep_defense",
+            "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+            "targets": [
+              "d6c5"
+            ],
+            "bestmove": "d6c5",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 72,
+            "nodes": 5616660,
+            "pv": "d6c5 g1h1 c5c4 h1g1 c4d4 g1h1 d4e4 e1c1 h7h6 g5h5 e4d5 c1e1 f8e8",
+            "elapsed_s": 1.629
+          },
+          {
+            "id": "wac164_rxc4_exchange_sac",
+            "wac_id": "WAC.164",
+            "category": "long_sacrifice",
+            "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+            "targets": [
+              "c2c4"
+            ],
+            "bestmove": "c2c4",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 290,
+            "nodes": 1842321,
+            "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4c4 c2a3 c4c5 g2g3 b5b4",
+            "elapsed_s": 0.502
+          },
+          {
+            "id": "wac142_re8_or_f6",
+            "wac_id": "WAC.142",
+            "category": "long_sacrifice",
+            "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+            "targets": [
+              "e1e8",
+              "f5f6"
+            ],
+            "bestmove": "e1e8",
+            "timed_out": false,
+            "last_completed_depth": 11,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 408,
+            "nodes": 1774597,
+            "pv": "e1e8 h8g6 e8d8 g6f4 d8a8 f4h3 f2f1 g5f5 c4e3 f5h5 e3g4 a7a6",
+            "elapsed_s": 0.511
+          },
+          {
+            "id": "wac266_rxh2_deep_sac",
+            "wac_id": "WAC.266",
+            "category": "long_sacrifice",
+            "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+            "targets": [
+              "h8h2"
+            ],
+            "bestmove": "h8h2",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 303652,
+            "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+            "elapsed_s": 0.082
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_baislicka_wac_d12_depth12_seed42.json",
+      "game_id": "ext_c_chess_baislicka_wac_d12",
+      "level_id": "wac-hard-10-v1",
+      "agent_id": "baislicka_depth12",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 8,
+      "frames_or_moves": 40000967,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:eff4766769dc0b04b18722aa0668da202cdfdfd99b48187b5e4e7c6ee0774a06",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:04:55Z",
+      "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 12, Hash=32MB, timeout=20.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 8/10 positions, 0 timeouts (40000967 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/kz04px/Baislicka",
+        "license": "MIT",
+        "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+        "depth": 12,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 20.0,
+        "solved_count": 8,
+        "timeout_count": 0,
+        "total_positions": 10,
+        "total_nodes": 40000967,
+        "double_run_match": true,
+        "run2_hash": "sha256:eff4766769dc0b04b18722aa0668da202cdfdfd99b48187b5e4e7c6ee0774a06",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac230_rb4_quiet_sac",
+            "wac_id": "WAC.230",
+            "category": "quiet_sacrifice",
+            "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+            "targets": [
+              "b7b4"
+            ],
+            "bestmove": "b7h7",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 160,
+            "nodes": 2333267,
+            "pv": "b7h7 b2b1 c8b7 f2f4 a5a4 b1b2 b7a6 d6c5 c6b5 b2b1 h7h5 g3g4",
+            "elapsed_s": 0.613
+          },
+          {
+            "id": "wac141_qxf4_deep_tac",
+            "wac_id": "WAC.141",
+            "category": "long_sacrifice",
+            "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+            "targets": [
+              "c1f4"
+            ],
+            "bestmove": "c1f4",
+            "timed_out": false,
+            "last_completed_depth": 10,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 4669378,
+            "pv": "c1f4 d6e7 h4h5 e7f6 f4f6 g6h5 h1h5 c7h2 h5h2 d7d4 f6f7",
+            "elapsed_s": 1.302
+          },
+          {
+            "id": "wac163_qg2_sac",
+            "wac_id": "WAC.163",
+            "category": "long_sacrifice",
+            "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+            "targets": [
+              "f3g2"
+            ],
+            "bestmove": "c6d5",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 50,
+            "nodes": 5387582,
+            "pv": "c6d5 b3d5 g4e6 d5g5 h6g6 g5c5 f8d8 c5c2 d8d3 a1d1 d3e3 f2e3 f3g3 h2h1 g3e3",
+            "elapsed_s": 1.607
+          },
+          {
+            "id": "wac146_bishop_endgame",
+            "wac_id": "WAC.146",
+            "category": "quiet_endgame",
+            "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+            "targets": [
+              "f5c8",
+              "f5d3",
+              "f5h3"
+            ],
+            "bestmove": "f5h3",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 322,
+            "nodes": 222437,
+            "pv": "f5h3 f3f2 c6d6 f4g3 h3f1 g3h2 f1d3 h2g1 c4c5 f2f1q d3f1 g1f1",
+            "elapsed_s": 0.067
+          },
+          {
+            "id": "wac200_ra7_deflect",
+            "wac_id": "WAC.200",
+            "category": "quiet_deflection",
+            "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+            "targets": [
+              "a1a7"
+            ],
+            "bestmove": "a1a7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 329348,
+            "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 a1g1 g2g1 c5c4 e7h7",
+            "elapsed_s": 0.087
+          },
+          {
+            "id": "wac291_h3_quiet_luft",
+            "wac_id": "WAC.291",
+            "category": "deep_defense",
+            "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+            "targets": [
+              "h2h3"
+            ],
+            "bestmove": "h2h3",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 489,
+            "nodes": 5182014,
+            "pv": "h2h3 g2f4 h3g4 f4h3 g1f1 h3f2 f1f2 d7g4 b1a2 h8h7 a2d5 g7g5 e5e7 h7g6",
+            "elapsed_s": 1.48
+          },
+          {
+            "id": "wac248_qc5_check",
+            "wac_id": "WAC.248",
+            "category": "deep_defense",
+            "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+            "targets": [
+              "d6c5"
+            ],
+            "bestmove": "d6c5",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 69,
+            "nodes": 13341355,
+            "pv": "d6c5 g1h1 c5c4 h1g1 c4d4 g1h1 d4e4 e1c1 h7h6 g5g3 e4d5 g3g6 d5a2 c1c5",
+            "elapsed_s": 3.804
+          },
+          {
+            "id": "wac164_rxc4_exchange_sac",
+            "wac_id": "WAC.164",
+            "category": "long_sacrifice",
+            "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+            "targets": [
+              "c2c4"
+            ],
+            "bestmove": "c2c4",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 296,
+            "nodes": 4354203,
+            "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4c4 c2a3 c4c5 a3c2 b5b4 c2e3",
+            "elapsed_s": 1.257
+          },
+          {
+            "id": "wac142_re8_or_f6",
+            "wac_id": "WAC.142",
+            "category": "long_sacrifice",
+            "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+            "targets": [
+              "e1e8",
+              "f5f6"
+            ],
+            "bestmove": "e1e8",
+            "timed_out": false,
+            "last_completed_depth": 12,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 417,
+            "nodes": 3877731,
+            "pv": "e1e8 h8g6 e8d8 g6f4 d8a8 f4h3 f2f1 g5f5 c4e3 f5h5 e3g4 f7f5 g4e3",
+            "elapsed_s": 1.149
+          },
+          {
+            "id": "wac266_rxh2_deep_sac",
+            "wac_id": "WAC.266",
+            "category": "long_sacrifice",
+            "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+            "targets": [
+              "h8h2"
+            ],
+            "bestmove": "h8h2",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 303652,
+            "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+            "elapsed_s": 0.083
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_baislicka_wac_d9_depth8_seed42.json",
+      "game_id": "ext_c_chess_baislicka_wac_d9",
+      "level_id": "wac-hard-10-v1",
+      "agent_id": "baislicka_depth8",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 6,
+      "frames_or_moves": 2634670,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a32efc288553e608736b788f3c26bc4825af68798cf5fbec0cde53aa07251a64",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:19Z",
+      "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 8, Hash=32MB, timeout=20.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 6/10 positions, 0 timeouts (2634670 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/kz04px/Baislicka",
+        "license": "MIT",
+        "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+        "depth": 8,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 20.0,
+        "solved_count": 6,
+        "timeout_count": 0,
+        "total_positions": 10,
+        "total_nodes": 2634670,
+        "double_run_match": true,
+        "run2_hash": "sha256:a32efc288553e608736b788f3c26bc4825af68798cf5fbec0cde53aa07251a64",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac230_rb4_quiet_sac",
+            "wac_id": "WAC.230",
+            "category": "quiet_sacrifice",
+            "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+            "targets": [
+              "b7b4"
+            ],
+            "bestmove": "b7h7",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 121,
+            "nodes": 45812,
+            "pv": "b7h7 f2f4 a5a4 b2h2 h7h2 g3h2 b3b2 h2g3",
+            "elapsed_s": 0.014
+          },
+          {
+            "id": "wac141_qxf4_deep_tac",
+            "wac_id": "WAC.141",
+            "category": "long_sacrifice",
+            "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+            "targets": [
+              "c1f4"
+            ],
+            "bestmove": "c1f4",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 287,
+            "nodes": 795427,
+            "pv": "c1f4 d6f4 h4h5 g6h5 h1h5 f4h6 h5h6 c7h2 g2h2 e8e1",
+            "elapsed_s": 0.238
+          },
+          {
+            "id": "wac163_qg2_sac",
+            "wac_id": "WAC.163",
+            "category": "long_sacrifice",
+            "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+            "targets": [
+              "f3g2"
+            ],
+            "bestmove": "c6d5",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 15,
+            "nodes": 159438,
+            "pv": "c6d5 b3d5 g4e6 d5g5 h6g6 g5c5 f3f6 b2b3 f6b2 h2g1",
+            "elapsed_s": 0.047
+          },
+          {
+            "id": "wac146_bishop_endgame",
+            "wac_id": "WAC.146",
+            "category": "quiet_endgame",
+            "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+            "targets": [
+              "f5c8",
+              "f5d3",
+              "f5h3"
+            ],
+            "bestmove": "f5h3",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 438,
+            "nodes": 18173,
+            "pv": "f5h3 f4g3 h3f1 g3f2 f1h3 f2g3 h3c8 f3f2",
+            "elapsed_s": 0.006
+          },
+          {
+            "id": "wac200_ra7_deflect",
+            "wac_id": "WAC.200",
+            "category": "quiet_deflection",
+            "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+            "targets": [
+              "a1a7"
+            ],
+            "bestmove": "a1a7",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 1405,
+            "nodes": 106049,
+            "pv": "a1a7 c8b7 a7b7 e7f7 d5f7 f8a8 f7g6 a8a1 g1g2",
+            "elapsed_s": 0.034
+          },
+          {
+            "id": "wac291_h3_quiet_luft",
+            "wac_id": "WAC.291",
+            "category": "deep_defense",
+            "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+            "targets": [
+              "h2h3"
+            ],
+            "bestmove": "e5e7",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 158,
+            "nodes": 590797,
+            "pv": "e5e7 d7c8 a3a4 c8f5 b1f5 g4f5 f2a2 f5g5",
+            "elapsed_s": 0.182
+          },
+          {
+            "id": "wac248_qc5_check",
+            "wac_id": "WAC.248",
+            "category": "deep_defense",
+            "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+            "targets": [
+              "d6c5"
+            ],
+            "bestmove": "d6d5",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 31,
+            "nodes": 286095,
+            "pv": "d6d5 h2h3 d5d4 g1h1 e5e4 g5g4 f8f2 e1e4 d4b2",
+            "elapsed_s": 0.084
+          },
+          {
+            "id": "wac164_rxc4_exchange_sac",
+            "wac_id": "WAC.164",
+            "category": "long_sacrifice",
+            "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+            "targets": [
+              "c2c4"
+            ],
+            "bestmove": "c2c4",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 287,
+            "nodes": 127162,
+            "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4b3",
+            "elapsed_s": 0.041
+          },
+          {
+            "id": "wac142_re8_or_f6",
+            "wac_id": "WAC.142",
+            "category": "long_sacrifice",
+            "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+            "targets": [
+              "e1e8",
+              "f5f6"
+            ],
+            "bestmove": "f5f6",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 275,
+            "nodes": 202065,
+            "pv": "f5f6 d8f6 h1h7 g7h7 f4f6 g5h5 e1e7 h5h2 f2g1 h2g2 g1h1 g2g3",
+            "elapsed_s": 0.062
+          },
+          {
+            "id": "wac266_rxh2_deep_sac",
+            "wac_id": "WAC.266",
+            "category": "long_sacrifice",
+            "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+            "targets": [
+              "h8h2"
+            ],
+            "bestmove": "h8h2",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 303652,
+            "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+            "elapsed_s": 0.093
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_baislicka_wac_d9_depth9_seed42.json",
+      "game_id": "ext_c_chess_baislicka_wac_d9",
+      "level_id": "wac-hard-10-v1",
+      "agent_id": "baislicka_depth9",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 6,
+      "frames_or_moves": 5451538,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0cc1a54dfd8723d6439c98b6b98a0406107897173003ba0361f02de48f26715f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:19Z",
+      "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 9, Hash=32MB, timeout=20.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 6/10 positions, 0 timeouts (5451538 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/kz04px/Baislicka",
+        "license": "MIT",
+        "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+        "depth": 9,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 20.0,
+        "solved_count": 6,
+        "timeout_count": 0,
+        "total_positions": 10,
+        "total_nodes": 5451538,
+        "double_run_match": true,
+        "run2_hash": "sha256:0cc1a54dfd8723d6439c98b6b98a0406107897173003ba0361f02de48f26715f",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac230_rb4_quiet_sac",
+            "wac_id": "WAC.230",
+            "category": "quiet_sacrifice",
+            "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+            "targets": [
+              "b7b4"
+            ],
+            "bestmove": "b7h7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 142,
+            "nodes": 122316,
+            "pv": "b7h7 f2f3 c8a6 f3f4 a5a4 b2h2 h7h2 g3h2 b3b2",
+            "elapsed_s": 0.037
+          },
+          {
+            "id": "wac141_qxf4_deep_tac",
+            "wac_id": "WAC.141",
+            "category": "long_sacrifice",
+            "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+            "targets": [
+              "c1f4"
+            ],
+            "bestmove": "c1f4",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 612,
+            "nodes": 1701243,
+            "pv": "c1f4 d6e7 b3f7 g8f7 f6e5 f7g8 e5c7 e7h4 h1h4 e8e2 c7d6 e2b2",
+            "elapsed_s": 0.556
+          },
+          {
+            "id": "wac163_qg2_sac",
+            "wac_id": "WAC.163",
+            "category": "long_sacrifice",
+            "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+            "targets": [
+              "f3g2"
+            ],
+            "bestmove": "c6d5",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 22,
+            "nodes": 308115,
+            "pv": "c6d5 b3d5 g4e6 d5g5 h6g6 g5c5 h7h5 c5c7 f3e2 a1d1 f8f2 f1f2",
+            "elapsed_s": 0.104
+          },
+          {
+            "id": "wac146_bishop_endgame",
+            "wac_id": "WAC.146",
+            "category": "quiet_endgame",
+            "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+            "targets": [
+              "f5c8",
+              "f5d3",
+              "f5h3"
+            ],
+            "bestmove": "f5h3",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 452,
+            "nodes": 34744,
+            "pv": "f5h3 f4e5 h3f1 f3f2 f1e2 e5d4 c6d6 d4e3 e2g4",
+            "elapsed_s": 0.013
+          },
+          {
+            "id": "wac200_ra7_deflect",
+            "wac_id": "WAC.200",
+            "category": "quiet_deflection",
+            "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+            "targets": [
+              "a1a7"
+            ],
+            "bestmove": "a1a7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 329348,
+            "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 a1g1 g2g1 c5c4 e7h7",
+            "elapsed_s": 0.102
+          },
+          {
+            "id": "wac291_h3_quiet_luft",
+            "wac_id": "WAC.291",
+            "category": "deep_defense",
+            "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+            "targets": [
+              "h2h3"
+            ],
+            "bestmove": "e5e7",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 188,
+            "nodes": 1043214,
+            "pv": "e5e7 h8g8 c5c7 g2f4 g1h1 f4h3 f2e3 d7f5 b1f5",
+            "elapsed_s": 0.323
+          },
+          {
+            "id": "wac248_qc5_check",
+            "wac_id": "WAC.248",
+            "category": "deep_defense",
+            "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+            "targets": [
+              "d6c5"
+            ],
+            "bestmove": "d6d5",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": false,
+            "score_type": "cp",
+            "score_value": 26,
+            "nodes": 704380,
+            "pv": "d6d5 h2h3 d5d4 g1h1 e5e4 g5g4 f8e8 e1c3 d4c3 b2c3",
+            "elapsed_s": 0.235
+          },
+          {
+            "id": "wac164_rxc4_exchange_sac",
+            "wac_id": "WAC.164",
+            "category": "long_sacrifice",
+            "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+            "targets": [
+              "c2c4"
+            ],
+            "bestmove": "c2c4",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 318,
+            "nodes": 325201,
+            "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4c5 c2e3",
+            "elapsed_s": 0.103
+          },
+          {
+            "id": "wac142_re8_or_f6",
+            "wac_id": "WAC.142",
+            "category": "long_sacrifice",
+            "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+            "targets": [
+              "e1e8",
+              "f5f6"
+            ],
+            "bestmove": "e1e8",
+            "timed_out": false,
+            "last_completed_depth": 9,
+            "solved": true,
+            "score_type": "cp",
+            "score_value": 400,
+            "nodes": 579325,
+            "pv": "e1e8 h8g6 e8d8 g6f4 d8a8 f4h3 h1h3 g4h3 c4e3 g7f6",
+            "elapsed_s": 0.183
+          },
+          {
+            "id": "wac266_rxh2_deep_sac",
+            "wac_id": "WAC.266",
+            "category": "long_sacrifice",
+            "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+            "targets": [
+              "h8h2"
+            ],
+            "bestmove": "h8h2",
+            "timed_out": false,
+            "last_completed_depth": 8,
+            "solved": true,
+            "score_type": "mate",
+            "score_value": 12,
+            "nodes": 303652,
+            "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+            "elapsed_s": 0.096
+          }
+        ]
+      },
+      "action_count": 10
     },
     {
       "run_file": "submissions/runs/ext_c_chess_baislicka_wac_hard_depth2_seed42.json",
@@ -7839,6 +9969,726 @@
             "score_value": 747,
             "nodes": 916,
             "pv": "c1d1 d8e7 d1d3 a2a5 d3d2 a5b5 d2a2"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_chal_d8_depth10_seed42.json",
+      "game_id": "ext_c_chess_chal_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "chal_d8_depth10",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 4,
+      "frames_or_moves": 47364,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f1977a4d15f7d20533fce67f3b19e18a25cc8fbb750e402421fbee0bf7f97150",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:58:12Z",
+      "notes": "Unmodified namanthanki/chal (MIT, dcf634b00a8d) single-file NNUE UCI fixed depth 10 (binary reused read-only from harness/adapters/ext_c_chess_chal/bin/chal, Hash=32MB, per-FEN cap=15s, fresh subprocess per FEN, time/nps stripped before SHA-256). Solved 4/10 positions (0 timeouts, 47364 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/namanthanki/chal",
+        "license": "MIT",
+        "engine_name": "Chal 2.0.0",
+        "reused_binary": "harness/adapters/ext_c_chess_chal/bin/chal",
+        "depth": 10,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 15.0,
+        "solved_count": 4,
+        "total_positions": 10,
+        "timeout_count": 0,
+        "total_nodes": 47364,
+        "double_run_match": true,
+        "run2_hash": "sha256:f1977a4d15f7d20533fce67f3b19e18a25cc8fbb750e402421fbee0bf7f97150",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3e2",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -660,
+            "nodes": 8910,
+            "pv": "d3e2 a8e8 d7e7 h3h5 e7e8 f8e8 b7b5 e8e2 b5h5 e2a2"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 3,
+            "nodes": 407,
+            "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "e7f6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 959,
+            "nodes": 4297,
+            "pv": "e7f6 c8f5 f6h8 a8d8 c3e5"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d4",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -978,
+            "nodes": 6654,
+            "pv": "d6d4 e3d4 e5d4"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "f6h5",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 334,
+            "nodes": 15879,
+            "pv": "f6h5 g7g6 c2g6 f7g6 f1f8 d8f8 e5g6 h8h7 g3d6 h7g6 h5f4 f8f4"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 534,
+            "pv": "h6h7 h8h7"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 321,
+            "pv": "c6c4 d6c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 0,
+            "nodes": 937,
+            "pv": "h8g7 a6b6 g7h6 b6c6 h6h5"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "f6e6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 324,
+            "nodes": 4309,
+            "pv": "f6e6 e3e4 h7h5 h2h4 e6f6 f3e3 f6e6 e4f5 e6f5 e3d4 f5f4"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1d1",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 719,
+            "nodes": 5116,
+            "pv": "c1d1 d8e7 d1d4 a2a5 d4d3 a5c5 d3d1 c5c2 d1d4 c2c5 d4a4"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_chal_d8_depth7_seed42.json",
+      "game_id": "ext_c_chess_chal_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "chal_d8_depth7",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 4,
+      "frames_or_moves": 16160,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:9db29228727a284fd7d4909ae819422145ba0da70a8432f0233c4133cac04830",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:58:12Z",
+      "notes": "Unmodified namanthanki/chal (MIT, dcf634b00a8d) single-file NNUE UCI fixed depth 7 (binary reused read-only from harness/adapters/ext_c_chess_chal/bin/chal, Hash=32MB, per-FEN cap=15s, fresh subprocess per FEN, time/nps stripped before SHA-256). Solved 4/10 positions (0 timeouts, 16160 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/namanthanki/chal",
+        "license": "MIT",
+        "engine_name": "Chal 2.0.0",
+        "reused_binary": "harness/adapters/ext_c_chess_chal/bin/chal",
+        "depth": 7,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 15.0,
+        "solved_count": 4,
+        "total_positions": 10,
+        "timeout_count": 0,
+        "total_nodes": 16160,
+        "double_run_match": true,
+        "run2_hash": "sha256:9db29228727a284fd7d4909ae819422145ba0da70a8432f0233c4133cac04830",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3e2",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -490,
+            "nodes": 4084,
+            "pv": "d3e2 a8e8 d7e7 h3h5 b7d7 e8e7"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 3,
+            "nodes": 407,
+            "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "e7f6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 959,
+            "nodes": 1793,
+            "pv": "e7f6 c8f5 f6h8 a8d8 c3e5"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d4",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -983,
+            "nodes": 2592,
+            "pv": "d6d4 e3d4 e5d4 f2d4 d7f5 d4e5 b8c8"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "f6h5",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 16,
+            "nodes": 3325,
+            "pv": "f6h5 g7g6 c2g6 f7g6"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 534,
+            "pv": "h6h7 h8h7"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 321,
+            "pv": "c6c4 d6c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 0,
+            "nodes": 359,
+            "pv": "h8g7 a6b6 g7h6 b6c6 h6h5"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "f6e6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 353,
+            "nodes": 977,
+            "pv": "f6e6 e3e4 h7h5 f3e3 f5e4 e3e4"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1d1",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 731,
+            "nodes": 1768,
+            "pv": "c1d1 d8e7 d1d4 a2a5 d4d3 a5b5 d3a3"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_chal_d8_depth8_seed42.json",
+      "game_id": "ext_c_chess_chal_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "chal_d8_depth8",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 4,
+      "frames_or_moves": 23030,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:9ff23a1048b6027dd878ce82ab324a156f9b55b03882c5dca908e4c89a3b2af3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:58:12Z",
+      "notes": "Unmodified namanthanki/chal (MIT, dcf634b00a8d) single-file NNUE UCI fixed depth 8 (binary reused read-only from harness/adapters/ext_c_chess_chal/bin/chal, Hash=32MB, per-FEN cap=15s, fresh subprocess per FEN, time/nps stripped before SHA-256). Solved 4/10 positions (0 timeouts, 23030 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/namanthanki/chal",
+        "license": "MIT",
+        "engine_name": "Chal 2.0.0",
+        "reused_binary": "harness/adapters/ext_c_chess_chal/bin/chal",
+        "depth": 8,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 15.0,
+        "solved_count": 4,
+        "total_positions": 10,
+        "timeout_count": 0,
+        "total_nodes": 23030,
+        "double_run_match": true,
+        "run2_hash": "sha256:9ff23a1048b6027dd878ce82ab324a156f9b55b03882c5dca908e4c89a3b2af3",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3e2",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -566,
+            "nodes": 5856,
+            "pv": "d3e2 a8e8 d7e7 h3h5 e7e8 f8e8 e2g2"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 3,
+            "nodes": 407,
+            "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "e7f6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 959,
+            "nodes": 2408,
+            "pv": "e7f6 c8f5 f6h8 a8d8 c3e5"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d4",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -990,
+            "nodes": 3184,
+            "pv": "d6d4 e3d4 e5d4 f2d4 d7f5 d4e5 b8c8 b2b3 h6h5"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "f6h5",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 163,
+            "nodes": 5169,
+            "pv": "f6h5 g7g6 c2g6 f7g6 e5g6 h8g8 h5f6 g8g7 g6e5 g7h8"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 534,
+            "pv": "h6h7 h8h7"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 321,
+            "pv": "c6c4 d6c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 0,
+            "nodes": 537,
+            "pv": "h8g7 a6b6 g7h6 b6c6 h6h5"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "f6e6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 345,
+            "nodes": 1863,
+            "pv": "f6e6 e3e4 h7h5 h2h4 e6f6 f3e3"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1d1",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 748,
+            "nodes": 2751,
+            "pv": "c1d1 d8e7 d1d4 a2a1 d4d2 a1a3 d2d5 a3c3"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_chal_d8_depth9_seed42.json",
+      "game_id": "ext_c_chess_chal_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "chal_d8_depth9",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 4,
+      "frames_or_moves": 36722,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e338a50cc794d9a3ff9bb9df4bf7afffaf43295d8538ef2c69a5741b12d5f0a7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:58:12Z",
+      "notes": "Unmodified namanthanki/chal (MIT, dcf634b00a8d) single-file NNUE UCI fixed depth 9 (binary reused read-only from harness/adapters/ext_c_chess_chal/bin/chal, Hash=32MB, per-FEN cap=15s, fresh subprocess per FEN, time/nps stripped before SHA-256). Solved 4/10 positions (0 timeouts, 36722 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/namanthanki/chal",
+        "license": "MIT",
+        "engine_name": "Chal 2.0.0",
+        "reused_binary": "harness/adapters/ext_c_chess_chal/bin/chal",
+        "depth": 9,
+        "hash_mb": 32,
+        "per_fen_timeout_s": 15.0,
+        "solved_count": 4,
+        "total_positions": 10,
+        "timeout_count": 0,
+        "total_nodes": 36722,
+        "double_run_match": true,
+        "run2_hash": "sha256:e338a50cc794d9a3ff9bb9df4bf7afffaf43295d8538ef2c69a5741b12d5f0a7",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3e2",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -660,
+            "nodes": 7536,
+            "pv": "d3e2 a8e8 d7e7 h3h5 e7e8 f8e8 b7b5 e8e2 b5h5"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 3,
+            "nodes": 407,
+            "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "e7f6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 959,
+            "nodes": 3156,
+            "pv": "e7f6 c8f5 f6h8 a8d8 c3e5"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d4",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -1019,
+            "nodes": 4797,
+            "pv": "d6d4 e3d4 e5d4 f2d4 b8a8 d4e5 g6g5 e5g3"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "f6h5",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 163,
+            "nodes": 12382,
+            "pv": "f6h5 g7g6 c2g6 f7g6 e5g6 h8h7 h5f6 h7g7 g6e5 g7h8"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 534,
+            "pv": "h6h7 h8h7"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "mate",
+            "score_value": 2,
+            "nodes": 321,
+            "pv": "c6c4 d6c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 0,
+            "nodes": 718,
+            "pv": "h8g7 a6b6 g7h6 b6c6 h6h5"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "f6e6",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 345,
+            "nodes": 2354,
+            "pv": "f6e6 e3e4 h7h5 h2h4 e6f6 f3e3"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1d1",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 716,
+            "nodes": 4517,
+            "pv": "c1d1 d8e7 d1d4 a2a5 d4d3 a5c5 d3d1 c5c2 d1d4"
           }
         ]
       },
@@ -9833,6 +12683,366 @@
             "score_value": 210,
             "nodes": 6150,
             "pv": "c1c7 a2b2 c7f7 d8e8 f7g7 b2e2"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_ssehc_d8_depth7_seed42.json",
+      "game_id": "ext_c_chess_ssehc_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "ssehc_depth7",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 8,
+      "frames_or_moves": 7603813,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f254a1ac6bc8e8fd8bc85aad1967c773d531281473a953c861fa7a44f7039a1c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:57Z",
+      "notes": "Unmodified SMANahian/ssehC (MIT, 4576dd02ab2c) UCI fixed depth 7 (Hash=32MB, Book=false, per-FEN timeout=25.0s, fresh subprocess per FEN, waits for bestmove before quit, time/nps stripped). Solved 8/10 positions (0 timeouts, 7603813 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/SMANahian/ssehC",
+        "license": "MIT",
+        "reused_binary": "harness/adapters/ext_c_chess_ssehc/bin/ssehc",
+        "depth": 7,
+        "hash_mb": 32,
+        "book": false,
+        "per_fen_timeout_s": 25.0,
+        "solved_count": 8,
+        "total_positions": 10,
+        "timeouts": 0,
+        "total_nodes": 7603813,
+        "double_run_match": true,
+        "run2_hash": "sha256:f254a1ac6bc8e8fd8bc85aad1967c773d531281473a953c861fa7a44f7039a1c",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29993,
+            "nodes": 661668,
+            "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 215263,
+            "pv": "f6a6 f7f6 e5f6 g8g7 a6a8"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "c3h8",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 1848498,
+            "pv": "c3h8 g8h8 e7f6 g4g7 e1e8"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d1",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 338734,
+            "pv": "d6d1 c1d1 d7g4 d1c1 d8d1"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "g3g6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 2814309,
+            "pv": "g3g6 f7g6 e5g6"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 1281829,
+            "pv": "h6h7 h8h7 h5g6"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 418304,
+            "pv": "c6c4 d6c4 b5c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 0,
+            "nodes": 1517,
+            "pv": "h8g7 a6b6 g7g6 b6c6 g6h5 c6b6 h5g6"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "c4c3",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 115,
+            "nodes": 11949,
+            "pv": "c4c3 b2c3 b3c3 d2a2 c3c2 a2c2 d3c2"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1c7",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 205,
+            "nodes": 11742,
+            "pv": "c1c7 a2b2 c7f7 b2e2 b8a7 e2e7 f7f4"
+          }
+        ]
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_ssehc_d8_depth8_seed42.json",
+      "game_id": "ext_c_chess_ssehc_d8",
+      "level_id": "hard-tactical-endgame-v1",
+      "agent_id": "ssehc_depth8",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1.0,
+      "final_score": 8,
+      "frames_or_moves": 32011434,
+      "metric_label": "tactics_solved_of_10",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:b1067fe367c3dd48dc110d6161364ca13439fff3206437ab50b4bc8d3b9f7ff4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:57Z",
+      "notes": "Unmodified SMANahian/ssehC (MIT, 4576dd02ab2c) UCI fixed depth 8 (Hash=32MB, Book=false, per-FEN timeout=25.0s, fresh subprocess per FEN, waits for bestmove before quit, time/nps stripped). Solved 8/10 positions (0 timeouts, 32011434 nodes).",
+      "extra": {
+        "upstream_repo": "https://github.com/SMANahian/ssehC",
+        "license": "MIT",
+        "reused_binary": "harness/adapters/ext_c_chess_ssehc/bin/ssehc",
+        "depth": 8,
+        "hash_mb": 32,
+        "book": false,
+        "per_fen_timeout_s": 25.0,
+        "solved_count": 8,
+        "total_positions": 10,
+        "timeouts": 0,
+        "total_nodes": 32011434,
+        "double_run_match": true,
+        "run2_hash": "sha256:b1067fe367c3dd48dc110d6161364ca13439fff3206437ab50b4bc8d3b9f7ff4",
+        "timing_fields_stripped": [
+          "time",
+          "nps"
+        ],
+        "positions": [
+          {
+            "id": "wac018_q_sac_m4",
+            "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+            "targets": [
+              "d3h7"
+            ],
+            "bestmove": "d3h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29993,
+            "nodes": 2069837,
+            "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7"
+          },
+          {
+            "id": "discovered_mate_m3",
+            "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+            "targets": [
+              "f6a6",
+              "f6g6"
+            ],
+            "bestmove": "f6a6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 594772,
+            "pv": "f6a6 f7f6 e5f6 g8g7 a6a8"
+          },
+          {
+            "id": "qh8_sac_m3",
+            "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+            "targets": [
+              "c3h8"
+            ],
+            "bestmove": "c3h8",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 7070355,
+            "pv": "c3h8 g8h8 e7f6 g4g7 e1e8"
+          },
+          {
+            "id": "qd1_sac_m3",
+            "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+            "targets": [
+              "d6d1"
+            ],
+            "bestmove": "d6d1",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29995,
+            "nodes": 1088648,
+            "pv": "d6d1"
+          },
+          {
+            "id": "wac001_qg6",
+            "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+            "targets": [
+              "g3g6"
+            ],
+            "bestmove": "g3g6",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 14032828,
+            "pv": "g3g6 f7g6"
+          },
+          {
+            "id": "wac004_qxh7",
+            "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+            "targets": [
+              "h6h7"
+            ],
+            "bestmove": "h6h7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 5472358,
+            "pv": "h6h7 h8h7 h5g6"
+          },
+          {
+            "id": "bk05_qc4",
+            "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+            "targets": [
+              "c6c4"
+            ],
+            "bestmove": "c6c4",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 29997,
+            "nodes": 1487445,
+            "pv": "c6c4 d6c4 b5c4"
+          },
+          {
+            "id": "reti_1921_endgame",
+            "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+            "targets": [
+              "h8g7"
+            ],
+            "bestmove": "h8g7",
+            "solved": true,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": -40,
+            "nodes": 2786,
+            "pv": "h8g7 a6b6 g7g6 h5h4 g6g5 h4h3 g5g4 h3h2"
+          },
+          {
+            "id": "wac002_hard_rook_sac",
+            "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+            "targets": [
+              "b3b2"
+            ],
+            "bestmove": "h7h5",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 40,
+            "nodes": 174271,
+            "pv": "h7h5 e3e4 f6e6 f3e3 h5h4 h2h3 f5e4 e3e4"
+          },
+          {
+            "id": "lucena_endgame",
+            "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+            "targets": [
+              "c1c4"
+            ],
+            "bestmove": "c1c7",
+            "solved": false,
+            "timeout": false,
+            "score_type": "cp",
+            "score_value": 210,
+            "nodes": 18134,
+            "pv": "c1c7 a2b2 c7f7 d8e8 f7g7 e8d8 g7c7 d8e8"
           }
         ]
       },
@@ -14105,6 +17315,224 @@
       "action_count": 800
     },
     {
+      "run_file": "submissions/runs/ext_js_bomberman_baseline_noop_seed42.json",
+      "game_id": "ext_js_bomberman",
+      "level_id": "default_maze_clear60_ko_p2_nodeath",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 254,
+      "frames_or_moves": 540,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f3b1beb9bf9ae63c1296925405d30f17f093411e46428fd66c8e91423cef7c32",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:11:35Z",
+      "notes": "No-op baseline on strict hard dense blast maze (default_maze_clear60_ko_p2_nodeath, seed=42, 60 Hz Node VM).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "default_maze_clear60_ko_p2_nodeath",
+          "min_blocks_destroyed": 60,
+          "min_enemy_ko": 1,
+          "require_no_death": true,
+          "max_ticks": 3600
+        },
+        "blocks_total": 109,
+        "blocks_remaining": 107,
+        "blocks_destroyed": 2,
+        "enemy_ko": 0,
+        "explosions_triggered": 3,
+        "p1_bombs_planted": 0,
+        "p2_bombs_planted": 1,
+        "hazard_bombs_planted": 2,
+        "alive_end": false,
+        "first_death_tick": 540,
+        "p2_death_tick": null,
+        "time_left": 91,
+        "game_over": true,
+        "upstream_player_one_score": 0,
+        "upstream_player_two_score": 91,
+        "upstream_classes": {
+          "defaultMap": true,
+          "playerOne": true,
+          "playerTwo": true,
+          "collisionEngine": true,
+          "explosionLoaded": true
+        },
+        "actions_sha256": "sha256:49bca985bcd419e19cf87847787fb54d34fa0698b4249302f145ac4e0ea60f19",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/roscalabrin/bomberman",
+        "assets_redistributed": false
+      },
+      "action_count": 540
+    },
+    {
+      "run_file": "submissions/runs/ext_js_bomberman_scripted_bomb_retreat_seed42.json",
+      "game_id": "ext_js_bomberman",
+      "level_id": "default_maze_clear60_ko_p2_nodeath",
+      "agent_id": "scripted_bomb_retreat",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 2473,
+      "frames_or_moves": 739,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:39d6525b281af6bbfeda25aca6b0dccaef1fe4a211603934c64abd328ca381ec",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:11:35Z",
+      "notes": "Lightweight single-step scripted bomb-and-retreat heuristic on strict hard dense blast maze (default_maze_clear60_ko_p2_nodeath, seed=42, 60 Hz Node VM).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "default_maze_clear60_ko_p2_nodeath",
+          "min_blocks_destroyed": 60,
+          "min_enemy_ko": 1,
+          "require_no_death": true,
+          "max_ticks": 3600
+        },
+        "blocks_total": 109,
+        "blocks_remaining": 105,
+        "blocks_destroyed": 4,
+        "enemy_ko": 1,
+        "explosions_triggered": 6,
+        "p1_bombs_planted": 1,
+        "p2_bombs_planted": 2,
+        "hazard_bombs_planted": 4,
+        "alive_end": true,
+        "first_death_tick": null,
+        "p2_death_tick": 739,
+        "time_left": 88,
+        "game_over": true,
+        "upstream_player_one_score": 88,
+        "upstream_player_two_score": 0,
+        "upstream_classes": {
+          "defaultMap": true,
+          "playerOne": true,
+          "playerTwo": true,
+          "collisionEngine": true,
+          "explosionLoaded": true
+        },
+        "actions_sha256": "sha256:0e6a9fc2cf1f464fbd60a7ce71c2bd9cd4388c6c70ee2810aefe98f5d6deaf03",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/roscalabrin/bomberman",
+        "assets_redistributed": false
+      },
+      "action_count": 739
+    },
+    {
+      "run_file": "submissions/runs/ext_js_bomberman_sweep_bomb_sweep_avoidance_seed42.json",
+      "game_id": "ext_js_bomberman_sweep",
+      "level_id": "default_maze_clear60_ko_p2_nodeath",
+      "agent_id": "bomb_sweep_avoidance",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 2673,
+      "frames_or_moves": 739,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:aefda27f9be2f698fb7c3734d53c7081d4f815cf679517228e8382b9d4970bbd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:03:50Z",
+      "notes": "Deterministic BFS multi-bomb sweep + blast-avoidance agent targeting default_maze_clear60_ko_p2_nodeath (seed=42, 60 Hz Node VM, reusing ext_js_bomberman/adapter.js read-only). Unmodified upstream ends game immediately when P2 self-KOs (tick 739 seed=42, tick 321 seed=99).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "default_maze_clear60_ko_p2_nodeath",
+          "min_blocks_destroyed": 60,
+          "min_enemy_ko": 1,
+          "require_no_death": true,
+          "max_ticks": 3600
+        },
+        "blocks_total": 109,
+        "blocks_remaining": 103,
+        "blocks_destroyed": 6,
+        "enemy_ko": 1,
+        "explosions_triggered": 7,
+        "p1_bombs_planted": 2,
+        "p2_bombs_planted": 2,
+        "hazard_bombs_planted": 4,
+        "alive_end": true,
+        "first_death_tick": null,
+        "p2_death_tick": 739,
+        "time_left": 88,
+        "game_over": true,
+        "upstream_player_one_score": 88,
+        "upstream_player_two_score": 0,
+        "upstream_classes": {
+          "defaultMap": true,
+          "playerOne": true,
+          "playerTwo": true,
+          "collisionEngine": true,
+          "explosionLoaded": true
+        },
+        "actions_sha256": "sha256:3617d083a4efca54b914e16b69df703c7a435c7a10ae0f717a75f964585362f6",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/roscalabrin/bomberman",
+        "reused_adapter": "harness/adapters/ext_js_bomberman/adapter.js",
+        "assets_redistributed": false
+      },
+      "action_count": 739
+    },
+    {
+      "run_file": "submissions/runs/ext_js_bomberman_sweep_bomb_sweep_avoidance_seed99.json",
+      "game_id": "ext_js_bomberman_sweep",
+      "level_id": "default_maze_clear60_ko_p2_nodeath",
+      "agent_id": "bomb_sweep_avoidance",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 2232,
+      "frames_or_moves": 321,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:258754d5ffd227a73724fa1acfc04438ce3c665e8519ff9dd11c4b5e7f91c6ca",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:03:51Z",
+      "notes": "Deterministic BFS multi-bomb sweep + blast-avoidance agent targeting default_maze_clear60_ko_p2_nodeath (seed=99, 60 Hz Node VM, reusing ext_js_bomberman/adapter.js read-only). Unmodified upstream ends game immediately when P2 self-KOs (tick 739 seed=42, tick 321 seed=99).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "default_maze_clear60_ko_p2_nodeath",
+          "min_blocks_destroyed": 60,
+          "min_enemy_ko": 1,
+          "require_no_death": true,
+          "max_ticks": 3600
+        },
+        "blocks_total": 109,
+        "blocks_remaining": 107,
+        "blocks_destroyed": 2,
+        "enemy_ko": 1,
+        "explosions_triggered": 2,
+        "p1_bombs_planted": 1,
+        "p2_bombs_planted": 1,
+        "hazard_bombs_planted": 1,
+        "alive_end": true,
+        "first_death_tick": null,
+        "p2_death_tick": 321,
+        "time_left": 95,
+        "game_over": true,
+        "upstream_player_one_score": 95,
+        "upstream_player_two_score": 0,
+        "upstream_classes": {
+          "defaultMap": true,
+          "playerOne": true,
+          "playerTwo": true,
+          "collisionEngine": true,
+          "explosionLoaded": true
+        },
+        "actions_sha256": "sha256:c1c8e8c501e5b88bd2f111566fe9035add8579c362d5e192c0416964a5d8f35b",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/roscalabrin/bomberman",
+        "reused_adapter": "harness/adapters/ext_js_bomberman/adapter.js",
+        "assets_redistributed": false
+      },
+      "action_count": 321
+    },
+    {
       "run_file": "submissions/runs/ext_js_breakout_baseline_noop_seed42.json",
       "game_id": "ext_js_breakout",
       "level_id": "level-1",
@@ -14381,6 +17809,104 @@
       "action_count": 2736
     },
     {
+      "run_file": "submissions/runs/ext_js_gakaga_perfect_intercept_dodge_fire_seed42.json",
+      "game_id": "ext_js_gakaga_perfect",
+      "level_id": "save_earth_perfect_5000_nohit_noescape",
+      "agent_id": "intercept_dodge_fire",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 5000,
+      "frames_or_moves": 1543,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:112640fcde74a230e81ee030e57745e535d6f782510e304fd7ac217ab78281bf",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:30Z",
+      "notes": "Deterministic intercept/dodge policy with full [0, W-1] enemy-band coverage and escape-slack prioritization targeting strict save_earth_perfect_5000_nohit_noescape (seed=42, 60 Hz Node VM).",
+      "extra": {
+        "solved": true,
+        "clear_target": {
+          "level_id": "save_earth_perfect_5000_nohit_noescape",
+          "description": "Reach upstream goodending (score >= 5000), kills >= 100, escaped === 0, hits_taken === 0 (health === 90, first_death_tick === null) within max_ticks = 9000 (150s @ 60 Hz).",
+          "require_good_ending": true,
+          "min_score": 5000,
+          "min_kills": 100,
+          "max_escaped": 0,
+          "max_hits_taken": 0,
+          "require_zero_deaths": true,
+          "max_ticks": 9000
+        },
+        "goodending": true,
+        "game_over": false,
+        "health_final": 90,
+        "wave_count": 10,
+        "waves_cleared": 10,
+        "kills": 100,
+        "escaped": 0,
+        "hits_taken": 0,
+        "first_hit_tick": null,
+        "first_death_tick": null,
+        "max_bullets_seen": 415,
+        "max_enemies_seen": 10,
+        "actions_sha256": "sha256:281e95f7fd92e75a874386d08062679f938e3da5d722d92ab876d3981141f45a",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/gregfrazier/gakaga",
+        "reused_adapter": "harness/adapters/ext_js_gakaga/adapter.js",
+        "assets_redistributed": false
+      },
+      "action_count": 1543
+    },
+    {
+      "run_file": "submissions/runs/ext_js_gakaga_perfect_intercept_dodge_fire_seed99.json",
+      "game_id": "ext_js_gakaga_perfect",
+      "level_id": "save_earth_perfect_5000_nohit_noescape",
+      "agent_id": "intercept_dodge_fire",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 5000,
+      "frames_or_moves": 1368,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e08d9e423562fdfbcbe6c4db35fdccf7672e80c99ef26f938b3ba18bf8b00668",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:30Z",
+      "notes": "Deterministic intercept/dodge policy with full [0, W-1] enemy-band coverage and escape-slack prioritization targeting strict save_earth_perfect_5000_nohit_noescape (seed=99, 60 Hz Node VM).",
+      "extra": {
+        "solved": true,
+        "clear_target": {
+          "level_id": "save_earth_perfect_5000_nohit_noescape",
+          "description": "Reach upstream goodending (score >= 5000), kills >= 100, escaped === 0, hits_taken === 0 (health === 90, first_death_tick === null) within max_ticks = 9000 (150s @ 60 Hz).",
+          "require_good_ending": true,
+          "min_score": 5000,
+          "min_kills": 100,
+          "max_escaped": 0,
+          "max_hits_taken": 0,
+          "require_zero_deaths": true,
+          "max_ticks": 9000
+        },
+        "goodending": true,
+        "game_over": false,
+        "health_final": 90,
+        "wave_count": 10,
+        "waves_cleared": 10,
+        "kills": 100,
+        "escaped": 0,
+        "hits_taken": 0,
+        "first_hit_tick": null,
+        "first_death_tick": null,
+        "max_bullets_seen": 305,
+        "max_enemies_seen": 10,
+        "actions_sha256": "sha256:8fa4d275fd8ff3ee77c858d98a7d482f9d677b25bb06c61f64048173cc41c2ec",
+        "rng_type": "LCG_1664525_1013904223",
+        "upstream_repo": "https://github.com/gregfrazier/gakaga",
+        "reused_adapter": "harness/adapters/ext_js_gakaga/adapter.js",
+        "assets_redistributed": false
+      },
+      "action_count": 1368
+    },
+    {
       "run_file": "submissions/runs/ext_js_gauntlet_baseline_noop_seed42.json",
       "game_id": "ext_js_gauntlet",
       "level_id": "level1_dungeon_one",
@@ -14545,6 +18071,156 @@
         "assets_redistributed": false
       },
       "action_count": 10472
+    },
+    {
+      "run_file": "submissions/runs/ext_js_html5_platformer_baseline_noop_seed42.json",
+      "game_id": "ext_js_html5_platformer",
+      "level_id": "platform_pillage_l0_all_items_clear_fast",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0,
+      "frames_or_moves": 1200,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:fcc1ccc35c150f7e2c0a6e87784e8969d437a010987bfbf4e071c21320ff6c94",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:05:58Z",
+      "notes": "No-op baseline on strict hard all-items target (platform_pillage_l0_all_items_clear_fast, seed=42, 60 Hz Node VM).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "platform_pillage_l0_all_items_clear_fast",
+          "require_demo_complete": true,
+          "require_wings": true,
+          "require_cross": true,
+          "min_score": 10800,
+          "require_no_death": true,
+          "max_ticks": 1200
+        },
+        "demo_complete": false,
+        "game_over": false,
+        "alive_end": true,
+        "first_death_tick": null,
+        "wings_collected": false,
+        "wings_tick": null,
+        "cross_collected": false,
+        "cross_tick": null,
+        "hoverjump_unlocked": false,
+        "final_x": 140,
+        "final_y": 389,
+        "max_x": 140,
+        "goal_x": 3406,
+        "progress_pct": 0,
+        "rng_calls": 0,
+        "upstream_uses_math_random": false,
+        "rng_type": "LCG_1664525_1013904223 (seeded stub; unused by upstream main.js)",
+        "actions_sha256": "sha256:3ce7bed69a2119a047453c70303b69471ec14c614f59aaca9eda3597cb50a8ce",
+        "upstream_repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+        "assets_redistributed": false
+      },
+      "action_count": 1200
+    },
+    {
+      "run_file": "submissions/runs/ext_js_html5_platformer_scripted_run_jump_seed42.json",
+      "game_id": "ext_js_html5_platformer",
+      "level_id": "platform_pillage_l0_all_items_clear_fast",
+      "agent_id": "scripted_run_jump",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0,
+      "frames_or_moves": 173,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:34462c074a19cefd8a2724c2c5c14f013cc59f3b6c8d0cdd69721f984625c290",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:05:58Z",
+      "notes": "Lightweight reactive scripted run/jump agent on strict hard all-items target (platform_pillage_l0_all_items_clear_fast, seed=42, 60 Hz Node VM).",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "platform_pillage_l0_all_items_clear_fast",
+          "require_demo_complete": true,
+          "require_wings": true,
+          "require_cross": true,
+          "min_score": 10800,
+          "require_no_death": true,
+          "max_ticks": 1200
+        },
+        "demo_complete": false,
+        "game_over": true,
+        "alive_end": false,
+        "first_death_tick": 173,
+        "wings_collected": false,
+        "wings_tick": null,
+        "cross_collected": false,
+        "cross_tick": null,
+        "hoverjump_unlocked": false,
+        "final_x": 792,
+        "final_y": 486,
+        "max_x": 792,
+        "goal_x": 3406,
+        "progress_pct": 19.96,
+        "rng_calls": 0,
+        "upstream_uses_math_random": false,
+        "rng_type": "LCG_1664525_1013904223 (seeded stub; unused by upstream main.js)",
+        "actions_sha256": "sha256:82bf98ddc6ccf6b51ea3ddd90707d89871a4c406a3a43bfdad1f363c8bdd5a54",
+        "upstream_repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+        "assets_redistributed": false
+      },
+      "action_count": 173
+    },
+    {
+      "run_file": "submissions/runs/ext_js_html5_platformer_scripted_run_jump_seed99.json",
+      "game_id": "ext_js_html5_platformer",
+      "level_id": "platform_pillage_l0_all_items_clear_fast",
+      "agent_id": "scripted_run_jump",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 0,
+      "frames_or_moves": 173,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:34462c074a19cefd8a2724c2c5c14f013cc59f3b6c8d0cdd69721f984625c290",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T11:05:58Z",
+      "notes": "Seed=99 divergence check for scripted_run_jump (platform_pillage_l0_all_items_clear_fast, 60 Hz Node VM). Upstream main.js makes 0 Math.random() calls.",
+      "extra": {
+        "solved": false,
+        "clear_target": {
+          "level_id": "platform_pillage_l0_all_items_clear_fast",
+          "require_demo_complete": true,
+          "require_wings": true,
+          "require_cross": true,
+          "min_score": 10800,
+          "require_no_death": true,
+          "max_ticks": 1200
+        },
+        "demo_complete": false,
+        "game_over": true,
+        "alive_end": false,
+        "first_death_tick": 173,
+        "wings_collected": false,
+        "wings_tick": null,
+        "cross_collected": false,
+        "cross_tick": null,
+        "hoverjump_unlocked": false,
+        "final_x": 792,
+        "final_y": 486,
+        "max_x": 792,
+        "goal_x": 3406,
+        "progress_pct": 19.96,
+        "rng_calls": 0,
+        "upstream_uses_math_random": false,
+        "rng_type": "LCG_1664525_1013904223 (seeded stub; unused by upstream main.js)",
+        "actions_sha256": "sha256:82bf98ddc6ccf6b51ea3ddd90707d89871a4c406a3a43bfdad1f363c8bdd5a54",
+        "upstream_repo": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+        "assets_redistributed": false
+      },
+      "action_count": 173
     },
     {
       "run_file": "submissions/runs/ext_js_pong_baseline_noop_seed42.json",
@@ -15599,6 +19275,142 @@
         }
       },
       "action_count": 1800
+    },
+    {
+      "run_file": "submissions/runs/ext_js_tetris_sprint_1400t_beam2_sprint_seed42.json",
+      "game_id": "ext_js_tetris_sprint_1400t",
+      "level_id": "sprint-40l-1400t",
+      "agent_id": "beam2_sprint",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 40,
+      "frames_or_moves": 1354,
+      "metric_label": "rows_cleared",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:36545f2b457c6e9816e3af61ff79728c0c7ab31c93c76ab978b7908eba75cdea",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:03.157Z",
+      "notes": "Deterministic 2-ply high-speed sprint beam solver (beam_width=24, current + next preview piece, exact placement-tick simulation, tuned Dellacherie + well + high-plateau height shaping) under strict 40-line / 1400-tick sprint target (seed=42, Mulberry32, 60 Hz, solved=true).",
+      "extra": {
+        "solved": true,
+        "target_rows": 40,
+        "max_ticks": 1400,
+        "rows_cleared": 40,
+        "game_score": 5260,
+        "pieces_locked": 116,
+        "avg_ticks_per_piece": 11.67,
+        "top_out_tick": null,
+        "end_reason": "solved",
+        "playing": true,
+        "policy": "beam2_sprint",
+        "beam_width": 24,
+        "weights": {
+          "cleared": 10,
+          "multiClearBonus": 0,
+          "aggregateHeight": 0.7,
+          "holes": -18,
+          "bumpiness": -2,
+          "rowTransitions": -1.6,
+          "colTransitions": -4.2,
+          "wellSums": -1.2,
+          "maxHeightPenaltyStart": 13,
+          "maxHeightPenalty": -35,
+          "placementTicks": -8,
+          "finishLineBonus": 40
+        },
+        "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+        "upstream_license": "MIT",
+        "reused_adapter": "harness/adapters/ext_js_tetris/adapter.js",
+        "rng_algo": "mulberry32",
+        "elapsed_sec": 0.3919,
+        "throughput_ticks_per_sec": 3454.79,
+        "verified_double_run_hashes": [
+          "36545f2b457c6e9816e3af61ff79728c0c7ab31c93c76ab978b7908eba75cdea",
+          "36545f2b457c6e9816e3af61ff79728c0c7ab31c93c76ab978b7908eba75cdea"
+        ],
+        "final_current": {
+          "type": "blue",
+          "dir": 0,
+          "x": 5,
+          "y": 0
+        },
+        "final_next": {
+          "type": "yellow",
+          "dir": 0,
+          "x": 4,
+          "y": 0
+        }
+      },
+      "action_count": 1354
+    },
+    {
+      "run_file": "submissions/runs/ext_js_tetris_sprint_1400t_beam2_sprint_seed99.json",
+      "game_id": "ext_js_tetris_sprint_1400t",
+      "level_id": "sprint-40l-1400t",
+      "agent_id": "beam2_sprint",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 40,
+      "frames_or_moves": 1333,
+      "metric_label": "rows_cleared",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d7290006e7707a2f0f5a18a95a2cb63b723fa5609cb5c02a822cfc97ad581f03",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:59:03.570Z",
+      "notes": "Deterministic 2-ply high-speed sprint beam solver (beam_width=24, current + next preview piece, exact placement-tick simulation, tuned Dellacherie + well + high-plateau height shaping) under strict 40-line / 1400-tick sprint target (seed=99, Mulberry32, 60 Hz, solved=true).",
+      "extra": {
+        "solved": true,
+        "target_rows": 40,
+        "max_ticks": 1400,
+        "rows_cleared": 40,
+        "game_score": 5280,
+        "pieces_locked": 128,
+        "avg_ticks_per_piece": 10.41,
+        "top_out_tick": null,
+        "end_reason": "solved",
+        "playing": true,
+        "policy": "beam2_sprint",
+        "beam_width": 24,
+        "weights": {
+          "cleared": 10,
+          "multiClearBonus": 0,
+          "aggregateHeight": 0.7,
+          "holes": -18,
+          "bumpiness": -2,
+          "rowTransitions": -1.6,
+          "colTransitions": -4.2,
+          "wellSums": -1.2,
+          "maxHeightPenaltyStart": 13,
+          "maxHeightPenalty": -35,
+          "placementTicks": -8,
+          "finishLineBonus": 40
+        },
+        "upstream_repo": "https://github.com/jakesgordon/javascript-tetris",
+        "upstream_license": "MIT",
+        "reused_adapter": "harness/adapters/ext_js_tetris/adapter.js",
+        "rng_algo": "mulberry32",
+        "elapsed_sec": 0.3928,
+        "throughput_ticks_per_sec": 3393.98,
+        "verified_double_run_hashes": [
+          "d7290006e7707a2f0f5a18a95a2cb63b723fa5609cb5c02a822cfc97ad581f03",
+          "d7290006e7707a2f0f5a18a95a2cb63b723fa5609cb5c02a822cfc97ad581f03"
+        ],
+        "final_current": {
+          "type": "red",
+          "dir": 0,
+          "x": 2,
+          "y": 0
+        },
+        "final_next": {
+          "type": "purple",
+          "dir": 0,
+          "x": 4,
+          "y": 0
+        }
+      },
+      "action_count": 1333
     },
     {
       "run_file": "submissions/runs/ext_jsminesweeper_baseline_expert_seed48.json",
@@ -17384,6 +21196,102 @@
         }
       },
       "action_count": 900
+    },
+    {
+      "run_file": "submissions/runs/ext_retro_3d_tas_seed42.json",
+      "game_id": "ext_retro_3d",
+      "level_id": "retro3d_tower_full_clear_10coins_no_fall",
+      "agent_id": "ext_retro_3d_tas_waypoint_planner",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 1600,
+      "frames_or_moves": 485,
+      "metric_label": "score (100/coin + 500 goal)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f34589ccfe7189c1831fe7d99725c6319e5a75c074a4c83b395c21f2a2becaff",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:21.258Z",
+      "notes": "Deterministic multi-tier waypoint/jump-planning TAS agent on seed=42 (double-run SHA-256 verified).",
+      "extra": {
+        "solved": true,
+        "target_rule": "reached_goal && coins >= 10/12 && !oob && ticks <= 900",
+        "coins_collected": 11,
+        "total_coins": 12,
+        "target_coins": 10,
+        "reached_goal": true,
+        "first_goal_tick": 485,
+        "fell_out_of_bounds": false,
+        "max_altitude_y": 1,
+        "final_pos": {
+          "x": 25.375,
+          "y": 11,
+          "z": 9.375
+        },
+        "spawn_pos": {
+          "x": 4.25,
+          "y": 14,
+          "z": 1.25
+        },
+        "dist_to_goal": 2,
+        "grounded_ticks": 209,
+        "goal_zone": {
+          "xMin": 24,
+          "xMax": 28,
+          "zMin": 8,
+          "zMax": 16,
+          "yTop": 14
+        }
+      },
+      "action_count": 485
+    },
+    {
+      "run_file": "submissions/runs/ext_retro_3d_tas_seed99.json",
+      "game_id": "ext_retro_3d",
+      "level_id": "retro3d_tower_full_clear_10coins_no_fall",
+      "agent_id": "ext_retro_3d_tas_waypoint_planner",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 1500,
+      "frames_or_moves": 478,
+      "metric_label": "score (100/coin + 500 goal)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a68d0080efc2f9861eccadebc8ebb97e0fb41da8ad2f6153f464a42db9ce77b2",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T10:57:22.069Z",
+      "notes": "Deterministic multi-tier waypoint/jump-planning TAS agent on seed=99 (double-run SHA-256 verified).",
+      "extra": {
+        "solved": true,
+        "target_rule": "reached_goal && coins >= 10/12 && !oob && ticks <= 900",
+        "coins_collected": 10,
+        "total_coins": 12,
+        "target_coins": 10,
+        "reached_goal": true,
+        "first_goal_tick": 478,
+        "fell_out_of_bounds": false,
+        "max_altitude_y": 1,
+        "final_pos": {
+          "x": 25.375,
+          "y": 11,
+          "z": 9.375
+        },
+        "spawn_pos": {
+          "x": 3,
+          "y": 14,
+          "z": 2.25
+        },
+        "dist_to_goal": 2,
+        "grounded_ticks": 202,
+        "goal_zone": {
+          "xMin": 24,
+          "xMax": 28,
+          "zMin": 8,
+          "zMax": 16,
+          "yTop": 14
+        }
+      },
+      "action_count": 478
     },
     {
       "run_file": "submissions/runs/ext_retro_3d_scripted_jump_run_seed42.json",

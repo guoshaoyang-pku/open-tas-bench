@@ -1,0 +1,95 @@
+{
+  "game_id": "ext_agduria",
+  "upstream": "https://github.com/paulpekkarinen/Agduria",
+  "license": "MIT",
+  "commit_sha": "92c20b10724dcd7ba6ca3ccbf794600d8df01b7c",
+  "engine": "Agduria (C++20 ASCII curses roguelike, headless curses stub + seeded det_rng.cpp)",
+  "build": "g++ -O2 -std=c++20 -Wno-deprecated-declarations -Iharness/adapters/ext_agduria -I/tmp/open-tas-ext-batch14/Agduria/src",
+  "clear_target": "Reach Gnomish Mines (floor 8+) via stairs, kill 10+ monsters, and explore 100% of floor tiles within 400 steps",
+  "max_steps": 400,
+  "all_double_run_verified": true,
+  "seed_divergence_check": {
+    "seed_a": 42,
+    "seed_b": 99,
+    "hash_a": "sha256:d79e08790e37cd01ec0cb93658dd3ae6503dff021ad0c3a998c6a29f5f82f28f",
+    "hash_b": "sha256:95604fd759d6e1af7221529dc24d6304e98ddbb7c8c02399a34e99e510db5ba6",
+    "map_fnv1a_a": "0x6f35c72a6259aace",
+    "map_fnv1a_b": "0x37fd4757ff18673a",
+    "diverged": true
+  },
+  "verified_at": "2026-12-25T10:57:32Z",
+  "runs": [
+    {
+      "agent_id": "baseline_noop",
+      "run_file": "submissions/runs/ext_agduria_baseline_noop_seed42.json",
+      "seed": 42,
+      "solved": false,
+      "max_floor_reached": 1,
+      "kills": 0,
+      "unique_floor_visited": 1,
+      "total_floor_and_corridor": 521,
+      "floor_coverage_pct": 0.1919,
+      "steps_taken": 400,
+      "pathed_moves": 0,
+      "map_fnv1a": "0x6f35c72a6259aace",
+      "spawn": [
+        2,
+        28
+      ],
+      "final_pos": [
+        2,
+        28
+      ],
+      "determinism_hash": "sha256:834cdfbac48c646a5b8c7fab40557cc4fda5bc3962bcb0ddce2cd4732d5e1fb6",
+      "verified_double_run": true
+    },
+    {
+      "agent_id": "deterministic_explorer",
+      "run_file": "submissions/runs/ext_agduria_deterministic_explorer_seed42.json",
+      "seed": 42,
+      "solved": false,
+      "max_floor_reached": 1,
+      "kills": 0,
+      "unique_floor_visited": 56,
+      "total_floor_and_corridor": 521,
+      "floor_coverage_pct": 10.7486,
+      "steps_taken": 400,
+      "pathed_moves": 55,
+      "map_fnv1a": "0x6f35c72a6259aace",
+      "spawn": [
+        2,
+        28
+      ],
+      "final_pos": [
+        2,
+        29
+      ],
+      "determinism_hash": "sha256:d79e08790e37cd01ec0cb93658dd3ae6503dff021ad0c3a998c6a29f5f82f28f",
+      "verified_double_run": true
+    },
+    {
+      "agent_id": "deterministic_explorer",
+      "run_file": "submissions/runs/ext_agduria_deterministic_explorer_seed99.json",
+      "seed": 99,
+      "solved": false,
+      "max_floor_reached": 1,
+      "kills": 0,
+      "unique_floor_visited": 90,
+      "total_floor_and_corridor": 345,
+      "floor_coverage_pct": 26.087,
+      "steps_taken": 400,
+      "pathed_moves": 90,
+      "map_fnv1a": "0x37fd4757ff18673a",
+      "spawn": [
+        4,
+        32
+      ],
+      "final_pos": [
+        2,
+        32
+      ],
+      "determinism_hash": "sha256:95604fd759d6e1af7221529dc24d6304e98ddbb7c8c02399a34e99e510db5ba6",
+      "verified_double_run": true
+    }
+  ]
+}

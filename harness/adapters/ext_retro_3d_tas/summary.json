@@ -1,0 +1,65 @@
+{
+  "game_id": "ext_retro_3d",
+  "agent_id": "ext_retro_3d_tas_waypoint_planner",
+  "commit_sha": "42542436a6e7a135725e159adb4c6e6032dce976",
+  "level_id": "retro3d_tower_full_clear_10coins_no_fall",
+  "tick_rate_hz": 60,
+  "max_ticks": 900,
+  "target_coins": 10,
+  "total_coins": 12,
+  "seed_divergence": true,
+  "runs": {
+    "seed_42": {
+      "file": "submissions/runs/ext_retro_3d_tas_seed42.json",
+      "agent_id": "ext_retro_3d_tas_waypoint_planner",
+      "solved": true,
+      "final_score": 1600,
+      "coins_collected": 11,
+      "total_coins": 12,
+      "reached_goal": true,
+      "first_goal_tick": 485,
+      "fell_out_of_bounds": false,
+      "max_altitude_y": 1,
+      "ticks": 485,
+      "remaining_coins": [
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        }
+      ],
+      "determinism_hash": "sha256:f34589ccfe7189c1831fe7d99725c6319e5a75c074a4c83b395c21f2a2becaff",
+      "double_run_verified": true
+    },
+    "seed_99": {
+      "file": "submissions/runs/ext_retro_3d_tas_seed99.json",
+      "agent_id": "ext_retro_3d_tas_waypoint_planner",
+      "solved": true,
+      "final_score": 1500,
+      "coins_collected": 10,
+      "total_coins": 12,
+      "reached_goal": true,
+      "first_goal_tick": 478,
+      "fell_out_of_bounds": false,
+      "max_altitude_y": 1,
+      "ticks": 478,
+      "remaining_coins": [
+        {
+          "index": 5,
+          "x": 26,
+          "y": 6,
+          "z": 12
+        },
+        {
+          "index": 10,
+          "x": 24.75,
+          "y": 11.75,
+          "z": 12.75
+        }
+      ],
+      "determinism_hash": "sha256:a68d0080efc2f9861eccadebc8ebb97e0fb41da8ad2f6153f464a42db9ce77b2",
+      "double_run_verified": true
+    }
+  }
+}

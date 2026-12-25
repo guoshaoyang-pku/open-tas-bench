@@ -1,0 +1,311 @@
+{
+  "game_id": "ext_c_chess_ssehc_d8",
+  "upstream_repo": "https://github.com/SMANahian/ssehC",
+  "license": "MIT",
+  "commit_sha": "4576dd02ab2c34cf8db61ea73c147e8baaff2a37",
+  "engine_name": "ssehC",
+  "reused_binary": "harness/adapters/ext_c_chess_ssehc/bin/ssehc",
+  "level_id": "hard-tactical-endgame-v1",
+  "hash_mb": 32,
+  "per_fen_timeout_s": 25.0,
+  "timing_fields_stripped": [
+    "time",
+    "nps"
+  ],
+  "depths_tested": [
+    7,
+    8
+  ],
+  "verified_at": "2026-12-25T10:59:57Z",
+  "all_double_run_match": true,
+  "results_by_depth": [
+    {
+      "depth": 7,
+      "run_file": "submissions/runs/ext_c_chess_ssehc_d8_depth7_seed42.json",
+      "solved": 8,
+      "total": 10,
+      "timeouts": 0,
+      "total_nodes": 7603813,
+      "determinism_hash": "sha256:f254a1ac6bc8e8fd8bc85aad1967c773d531281473a953c861fa7a44f7039a1c",
+      "run2_hash": "sha256:f254a1ac6bc8e8fd8bc85aad1967c773d531281473a953c861fa7a44f7039a1c",
+      "double_run_match": true,
+      "positions": [
+        {
+          "id": "wac018_q_sac_m4",
+          "bestmove": "d3h7",
+          "targets": [
+            "d3h7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29993,
+          "nodes": 661668,
+          "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7"
+        },
+        {
+          "id": "discovered_mate_m3",
+          "bestmove": "f6a6",
+          "targets": [
+            "f6a6",
+            "f6g6"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 215263,
+          "pv": "f6a6 f7f6 e5f6 g8g7 a6a8"
+        },
+        {
+          "id": "qh8_sac_m3",
+          "bestmove": "c3h8",
+          "targets": [
+            "c3h8"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 1848498,
+          "pv": "c3h8 g8h8 e7f6 g4g7 e1e8"
+        },
+        {
+          "id": "qd1_sac_m3",
+          "bestmove": "d6d1",
+          "targets": [
+            "d6d1"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 338734,
+          "pv": "d6d1 c1d1 d7g4 d1c1 d8d1"
+        },
+        {
+          "id": "wac001_qg6",
+          "bestmove": "g3g6",
+          "targets": [
+            "g3g6"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 2814309,
+          "pv": "g3g6 f7g6 e5g6"
+        },
+        {
+          "id": "wac004_qxh7",
+          "bestmove": "h6h7",
+          "targets": [
+            "h6h7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 1281829,
+          "pv": "h6h7 h8h7 h5g6"
+        },
+        {
+          "id": "bk05_qc4",
+          "bestmove": "c6c4",
+          "targets": [
+            "c6c4"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 418304,
+          "pv": "c6c4 d6c4 b5c4"
+        },
+        {
+          "id": "reti_1921_endgame",
+          "bestmove": "h8g7",
+          "targets": [
+            "h8g7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 0,
+          "nodes": 1517,
+          "pv": "h8g7 a6b6 g7g6 b6c6 g6h5 c6b6 h5g6"
+        },
+        {
+          "id": "wac002_hard_rook_sac",
+          "bestmove": "c4c3",
+          "targets": [
+            "b3b2"
+          ],
+          "solved": false,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 115,
+          "nodes": 11949,
+          "pv": "c4c3 b2c3 b3c3 d2a2 c3c2 a2c2 d3c2"
+        },
+        {
+          "id": "lucena_endgame",
+          "bestmove": "c1c7",
+          "targets": [
+            "c1c4"
+          ],
+          "solved": false,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 205,
+          "nodes": 11742,
+          "pv": "c1c7 a2b2 c7f7 b2e2 b8a7 e2e7 f7f4"
+        }
+      ]
+    },
+    {
+      "depth": 8,
+      "run_file": "submissions/runs/ext_c_chess_ssehc_d8_depth8_seed42.json",
+      "solved": 8,
+      "total": 10,
+      "timeouts": 0,
+      "total_nodes": 32011434,
+      "determinism_hash": "sha256:b1067fe367c3dd48dc110d6161364ca13439fff3206437ab50b4bc8d3b9f7ff4",
+      "run2_hash": "sha256:b1067fe367c3dd48dc110d6161364ca13439fff3206437ab50b4bc8d3b9f7ff4",
+      "double_run_match": true,
+      "positions": [
+        {
+          "id": "wac018_q_sac_m4",
+          "bestmove": "d3h7",
+          "targets": [
+            "d3h7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29993,
+          "nodes": 2069837,
+          "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7"
+        },
+        {
+          "id": "discovered_mate_m3",
+          "bestmove": "f6a6",
+          "targets": [
+            "f6a6",
+            "f6g6"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 594772,
+          "pv": "f6a6 f7f6 e5f6 g8g7 a6a8"
+        },
+        {
+          "id": "qh8_sac_m3",
+          "bestmove": "c3h8",
+          "targets": [
+            "c3h8"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 7070355,
+          "pv": "c3h8 g8h8 e7f6 g4g7 e1e8"
+        },
+        {
+          "id": "qd1_sac_m3",
+          "bestmove": "d6d1",
+          "targets": [
+            "d6d1"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29995,
+          "nodes": 1088648,
+          "pv": "d6d1"
+        },
+        {
+          "id": "wac001_qg6",
+          "bestmove": "g3g6",
+          "targets": [
+            "g3g6"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 14032828,
+          "pv": "g3g6 f7g6"
+        },
+        {
+          "id": "wac004_qxh7",
+          "bestmove": "h6h7",
+          "targets": [
+            "h6h7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 5472358,
+          "pv": "h6h7 h8h7 h5g6"
+        },
+        {
+          "id": "bk05_qc4",
+          "bestmove": "c6c4",
+          "targets": [
+            "c6c4"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 29997,
+          "nodes": 1487445,
+          "pv": "c6c4 d6c4 b5c4"
+        },
+        {
+          "id": "reti_1921_endgame",
+          "bestmove": "h8g7",
+          "targets": [
+            "h8g7"
+          ],
+          "solved": true,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": -40,
+          "nodes": 2786,
+          "pv": "h8g7 a6b6 g7g6 h5h4 g6g5 h4h3 g5g4 h3h2"
+        },
+        {
+          "id": "wac002_hard_rook_sac",
+          "bestmove": "h7h5",
+          "targets": [
+            "b3b2"
+          ],
+          "solved": false,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 40,
+          "nodes": 174271,
+          "pv": "h7h5 e3e4 f6e6 f3e3 h5h4 h2h3 f5e4 e3e4"
+        },
+        {
+          "id": "lucena_endgame",
+          "bestmove": "c1c7",
+          "targets": [
+            "c1c4"
+          ],
+          "solved": false,
+          "timeout": false,
+          "score_type": "cp",
+          "score_value": 210,
+          "nodes": 18134,
+          "pv": "c1c7 a2b2 c7f7 d8e8 f7g7 e8d8 g7c7 d8e8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "generated_at": "2026-12-25T02:58:00-08:00",
+  "batch": 15,
+  "clone_root": "/tmp/open-tas-ext-batch15",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang version 15.0.0 (/usr/bin/clang)",
+      "g++_homebrew": "/opt/homebrew/bin/g++-15 (GCC 15.1.0)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14"
+  ],
+  "backup_candidates_not_selected": [
+    {
+      "repo": "msaqib/frogger",
+      "note": "Cloned in parallel check (CLONE_RC=128 in main log due to pre-existing partial directory); unused because all 6 primary candidates passed license and dedup checks."
+    },
+    {
+      "repo": "carbonvibes/Connect4",
+      "commit_sha": "b392a0d8e0834fb4d7c8a3c23aaddf3bb436a828",
+      "note": "Backup cloned cleanly with root LICENSE; unused because all 6 primary candidates passed license and dedup checks."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "deluf/codfish-2000",
+      "url": "https://github.com/deluf/codfish-2000",
+      "language": "JavaScript",
+      "genre": "Chess Engine (Minimax + Alpha-Beta + PeSTO)",
+      "commit_sha": "fe22a1d3bffd900744bc24a3c9a1327b58a96320",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Tiny getKeyByValue helper stub when running without gui.js"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 9/9 .js files",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 8,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 4
+        },
+        "headless_vm_test": "Passed in Node VM loading game.js + move_generation.js + engine.js with mocked Date.now, seeded LCG Math.random, and getKeyByValue stub",
+        "run1_startpos_depth2": {
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "eval": 0,
+          "minimax": [0, [739676, 983040], "Nc3"],
+          "rng_calls": 0,
+          "sha256": "01895bc33b5d34918774c2701bc61501be03c4b2ded1831dcfdc1fead9431f97"
+        },
+        "run2_startpos_depth2": {
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "eval": 0,
+          "minimax": [0, [739676, 983040], "Nc3"],
+          "rng_calls": 0,
+          "sha256": "01895bc33b5d34918774c2701bc61501be03c4b2ded1831dcfdc1fead9431f97"
+        },
+        "run3_kiwipete_depth2": {
+          "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+          "eval": 0.54999999999999,
+          "minimax": [-0.45000000000000995, [4991317, 983040], "Bxa6"],
+          "rng_calls": 0,
+          "sha256": "d25eb7769557a1bfa7eb5ad5623ebdb724fc95793f6e0e10e30abeccfcfe3449"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true,
+        "notes": "findLegalMoves(GAME.current_player) returned 0 when called directly without matching player enum arg, while staticEvaluation() and miniMax(2, -1e9, 1e9) evaluated and searched full legal trees cleanly (Nc3 / Bxa6)."
+      }
+    },
+    {
+      "repo": "ZeroDayArcade/HTML5_Platformer",
+      "url": "https://github.com/ZeroDayArcade/HTML5_Platformer",
+      "language": "JavaScript",
+      "genre": "2D Side-Scrolling Platformer (Vanilla HTML5 Canvas)",
+      "commit_sha": "4053301fe54fdf77f274f55140eb6ae000ab9037",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Audio stubs and mocked Date.now for headless loop"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (main.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 10,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed 180-frame loop in Node VM via captured setInterval callback, mocked Date.now (+16ms/frame), Canvas/DOM/Audio stubs, and deterministic keyboard schedules",
+        "run1_trace_a_right_jump": {
+          "frames": 180,
+          "levelX": 592,
+          "levelY": 484,
+          "renderX": 358,
+          "dir": 1,
+          "jumping": false,
+          "points": 0,
+          "gameStarted": false,
+          "gameOver": true,
+          "frameCounter": 54,
+          "drawCalls": 19350,
+          "sha256": "c301f4e6d56bcaa5ffee76d13dde4d08503563abe2143f10d38eb013fb67e39a"
+        },
+        "run2_trace_a_right_jump": {
+          "frames": 180,
+          "levelX": 592,
+          "levelY": 484,
+          "renderX": 358,
+          "dir": 1,
+          "jumping": false,
+          "points": 0,
+          "gameStarted": false,
+          "gameOver": true,
+          "frameCounter": 54,
+          "drawCalls": 19350,
+          "sha256": "c301f4e6d56bcaa5ffee76d13dde4d08503563abe2143f10d38eb013fb67e39a"
+        },
+        "run3_trace_b_left": {
+          "frames": 180,
+          "levelX": 68,
+          "levelY": 389,
+          "renderX": 68,
+          "dir": 0,
+          "jumping": false,
+          "points": 0,
+          "gameStarted": true,
+          "gameOver": false,
+          "frameCounter": 54,
+          "drawCalls": 29880,
+          "sha256": "770a2f5c75ab6ccb75239ce594c44c2292c62923dea5af18a62aed524b0b00d9"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true,
+        "notes": "Zero Math.random() calls in main.js; running right triggers pitfall death (gameOver=true) while running left stays alive at levelX=68."
+      }
+    },
+    {
+      "repo": "jakesgordon/javascript-tower-platformer",
+      "url": "https://github.com/jakesgordon/javascript-tower-platformer",
+      "language": "JavaScript",
+      "genre": "Rotating-Tower Platformer (Nebulus-inspired, HTML5 Canvas)",
+      "commit_sha": "d242450d05af9e43c5901f8797935228d5f8ee6b",
+      "license_file": "license",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Full browser DOM/XHR/Image/Canvas asset pipeline for rAF loop"
+      ],
+      "smoke_status": "pass_syntax_requires_browser_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 3/3 .js files (common.js, fpsmeter.min.js, tower.js)",
+        "rng_clock_scan": {
+          "math_random": 2,
+          "date_now": 0,
+          "new_date": 2,
+          "performance_now": 1,
+          "request_animation_frame": 4,
+          "timers": 3
+        },
+        "headless_vm_test": "Loaded common.js + tower.js cleanly in Node VM with HTMLElement/Canvas/XHR/Image stubs, but Game.Load async pipeline did not schedule rAF loop frames headless (frames=0, drawCalls=0).",
+        "deterministic_double_run": null,
+        "input_sensitive": null
+      }
+    },
+    {
+      "repo": "klevze/sokoban",
+      "url": "https://github.com/klevze/sokoban",
+      "language": "JavaScript",
+      "genre": "50-Level Sokoban Puzzle (HTML5 Canvas + ES Modules + Vite)",
+      "commit_sha": "210957e734e379ded0b6544f099abf99f5555055",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Vite bundler / browser ES module + Canvas/DOM environment",
+        "Firebase auth config (optional/browser)"
+      ],
+      "smoke_status": "pass_syntax_requires_browser_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 32/32 .js files",
+        "rng_clock_scan": {
+          "math_random": 9,
+          "date_now": 19,
+          "new_date": 1,
+          "performance_now": 9,
+          "request_animation_frame": 9,
+          "timers": 16
+        },
+        "dedup_note": "Distinct repo (klevze/sokoban) from batch4 taniarascia/sokoban; directory basename collision only inside /tmp/open-tas-ext-batch15 vs /tmp/open-tas-ext-batch4.",
+        "deterministic_double_run": null,
+        "input_sensitive": null
+      }
+    },
+    {
+      "repo": "hansbinderup/meltdown-chess-engine",
+      "url": "https://github.com/hansbinderup/meltdown-chess-engine",
+      "language": "C++",
+      "genre": "C++23 UCI Chess Engine",
+      "commit_sha": "7d30556aea09207736a612650c1cd77d38ab1228",
+      "license_file": "LICENSE",
+      "license": "Apache-2.0",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0",
+        "Homebrew g++-15 (GCC 15.1.0)"
+      ],
+      "host_deps_missing": [
+        "Meson subprojects (magic_enum, fmt, catch2, fathom, meltune)",
+        "tuner/traces.h"
+      ],
+      "smoke_status": "fail_missing_meson_subprojects",
+      "smoke_details": {
+        "syntax_check": "Apple clang 15.0.0 rejects -std=c++23 (use -std=c++2b). With Homebrew g++-15 -std=c++23: 0/16 .cpp files passed due to missing Meson subproject header magic_enum/magic_enum.hpp (15 files) and tuner/traces.h (tuner/src/main.cpp).",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "mt19937": 0,
+          "random_device": 0,
+          "chrono": 1,
+          "time": 0,
+          "clock": 0,
+          "sleep": 0
+        },
+        "deterministic_double_run": null,
+        "position_sensitive": null
+      }
+    },
+    {
+      "repo": "OXiDE-dev/rogue-engine",
+      "url": "https://github.com/OXiDE-dev/rogue-engine",
+      "language": "C",
+      "genre": "C Roguelike Game Engine (ncursesw UTF-8)",
+      "commit_sha": "4f281f9e698c8d6064521a7ad3108f84ac126d94",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0"
+      ],
+      "host_deps_missing": [
+        "ncursesw/ncurses.h (macOS ships ncurses without ncursesw/ subdir)"
+      ],
+      "smoke_status": "fail_missing_ncursesw_header",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 1/5 .c files (arraycheck.c); 4/5 failed with fatal error: 'ncursesw/ncurses.h' file not found (collision.c, main.c, mapparser.c, stats.c).",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "random": 0,
+          "time": 0,
+          "gettimeofday": 0,
+          "clock": 0,
+          "sleep_usleep": 0,
+          "getch": 2
+        },
+        "deterministic_double_run": null,
+        "input_sensitive": null
+      }
+    }
+  ]
+}

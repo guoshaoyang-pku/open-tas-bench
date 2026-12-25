@@ -1,0 +1,70 @@
+{
+  "game_id": "ext_js_bomberman_sweep",
+  "upstream_repo": "https://github.com/roscalabrin/bomberman",
+  "commit_sha": "c0718cc7aaefb34ec62a83a93d2de2f258a2034c",
+  "upstream_license": "MIT",
+  "reused_adapter": "harness/adapters/ext_js_bomberman/adapter.js (read-only)",
+  "level_id": "default_maze_clear60_ko_p2_nodeath",
+  "clear_target": {
+    "level_id": "default_maze_clear60_ko_p2_nodeath",
+    "min_blocks_destroyed": 60,
+    "min_enemy_ko": 1,
+    "require_no_death": true,
+    "max_ticks": 3600
+  },
+  "seeds": [
+    42,
+    99
+  ],
+  "seed99_diverged": true,
+  "tick_rate_hz": 60,
+  "generated_at": "2026-12-25T11:03:51Z",
+  "runs": [
+    {
+      "name": "bomb_sweep_avoidance_seed42",
+      "agent_id": "bomb_sweep_avoidance",
+      "seed": 42,
+      "replay_file": "submissions/runs/ext_js_bomberman_sweep_bomb_sweep_avoidance_seed42.json",
+      "solved": false,
+      "final_score": 2673,
+      "blocks_destroyed": 6,
+      "blocks_total": 109,
+      "enemy_ko": 1,
+      "explosions_triggered": 7,
+      "p1_bombs_planted": 2,
+      "p2_bombs_planted": 2,
+      "hazard_bombs_planted": 4,
+      "alive_end": true,
+      "first_death_tick": null,
+      "p2_death_tick": 739,
+      "frames_or_moves": 739,
+      "actions_sha256": "sha256:3617d083a4efca54b914e16b69df703c7a435c7a10ae0f717a75f964585362f6",
+      "determinism_hash": "sha256:aefda27f9be2f698fb7c3734d53c7081d4f815cf679517228e8382b9d4970bbd",
+      "verified_double_run": true,
+      "elapsed_sec": 0.025
+    },
+    {
+      "name": "bomb_sweep_avoidance_seed99",
+      "agent_id": "bomb_sweep_avoidance",
+      "seed": 99,
+      "replay_file": "submissions/runs/ext_js_bomberman_sweep_bomb_sweep_avoidance_seed99.json",
+      "solved": false,
+      "final_score": 2232,
+      "blocks_destroyed": 2,
+      "blocks_total": 109,
+      "enemy_ko": 1,
+      "explosions_triggered": 2,
+      "p1_bombs_planted": 1,
+      "p2_bombs_planted": 1,
+      "hazard_bombs_planted": 1,
+      "alive_end": true,
+      "first_death_tick": null,
+      "p2_death_tick": 321,
+      "frames_or_moves": 321,
+      "actions_sha256": "sha256:c1c8e8c501e5b88bd2f111566fe9035add8579c362d5e192c0416964a5d8f35b",
+      "determinism_hash": "sha256:258754d5ffd227a73724fa1acfc04438ce3c665e8519ff9dd11c4b5e7f91c6ca",
+      "verified_double_run": true,
+      "elapsed_sec": 0.014
+    }
+  ]
+}

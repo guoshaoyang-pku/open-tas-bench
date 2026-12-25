@@ -1,0 +1,3067 @@
+{
+  "schema_version": "1.0",
+  "report_id": "chess_5engine_compare",
+  "generated_at": "2026-12-25T10:55:58Z",
+  "read_only": true,
+  "reference_schema": "harness/adapters/chess_3engine_compare.json",
+  "engines": {
+    "ext_c_chess_baislicka": {
+      "game_id": "ext_c_chess_baislicka",
+      "upstream_repo": "https://github.com/kz04px/Baislicka",
+      "license": "MIT",
+      "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+      "level_id": "hard-tactical-endgame-v1",
+      "timing_fields_stripped": [
+        "time",
+        "nps"
+      ],
+      "depths_tested": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "total_positions_per_run": 6,
+      "all_double_run_verified": true,
+      "hash_mb": 32
+    },
+    "ext_c_chess_ssehc": {
+      "game_id": "ext_c_chess_ssehc",
+      "upstream_repo": "https://github.com/SMANahian/ssehC",
+      "license": "MIT",
+      "commit_sha": "4576dd02ab2c34cf8db61ea73c147e8baaff2a37",
+      "level_id": "hard-tactical-endgame-v1",
+      "timing_fields_stripped": [
+        "time",
+        "nps"
+      ],
+      "depths_tested": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "total_positions_per_run": 10,
+      "all_double_run_verified": true,
+      "hash_mb": 32,
+      "book": false
+    },
+    "ext_c_chess_chal": {
+      "game_id": "ext_c_chess_chal",
+      "upstream_repo": "https://github.com/namanthanki/chal",
+      "license": "MIT",
+      "commit_sha": "dcf634b00a8dfd9baea1495fa04d679117a98bdc",
+      "level_id": "hard-tactical-endgame-v1",
+      "timing_fields_stripped": [
+        "time",
+        "nps"
+      ],
+      "depths_tested": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "total_positions_per_run": 10,
+      "all_double_run_verified": true,
+      "hash_mb": 32,
+      "engine_name": "Chal 2.0.0"
+    },
+    "ext_c_chess_jonicho": {
+      "game_id": "ext_c_chess_jonicho",
+      "upstream_repo": "https://github.com/jonicho/chess",
+      "license": "MIT",
+      "commit_sha": "0ddc7a2a4c16b64e65011333734a488ed43e5825",
+      "level_id": "hard-tactical-endgame-v1",
+      "timing_fields_stripped": [
+        "time",
+        "nps"
+      ],
+      "depths_tested": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "total_positions_per_run": 10,
+      "all_double_run_verified": true,
+      "engine_name": "chess (Jonas Richard Keller)"
+    },
+    "ext_c_chess_misterqueen": {
+      "game_id": "ext_c_chess_misterqueen",
+      "upstream_repo": "https://github.com/fogleman/MisterQueen",
+      "license": "MIT",
+      "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+      "verified_at": "2026-12-25T09:58:28Z",
+      "total_runs": 12,
+      "overlapping_runs": 8,
+      "excluded_non_overlap_runs": 4,
+      "solved_runs": 6,
+      "missed_runs": 6,
+      "all_double_run_verified": true
+    }
+  },
+  "coverage": {
+    "canonical_fens": [
+      "wac001",
+      "wac002",
+      "wac004",
+      "wac018",
+      "bk05",
+      "lucena",
+      "reti_1921",
+      "discovered_mate_m3",
+      "qh8_sac_m3",
+      "qd1_sac_m3"
+    ],
+    "five_way_overlap": [
+      "wac002"
+    ],
+    "four_way_overlap": [
+      "wac001",
+      "wac004",
+      "wac018",
+      "bk05",
+      "lucena",
+      "reti_1921",
+      "discovered_mate_m3",
+      "qh8_sac_m3",
+      "qd1_sac_m3"
+    ],
+    "full_10fen_suite_engines": [
+      "ext_c_chess_ssehc",
+      "ext_c_chess_chal",
+      "ext_c_chess_jonicho"
+    ],
+    "fen_mismatches": []
+  },
+  "solve_rates_by_depth": {
+    "d2": {
+      "ext_c_chess_baislicka": {
+        "solved": 0,
+        "total": 6,
+        "rate": 0.0,
+        "total_nodes": 1815
+      },
+      "ext_c_chess_ssehc": {
+        "solved": 1,
+        "total": 10,
+        "rate": 0.1,
+        "total_nodes": 7028
+      },
+      "ext_c_chess_chal": {
+        "solved": 0,
+        "total": 10,
+        "rate": 0.0,
+        "total_nodes": 1653
+      },
+      "ext_c_chess_jonicho": {
+        "solved": 0,
+        "total": 10,
+        "rate": 0.0,
+        "total_nodes": 1145
+      },
+      "ext_c_chess_misterqueen": null
+    },
+    "d4": {
+      "ext_c_chess_baislicka": null,
+      "ext_c_chess_ssehc": {
+        "solved": 7,
+        "total": 10,
+        "rate": 0.7,
+        "total_nodes": 129992
+      },
+      "ext_c_chess_chal": {
+        "solved": 4,
+        "total": 10,
+        "rate": 0.4,
+        "total_nodes": 7945
+      },
+      "ext_c_chess_jonicho": {
+        "solved": 3,
+        "total": 10,
+        "rate": 0.3,
+        "total_nodes": 43268
+      },
+      "ext_c_chess_misterqueen": {
+        "solved": 2,
+        "total": 2,
+        "rate": 1.0,
+        "total_nodes": 13164,
+        "note": "partial per-FEN overlap only"
+      }
+    },
+    "d5": {
+      "ext_c_chess_baislicka": {
+        "solved": 5,
+        "total": 6,
+        "rate": 0.8333,
+        "total_nodes": 18931
+      },
+      "ext_c_chess_ssehc": {
+        "solved": 8,
+        "total": 10,
+        "rate": 0.8,
+        "total_nodes": 460102
+      },
+      "ext_c_chess_chal": {
+        "solved": 4,
+        "total": 10,
+        "rate": 0.4,
+        "total_nodes": 9965
+      },
+      "ext_c_chess_jonicho": {
+        "solved": 3,
+        "total": 10,
+        "rate": 0.3,
+        "total_nodes": 324363
+      },
+      "ext_c_chess_misterqueen": {
+        "solved": 0,
+        "total": 1,
+        "rate": 0.0,
+        "total_nodes": 29914,
+        "note": "partial per-FEN overlap only"
+      }
+    },
+    "d6": {
+      "ext_c_chess_baislicka": {
+        "solved": 5,
+        "total": 6,
+        "rate": 0.8333,
+        "total_nodes": 22695
+      },
+      "ext_c_chess_ssehc": {
+        "solved": 8,
+        "total": 10,
+        "rate": 0.8,
+        "total_nodes": 1832054
+      },
+      "ext_c_chess_chal": {
+        "solved": 4,
+        "total": 10,
+        "rate": 0.4,
+        "total_nodes": 12222
+      },
+      "ext_c_chess_jonicho": {
+        "solved": 5,
+        "total": 10,
+        "rate": 0.5,
+        "total_nodes": 1041037
+      },
+      "ext_c_chess_misterqueen": {
+        "solved": 1,
+        "total": 1,
+        "rate": 1.0,
+        "total_nodes": 270791,
+        "note": "partial per-FEN overlap only"
+      }
+    }
+  },
+  "node_efficiency": {
+    "shared_solved_3full_suite_d6": {
+      "positions": [
+        "wac004",
+        "bk05",
+        "discovered_mate_m3"
+      ],
+      "depth": 6,
+      "nodes_by_engine": {
+        "ext_c_chess_ssehc": 478272,
+        "ext_c_chess_chal": 1262,
+        "ext_c_chess_jonicho": 134204
+      },
+      "per_position": {
+        "wac004": {
+          "ext_c_chess_ssehc": 288040,
+          "ext_c_chess_chal": 534,
+          "ext_c_chess_jonicho": 54350
+        },
+        "bk05": {
+          "ext_c_chess_ssehc": 111272,
+          "ext_c_chess_chal": 321,
+          "ext_c_chess_jonicho": 48924
+        },
+        "discovered_mate_m3": {
+          "ext_c_chess_ssehc": 78960,
+          "ext_c_chess_chal": 407,
+          "ext_c_chess_jonicho": 30930
+        }
+      }
+    },
+    "shared_solved_4suite_d6": {
+      "positions": [
+        "discovered_mate_m3"
+      ],
+      "depth": 6,
+      "nodes_by_engine": {
+        "ext_c_chess_baislicka": 1102,
+        "ext_c_chess_ssehc": 78960,
+        "ext_c_chess_chal": 407,
+        "ext_c_chess_jonicho": 30930
+      },
+      "per_position": {
+        "discovered_mate_m3": {
+          "ext_c_chess_baislicka": 1102,
+          "ext_c_chess_ssehc": 78960,
+          "ext_c_chess_chal": 407,
+          "ext_c_chess_jonicho": 30930
+        }
+      }
+    },
+    "pairwise_vs_ssehc_d6": {
+      "ext_c_chess_baislicka": {
+        "shared_solved_positions": [
+          "wac018",
+          "reti_1921",
+          "discovered_mate_m3",
+          "qh8_sac_m3",
+          "qd1_sac_m3"
+        ],
+        "count": 5,
+        "engine_nodes_d6": 16896,
+        "ssehc_nodes_d6": 778366,
+        "ratio_ssehc_over_engine": 46.07
+      },
+      "ext_c_chess_chal": {
+        "shared_solved_positions": [
+          "wac004",
+          "bk05",
+          "reti_1921",
+          "discovered_mate_m3"
+        ],
+        "count": 4,
+        "engine_nodes_d6": 1515,
+        "ssehc_nodes_d6": 479120,
+        "ratio_ssehc_over_engine": 316.25
+      },
+      "ext_c_chess_jonicho": {
+        "shared_solved_positions": [
+          "wac001",
+          "wac004",
+          "bk05",
+          "discovered_mate_m3",
+          "qd1_sac_m3"
+        ],
+        "count": 5,
+        "engine_nodes_d6": 594575,
+        "ssehc_nodes_d6": 1222916,
+        "ratio_ssehc_over_engine": 2.06
+      }
+    }
+  },
+  "suite_runs": {
+    "ext_c_chess_baislicka": [
+      {
+        "run_file": "submissions/runs/ext_c_chess_baislicka_depth1_seed42.json",
+        "depth": 1,
+        "solved_count": 0,
+        "total_positions": 6,
+        "total_nodes": 375,
+        "determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+        "verified_double_run": true,
+        "run2_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+        "verified_at": "2026-12-25T09:57:45Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_baislicka_depth2_seed42.json",
+        "depth": 2,
+        "solved_count": 0,
+        "total_positions": 6,
+        "total_nodes": 1815,
+        "determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+        "verified_double_run": true,
+        "run2_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+        "verified_at": "2026-12-25T09:57:45Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_baislicka_depth5_seed42.json",
+        "depth": 5,
+        "solved_count": 5,
+        "total_positions": 6,
+        "total_nodes": 18931,
+        "determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+        "verified_double_run": true,
+        "run2_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+        "verified_at": "2026-12-25T09:57:45Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_baislicka_depth6_seed42.json",
+        "depth": 6,
+        "solved_count": 5,
+        "total_positions": 6,
+        "total_nodes": 22695,
+        "determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+        "verified_double_run": true,
+        "run2_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+        "verified_at": "2026-12-25T09:57:45Z"
+      }
+    ],
+    "ext_c_chess_ssehc": [
+      {
+        "run_file": "submissions/runs/ext_c_chess_ssehc_depth2_seed42.json",
+        "depth": 2,
+        "solved_count": 1,
+        "total_positions": 10,
+        "total_nodes": 7028,
+        "determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+        "verified_double_run": true,
+        "run2_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+        "verified_at": "2026-12-25T10:00:29Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_ssehc_depth3_seed42.json",
+        "depth": 3,
+        "solved_count": 3,
+        "total_positions": 10,
+        "total_nodes": 30561,
+        "determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+        "verified_double_run": true,
+        "run2_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+        "verified_at": "2026-12-25T10:00:29Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_ssehc_depth4_seed42.json",
+        "depth": 4,
+        "solved_count": 7,
+        "total_positions": 10,
+        "total_nodes": 129992,
+        "determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+        "verified_double_run": true,
+        "run2_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+        "verified_at": "2026-12-25T10:00:29Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_ssehc_depth5_seed42.json",
+        "depth": 5,
+        "solved_count": 8,
+        "total_positions": 10,
+        "total_nodes": 460102,
+        "determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+        "verified_double_run": true,
+        "run2_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+        "verified_at": "2026-12-25T10:00:29Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_ssehc_depth6_seed42.json",
+        "depth": 6,
+        "solved_count": 8,
+        "total_positions": 10,
+        "total_nodes": 1832054,
+        "determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+        "verified_double_run": true,
+        "run2_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+        "verified_at": "2026-12-25T10:00:29Z"
+      }
+    ],
+    "ext_c_chess_chal": [
+      {
+        "run_file": "submissions/runs/ext_c_chess_chal_depth2_seed42.json",
+        "depth": 2,
+        "solved_count": 0,
+        "total_positions": 10,
+        "total_nodes": 1653,
+        "determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+        "verified_double_run": true,
+        "run2_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+        "verified_at": "2026-12-25T10:06:54Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_chal_depth4_seed42.json",
+        "depth": 4,
+        "solved_count": 4,
+        "total_positions": 10,
+        "total_nodes": 7945,
+        "determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+        "verified_double_run": true,
+        "run2_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+        "verified_at": "2026-12-25T10:06:54Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_chal_depth5_seed42.json",
+        "depth": 5,
+        "solved_count": 4,
+        "total_positions": 10,
+        "total_nodes": 9965,
+        "determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+        "verified_double_run": true,
+        "run2_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+        "verified_at": "2026-12-25T10:06:54Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_chal_depth6_seed42.json",
+        "depth": 6,
+        "solved_count": 4,
+        "total_positions": 10,
+        "total_nodes": 12222,
+        "determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+        "verified_double_run": true,
+        "run2_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+        "verified_at": "2026-12-25T10:06:54Z"
+      }
+    ],
+    "ext_c_chess_jonicho": [
+      {
+        "run_file": "submissions/runs/ext_c_chess_jonicho_depth2_seed42.json",
+        "depth": 2,
+        "solved_count": 0,
+        "total_positions": 10,
+        "total_nodes": 1145,
+        "determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+        "verified_double_run": true,
+        "run2_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+        "verified_at": "2026-12-25T10:10:56Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_jonicho_depth4_seed42.json",
+        "depth": 4,
+        "solved_count": 3,
+        "total_positions": 10,
+        "total_nodes": 43268,
+        "determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+        "verified_double_run": true,
+        "run2_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+        "verified_at": "2026-12-25T10:10:56Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_jonicho_depth5_seed42.json",
+        "depth": 5,
+        "solved_count": 3,
+        "total_positions": 10,
+        "total_nodes": 324363,
+        "determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+        "verified_double_run": true,
+        "run2_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+        "verified_at": "2026-12-25T10:10:56Z"
+      },
+      {
+        "run_file": "submissions/runs/ext_c_chess_jonicho_depth6_seed42.json",
+        "depth": 6,
+        "solved_count": 5,
+        "total_positions": 10,
+        "total_nodes": 1041037,
+        "determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+        "verified_double_run": true,
+        "run2_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+        "verified_at": "2026-12-25T10:10:56Z"
+      }
+    ]
+  },
+  "misterqueen_overlapping_runs": [
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_bk05_d3.json",
+      "level_id": "bk05-tactical-qc4-d3",
+      "depth": 3,
+      "solved": false,
+      "mate_found": false,
+      "bestmove": "c6d6",
+      "score_type": "cp",
+      "score_value": 55,
+      "nodes": 1486,
+      "determinism_hash": "sha256:c007f8799f1111b4f6a66a26e1cf2f6574ca372a616923ff3b7181e98cb6ef8e",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_bk05_d4.json",
+      "level_id": "bk05-tactical-qc4-d4",
+      "depth": 4,
+      "solved": true,
+      "mate_found": true,
+      "bestmove": "c6c4",
+      "score_type": "cp",
+      "score_value": 99997,
+      "nodes": 5196,
+      "determinism_hash": "sha256:8da3f14bb423192a66897b8fa7fa3a3d52aaafd670e7760bff4b65b369bda78d",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_lucena_d10.json",
+      "level_id": "lucena-rook-endgame-d10",
+      "depth": 10,
+      "solved": false,
+      "mate_found": false,
+      "bestmove": "c1c8",
+      "score_type": "cp",
+      "score_value": 115,
+      "nodes": 45822,
+      "determinism_hash": "sha256:0d436d1f6df6fa742da93f871a93c2160dac664664f5e1a7003da5ad9605fdc0",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_wac001_d5.json",
+      "level_id": "wac001-tactical-qg6-d5",
+      "depth": 5,
+      "solved": false,
+      "mate_found": false,
+      "bestmove": "f6e8",
+      "score_type": "cp",
+      "score_value": -20,
+      "nodes": 29914,
+      "determinism_hash": "sha256:38db60096294e695e03108f1ad2d3a0f17f282cd99478716f6e69d9d098ad58b",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_wac001_d6.json",
+      "level_id": "wac001-tactical-qg6-d6",
+      "depth": 6,
+      "solved": true,
+      "mate_found": true,
+      "bestmove": "g3g6",
+      "score_type": "cp",
+      "score_value": 99997,
+      "nodes": 270791,
+      "determinism_hash": "sha256:4bee0497b40453fc655f349cc29108c5c30a2391cb384a427cc2757a8b19e30d",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_wac002_d9.json",
+      "level_id": "wac002-endgame-rxb2-d9",
+      "depth": 9,
+      "solved": false,
+      "mate_found": false,
+      "bestmove": "f6g7",
+      "score_type": "cp",
+      "score_value": 50,
+      "nodes": 97664,
+      "determinism_hash": "sha256:1404e6c9d4c06ee7cc3907f8a81ed3c5c8a91cf3ffd97b2ba2ced8208a0a92bb",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_wac004_d3.json",
+      "level_id": "wac004-mate-qxh7-d3",
+      "depth": 3,
+      "solved": false,
+      "mate_found": false,
+      "bestmove": "h6e3",
+      "score_type": "cp",
+      "score_value": 40,
+      "nodes": 3588,
+      "determinism_hash": "sha256:7055cf1de1bc0e2c27b47d69a773d46ad5f37f75fa7f8cb8df6e928ef97e2e3a",
+      "verified_double_run": true
+    },
+    {
+      "run_file": "submissions/runs/ext_c_chess_misterqueen_wac004_d4.json",
+      "level_id": "wac004-mate-qxh7-d4",
+      "depth": 4,
+      "solved": true,
+      "mate_found": true,
+      "bestmove": "h6h7",
+      "score_type": "cp",
+      "score_value": 99997,
+      "nodes": 7968,
+      "determinism_hash": "sha256:87981126efe5c4b9e6f6c67bbb63b856050c0d2cb86147b9b578cac69618c97a",
+      "verified_double_run": true
+    }
+  ],
+  "positions": [
+    {
+      "key": "wac001",
+      "suite_id": "wac001_qg6",
+      "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+      "targets": [
+        "g3g6"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 6,
+            "last_missed_depth": 5,
+            "transition": "d5->d6"
+          },
+          "runs": [
+            {
+              "depth": 5,
+              "solved": false,
+              "mate_found": false,
+              "bestmove": "f6e8",
+              "score_type": "cp",
+              "score_value": -20,
+              "nodes": 29914,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_wac001_d5.json",
+              "determinism_hash": "sha256:38db60096294e695e03108f1ad2d3a0f17f282cd99478716f6e69d9d098ad58b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "mate_found": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 99997,
+              "nodes": 270791,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_wac001_d6.json",
+              "determinism_hash": "sha256:4bee0497b40453fc655f349cc29108c5c30a2391cb384a427cc2757a8b19e30d",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "e5c6",
+              "score_type": "cp",
+              "score_value": -180,
+              "nodes": 1160,
+              "pv": "e5c6 c8c6",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "e5c6",
+              "score_type": "cp",
+              "score_value": -185,
+              "nodes": 6582,
+              "pv": "e5c6 c8c6 g3d6",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 38976,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 147932,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 642110,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6h5",
+              "score_type": "cp",
+              "score_value": -18,
+              "nodes": 613,
+              "pv": "f6h5 g7g6",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "f6h5",
+              "score_type": "cp",
+              "score_value": -24,
+              "nodes": 1297,
+              "pv": "f6h5 d6f8 a1e1 c6e5",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "f6h5",
+              "score_type": "cp",
+              "score_value": -24,
+              "nodes": 1903,
+              "pv": "f6h5 d6f8 a1e1 c6e5 d4e5",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "f6h5",
+              "score_type": "cp",
+              "score_value": -33,
+              "nodes": 2707,
+              "pv": "f6h5 d6f8 a1e1 c6e5 e1e5",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6d5",
+              "score_type": "cp",
+              "score_value": -420,
+              "nodes": 251,
+              "pv": "f6d5 b6d5",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 1000000001,
+              "nodes": 11302,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 1000000002,
+              "nodes": 119631,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "g3g6",
+              "score_type": "cp",
+              "score_value": 1000000003,
+              "nodes": 330538,
+              "pv": "g3g6 f7g6 e5g6",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "wac002",
+      "suite_id": "wac002_hard_rook_sac",
+      "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+      "targets": [
+        "b3b2"
+      ],
+      "engines_tested_count": 5,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "h7h5",
+              "score_type": "cp",
+              "score_value": 131,
+              "nodes": 39,
+              "pv": "h7h5",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 104,
+              "nodes": 141,
+              "pv": "c4c3 d2d3",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "h7h5",
+              "score_type": "cp",
+              "score_value": 95,
+              "nodes": 2350,
+              "pv": "h7h5 d2g2 h5h4 h2h3 c4c3",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "h7h5",
+              "score_type": "cp",
+              "score_value": 113,
+              "nodes": 5799,
+              "pv": "h7h5 h2h4 b3b5 d2g2 b5b3 f3g3",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 9,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 9,
+              "solved": false,
+              "mate_found": false,
+              "bestmove": "f6g7",
+              "score_type": "cp",
+              "score_value": 50,
+              "nodes": 97664,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_wac002_d9.json",
+              "determinism_hash": "sha256:1404e6c9d4c06ee7cc3907f8a81ed3c5c8a91cf3ffd97b2ba2ced8208a0a92bb",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 75,
+              "nodes": 185,
+              "pv": "c4c3 b2c3",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 75,
+              "nodes": 602,
+              "pv": "c4c3 b2c3 b3c3",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 80,
+              "nodes": 2230,
+              "pv": "c4c3 b2c3 b3c3 d2a2",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 3220,
+              "pv": "c4c3 b2c3 b3c3 d2a2 c3c2",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 115,
+              "nodes": 6116,
+              "pv": "c4c3 b2c3 b3c3 d2a2 c3c2 a2c2",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6e6",
+              "score_type": "cp",
+              "score_value": 400,
+              "nodes": 51,
+              "pv": "f6e6 e3e4",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "f6e6",
+              "score_type": "cp",
+              "score_value": 387,
+              "nodes": 338,
+              "pv": "f6e6 e3e4 f5e4 f3e4 e6d6",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "f6e6",
+              "score_type": "cp",
+              "score_value": 353,
+              "nodes": 578,
+              "pv": "f6e6 e3e4 h7h5 f3e3 f5e4",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "f6e6",
+              "score_type": "cp",
+              "score_value": 353,
+              "nodes": 795,
+              "pv": "f6e6 e3e4 h7h5 f3e3 f5e4 e3e4",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "b3b5",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 75,
+              "pv": "b3b5 d2d3",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "b3b5",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 2164,
+              "pv": "b3b5 f3g3 c4c3 b2c3",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "b3b5",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 9505,
+              "pv": "b3b5 f3g3 b5b6 e3e4 f5e4",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "c4c3",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 28794,
+              "pv": "c4c3 b2c3 b3c3 e3e4 c3a3 e4f5",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "wac004",
+      "suite_id": "wac004_qxh7",
+      "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+      "targets": [
+        "h6h7"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 3,
+              "solved": false,
+              "mate_found": false,
+              "bestmove": "h6e3",
+              "score_type": "cp",
+              "score_value": 40,
+              "nodes": 3588,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_wac004_d3.json",
+              "determinism_hash": "sha256:7055cf1de1bc0e2c27b47d69a773d46ad5f37f75fa7f8cb8df6e928ef97e2e3a",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "mate_found": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 99997,
+              "nodes": 7968,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_wac004_d4.json",
+              "determinism_hash": "sha256:87981126efe5c4b9e6f6c67bbb63b856050c0d2cb86147b9b578cac69618c97a",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 3,
+            "last_missed_depth": 2,
+            "transition": "d2->d3"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "h6f4",
+              "score_type": "cp",
+              "score_value": 23,
+              "nodes": 709,
+              "pv": "h6f4 g7f6",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 3005,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 11851,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 57317,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 288040,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "h6f4",
+              "score_type": "cp",
+              "score_value": 194,
+              "nodes": 298,
+              "pv": "h6f4 g8f8",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 534,
+              "pv": "h6h7 h8h7",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 534,
+              "pv": "h6h7 h8h7",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 534,
+              "pv": "h6h7 h8h7",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "h6f4",
+              "score_type": "cp",
+              "score_value": -110,
+              "nodes": 164,
+              "pv": "h6f4 g6h5",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 1000000001,
+              "nodes": 3318,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 1000000002,
+              "nodes": 20743,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h6h7",
+              "score_type": "cp",
+              "score_value": 1000000003,
+              "nodes": 54350,
+              "pv": "h6h7 h8h7 h5g6",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "wac018",
+      "suite_id": "wac018_q_sac_m4",
+      "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+      "targets": [
+        "d3h7"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 2,
+            "transition": "d2->d5"
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -3,
+              "nodes": 82,
+              "pv": "d3e2",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -34,
+              "nodes": 336,
+              "pv": "d3e2 a8a3",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "d3h7",
+              "score_type": "mate",
+              "score_value": 8,
+              "nodes": 11025,
+              "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "d3h7",
+              "score_type": "mate",
+              "score_value": 8,
+              "nodes": 11025,
+              "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8 b7g7",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 4,
+            "transition": "d4->d5"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "d3d5",
+              "score_type": "cp",
+              "score_value": -142,
+              "nodes": 1193,
+              "pv": "d3d5 f8f5",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "d3d2",
+              "score_type": "cp",
+              "score_value": -142,
+              "nodes": 4790,
+              "pv": "d3d2 h3e6 d2g2",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -145,
+              "nodes": 22124,
+              "pv": "d3e2 a8e8 e2d2 f8f3",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "d3h7",
+              "score_type": "cp",
+              "score_value": 29993,
+              "nodes": 61137,
+              "pv": "d3h7 h8h7 d7g7 h7h8 g7h7",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "d3h7",
+              "score_type": "cp",
+              "score_value": 29993,
+              "nodes": 180697,
+              "pv": "d3h7 h8h7 d7g7 h7h8 g7h7 h8g8",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "d7g7",
+              "score_type": "cp",
+              "score_value": -208,
+              "nodes": 97,
+              "pv": "d7g7 h3h2 g1f1",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -508,
+              "nodes": 3097,
+              "pv": "d3e2 a8e8 d7e7 h3h5",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -508,
+              "nodes": 3278,
+              "pv": "d3e2 a8e8 d7e7 h3h5",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -508,
+              "nodes": 3575,
+              "pv": "d3e2 a8e8 d7e7 h3h5 e7e8 f8e8",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "d7g7",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 154,
+              "pv": "d7g7 a8a2",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "d7g7",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 8344,
+              "pv": "d7g7 h3h2 g1f1 h2a2",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "b7b2",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 99374,
+              "pv": "b7b2 a8c8 d7d8 c8d8 d3d8",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "d3e2",
+              "score_type": "cp",
+              "score_value": -200,
+              "nodes": 404061,
+              "pv": "d3e2 h3h4 b7c7 h4g5 c7c6 a8a2",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "bk05",
+      "suite_id": "bk05_qc4",
+      "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+      "targets": [
+        "c6c4"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 3,
+              "solved": false,
+              "mate_found": false,
+              "bestmove": "c6d6",
+              "score_type": "cp",
+              "score_value": 55,
+              "nodes": 1486,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_bk05_d3.json",
+              "determinism_hash": "sha256:c007f8799f1111b4f6a66a26e1cf2f6574ca372a616923ff3b7181e98cb6ef8e",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "mate_found": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 99997,
+              "nodes": 5196,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_bk05_d4.json",
+              "determinism_hash": "sha256:8da3f14bb423192a66897b8fa7fa3a3d52aaafd670e7760bff4b65b369bda78d",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 3,
+            "last_missed_depth": 2,
+            "transition": "d2->d3"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c6d6",
+              "score_type": "cp",
+              "score_value": 60,
+              "nodes": 268,
+              "pv": "c6d6 h3h7",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 1724,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 6529,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 28434,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 29997,
+              "nodes": 111272,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c6d6",
+              "score_type": "cp",
+              "score_value": -244,
+              "nodes": 53,
+              "pv": "c6d6 h3h7",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 321,
+              "pv": "c6c4 d6c4",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 321,
+              "pv": "c6c4 d6c4",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "mate",
+              "score_value": 2,
+              "nodes": 321,
+              "pv": "c6c4 d6c4",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c6d6",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 123,
+              "pv": "c6d6 h3h7",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 1000000001,
+              "nodes": 3787,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 1000000002,
+              "nodes": 19406,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "c6c4",
+              "score_type": "cp",
+              "score_value": 1000000003,
+              "nodes": 48924,
+              "pv": "c6c4 d6c4 b5c4",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "lucena",
+      "suite_id": "lucena_endgame",
+      "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+      "targets": [
+        "c1c4"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 10,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 10,
+              "solved": false,
+              "mate_found": false,
+              "bestmove": "c1c8",
+              "score_type": "cp",
+              "score_value": 115,
+              "nodes": 45822,
+              "run_file": "submissions/runs/ext_c_chess_misterqueen_lucena_d10.json",
+              "determinism_hash": "sha256:0d436d1f6df6fa742da93f871a93c2160dac664664f5e1a7003da5ad9605fdc0",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c1c7",
+              "score_type": "cp",
+              "score_value": 210,
+              "nodes": 114,
+              "pv": "c1c7 a2b2",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "c1c7",
+              "score_type": "cp",
+              "score_value": 210,
+              "nodes": 470,
+              "pv": "c1c7 a2b2 c7f7",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "c1c7",
+              "score_type": "cp",
+              "score_value": 210,
+              "nodes": 1521,
+              "pv": "c1c7 a2b2 c7f7 d8e8",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "c1c7",
+              "score_type": "cp",
+              "score_value": 210,
+              "nodes": 3924,
+              "pv": "c1c7 a2b2 c7f7 d8e8 f7c7",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "c1c7",
+              "score_type": "cp",
+              "score_value": 210,
+              "nodes": 6150,
+              "pv": "c1c7 a2b2 c7f7 d8e8 f7g7 b2e2",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c1d1",
+              "score_type": "cp",
+              "score_value": 750,
+              "nodes": 69,
+              "pv": "c1d1 d8e7 d1d5",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "c1d1",
+              "score_type": "cp",
+              "score_value": 732,
+              "nodes": 391,
+              "pv": "c1d1 d8e7 d1d5 a2a3 d5d2",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "c1d1",
+              "score_type": "cp",
+              "score_value": 741,
+              "nodes": 563,
+              "pv": "c1d1 d8e7 d1d3 a2b2 d3a3",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "c1d1",
+              "score_type": "cp",
+              "score_value": 747,
+              "nodes": 916,
+              "pv": "c1d1 d8e7 d1d3 a2a5 d3d2 a5b5 d2a2",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c1c3",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 71,
+              "pv": "c1c3 a2a3",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "c1c3",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 977,
+              "pv": "c1c3 a2a4 c3c5 a4a5",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "c1c3",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 4096,
+              "pv": "c1c3 a2a4 c3c5 a4a6 c5c6",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "c1c3",
+              "score_type": "cp",
+              "score_value": 100,
+              "nodes": 12272,
+              "pv": "c1c3 a2a4 c3c5 a4a6 c5c7 a6a7",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "reti_1921",
+      "suite_id": "reti_1921_endgame",
+      "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+      "targets": [
+        "h8g7"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 2,
+            "transition": "d2->d5"
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "c6c7",
+              "score_type": "cp",
+              "score_value": 143,
+              "nodes": 4,
+              "pv": "c6c7",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c6c7",
+              "score_type": "cp",
+              "score_value": 140,
+              "nodes": 17,
+              "pv": "c6c7 h5h4",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": -3,
+              "nodes": 551,
+              "pv": "h8g7 a6b6 g7g6 h5h4 g6g5",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": -3,
+              "nodes": 866,
+              "pv": "h8g7 a6b6 g7g6 h5h4 g6g5 b6c6",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "solved_at_min_depth",
+            "first_solved_depth": 2,
+            "last_missed_depth": null,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 30,
+              "nodes": 18,
+              "pv": "h8g7 h5h4",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 135,
+              "pv": "h8g7 a6b6 g7g6",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 237,
+              "pv": "h8g7 a6b6 g7g6 b6c6",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 493,
+              "pv": "h8g7 a6b6 g7g6 b6c6 g6h5",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 848,
+              "pv": "h8g7 a6b6 g7g6 b6c6 g6h5 c6b6",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "c6c7",
+              "score_type": "cp",
+              "score_value": 84,
+              "nodes": 30,
+              "pv": "c6c7 a6b7",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 150,
+              "pv": "h8g7 a6b6 g7h6 b6c6",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 195,
+              "pv": "h8g7 a6b6 g7h6 b6c6 h6h5",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "h8g7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 253,
+              "pv": "h8g7 a6b6 g7h6 b6c6 h6h5",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "h8h7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 18,
+              "pv": "h8h7 h5h4",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "c6c7",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 275,
+              "pv": "c6c7 a6b7 c7c8q b7c8",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "h8h7",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 631,
+              "pv": "h8h7 a6b6 h7h6 b6c6 h6h5",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "h8h7",
+              "score_type": "cp",
+              "score_value": -100,
+              "nodes": 1329,
+              "pv": "h8h7 a6b6 h7h6 h5h4 c6c7 b6c7",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "discovered_mate_m3",
+      "suite_id": "discovered_mate_m3",
+      "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+      "targets": [
+        "f6a6",
+        "f6g6"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 2,
+            "transition": "d2->d5"
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 446,
+              "nodes": 65,
+              "pv": "f6f7 g8g7",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 452,
+              "nodes": 453,
+              "pv": "f6f7 g8g7 e5g7 h8g8",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 1102,
+              "pv": "f6a6 f7f6 e5f6 g8g7 a6a8",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 1102,
+              "pv": "f6a6 f7f6 e5f6 g8g7 a6a8",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 360,
+              "nodes": 411,
+              "pv": "f6f7 g8g7",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 335,
+              "nodes": 1933,
+              "pv": "f6f7 g8g7 f7g7",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 8417,
+              "pv": "f6a6 f7f6 e5f6 g8g7",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 25010,
+              "pv": "f6a6 f7f6 e5f6 g8g7 a6a8",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 78960,
+              "pv": "f6a6 f7f6 e5f6 g8g7 a6a8",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 2,
+            "transition": "d2->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 646,
+              "nodes": 109,
+              "pv": "f6f7 g8g7 f7g7",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "mate",
+              "score_value": 3,
+              "nodes": 407,
+              "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "mate",
+              "score_value": 3,
+              "nodes": 407,
+              "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "mate",
+              "score_value": 3,
+              "nodes": 407,
+              "pv": "f6a6 f7f6 e5f6 g8g7 f6g7 h8g8 a6a8 g8g7",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 6,
+            "last_missed_depth": 5,
+            "transition": "d5->d6"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": -170,
+              "nodes": 74,
+              "pv": "f6f7 g8g7",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 330,
+              "nodes": 1972,
+              "pv": "f6f7 g8g7 f7g7 h7h6",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "f6f7",
+              "score_type": "cp",
+              "score_value": 330,
+              "nodes": 11923,
+              "pv": "f6f7 g8g7 f7g7 h7h6 g7g8",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "f6a6",
+              "score_type": "cp",
+              "score_value": 1000000001,
+              "nodes": 30930,
+              "pv": "f6a6 f7f6 e5f6 g8g7 a6a8",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "qh8_sac_m3",
+      "suite_id": "qh8_sac_m3",
+      "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+      "targets": [
+        "c3h8"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 2,
+            "transition": "d2->d5"
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "e1e5",
+              "score_type": "cp",
+              "score_value": 33,
+              "nodes": 54,
+              "pv": "e1e5",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 232,
+              "nodes": 503,
+              "pv": "e7f6 c7c6",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "c3h8",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 1495,
+              "pv": "c3h8 g8h8 e7f6 h8g8 e1e8",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "c3h8",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 1495,
+              "pv": "c3h8 g8h8 e7f6 h8g8 e1e8",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 88,
+              "nodes": 2037,
+              "pv": "e7f6 b6f2",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 218,
+              "nodes": 5099,
+              "pv": "e7f6 a5b3 a2b3",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "c3h8",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 21690,
+              "pv": "c3h8 g8h8 e7f6 g4g7",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "c3h8",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 96719,
+              "pv": "c3h8 g8h8 e7f6 g4g7 e1e8",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "c3h8",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 415327,
+              "pv": "c3h8 g8h8 e7f6 g4g7 e1e8",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 935,
+              "nodes": 145,
+              "pv": "e7f6 c7c6",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 1005,
+              "nodes": 512,
+              "pv": "e7f6 c8f5 f6h8 a8d8",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 959,
+              "nodes": 1110,
+              "pv": "e7f6 c8f5 f6h8 a8d8 c3e5",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "e7f6",
+              "score_type": "cp",
+              "score_value": 959,
+              "nodes": 1366,
+              "pv": "e7f6 c8f5 f6h8 a8d8 c3e5",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 2,
+              "pv": "",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 4,
+              "pv": "",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 5,
+              "pv": "",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "",
+              "score_type": "cp",
+              "score_value": 0,
+              "nodes": 6,
+              "pv": "",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "qd1_sac_m3",
+      "suite_id": "qd1_sac_m3",
+      "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+      "targets": [
+        "d6d1"
+      ],
+      "engines_tested_count": 4,
+      "engines": {
+        "ext_c_chess_baislicka": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 5,
+            "last_missed_depth": 2,
+            "transition": "d2->d5"
+          },
+          "runs": [
+            {
+              "depth": 1,
+              "solved": false,
+              "bestmove": "g6g5",
+              "score_type": "cp",
+              "score_value": -306,
+              "nodes": 131,
+              "pv": "g6g5",
+              "run_determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+              "verified_double_run": true
+            },
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "g6g5",
+              "score_type": "cp",
+              "score_value": -305,
+              "nodes": 365,
+              "pv": "g6g5 e3a7 b8c7",
+              "run_determinism_hash": "sha256:0c177610ba679f09e6f818e4f1c24a0a53bc6d79d09896fcd24128e438636a1d",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 2408,
+              "pv": "d6d1 c1d1 d7g4 d1c1 d8d1",
+              "run_determinism_hash": "sha256:d014e9bf6db13598583b8d3956c8157819104380b74a676b5322fdc22188b91b",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "mate",
+              "score_value": 6,
+              "nodes": 2408,
+              "pv": "d6d1 c1d1 d7g4 d1c1 d8d1",
+              "run_determinism_hash": "sha256:dd6374ee45b4e432e0c69b3a02a89a167611aad7beb5217bfabef205013bc61f",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_misterqueen": {
+          "tested": false,
+          "flip": null,
+          "runs": []
+        },
+        "ext_c_chess_ssehc": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 4,
+            "last_missed_depth": 3,
+            "transition": "d3->d4"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "b7b6",
+              "score_type": "cp",
+              "score_value": -198,
+              "nodes": 933,
+              "pv": "b7b6 e3h6",
+              "run_determinism_hash": "sha256:76fe562d4e71ec480c9743194a958ded52433a9dc8f431c5713f6a8d95015d45",
+              "verified_double_run": true
+            },
+            {
+              "depth": 3,
+              "solved": false,
+              "bestmove": "b8c8",
+              "score_type": "cp",
+              "score_value": -200,
+              "nodes": 6221,
+              "pv": "b8c8 e3a7 h6h5",
+              "run_determinism_hash": "sha256:b199f3dfd9311022a509528922c879c2374edbe38c2b255d4f1dac3ad69138a2",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 16417,
+              "pv": "d6d1 c1d1 d7g4 d1c1",
+              "run_determinism_hash": "sha256:36d4891e010f82b7870a1278ecd677fc0a3e6677cbe8b24d079a218877408dc1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 35916,
+              "pv": "d6d1 c1d1 d7g4 d1c1 d8d1",
+              "run_determinism_hash": "sha256:9eb24720d798e6fa9b46863d95099efb98f722c0eb21529c38bb00e38c96fb83",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "cp",
+              "score_value": 29995,
+              "nodes": 102534,
+              "pv": "d6d1",
+              "run_determinism_hash": "sha256:2e6135b2412969d4247213c02aaff93331f9e2bafbafc41cacd68870aef646ce",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_chal": {
+          "tested": true,
+          "flip": {
+            "status": "never_solved",
+            "first_solved_depth": null,
+            "last_missed_depth": 6,
+            "transition": null
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "b7b6",
+              "score_type": "cp",
+              "score_value": -960,
+              "nodes": 188,
+              "pv": "b7b6 e3h6",
+              "run_determinism_hash": "sha256:f30879bdc3501152afcdc5e33989a869d21e03fa2d43004914c5f225886c45ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "d6d4",
+              "score_type": "cp",
+              "score_value": -978,
+              "nodes": 898,
+              "pv": "d6d4 e3d4 e5d4 f2d4",
+              "run_determinism_hash": "sha256:21e66cc7569539d6c04e863df59cf258419e38ef311c5ba2aabcbbd9fa2116f1",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "d6d4",
+              "score_type": "cp",
+              "score_value": -978,
+              "nodes": 1076,
+              "pv": "d6d4 e3d4 e5d4 f2d4",
+              "run_determinism_hash": "sha256:d69c11f8739e30ec240ea845ddff2e2e8257af968a8cf4259a9e97bcc3c9bbae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": false,
+              "bestmove": "d6d4",
+              "score_type": "cp",
+              "score_value": -978,
+              "nodes": 1348,
+              "pv": "d6d4 e3d4 e5d4 f2d4",
+              "run_determinism_hash": "sha256:c1cb6e68c56428f59ac436f4a1bff326ec8de5538d765d41ad397ec897324986",
+              "verified_double_run": true
+            }
+          ]
+        },
+        "ext_c_chess_jonicho": {
+          "tested": true,
+          "flip": {
+            "status": "flipped",
+            "first_solved_depth": 6,
+            "last_missed_depth": 5,
+            "transition": "d5->d6"
+          },
+          "runs": [
+            {
+              "depth": 2,
+              "solved": false,
+              "bestmove": "d7c8",
+              "score_type": "cp",
+              "score_value": -230,
+              "nodes": 213,
+              "pv": "d7c8 f7b7",
+              "run_determinism_hash": "sha256:bf3adc8df03c624792f82d297d43fe59ad9b51f6740ede2bc07e741cb6dd6bcc",
+              "verified_double_run": true
+            },
+            {
+              "depth": 4,
+              "solved": false,
+              "bestmove": "d7e8",
+              "score_type": "cp",
+              "score_value": -330,
+              "nodes": 11125,
+              "pv": "d7e8 e3a7 b8c8 a7b7",
+              "run_determinism_hash": "sha256:e1dd1b4d9335fccb0d1ed6210687328fac30591d030ffb9b0b8a562598db79ae",
+              "verified_double_run": true
+            },
+            {
+              "depth": 5,
+              "solved": false,
+              "bestmove": "d6b4",
+              "score_type": "cp",
+              "score_value": -130,
+              "nodes": 39049,
+              "pv": "d6b4 e3a7 b8c7 c4a6 b4b2",
+              "run_determinism_hash": "sha256:0b68bac0166dc76a0d284d0220ac041be8e64faaecdf8e8ef46ee7df2e51132c",
+              "verified_double_run": true
+            },
+            {
+              "depth": 6,
+              "solved": true,
+              "bestmove": "d6d1",
+              "score_type": "cp",
+              "score_value": 1000000001,
+              "nodes": 129833,
+              "pv": "d6d1 c1d1 d7g4 d1e1 d8d1",
+              "run_determinism_hash": "sha256:5b88a57ba9c1bd98a7b7df7423106e2b01f782b59b3b336396913cf611028341",
+              "verified_double_run": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "scope_notes": {
+    "excluded_non_overlap_misterqueen_runs": [
+      "kiwipete-perft-tactical-d6",
+      "morphy-opera-m2-d2",
+      "wac005-mate-bc5-d5",
+      "wac005-mate-bc5-d6"
+    ],
+    "excluded_disjoint_suites": [
+      "ext_c_chess_baislicka_wac_hard (wac-hard-10-v1, depths 2/5/7)"
+    ]
+  }
+}
