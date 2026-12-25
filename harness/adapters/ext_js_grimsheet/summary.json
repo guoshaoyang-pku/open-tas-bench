@@ -1,0 +1,193 @@
+{
+  "game_id": "ext_js_grimsheet",
+  "upstream_repo": "https://github.com/UBayouski/Grimsheet",
+  "commit_sha": "dd81217eade5",
+  "full_commit_sha": "dd81217eade50c451d3276232257aa1d0830c8ca",
+  "level_id": "dungeon_all_6",
+  "metric_label": "Campaign Score = clears*1000 + hp_remaining*50 + ink_remaining*30 - turns*5 - damage*20 (higher is better; 6 levels)",
+  "verified_double_run": true,
+  "results": [
+    {
+      "rng_seed": 42,
+      "baseline": {
+        "file": "ext_js_grimsheet_dungeon_all_6_baseline_greedy_seed42.json",
+        "clears": 1,
+        "score": 1010,
+        "turns": 32,
+        "damage": 21,
+        "hp_rem": 7,
+        "ink_rem": 8,
+        "edits": 0,
+        "elapsed_sec": 0.052,
+        "determinism_hash": "sha256:15c12af76c88a2169b1b3ff97420bf4ff00473810f498fca9e32b47f132855aa",
+        "actions_sha256": "sha256:575f559f9b60e72b7654a87f0fc93561b913902b42e313b6127fb8388b33e5c6"
+      },
+      "tas": {
+        "file": "ext_js_grimsheet_dungeon_all_6_tas_beam_seed42.json",
+        "clears": 6,
+        "score": 6990,
+        "turns": 68,
+        "damage": 0,
+        "hp_rem": 26,
+        "ink_rem": 1,
+        "edits": 7,
+        "elapsed_sec": 7.2707,
+        "determinism_hash": "sha256:c0b76bcebafe0c6c1b53e8bb075522b44070e0ff24f60f65062a99a536e89fc1",
+        "actions_sha256": "sha256:170d80bdd93b596be6f353b3f091c104016b97735dac54c039d20f9b6d1a7159",
+        "per_level": [
+          {
+            "level_id": "01-the-corridor",
+            "status": "won",
+            "turns": 9,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 0,
+            "edits": 0
+          },
+          {
+            "level_id": "02-the-chaser",
+            "status": "won",
+            "turns": 12,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 1,
+            "edits": 1
+          },
+          {
+            "level_id": "03-the-locked-crypt",
+            "status": "won",
+            "turns": 11,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 0,
+            "edits": 2
+          },
+          {
+            "level_id": "04-the-trap-row",
+            "status": "won",
+            "turns": 10,
+            "damage": 0,
+            "hp_rem": 5,
+            "ink_rem": 0,
+            "edits": 1
+          },
+          {
+            "level_id": "05-the-lich",
+            "status": "won",
+            "turns": 13,
+            "damage": 0,
+            "hp_rem": 6,
+            "ink_rem": 0,
+            "edits": 2
+          },
+          {
+            "level_id": "06-the-audit",
+            "status": "won",
+            "turns": 13,
+            "damage": 0,
+            "hp_rem": 6,
+            "ink_rem": 0,
+            "edits": 1
+          }
+        ]
+      },
+      "delta_vs_baseline": {
+        "clears": 5,
+        "score": 5980,
+        "turns": 36,
+        "damage": -21
+      }
+    },
+    {
+      "rng_seed": 99,
+      "baseline": {
+        "file": "ext_js_grimsheet_dungeon_all_6_baseline_greedy_seed99.json",
+        "clears": 1,
+        "score": 1010,
+        "turns": 32,
+        "damage": 21,
+        "hp_rem": 7,
+        "ink_rem": 8,
+        "edits": 0,
+        "elapsed_sec": 0.0183,
+        "determinism_hash": "sha256:fa926626c116d41f29b77631939470b937992548e4e4e6edd0e9377368a0999f",
+        "actions_sha256": "sha256:575f559f9b60e72b7654a87f0fc93561b913902b42e313b6127fb8388b33e5c6"
+      },
+      "tas": {
+        "file": "ext_js_grimsheet_dungeon_all_6_tas_beam_seed99.json",
+        "clears": 6,
+        "score": 6990,
+        "turns": 68,
+        "damage": 0,
+        "hp_rem": 26,
+        "ink_rem": 1,
+        "edits": 7,
+        "elapsed_sec": 7.1853,
+        "determinism_hash": "sha256:ee11111f8fe0a27ee24496d8710aaf1d122f925fabb0ca9cac45463ad33921f0",
+        "actions_sha256": "sha256:170d80bdd93b596be6f353b3f091c104016b97735dac54c039d20f9b6d1a7159",
+        "per_level": [
+          {
+            "level_id": "01-the-corridor",
+            "status": "won",
+            "turns": 9,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 0,
+            "edits": 0
+          },
+          {
+            "level_id": "02-the-chaser",
+            "status": "won",
+            "turns": 12,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 1,
+            "edits": 1
+          },
+          {
+            "level_id": "03-the-locked-crypt",
+            "status": "won",
+            "turns": 11,
+            "damage": 0,
+            "hp_rem": 3,
+            "ink_rem": 0,
+            "edits": 2
+          },
+          {
+            "level_id": "04-the-trap-row",
+            "status": "won",
+            "turns": 10,
+            "damage": 0,
+            "hp_rem": 5,
+            "ink_rem": 0,
+            "edits": 1
+          },
+          {
+            "level_id": "05-the-lich",
+            "status": "won",
+            "turns": 13,
+            "damage": 0,
+            "hp_rem": 6,
+            "ink_rem": 0,
+            "edits": 2
+          },
+          {
+            "level_id": "06-the-audit",
+            "status": "won",
+            "turns": 13,
+            "damage": 0,
+            "hp_rem": 6,
+            "ink_rem": 0,
+            "edits": 1
+          }
+        ]
+      },
+      "delta_vs_baseline": {
+        "clears": 5,
+        "score": 5980,
+        "turns": 36,
+        "damage": -21
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tripodxu_board_games",
+  "commit_sha": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+  "level_id": "chess_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "side": "w",
+      "move": "d2d4"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "c7c5"
+    },
+    {
+      "i": 2,
+      "side": "w",
+      "move": "d4c5"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "d8a5"
+    },
+    {
+      "i": 4,
+      "side": "w",
+      "move": "b1c3"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "a5c3"
+    },
+    {
+      "i": 6,
+      "side": "w",
+      "move": "b2c3"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "b7b5"
+    },
+    {
+      "i": 8,
+      "side": "w",
+      "move": "d1d5"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "c8b7"
+    },
+    {
+      "i": 10,
+      "side": "w",
+      "move": "d5b7"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "b8c6"
+    },
+    {
+      "i": 12,
+      "side": "w",
+      "move": "b7a8"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "c6b8"
+    },
+    {
+      "i": 14,
+      "side": "w",
+      "move": "a8b8"
+    }
+  ],
+  "final_score": 2830,
+  "frames_or_moves": 15,
+  "metric_label": "win_bonus_plus_material_diff (win=+1000, draw=0, loss=-1000, +material)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:89f1f8e2241b4e337e670f0db10e71eea59b041faba7144b5d4005228bf1edfc",
+  "agent_id": "tas_id_alphabeta_d3",
+  "verified_at": "2026-12-25T20:38:33.511Z",
+  "verified_double_run": true,
+  "notes": "chess (tas) vs fixed deterministic 1-ply greedy opponent (mulberry32 seed=99). Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "tripodxu/board-games",
+    "license": "MIT",
+    "game": "chess",
+    "policy": "tas",
+    "p1_side": "w",
+    "winner": "w",
+    "solved": true,
+    "termination_reason": "将杀",
+    "p1_material": 3680,
+    "p2_material": 1850,
+    "material_diff": 1830,
+    "p1_moves": 8,
+    "total_plies": 15,
+    "search_depth_cap": 3,
+    "avg_completed_depth": 2.75,
+    "nodes_searched": 6918,
+    "actions_sha256": "sha256:b116afbce9459b08d98e6277b7eff8e434708813dcc4436f3e7e6e443d0f7a5c",
+    "double_run_elapsed_ms": 1942,
+    "opponent_policy": "greedy_1ply_seeded_mulberry32"
+  }
+}

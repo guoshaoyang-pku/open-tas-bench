@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tripodxu_board_games",
+  "commit_sha": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+  "level_id": "xiangqi_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "side": "r",
+      "move": "b8b1"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "a1b1"
+    },
+    {
+      "i": 2,
+      "side": "r",
+      "move": "h8e8"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "h3h4"
+    },
+    {
+      "i": 4,
+      "side": "r",
+      "move": "b10c8"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "b1b2"
+    },
+    {
+      "i": 6,
+      "side": "r",
+      "move": "a10b10"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "h4h2"
+    },
+    {
+      "i": 8,
+      "side": "r",
+      "move": "e8e4"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "h2d2"
+    },
+    {
+      "i": 10,
+      "side": "r",
+      "move": "h10g8"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "h1g3"
+    },
+    {
+      "i": 12,
+      "side": "r",
+      "move": "e4e5"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "i1i2"
+    },
+    {
+      "i": 14,
+      "side": "r",
+      "move": "i10h10"
+    },
+    {
+      "i": 15,
+      "side": "b",
+      "move": "d2d8"
+    },
+    {
+      "i": 16,
+      "side": "r",
+      "move": "h10h4"
+    },
+    {
+      "i": 17,
+      "side": "b",
+      "move": "b3b9"
+    },
+    {
+      "i": 18,
+      "side": "r",
+      "move": "h4g4"
+    },
+    {
+      "i": 19,
+      "side": "b",
+      "move": "i4i5"
+    },
+    {
+      "i": 20,
+      "side": "r",
+      "move": "g4g3"
+    },
+    {
+      "i": 21,
+      "side": "b",
+      "move": "b2b1"
+    },
+    {
+      "i": 22,
+      "side": "r",
+      "move": "g3g1"
+    },
+    {
+      "i": 23,
+      "side": "b",
+      "move": "i2i4"
+    },
+    {
+      "i": 24,
+      "side": "r",
+      "move": "d10e9"
+    },
+    {
+      "i": 25,
+      "side": "b",
+      "move": "c1a3"
+    },
+    {
+      "i": 26,
+      "side": "r",
+      "move": "e9d8"
+    },
+    {
+      "i": 27,
+      "side": "b",
+      "move": "e1e2"
+    },
+    {
+      "i": 28,
+      "side": "r",
+      "move": "g1f1"
+    },
+    {
+      "i": 29,
+      "side": "b",
+      "move": "b1a1"
+    },
+    {
+      "i": 30,
+      "side": "r",
+      "move": "b10b9"
+    },
+    {
+      "i": 31,
+      "side": "b",
+      "move": "a3c5"
+    },
+    {
+      "i": 32,
+      "side": "r",
+      "move": "b9b2"
+    },
+    {
+      "i": 33,
+      "side": "b",
+      "move": "e2e3"
+    },
+    {
+      "i": 34,
+      "side": "r",
+      "move": "c7c6"
+    },
+    {
+      "i": 35,
+      "side": "b",
+      "move": "a1c1"
+    },
+    {
+      "i": 36,
+      "side": "r",
+      "move": "f1e1"
+    },
+    {
+      "i": 37,
+      "side": "b",
+      "move": "d1e2"
+    },
+    {
+      "i": 38,
+      "side": "r",
+      "move": "b2b3"
+    },
+    {
+      "i": 39,
+      "side": "b",
+      "move": "c1c3"
+    },
+    {
+      "i": 40,
+      "side": "r",
+      "move": "b3c3"
+    }
+  ],
+  "final_score": 3750,
+  "frames_or_moves": 41,
+  "metric_label": "win_bonus_plus_material_diff (win=+1000, draw=0, loss=-1000, +material)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a9fbcfc7d0ab7315e729bd981e0a89e767f069705a09b9bd1294f6b1d2bc5c12",
+  "agent_id": "tas_id_alphabeta_d3",
+  "verified_at": "2026-12-25T20:38:33.511Z",
+  "verified_double_run": true,
+  "notes": "xiangqi (tas) vs fixed deterministic 1-ply greedy opponent (mulberry32 seed=99). Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "tripodxu/board-games",
+    "license": "MIT",
+    "game": "xiangqi",
+    "policy": "tas",
+    "p1_side": "r",
+    "winner": "r",
+    "solved": true,
+    "termination_reason": "绝杀",
+    "p1_material": 4350,
+    "p2_material": 1600,
+    "material_diff": 2750,
+    "p1_moves": 21,
+    "total_plies": 41,
+    "search_depth_cap": 3,
+    "avg_completed_depth": 2.9,
+    "nodes_searched": 52993,
+    "actions_sha256": "sha256:00352d83a9584ac0f26a51c2b3d9f3ec08d51b707f497b522b444a0790dd4e7c",
+    "double_run_elapsed_ms": 19599,
+    "opponent_policy": "greedy_1ply_seeded_mulberry32"
+  }
+}

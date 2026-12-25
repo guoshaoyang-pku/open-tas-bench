@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tripodxu_board_games",
+  "commit_sha": "b54445e78277b9da4c085b3a1339cb6e7a2f370e",
+  "level_id": "chess_s42_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "side": "w",
+      "move": "d2d4"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "b8a6"
+    },
+    {
+      "i": 2,
+      "side": "w",
+      "move": "d1d3"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "a6c5"
+    },
+    {
+      "i": 4,
+      "side": "w",
+      "move": "d4c5"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "g8h6"
+    },
+    {
+      "i": 6,
+      "side": "w",
+      "move": "e2e4"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "a7a5"
+    },
+    {
+      "i": 8,
+      "side": "w",
+      "move": "b2b4"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "a5b4"
+    },
+    {
+      "i": 10,
+      "side": "w",
+      "move": "a2a3"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "b4a3"
+    },
+    {
+      "i": 12,
+      "side": "w",
+      "move": "b1a3"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "a8a3"
+    },
+    {
+      "i": 14,
+      "side": "w",
+      "move": "a1a3"
+    },
+    {
+      "i": 15,
+      "side": "b",
+      "move": "g7g6"
+    },
+    {
+      "i": 16,
+      "side": "w",
+      "move": "a3a8"
+    },
+    {
+      "i": 17,
+      "side": "b",
+      "move": "h6g8"
+    },
+    {
+      "i": 18,
+      "side": "w",
+      "move": "g1e2"
+    },
+    {
+      "i": 19,
+      "side": "b",
+      "move": "f7f6"
+    },
+    {
+      "i": 20,
+      "side": "w",
+      "move": "c2c4"
+    },
+    {
+      "i": 21,
+      "side": "b",
+      "move": "f8g7"
+    },
+    {
+      "i": 22,
+      "side": "w",
+      "move": "f2f4"
+    },
+    {
+      "i": 23,
+      "side": "b",
+      "move": "f6f5"
+    },
+    {
+      "i": 24,
+      "side": "w",
+      "move": "e4f5"
+    },
+    {
+      "i": 25,
+      "side": "b",
+      "move": "g6f5"
+    },
+    {
+      "i": 26,
+      "side": "w",
+      "move": "d3f5"
+    },
+    {
+      "i": 27,
+      "side": "b",
+      "move": "g7c3"
+    },
+    {
+      "i": 28,
+      "side": "w",
+      "move": "e2c3"
+    },
+    {
+      "i": 29,
+      "side": "b",
+      "move": "c7c6"
+    },
+    {
+      "i": 30,
+      "side": "w",
+      "move": "f5e5"
+    },
+    {
+      "i": 31,
+      "side": "b",
+      "move": "b7b5"
+    },
+    {
+      "i": 32,
+      "side": "w",
+      "move": "e5h8"
+    },
+    {
+      "i": 33,
+      "side": "b",
+      "move": "b5c4"
+    },
+    {
+      "i": 34,
+      "side": "w",
+      "move": "h8g8"
+    }
+  ],
+  "final_score": 2550,
+  "frames_or_moves": 35,
+  "metric_label": "win_bonus_plus_material_diff (win=+1000, draw=0, loss=-1000, +material)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b5cbcde87458fcbc210606c8fd2dbfebcf425dd69979737e7c3bb23fae800cf3",
+  "agent_id": "tas_id_alphabeta_d3",
+  "verified_at": "2026-12-25T20:38:33.511Z",
+  "verified_double_run": true,
+  "notes": "chess (tas) vs fixed deterministic 1-ply greedy opponent (mulberry32 seed=42). Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "tripodxu/board-games",
+    "license": "MIT",
+    "game": "chess",
+    "policy": "tas",
+    "p1_side": "w",
+    "winner": "w",
+    "solved": true,
+    "termination_reason": "将杀",
+    "p1_material": 3280,
+    "p2_material": 1730,
+    "material_diff": 1550,
+    "p1_moves": 18,
+    "total_plies": 35,
+    "search_depth_cap": 3,
+    "avg_completed_depth": 2.89,
+    "nodes_searched": 63607,
+    "actions_sha256": "sha256:44db69974616555d313873128ccc9b878cd6bea3af8656dbd854eefb4b3fb031",
+    "double_run_elapsed_ms": 16764,
+    "opponent_policy": "greedy_1ply_seeded_mulberry32"
+  }
+}

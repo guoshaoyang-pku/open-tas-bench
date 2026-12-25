@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_grimsheet",
+  "commit_sha": "dd81217eade5",
+  "level_id": "dungeon_all_6",
+  "rng_seed": 42,
+  "tick_rate_hz": 1,
+  "actions": [
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:N",
+    "03-the-locked-crypt:WAIT",
+    "03-the-locked-crypt:WAIT",
+    "03-the-locked-crypt:WAIT",
+    "03-the-locked-crypt:WAIT",
+    "03-the-locked-crypt:WAIT",
+    "04-the-trap-row:MOVE:N",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "05-the-lich:WAIT",
+    "05-the-lich:WAIT",
+    "05-the-lich:WAIT",
+    "05-the-lich:WAIT",
+    "05-the-lich:WAIT",
+    "06-the-audit:MOVE:N",
+    "06-the-audit:MOVE:N"
+  ],
+  "final_score": 1010,
+  "frames_or_moves": 32,
+  "metric_label": "Campaign Score = clears*1000 + hp_remaining*50 + ink_remaining*30 - turns*5 - damage*20 (higher is better; 6 levels)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:15c12af76c88a2169b1b3ff97420bf4ff00473810f498fca9e32b47f132855aa",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-25T20:38:51.349Z",
+  "verified_double_run": true,
+  "notes": "clears=1/6, score=1010, turns=32, damage=21, hp_rem=7, ink_rem=8, edits=0, refused=0",
+  "extra": {
+    "agent_tier": "baseline",
+    "upstream_repo": "https://github.com/UBayouski/Grimsheet",
+    "full_commit_sha": "dd81217eade50c451d3276232257aa1d0830c8ca",
+    "solved": false,
+    "clears": 1,
+    "total_levels": 6,
+    "total_turns": 32,
+    "total_damage": 21,
+    "total_hp_remaining": 7,
+    "total_ink_remaining": 8,
+    "total_edits": 0,
+    "refused_count": 0,
+    "actions_sha256": "sha256:575f559f9b60e72b7654a87f0fc93561b913902b42e313b6127fb8388b33e5c6",
+    "solve_elapsed_sec": 0.052,
+    "solver_params": {
+      "maxTurns": 30,
+      "editsEnabled": false
+    },
+    "search_meta": null,
+    "per_level": [
+      {
+        "level_id": "01-the-corridor",
+        "status": "won",
+        "cleared": true,
+        "turns": 9,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 0,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:8564f8872ef593989434acc76fe5717a00bf6a4e7bba0ff52c21194076c7aca9"
+      },
+      {
+        "level_id": "02-the-chaser",
+        "status": "lost",
+        "cleared": false,
+        "turns": 5,
+        "damage_taken": 4,
+        "hp_remaining": 0,
+        "ink_remaining": 2,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "F5",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "G5"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:3876b783786121fe640b754d25425e8ad81b83ce0e77e1f27710b121a5de1158"
+      },
+      {
+        "level_id": "03-the-locked-crypt",
+        "status": "playing",
+        "cleared": false,
+        "turns": 5,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 2,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "B6",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:c0e5d853634084a82483aa98a86625e4184d3d099de9538a4494dd94ce24b909"
+      },
+      {
+        "level_id": "04-the-trap-row",
+        "status": "lost",
+        "cleared": false,
+        "turns": 6,
+        "damage_taken": 6,
+        "hp_remaining": 0,
+        "ink_remaining": 1,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "G5",
+        "monsters": [],
+        "rng_state": 42,
+        "sheet_hash": "sha256:96783f12027e81f655f803eedc4c79dc2c3f8cbdd6f8e47245f26b26fa0f87b8"
+      },
+      {
+        "level_id": "05-the-lich",
+        "status": "playing",
+        "cleared": false,
+        "turns": 5,
+        "damage_taken": 5,
+        "hp_remaining": 1,
+        "ink_remaining": 2,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "B6",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "I6"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:623187981713b08b52b3df76d4bf166aaca2b92de5243501430cf96533d09bc6"
+      },
+      {
+        "level_id": "06-the-audit",
+        "status": "lost",
+        "cleared": false,
+        "turns": 2,
+        "damage_taken": 6,
+        "hp_remaining": 0,
+        "ink_remaining": 1,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "B6",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J7"
+          }
+        ],
+        "rng_state": 42,
+        "sheet_hash": "sha256:23951908578450fdf0d261304b0f15b24f4135132084cd6d580a87bff345de36"
+      }
+    ]
+  }
+}

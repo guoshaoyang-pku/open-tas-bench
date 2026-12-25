@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_grimsheet",
+  "commit_sha": "dd81217eade5",
+  "level_id": "dungeon_all_6",
+  "rng_seed": 99,
+  "tick_rate_hz": 1,
+  "actions": [
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "01-the-corridor:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:N",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:EDIT:B15=0",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:S",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "02-the-chaser:MOVE:E",
+    "03-the-locked-crypt:EDIT:B14=7",
+    "03-the-locked-crypt:EDIT:B15=191",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "03-the-locked-crypt:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:EDIT:B17=1",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "04-the-trap-row:MOVE:E",
+    "05-the-lich:EDIT:B18=0",
+    "05-the-lich:EDIT:B16=0",
+    "05-the-lich:MOVE:N",
+    "05-the-lich:MOVE:N",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "05-the-lich:MOVE:E",
+    "06-the-audit:EDIT:B17=-1",
+    "06-the-audit:MOVE:N",
+    "06-the-audit:MOVE:N",
+    "06-the-audit:MOVE:N",
+    "06-the-audit:MOVE:N",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E",
+    "06-the-audit:MOVE:E"
+  ],
+  "final_score": 6990,
+  "frames_or_moves": 68,
+  "metric_label": "Campaign Score = clears*1000 + hp_remaining*50 + ink_remaining*30 - turns*5 - damage*20 (higher is better; 6 levels)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ee11111f8fe0a27ee24496d8710aaf1d122f925fabb0ca9cac45463ad33921f0",
+  "agent_id": "tas_beam",
+  "verified_at": "2026-12-25T20:39:05.984Z",
+  "verified_double_run": true,
+  "notes": "clears=6/6, score=6990, turns=68, damage=0, hp_rem=26, ink_rem=1, edits=7, refused=0",
+  "extra": {
+    "agent_tier": "tas",
+    "upstream_repo": "https://github.com/UBayouski/Grimsheet",
+    "full_commit_sha": "dd81217eade50c451d3276232257aa1d0830c8ca",
+    "solved": true,
+    "clears": 6,
+    "total_levels": 6,
+    "total_turns": 68,
+    "total_damage": 0,
+    "total_hp_remaining": 26,
+    "total_ink_remaining": 1,
+    "total_edits": 7,
+    "refused_count": 0,
+    "actions_sha256": "sha256:170d80bdd93b596be6f353b3f091c104016b97735dac54c039d20f9b6d1a7159",
+    "solve_elapsed_sec": 7.1853,
+    "solver_params": {
+      "beamWidth": 120,
+      "maxTurns": 30,
+      "editsEnabled": true
+    },
+    "search_meta": {
+      "01-the-corridor": {
+        "edit_candidates": 0,
+        "cleared": true,
+        "steps": 9
+      },
+      "02-the-chaser": {
+        "edit_candidates": 3,
+        "cleared": true,
+        "steps": 12
+      },
+      "03-the-locked-crypt": {
+        "edit_candidates": 10,
+        "cleared": true,
+        "steps": 11
+      },
+      "04-the-trap-row": {
+        "edit_candidates": 3,
+        "cleared": true,
+        "steps": 10
+      },
+      "05-the-lich": {
+        "edit_candidates": 4,
+        "cleared": true,
+        "steps": 13
+      },
+      "06-the-audit": {
+        "edit_candidates": 5,
+        "cleared": true,
+        "steps": 13
+      }
+    },
+    "per_level": [
+      {
+        "level_id": "01-the-corridor",
+        "status": "won",
+        "cleared": true,
+        "turns": 9,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 0,
+        "edits_used": 0,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 99,
+        "sheet_hash": "sha256:8564f8872ef593989434acc76fe5717a00bf6a4e7bba0ff52c21194076c7aca9"
+      },
+      {
+        "level_id": "02-the-chaser",
+        "status": "won",
+        "cleared": true,
+        "turns": 12,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 1,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J6"
+          }
+        ],
+        "rng_state": 99,
+        "sheet_hash": "sha256:58831917cb31f95121d82118c5b1392ef5b775ceedbc156d8b39707806f87411"
+      },
+      {
+        "level_id": "03-the-locked-crypt",
+        "status": "won",
+        "cleared": true,
+        "turns": 11,
+        "damage_taken": 0,
+        "hp_remaining": 3,
+        "ink_remaining": 0,
+        "edits_used": 2,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 99,
+        "sheet_hash": "sha256:8c298063a302f5b0ca5c8d2066c1dcf36eca60b6f6d1bca40df393fb183eea0e"
+      },
+      {
+        "level_id": "04-the-trap-row",
+        "status": "won",
+        "cleared": true,
+        "turns": 10,
+        "damage_taken": 0,
+        "hp_remaining": 5,
+        "ink_remaining": 0,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "K6",
+        "monsters": [],
+        "rng_state": 99,
+        "sheet_hash": "sha256:d10255d94636945b7d24f3aa5b852ad4484540be60e4da32534831c288c0c9bb"
+      },
+      {
+        "level_id": "05-the-lich",
+        "status": "won",
+        "cleared": true,
+        "turns": 13,
+        "damage_taken": 0,
+        "hp_remaining": 6,
+        "ink_remaining": 0,
+        "edits_used": 2,
+        "refused_actions": 0,
+        "hero": "K4",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J4"
+          }
+        ],
+        "rng_state": 99,
+        "sheet_hash": "sha256:4eba961197e634b78ddad22f0f24a376d3640a365fbf5e42b32563f28cba5005"
+      },
+      {
+        "level_id": "06-the-audit",
+        "status": "won",
+        "cleared": true,
+        "turns": 13,
+        "damage_taken": 0,
+        "hp_remaining": 6,
+        "ink_remaining": 0,
+        "edits_used": 1,
+        "refused_actions": 0,
+        "hero": "J4",
+        "monsters": [
+          {
+            "id": "M1",
+            "at": "J6"
+          }
+        ],
+        "rng_state": 99,
+        "sheet_hash": "sha256:de8942be7a51f7273006fc5ff282a1ed2f3b007b78f6eb6b984235ca36eded92"
+      }
+    ]
+  }
+}
