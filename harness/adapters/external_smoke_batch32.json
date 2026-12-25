@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-25T18:13:30Z",
+  "batch": 32,
+  "clone_root": "/tmp/open-tas-ext-batch32",
+  "fetch_note": "Option 1: lightweight git clone --depth 1 on MacBook-Pro-3.local -> tar -> scp to pro5kvrdma2:/tmp/open-tas-ext-batch32 -> Mac temp deleted; all installs, tests, builds, and RNG/clock audits executed on pro5kvrdma2 (pro5kvrdma2 outbound GitHub curl timed out exit 28).",
+  "host": "pro5kvrdma2",
+  "host_smoke_executed": true,
+  "node_version_path": "/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node",
+  "excluded_previous_batches": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+  "dedup_baseline": {
+    "games_json_count": 265,
+    "batch_files_count": 28,
+    "unique_existing_identifiers_count": 487
+  },
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "abhas9/neon-roads",
+      "url": "https://github.com/abhas9/neon-roads",
+      "language": "TypeScript",
+      "genre": "arcade platform-racer (Skyroads reimagined)",
+      "commit_sha": "42d689d5a43718df8d918b98464db1479e31149a",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/sim/", "src/sim/collision.ts", "src/sim/constants.ts", "src/sim/replay.ts", "src/sim/ship.ts", "src/sim/solver.ts", "src/sim/types.ts"],
+      "rng_clock_coupling": "CLEAN in src/sim/ (zero Math.random/Date.now/performance.now/crypto.getRandomValues)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK (1s); vitest run 5/5 files, 63/63 tests passed (5.02s, incl. solver replay tape test 'solves a small obstacle road and its tape replays to the finish'); tsc --noEmit && vite build OK (276ms)."
+    },
+    {
+      "rank": 2,
+      "repo": "stevederico/rockstar-hero",
+      "url": "https://github.com/stevederico/rockstar-hero",
+      "language": "TypeScript",
+      "genre": "rhythm / VSRG (5-lane synthesized rock songs)",
+      "commit_sha": "9d4fc1f1291d9a89daa6e8ad5abf41aa632fec90",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/", "src/game/arrangement.ts", "src/game/chart.ts", "src/game/judge.ts", "src/game/lead.ts", "src/game/patterns.ts", "src/game/scoring.ts", "src/game/timing.ts", "src/game/songs/"],
+      "rng_clock_coupling": "CLEAN in src/game/ (zero Math.random/Date.now/performance.now/crypto.getRandomValues); repo also includes ?headless=1 flag and src/app/bot.ts",
+      "smoke_status": "PASS",
+      "smoke_details": "Zero runtime dependencies. npm ci --ignore-scripts OK (1s); vitest run 12/12 files, 372/372 tests passed (467ms); tsc --noEmit && vite build OK (87ms)."
+    },
+    {
+      "rank": 3,
+      "repo": "Horsti95/Flappy-Remix",
+      "url": "https://github.com/Horsti95/Flappy-Remix",
+      "language": "TypeScript",
+      "genre": "physics / timing arcade (Flappy remix with deterministic replay)",
+      "commit_sha": "4df97bd27f322a596cf70ce6e1d2561ed233729d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/sim.ts", "src/game/rng.ts", "src/game/pillars.ts", "src/game/replay.ts", "src/game/config.ts"],
+      "rng_clock_coupling": "CLEAN in sim/rng/pillars/replay (Math.random/performance.now strictly isolated to FX/SFX/render/loop: chameleon.ts:22, flap-fx.ts:177,195-196, sfx.ts, render.ts, loop.ts)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK (2s); vitest run 37/37 files, 350/350 tests passed (1.30s, incl. tests/sim.determinism.test.ts and tests/replay.validator.test.ts); tsc -b --noEmit && vite build OK (workbox SW generated)."
+    },
+    {
+      "rank": 4,
+      "repo": "jeiel85/drift-duel",
+      "url": "https://github.com/jeiel85/drift-duel",
+      "language": "JavaScript",
+      "genre": "racing / drift (3D 1:1 drift racing duel)",
+      "commit_sha": "d2e3fc1e606d55b5f55d0ab87644e0983345d2a6",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/", "src/game/physics.js", "src/game/race.js", "src/game/ai.js", "src/game/track.js", "src/game/tracks.js", "src/game/cars.js", "src/game/math.js"],
+      "rng_clock_coupling": "CLEAN in src/game/ core sim modules (zero Math.random/Date.now/performance.now/crypto.getRandomValues excluding audio/storage/device/quality)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci --ignore-scripts OK (1s); npm test 10/10 files, 117/117 tests passed (967ms, incl. physics.test.js, race.test.js, track.test.js); vite build OK (217ms)."
+    },
+    {
+      "rank": 5,
+      "repo": "xnt/luna-adventures",
+      "url": "https://github.com/xnt/luna-adventures",
+      "language": "TypeScript",
+      "genre": "platformer (seeded procedural Phaser 3 platformer)",
+      "commit_sha": "b4b2ac0baea5f7cb10ca792c9530ee1135616b78",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/game/logic/", "src/game/logic/random.ts", "src/game/logic/levelGenerator.ts", "src/game/logic/levelPlan.ts", "src/game/logic/runController.ts", "src/game/logic/health.ts"],
+      "rng_clock_coupling": "CLEAN in src/game/logic/ (Date.now() % 10000 only in src/game/scenes/LunaScene.ts:82,112; Math.random() only in theme visuals under src/game/themes/)",
+      "smoke_status": "PASS",
+      "smoke_details": "npm ci failed due to lockfile drift; npm install --ignore-scripts OK (3s); vitest run 6/6 files, 49/49 tests passed (578ms); tsc -p tsconfig.json && vite build OK (638ms)."
+    },
+    {
+      "rank": 6,
+      "repo": "bridge-mind/claude-opus-5.5-zombies-game",
+      "url": "https://github.com/bridge-mind/claude-opus-5.5-zombies-game",
+      "language": "TypeScript",
+      "genre": "3D FPS extraction-survival shooter (dead-signal-exclusion-zone)",
+      "commit_sha": "9805c3ef6297e8f518fdfb75f58a7af599334013",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": ["node-v22-linux-x64", "npm", "vitest", "vite", "typescript"],
+      "host_deps_missing": [],
+      "sim_core_paths": ["src/player/", "src/world/", "src/mission/", "src/core/Game.ts", "src/enemies/", "src/weapons/"],
+      "rng_clock_coupling": "PARTIAL — src/player/, src/world/, src/mission/ are clean (Interactables.ts:23 injects rnd default), but src/core/Game.ts, src/enemies/EnemyManager.ts, src/enemies/Spawner.ts, and src/weapons/WeaponSystem.ts have ~25+ direct Math.random()/performance.now() calls requiring PRNG injection",
+      "smoke_status": "PASS",
+      "smoke_details": "npm install --ignore-scripts OK (14s, repo ships pnpm-lock.yaml); vitest run 4/4 files, 36/36 tests passed (254ms); tsc --noEmit && vite build OK (201ms)."
+    }
+  ],
+  "skipped": [
+    {
+      "repo": "religa/stepfever",
+      "reason": "duplicate (already present in dedup baseline)"
+    },
+    {
+      "repo": "thep1ckaxe91/Sandtris",
+      "commit_sha": "3424e4a892a9aa17c978411276c3a699a07666cf",
+      "license": "MIT",
+      "reason": "C++23 SDL-coupled headers (include/Images.hpp uses SDL_render.h); cmake absent on pro5kvrdma2"
+    },
+    {
+      "repo": "lguibr/trianglengin",
+      "commit_sha": "a98ec2bcff95abc8036351a76812bc2ec6c1b621",
+      "license": "MIT",
+      "reason": "C++/Python backend library without standalone JS/C++ game loop"
+    },
+    {
+      "repo": "v1br/on-my-way-up",
+      "commit_sha": "de7fb38cc1f82117d2f0e596bd20c1503766d9df",
+      "license": "MIT",
+      "reason": "single-file public/game.js Phaser app with no unit tests"
+    }
+  ]
+}

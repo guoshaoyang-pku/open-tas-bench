@@ -126,6 +126,11 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         return True
     if str(extra.get("over") or "").lower() == "done":
         return True
+    metrics = extra.get("metrics") if isinstance(extra.get("metrics"), dict) else {}
+    if metrics.get("cleared") is False or metrics.get("solved") is False:
+        return False
+    if metrics.get("cleared") is True or metrics.get("solved") is True:
+        return True
     if (
         isinstance(extra.get("lap_times_sec"), list)
         and isinstance(extra.get("laps"), (int, float))

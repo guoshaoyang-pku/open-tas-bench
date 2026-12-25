@@ -1,0 +1,206 @@
+{
+  "adapter_id": "ext_js_3d_shooting_game",
+  "game_id": "ext_js_3d_shooting_game",
+  "upstream_repo": "https://github.com/hayato-kishikawa/3d-shooting-game",
+  "commit_sha": "a9ecec65293ec63a70d2f07827bc2d52c7f7c907",
+  "upstream_license": "MIT",
+  "level_id": "boss_rush_3stage_all_clear",
+  "tick_rate_hz": 60,
+  "max_ticks_budget": 10800,
+  "seed_divergence_verified": true,
+  "generated_at": "2026-12-25T18:09:09.074Z",
+  "deltas_vs_baseline": [
+    {
+      "rng_seed": 42,
+      "ticks_delta": -774,
+      "ticks_pct": -29.02,
+      "hits_delta": -7,
+      "hp_delta": 56,
+      "accuracy_delta_pp": 43.62,
+      "score_delta": 0
+    },
+    {
+      "rng_seed": 99,
+      "ticks_delta": -762,
+      "ticks_pct": -28.69,
+      "hits_delta": -7,
+      "hp_delta": 56,
+      "accuracy_delta_pp": 44.35,
+      "score_delta": 0
+    }
+  ],
+  "runs": [
+    {
+      "name": "ext_js_3d_shooting_game_baseline_seed42",
+      "agent_id": "scripted_sweep_baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "replay_file": "submissions/runs/ext_js_3d_shooting_game_baseline_seed42.json",
+      "solved": true,
+      "cleared": true,
+      "end_reason": "all_bosses_cleared",
+      "stage_reached": 3,
+      "bosses_defeated": [
+        "dreadnought",
+        "destroyer",
+        "annihilator"
+      ],
+      "bosses_defeated_count": 3,
+      "final_score": 410,
+      "enemies_killed": 11,
+      "shots_fired": 243,
+      "shots_hit_total": 53,
+      "accuracy_pct": 21.81,
+      "hits_taken": 7,
+      "enemy_collisions": 0,
+      "boss_bullet_hits": 7,
+      "deaths": 0,
+      "hp_end": 44,
+      "boss_cores_earned": 5,
+      "upgrades_purchased": [],
+      "frames_or_moves": 2667,
+      "duration_sec": 44.45,
+      "actions_sha256": "sha256:ce831b48b9cbcc5e63bce89e9ad95dd4b979fb2c5b5eb9ffe0e57230510bf844",
+      "determinism_hash": "sha256:7bc06a8974a09b9383b6cd1b216966014eb92c2a20f7c69e264c47a16ed47b50",
+      "verified_double_run": true,
+      "elapsed_sec": 0.056
+    },
+    {
+      "name": "ext_js_3d_shooting_game_beam_lookahead_tas_seed42",
+      "agent_id": "beam_lookahead_tas",
+      "agent_tier": "tas",
+      "rng_seed": 42,
+      "replay_file": "submissions/runs/ext_js_3d_shooting_game_beam_lookahead_tas_seed42.json",
+      "solved": true,
+      "cleared": true,
+      "end_reason": "all_bosses_cleared",
+      "stage_reached": 3,
+      "bosses_defeated": [
+        "dreadnought",
+        "destroyer",
+        "annihilator"
+      ],
+      "bosses_defeated_count": 3,
+      "final_score": 410,
+      "enemies_killed": 11,
+      "shots_fired": 81,
+      "shots_hit_total": 53,
+      "accuracy_pct": 65.43,
+      "hits_taken": 0,
+      "enemy_collisions": 0,
+      "boss_bullet_hits": 0,
+      "deaths": 0,
+      "hp_end": 100,
+      "boss_cores_earned": 5,
+      "upgrades_purchased": [
+        {
+          "tick": 956,
+          "part": "multi_shot",
+          "level": 1
+        },
+        {
+          "tick": 1370,
+          "part": "multi_shot",
+          "level": 2
+        },
+        {
+          "tick": 1455,
+          "part": "booster",
+          "level": 1
+        }
+      ],
+      "frames_or_moves": 1893,
+      "duration_sec": 31.55,
+      "actions_sha256": "sha256:ffa3561a6d1d1968b14a73602d93de3df0868cf670098b5cba19f2dcce9a44aa",
+      "determinism_hash": "sha256:97a52cb55dd8e691960ca41fa4eda0a115b405529803acb6543a8153d545c5fe",
+      "verified_double_run": true,
+      "elapsed_sec": 0.295
+    },
+    {
+      "name": "ext_js_3d_shooting_game_baseline_seed99",
+      "agent_id": "scripted_sweep_baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 99,
+      "replay_file": "submissions/runs/ext_js_3d_shooting_game_baseline_seed99.json",
+      "solved": true,
+      "cleared": true,
+      "end_reason": "all_bosses_cleared",
+      "stage_reached": 3,
+      "bosses_defeated": [
+        "dreadnought",
+        "destroyer",
+        "annihilator"
+      ],
+      "bosses_defeated_count": 3,
+      "final_score": 410,
+      "enemies_killed": 11,
+      "shots_fired": 242,
+      "shots_hit_total": 53,
+      "accuracy_pct": 21.9,
+      "hits_taken": 7,
+      "enemy_collisions": 0,
+      "boss_bullet_hits": 7,
+      "deaths": 0,
+      "hp_end": 44,
+      "boss_cores_earned": 5,
+      "upgrades_purchased": [],
+      "frames_or_moves": 2656,
+      "duration_sec": 44.27,
+      "actions_sha256": "sha256:6c5c079c9460b5f59eca0e1aae337e5d1651055d60fdf9aec6fe218d30b041e0",
+      "determinism_hash": "sha256:f007c83c7360b64e56db48b01aea8ac7dae64d0e8d98181970f35470c11bda8b",
+      "verified_double_run": true,
+      "elapsed_sec": 0.016
+    },
+    {
+      "name": "ext_js_3d_shooting_game_beam_lookahead_tas_seed99",
+      "agent_id": "beam_lookahead_tas",
+      "agent_tier": "tas",
+      "rng_seed": 99,
+      "replay_file": "submissions/runs/ext_js_3d_shooting_game_beam_lookahead_tas_seed99.json",
+      "solved": true,
+      "cleared": true,
+      "end_reason": "all_bosses_cleared",
+      "stage_reached": 3,
+      "bosses_defeated": [
+        "dreadnought",
+        "destroyer",
+        "annihilator"
+      ],
+      "bosses_defeated_count": 3,
+      "final_score": 410,
+      "enemies_killed": 11,
+      "shots_fired": 80,
+      "shots_hit_total": 53,
+      "accuracy_pct": 66.25,
+      "hits_taken": 0,
+      "enemy_collisions": 0,
+      "boss_bullet_hits": 0,
+      "deaths": 0,
+      "hp_end": 100,
+      "boss_cores_earned": 5,
+      "upgrades_purchased": [
+        {
+          "tick": 957,
+          "part": "multi_shot",
+          "level": 1
+        },
+        {
+          "tick": 1371,
+          "part": "multi_shot",
+          "level": 2
+        },
+        {
+          "tick": 1488,
+          "part": "booster",
+          "level": 1
+        }
+      ],
+      "frames_or_moves": 1894,
+      "duration_sec": 31.57,
+      "actions_sha256": "sha256:d453b04674430262bef97589f5c0c2c0ad004b8a62984eb1019ec96e16cbe79b",
+      "determinism_hash": "sha256:fcfd204f091c9e7ed1f0cbde19d5a978621d7f85b70e0b34e2e32fb05e98dd9f",
+      "verified_double_run": true,
+      "elapsed_sec": 0.265
+    }
+  ]
+}
