@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_meikyuu",
+  "commit_sha": "f8d26f545b07b25d4fc3bff07c46b4e0dfbb40e5",
+  "level_id": "maze_hex_med_tas",
+  "rng_seed": 6790,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "press",
+      "cell": 82
+    },
+    {
+      "type": "drag",
+      "cell": 81
+    },
+    {
+      "type": "drag",
+      "cell": 80
+    },
+    {
+      "type": "drag",
+      "cell": 65
+    },
+    {
+      "type": "drag",
+      "cell": 79
+    },
+    {
+      "type": "drag",
+      "cell": 95
+    },
+    {
+      "type": "drag",
+      "cell": 96
+    },
+    {
+      "type": "drag",
+      "cell": 110
+    },
+    {
+      "type": "drag",
+      "cell": 109
+    },
+    {
+      "type": "drag",
+      "cell": 108
+    },
+    {
+      "type": "drag",
+      "cell": 124
+    },
+    {
+      "type": "drag",
+      "cell": 125
+    },
+    {
+      "type": "drag",
+      "cell": 140
+    },
+    {
+      "type": "drag",
+      "cell": 155
+    },
+    {
+      "type": "drag",
+      "cell": 139
+    },
+    {
+      "type": "drag",
+      "cell": 154
+    },
+    {
+      "type": "drag",
+      "cell": 138
+    },
+    {
+      "type": "drag",
+      "cell": 137
+    },
+    {
+      "type": "drag",
+      "cell": 122
+    },
+    {
+      "type": "drag",
+      "cell": 106
+    },
+    {
+      "type": "drag",
+      "cell": 105
+    },
+    {
+      "type": "drag",
+      "cell": 90
+    },
+    {
+      "type": "drag",
+      "cell": 91
+    },
+    {
+      "type": "drag",
+      "cell": 75
+    },
+    {
+      "type": "drag",
+      "cell": 76
+    },
+    {
+      "type": "drag",
+      "cell": 92
+    },
+    {
+      "type": "drag",
+      "cell": 77
+    },
+    {
+      "type": "drag",
+      "cell": 62
+    },
+    {
+      "type": "drag",
+      "cell": 46
+    },
+    {
+      "type": "drag",
+      "cell": 45
+    },
+    {
+      "type": "drag",
+      "cell": 30
+    },
+    {
+      "type": "drag",
+      "cell": 15
+    },
+    {
+      "type": "drag",
+      "cell": 31
+    },
+    {
+      "type": "drag",
+      "cell": 16
+    },
+    {
+      "type": "drag",
+      "cell": 2
+    },
+    {
+      "type": "drag",
+      "cell": 17
+    },
+    {
+      "type": "drag",
+      "cell": 32
+    },
+    {
+      "type": "drag",
+      "cell": 47
+    },
+    {
+      "type": "drag",
+      "cell": 63
+    },
+    {
+      "type": "drag",
+      "cell": 64
+    },
+    {
+      "type": "drag",
+      "cell": 49
+    },
+    {
+      "type": "drag",
+      "cell": 48
+    },
+    {
+      "type": "drag",
+      "cell": 33
+    },
+    {
+      "type": "drag",
+      "cell": 18
+    },
+    {
+      "type": "drag",
+      "cell": 19
+    },
+    {
+      "type": "drag",
+      "cell": 20
+    },
+    {
+      "type": "drag",
+      "cell": 21
+    },
+    {
+      "type": "drag",
+      "cell": 37
+    },
+    {
+      "type": "drag",
+      "cell": 22
+    },
+    {
+      "type": "drag",
+      "cell": 7
+    },
+    {
+      "type": "lift"
+    }
+  ],
+  "final_score": 49,
+  "frames_or_moves": 51,
+  "metric_label": "total_cell_steps (edges traversed to solve; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:0a272e8f63dd9a42fe9c94f7fdc4834d14e75a4a60091a2bbd37a76e7e48fe2c",
+  "agent_id": "tas_exact_optimal_bfs",
+  "verified_at": "2026-12-25T21:42:14.262Z",
+  "verified_double_run": true,
+  "notes": "meikyuu maze level hex:15x11:hunt:centre-out:6790 (tas). Double-run & upstream replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/meikyuu",
+    "upstream_version": "3.5.0",
+    "license": "MIT",
+    "level_kind": "maze",
+    "level_code": "hex:15x11:hunt:centre-out:6790",
+    "level_number": 266,
+    "level_rating": 43,
+    "level_effort": 140,
+    "cells": 165,
+    "keys_count": 0,
+    "policy": "tas",
+    "solved": true,
+    "path_len_final": 50,
+    "cell_steps": 49,
+    "optimal_solution_len_direct": 49,
+    "actions_sha256": "sha256:4a876e08712d29f4d6f3cba09704433c9eeec182530ecbeb59032dd6c8df03b7",
+    "state_sha256": "sha256:c979a9b6e2499634ffa69c584f9e103de6cc5c3271045b01bb9838759f0fa19c",
+    "double_run_elapsed_ms": 3
+  }
+}

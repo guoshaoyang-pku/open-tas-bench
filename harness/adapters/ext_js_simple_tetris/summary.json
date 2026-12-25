@@ -1,0 +1,99 @@
+{
+  "game_id": "ext_js_simple_tetris",
+  "upstream_repo": "https://github.com/robertrypula/simple-tetris",
+  "commit_sha": "64bda72bd826a8e64a60c53e0a238e64842fc344",
+  "license": "MIT (LICENCE)",
+  "level_id": "dev_matrix_500p",
+  "piece_horizon": 500,
+  "tick_rate_hz": 25,
+  "runs": [
+    {
+      "file": "ext_js_simple_tetris_baseline_greedy_1ply_seed42.json",
+      "seed": 42,
+      "agent_id": "baseline_greedy_1ply",
+      "final_score": 10320,
+      "lines_cleared": 197,
+      "line_clear_hist": {
+        "1": 128,
+        "2": 25,
+        "3": 5,
+        "4": 1
+      },
+      "pieces_placed": 500,
+      "pieces_locked": 500,
+      "gameover": false,
+      "frames_or_moves": 12153,
+      "time_steps": 10000,
+      "actions_sha256": "sha256:4e33669b90e2593251b3f6b628b9a891bfc99702b35f39dea8fc4cf55d1c7bab",
+      "determinism_hash": "sha256:d819b8347a14f9110805080ee4e6c34a27624ec1c29b05a42803c31cf80eec66",
+      "verified_double_run": true,
+      "elapsed_ms": 100
+    },
+    {
+      "file": "ext_js_simple_tetris_tas_beam32_tetris_well_seed42.json",
+      "seed": 42,
+      "agent_id": "tas_beam32_tetris_well",
+      "final_score": 39500,
+      "lines_cleared": 201,
+      "line_clear_hist": {
+        "1": 25,
+        "2": 7,
+        "3": 18,
+        "4": 27
+      },
+      "pieces_placed": 500,
+      "pieces_locked": 500,
+      "gameover": false,
+      "frames_or_moves": 12138,
+      "time_steps": 10000,
+      "actions_sha256": "sha256:1a1e0c0e55d0d1a5ba189f9e288e351bdf3f934fe8ab8938c4fc6a54029ed4e8",
+      "determinism_hash": "sha256:fe8d974952de4fa16e24e05a156b96165d44dcd86161c883b79792ec58a5a548",
+      "verified_double_run": true,
+      "elapsed_ms": 2911
+    },
+    {
+      "file": "ext_js_simple_tetris_baseline_greedy_1ply_seed99.json",
+      "seed": 99,
+      "agent_id": "baseline_greedy_1ply",
+      "final_score": 1960,
+      "lines_cleared": 42,
+      "line_clear_hist": {
+        "1": 29,
+        "2": 5,
+        "3": 1,
+        "4": 0
+      },
+      "pieces_placed": 128,
+      "pieces_locked": 128,
+      "gameover": true,
+      "frames_or_moves": 3120,
+      "time_steps": 2560,
+      "actions_sha256": "sha256:dc1d6cc67d488e8e85234e018e1667e38ebc8cf8d7fba249ef60302d9105a7a3",
+      "determinism_hash": "sha256:60ccd23c128fc72625c71302190ba742c4dd7fafc75f086e6edf54816444a3bc",
+      "verified_double_run": true,
+      "elapsed_ms": 21
+    },
+    {
+      "file": "ext_js_simple_tetris_tas_beam32_tetris_well_seed99.json",
+      "seed": 99,
+      "agent_id": "tas_beam32_tetris_well",
+      "final_score": 45440,
+      "lines_cleared": 203,
+      "line_clear_hist": {
+        "1": 21,
+        "2": 8,
+        "3": 10,
+        "4": 34
+      },
+      "pieces_placed": 500,
+      "pieces_locked": 500,
+      "gameover": false,
+      "frames_or_moves": 12101,
+      "time_steps": 10000,
+      "actions_sha256": "sha256:ebe760cdf19bdd574d8829637e08091f0fc10cfb8a266fc969b31ad1a6fc3d2d",
+      "determinism_hash": "sha256:b0d10ec2e0a8c4bb5d553abefddc7ef9664c584a8981433c7fb39337acf1f348",
+      "verified_double_run": true,
+      "elapsed_ms": 2932
+    }
+  ]
+}

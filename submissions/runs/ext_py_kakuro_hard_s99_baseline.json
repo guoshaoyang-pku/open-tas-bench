@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "hard_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 4,
+      "value": 9,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 5,
+      "value": 8,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 5,
+      "value": 1,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 3,
+      "r": 3,
+      "c": 4,
+      "value": 5,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 4,
+      "r": 4,
+      "c": 5,
+      "value": 3,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 5,
+      "r": 5,
+      "c": 4,
+      "value": 2,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 6,
+      "r": 5,
+      "c": 5,
+      "value": 1,
+      "strategy": "upstream_remove_non_intersection"
+    }
+  ],
+  "final_score": 7,
+  "frames_or_moves": 7,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f11803b3a68e0c978ab84b511ef42c2727010adbcbd314df5faef4ef16f9552e",
+  "agent_id": "baseline_upstream_arc_consistency",
+  "verified_at": "2026-12-25T21:43:48.748067Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "hard seed=99 baseline. Double-run & Kakuro sum/uniqueness invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "rows": 7,
+    "cols": 7,
+    "source": "deterministic_seeded_gen_99013",
+    "puzzle_has_unique_solution": true,
+    "matches_unique_solution": false,
+    "solution_valid": false,
+    "empty_cells": 21,
+    "cells_placed": 7,
+    "cells_remaining": 14,
+    "backtracks": 0,
+    "optimal_move_count": 21,
+    "ac_iterations": 4,
+    "termination_reason": "stalled_after_upstream_arc_consistency",
+    "actions_sha256": "sha256:57c440fa034eb56f05eeda675ab4652dd7d57789e0e043387fdbe069660da732",
+    "final_board": [
+      0,
+      0,
+      9,
+      8,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      2,
+      1
+    ],
+    "run1_elapsed_ms": 74.417,
+    "double_run_elapsed_ms": 148.483
+  }
+}

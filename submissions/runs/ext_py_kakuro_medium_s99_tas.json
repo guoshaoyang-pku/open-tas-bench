@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "medium_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 3,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 4,
+      "value": 7,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 1,
+      "value": 7,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 3,
+      "r": 2,
+      "c": 2,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 4,
+      "r": 2,
+      "c": 3,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 5,
+      "r": 2,
+      "c": 4,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 6,
+      "r": 3,
+      "c": 1,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 7,
+      "r": 3,
+      "c": 2,
+      "value": 8,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 8,
+      "r": 3,
+      "c": 3,
+      "value": 7,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 9,
+      "r": 3,
+      "c": 4,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 10,
+      "r": 4,
+      "c": 1,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 11,
+      "r": 4,
+      "c": 2,
+      "value": 5,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 12,
+      "r": 4,
+      "c": 3,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 13,
+      "r": 5,
+      "c": 1,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 14,
+      "r": 5,
+      "c": 2,
+      "value": 7,
+      "strategy": "exact_unique_backtrack_free"
+    }
+  ],
+  "final_score": 1015,
+  "frames_or_moves": 15,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f6e52b01afc8cea1247a12fa2185bd3763c3ffd76d32e194d3b16db22d7ff35a",
+  "agent_id": "tas_exact_optimal_backtrack_free",
+  "verified_at": "2026-12-25T21:43:48.239374Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "medium seed=99 tas. Double-run & Kakuro sum/uniqueness invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "difficulty_tier": "medium",
+    "policy": "tas",
+    "rows": 6,
+    "cols": 6,
+    "source": "deterministic_seeded_gen_99013",
+    "puzzle_has_unique_solution": true,
+    "matches_unique_solution": true,
+    "solution_valid": true,
+    "empty_cells": 15,
+    "cells_placed": 15,
+    "cells_remaining": 0,
+    "backtracks": 0,
+    "optimal_move_count": 15,
+    "ac_iterations": 0,
+    "termination_reason": "solved_optimal_backtrack_free",
+    "actions_sha256": "sha256:c5953cc243bed4ede5b26ee876b5a63cec238a8113c4cbe29d0126c5f853a143",
+    "final_board": [
+      9,
+      7,
+      7,
+      9,
+      1,
+      2,
+      9,
+      8,
+      7,
+      1,
+      1,
+      5,
+      2,
+      2,
+      7
+    ],
+    "run1_elapsed_ms": 0.005,
+    "double_run_elapsed_ms": 0.009
+  }
+}

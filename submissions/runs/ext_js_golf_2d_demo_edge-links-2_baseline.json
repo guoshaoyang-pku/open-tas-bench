@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-2",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": -0.44300158,
+      "power": 0.85
+    },
+    {
+      "angle": 0.06676771,
+      "power": 0.74679934
+    },
+    {
+      "angle": -0.05297307,
+      "power": 0.83694601
+    },
+    {
+      "angle": 0.06314613,
+      "power": 0.73172812
+    },
+    {
+      "angle": -0.04658755,
+      "power": 0.85
+    },
+    {
+      "angle": 0.05834326,
+      "power": 0.71646416
+    },
+    {
+      "angle": -0.03995901,
+      "power": 0.85
+    },
+    {
+      "angle": 0.04932002,
+      "power": 0.72097157
+    }
+  ],
+  "final_score": 8,
+  "frames_or_moves": 8,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:84d2ee5969e4fccd6920b1435cded845c1ae6040eb8213164206dcec79b770da",
+  "agent_id": "baseline_aim_cup",
+  "verified_at": "2026-12-25T21:38:39.880Z",
+  "verified_double_run": true,
+  "notes": "Direct-line greedy baseline (aim straight at cup, power=clamp(dist/700, 0.05, 0.85)) on Dogleg Durable (par 3).",
+  "extra": {
+    "hole_index": 1,
+    "hole_name": "Dogleg Durable",
+    "par": 3,
+    "pickup_limit": 8,
+    "sunk": false,
+    "picked_up": true,
+    "penalty_strokes": 0,
+    "score_to_par": 5,
+    "score_label": "8 (+5 pickup)",
+    "total_keyframes": 547,
+    "total_duration_ms": 18004,
+    "actions_sha256": "sha256:b462750f28b0c0833eb76c2b291ffc5e8a7601bb504ddc90474c8047ecde17be",
+    "final_dist_to_cup": 608.830369
+  }
+}

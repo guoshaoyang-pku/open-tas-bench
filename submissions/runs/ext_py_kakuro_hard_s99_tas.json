@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "hard_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 1,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 2,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 2,
+      "r": 1,
+      "c": 4,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 3,
+      "r": 1,
+      "c": 5,
+      "value": 8,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 4,
+      "r": 2,
+      "c": 1,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 5,
+      "r": 2,
+      "c": 2,
+      "value": 3,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 6,
+      "r": 2,
+      "c": 3,
+      "value": 5,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 7,
+      "r": 2,
+      "c": 4,
+      "value": 8,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 8,
+      "r": 2,
+      "c": 5,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 9,
+      "r": 3,
+      "c": 2,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 10,
+      "r": 3,
+      "c": 3,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 11,
+      "r": 3,
+      "c": 4,
+      "value": 5,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 12,
+      "r": 4,
+      "c": 1,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 13,
+      "r": 4,
+      "c": 2,
+      "value": 9,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 14,
+      "r": 4,
+      "c": 3,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 15,
+      "r": 4,
+      "c": 4,
+      "value": 7,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 16,
+      "r": 4,
+      "c": 5,
+      "value": 3,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 17,
+      "r": 5,
+      "c": 1,
+      "value": 5,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 18,
+      "r": 5,
+      "c": 2,
+      "value": 8,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 19,
+      "r": 5,
+      "c": 4,
+      "value": 2,
+      "strategy": "exact_unique_backtrack_free"
+    },
+    {
+      "i": 20,
+      "r": 5,
+      "c": 5,
+      "value": 1,
+      "strategy": "exact_unique_backtrack_free"
+    }
+  ],
+  "final_score": 1021,
+  "frames_or_moves": 21,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:70966c46dd1ab80c8a0a5c17b1619d573bcdd7112c413e55b13b79ccad75796c",
+  "agent_id": "tas_exact_optimal_backtrack_free",
+  "verified_at": "2026-12-25T21:43:48.964350Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "hard seed=99 tas. Double-run & Kakuro sum/uniqueness invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "difficulty_tier": "hard",
+    "policy": "tas",
+    "rows": 7,
+    "cols": 7,
+    "source": "deterministic_seeded_gen_99013",
+    "puzzle_has_unique_solution": true,
+    "matches_unique_solution": true,
+    "solution_valid": true,
+    "empty_cells": 21,
+    "cells_placed": 21,
+    "cells_remaining": 0,
+    "backtracks": 0,
+    "optimal_move_count": 21,
+    "ac_iterations": 0,
+    "termination_reason": "solved_optimal_backtrack_free",
+    "actions_sha256": "sha256:67998ed1fedca800a039bf84cefe56bad86343f9a4eb785cf0f7f0defcae8054",
+    "final_board": [
+      1,
+      2,
+      9,
+      8,
+      9,
+      3,
+      5,
+      8,
+      1,
+      1,
+      2,
+      5,
+      2,
+      9,
+      1,
+      7,
+      3,
+      5,
+      8,
+      2,
+      1
+    ],
+    "run1_elapsed_ms": 0.007,
+    "double_run_elapsed_ms": 0.014
+  }
+}

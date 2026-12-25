@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "easy_s42_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 3,
+      "value": 8,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 4,
+      "value": 9,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 4,
+      "value": 7,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 3,
+      "r": 3,
+      "c": 3,
+      "value": 7,
+      "strategy": "upstream_remove_non_intersection"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d4fc56000e0b9f3073b94f9dc1027bcde0f0a022911d4243e6d8f6b0b41ddebb",
+  "agent_id": "baseline_upstream_arc_consistency",
+  "verified_at": "2026-12-25T21:43:47.957137Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "easy seed=42 baseline. Double-run & Kakuro sum/uniqueness invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "policy": "baseline",
+    "rows": 5,
+    "cols": 5,
+    "source": "upstream_main_py",
+    "puzzle_has_unique_solution": true,
+    "matches_unique_solution": false,
+    "solution_valid": false,
+    "empty_cells": 10,
+    "cells_placed": 4,
+    "cells_remaining": 6,
+    "backtracks": 0,
+    "optimal_move_count": 10,
+    "ac_iterations": 3,
+    "termination_reason": "stalled_after_upstream_arc_consistency",
+    "actions_sha256": "sha256:fbac80ccbfc4ec7260d9d1722e3b5b9d157c69606c74265c6f0aa7c513afd6b1",
+    "final_board": [
+      8,
+      9,
+      0,
+      0,
+      7,
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    "run1_elapsed_ms": 0.834,
+    "double_run_elapsed_ms": 1.652
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "easy_s99_baseline",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 1,
+      "value": 7,
+      "strategy": "upstream_remove_non_intersection"
+    },
+    {
+      "i": 1,
+      "r": 3,
+      "c": 2,
+      "value": 5,
+      "strategy": "upstream_remove_non_intersection"
+    }
+  ],
+  "final_score": 2,
+  "frames_or_moves": 2,
+  "metric_label": "cells_placed_of_empty (clear_bonus=+1000, +1_per_valid_placement)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:975be45004ea6e31f54b9ed90b565155b4d7cddb215a5f42a1940cf2d6445b3a",
+  "agent_id": "baseline_upstream_arc_consistency",
+  "verified_at": "2026-12-25T21:43:47.970977Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "easy seed=99 baseline. Double-run & Kakuro sum/uniqueness invariant replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "policy": "baseline",
+    "rows": 5,
+    "cols": 5,
+    "source": "deterministic_seeded_gen_99013",
+    "puzzle_has_unique_solution": true,
+    "matches_unique_solution": false,
+    "solution_valid": false,
+    "empty_cells": 11,
+    "cells_placed": 2,
+    "cells_remaining": 9,
+    "backtracks": 0,
+    "optimal_move_count": 11,
+    "ac_iterations": 2,
+    "termination_reason": "stalled_after_upstream_arc_consistency",
+    "actions_sha256": "sha256:68d544104a3e959ee954384078ffa5050c5e6e6829f5a42f8b8c28327a4639cd",
+    "final_board": [
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "run1_elapsed_ms": 3.372,
+    "double_run_elapsed_ms": 6.715
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_mss_engine",
+  "commit_sha": "3407b0271d5fc4a03ec7763abbc0b31e3a6994f9",
+  "level_id": "expert_s2-30x16-99m",
+  "rng_seed": 2,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      15,
+      8
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "safe_revealed_count",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:fb4414b110c936061cdba6611baf07cffe9c904f40f0c13049b8f4fb80e91eb2",
+  "agent_id": "tas_winrate_anytime",
+  "verified_at": "2026-12-25T21:40:01Z",
+  "verified_double_run": true,
+  "notes": "SigmaSagittari/mss-engine (tas_winrate_anytime) on expert_s2 (30x16, 99 mines, seed=2, open=(15,8)): state=Lost, solved=false, safe_revealed=1/381, clicks=2, actions=2.",
+  "extra": {
+    "upstream_repo": "SigmaSagittari/mss-engine",
+    "upstream_url": "https://github.com/SigmaSagittari/mss-engine",
+    "upstream_license": "MIT",
+    "board": {
+      "rows": 16,
+      "cols": 30,
+      "mines": 99,
+      "total_cells": 480,
+      "total_safe": 381,
+      "first_click": [
+        15,
+        8
+      ],
+      "actual_seed_lo": "10576544123561154800",
+      "actual_seed_hi": "17164293385369186982"
+    },
+    "state": "Lost",
+    "solved": false,
+    "clicks": 2,
+    "safe_revealed_count": 1,
+    "remaining_safe": 380,
+    "actions_sha256": "sha256:8e143c001ce856129a60b8ded9aa884983551f30fa192467de7097148d55b26a",
+    "safe_moves": 0,
+    "guess_or_engine_moves": 1,
+    "engine_calls": 1,
+    "verified_double_run_hashes": [
+      "sha256:fb4414b110c936061cdba6611baf07cffe9c904f40f0c13049b8f4fb80e91eb2",
+      "sha256:fb4414b110c936061cdba6611baf07cffe9c904f40f0c13049b8f4fb80e91eb2",
+      "sha256:fb4414b110c936061cdba6611baf07cffe9c904f40f0c13049b8f4fb80e91eb2"
+    ],
+    "compiler": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0 -std=c++20 -O2"
+  }
+}

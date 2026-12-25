@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-1",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": 0,
+      "power": 0.85
+    },
+    {
+      "angle": 0,
+      "power": 0.36945159
+    },
+    {
+      "angle": 3.14159265,
+      "power": 0.15332798
+    }
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:1764afda9917eee799be8b4e1e184087cdfbd450f55ad5788660bd7730efb0f2",
+  "agent_id": "baseline_aim_cup",
+  "verified_at": "2026-12-25T21:38:39.867Z",
+  "verified_double_run": true,
+  "notes": "Direct-line greedy baseline (aim straight at cup, power=clamp(dist/700, 0.05, 0.85)) on Straight Through Cache (par 2).",
+  "extra": {
+    "hole_index": 0,
+    "hole_name": "Straight Through Cache",
+    "par": 2,
+    "pickup_limit": 7,
+    "sunk": true,
+    "picked_up": false,
+    "penalty_strokes": 0,
+    "score_to_par": 1,
+    "score_label": "Bogey",
+    "total_keyframes": 142,
+    "total_duration_ms": 4640,
+    "actions_sha256": "sha256:796c0244be1ccb1d837febccc68ff732299944c7eedf3099ec2195b6ac2ddd62",
+    "final_dist_to_cup": 0
+  }
+}

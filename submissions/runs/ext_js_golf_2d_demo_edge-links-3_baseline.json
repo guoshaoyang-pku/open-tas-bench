@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-3",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": 0,
+      "power": 0.85
+    },
+    {
+      "angle": 0,
+      "power": 0.85
+    },
+    {
+      "angle": 0,
+      "power": 0.85
+    },
+    {
+      "angle": 0,
+      "power": 0.85
+    },
+    {
+      "angle": 0,
+      "power": 0.85
+    }
+  ],
+  "final_score": 9,
+  "frames_or_moves": 5,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:623ab637f3297c418c131d0b0b4c9e38ee814b5550d51d3eac7fd5251474633c",
+  "agent_id": "baseline_aim_cup",
+  "verified_at": "2026-12-25T21:38:40.442Z",
+  "verified_double_run": true,
+  "notes": "Direct-line greedy baseline (aim straight at cup, power=clamp(dist/700, 0.05, 0.85)) on Workers Bunker Run (par 4).",
+  "extra": {
+    "hole_index": 2,
+    "hole_name": "Workers Bunker Run",
+    "par": 4,
+    "pickup_limit": 9,
+    "sunk": false,
+    "picked_up": true,
+    "penalty_strokes": 5,
+    "score_to_par": 5,
+    "score_label": "9 (+5 pickup)",
+    "total_keyframes": 95,
+    "total_duration_ms": 4500,
+    "actions_sha256": "sha256:51de994c43a31f21cf5a90aa09af2f24b0851f98076d73eff524d773253d0b41",
+    "final_dist_to_cup": 730
+  }
+}

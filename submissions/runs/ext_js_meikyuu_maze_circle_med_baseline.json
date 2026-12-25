@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_meikyuu",
+  "commit_sha": "f8d26f545b07b25d4fc3bff07c46b4e0dfbb40e5",
+  "level_id": "maze_circle_med_baseline",
+  "rng_seed": 28873,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "press",
+      "cell": 0
+    },
+    {
+      "type": "drag",
+      "cell": 6
+    },
+    {
+      "type": "drag",
+      "cell": 17
+    },
+    {
+      "type": "drag",
+      "cell": 39
+    },
+    {
+      "type": "drag",
+      "cell": 17
+    },
+    {
+      "type": "drag",
+      "cell": 6
+    },
+    {
+      "type": "drag",
+      "cell": 1
+    },
+    {
+      "type": "drag",
+      "cell": 7
+    },
+    {
+      "type": "drag",
+      "cell": 20
+    },
+    {
+      "type": "drag",
+      "cell": 19
+    },
+    {
+      "type": "drag",
+      "cell": 42
+    },
+    {
+      "type": "drag",
+      "cell": 41
+    },
+    {
+      "type": "drag",
+      "cell": 40
+    },
+    {
+      "type": "drag",
+      "cell": 64
+    },
+    {
+      "type": "drag",
+      "cell": 65
+    },
+    {
+      "type": "drag",
+      "cell": 66
+    },
+    {
+      "type": "drag",
+      "cell": 90
+    },
+    {
+      "type": "drag",
+      "cell": 138
+    },
+    {
+      "type": "drag",
+      "cell": 186
+    },
+    {
+      "type": "drag",
+      "cell": 139
+    },
+    {
+      "type": "drag",
+      "cell": 140
+    },
+    {
+      "type": "drag",
+      "cell": 92
+    },
+    {
+      "type": "drag",
+      "cell": 91
+    },
+    {
+      "type": "drag",
+      "cell": 92
+    },
+    {
+      "type": "drag",
+      "cell": 140
+    },
+    {
+      "type": "drag",
+      "cell": 139
+    },
+    {
+      "type": "drag",
+      "cell": 186
+    },
+    {
+      "type": "drag",
+      "cell": 185
+    },
+    {
+      "type": "drag",
+      "cell": 137
+    },
+    {
+      "type": "drag",
+      "cell": 136
+    },
+    {
+      "type": "drag",
+      "cell": 89
+    },
+    {
+      "type": "drag",
+      "cell": 136
+    },
+    {
+      "type": "drag",
+      "cell": 137
+    },
+    {
+      "type": "drag",
+      "cell": 185
+    },
+    {
+      "type": "drag",
+      "cell": 186
+    },
+    {
+      "type": "drag",
+      "cell": 138
+    },
+    {
+      "type": "drag",
+      "cell": 90
+    },
+    {
+      "type": "drag",
+      "cell": 66
+    },
+    {
+      "type": "drag",
+      "cell": 43
+    },
+    {
+      "type": "drag",
+      "cell": 44
+    },
+    {
+      "type": "drag",
+      "cell": 43
+    },
+    {
+      "type": "drag",
+      "cell": 67
+    },
+    {
+      "type": "drag",
+      "cell": 68
+    },
+    {
+      "type": "drag",
+      "cell": 94
+    },
+    {
+      "type": "drag",
+      "cell": 95
+    },
+    {
+      "type": "drag",
+      "cell": 69
+    },
+    {
+      "type": "drag",
+      "cell": 45
+    },
+    {
+      "type": "drag",
+      "cell": 46
+    },
+    {
+      "type": "drag",
+      "cell": 70
+    },
+    {
+      "type": "drag",
+      "cell": 98
+    },
+    {
+      "type": "drag",
+      "cell": 99
+    },
+    {
+      "type": "drag",
+      "cell": 100
+    },
+    {
+      "type": "drag",
+      "cell": 71
+    },
+    {
+      "type": "drag",
+      "cell": 100
+    },
+    {
+      "type": "drag",
+      "cell": 148
+    },
+    {
+      "type": "drag",
+      "cell": 149
+    },
+    {
+      "type": "drag",
+      "cell": 148
+    },
+    {
+      "type": "drag",
+      "cell": 100
+    },
+    {
+      "type": "drag",
+      "cell": 101
+    },
+    {
+      "type": "drag",
+      "cell": 100
+    },
+    {
+      "type": "drag",
+      "cell": 99
+    },
+    {
+      "type": "drag",
+      "cell": 147
+    },
+    {
+      "type": "drag",
+      "cell": 99
+    },
+    {
+      "type": "drag",
+      "cell": 98
+    },
+    {
+      "type": "drag",
+      "cell": 97
+    },
+    {
+      "type": "drag",
+      "cell": 145
+    },
+    {
+      "type": "drag",
+      "cell": 146
+    },
+    {
+      "type": "lift"
+    }
+  ],
+  "final_score": 66,
+  "frames_or_moves": 68,
+  "metric_label": "total_cell_steps (edges traversed to solve; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:dcb93695c98e13a47326b00f3f001e729e9349cb0c3fde46ee6af843ef2ec357",
+  "agent_id": "baseline_dfs_explorer",
+  "verified_at": "2026-12-25T21:42:14.266Z",
+  "verified_double_run": true,
+  "notes": "meikyuu maze level circle:8:kruskal:centre-out:28873 (baseline). Double-run & upstream replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/meikyuu",
+    "upstream_version": "3.5.0",
+    "license": "MIT",
+    "level_kind": "maze",
+    "level_code": "circle:8:kruskal:centre-out:28873",
+    "level_number": 257,
+    "level_rating": 37,
+    "level_effort": 95,
+    "cells": 187,
+    "keys_count": 0,
+    "policy": "baseline",
+    "solved": true,
+    "path_len_final": 25,
+    "cell_steps": 66,
+    "optimal_solution_len_direct": 24,
+    "actions_sha256": "sha256:1ed0885b3103dba639dbb4a0c248c02f26f23db37a1c51e0dc8fdb046273adaa",
+    "state_sha256": "sha256:aa5037dd97b21ff487eb0334cc171f2404e0a758f1cbfa0d43140b8b685fbb41",
+    "double_run_elapsed_ms": 3
+  }
+}

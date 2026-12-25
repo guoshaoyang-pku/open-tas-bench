@@ -1,0 +1,90 @@
+{
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "course_id": "edge-links",
+  "course_name": "Durable Links",
+  "holes": [
+    {
+      "level_id": "edge-links-1",
+      "name": "Straight Through Cache",
+      "par": 2,
+      "baseline_file": "ext_js_golf_2d_demo_edge-links-1_baseline.json",
+      "baseline_strokes": 3,
+      "baseline_sunk": true,
+      "baseline_picked_up": false,
+      "baseline_penalties": 0,
+      "baseline_label": "Bogey",
+      "baseline_hash": "sha256:1764afda9917eee799be8b4e1e184087cdfbd450f55ad5788660bd7730efb0f2",
+      "tas_file": "ext_js_golf_2d_demo_edge-links-1_tas.json",
+      "tas_strokes": 1,
+      "tas_sunk": true,
+      "tas_label": "Ace",
+      "tas_hash": "sha256:f43b4ae260e6fca8f1e89ff59a99bb49c6d4b47e7310bcae359f60a8cf913ef0",
+      "min_dist_1shot": 0,
+      "search_evals": 89,
+      "search_ms": 7
+    },
+    {
+      "level_id": "edge-links-2",
+      "name": "Dogleg Durable",
+      "par": 3,
+      "baseline_file": "ext_js_golf_2d_demo_edge-links-2_baseline.json",
+      "baseline_strokes": 8,
+      "baseline_sunk": false,
+      "baseline_picked_up": true,
+      "baseline_penalties": 0,
+      "baseline_label": "8 (+5 pickup)",
+      "baseline_hash": "sha256:84d2ee5969e4fccd6920b1435cded845c1ae6040eb8213164206dcec79b770da",
+      "tas_file": "ext_js_golf_2d_demo_edge-links-2_tas.json",
+      "tas_strokes": 1,
+      "tas_sunk": true,
+      "tas_label": "Ace",
+      "tas_hash": "sha256:35f782899b0203a70fd7b490f34a86b70f0aa493ea78e9b651c23f50faffe8c2",
+      "min_dist_1shot": 0,
+      "search_evals": 40498,
+      "search_ms": 561
+    },
+    {
+      "level_id": "edge-links-3",
+      "name": "Workers Bunker Run",
+      "par": 4,
+      "baseline_file": "ext_js_golf_2d_demo_edge-links-3_baseline.json",
+      "baseline_strokes": 9,
+      "baseline_sunk": false,
+      "baseline_picked_up": true,
+      "baseline_penalties": 5,
+      "baseline_label": "9 (+5 pickup)",
+      "baseline_hash": "sha256:623ab637f3297c418c131d0b0b4c9e38ee814b5550d51d3eac7fd5251474633c",
+      "tas_file": "ext_js_golf_2d_demo_edge-links-3_tas.json",
+      "tas_strokes": 2,
+      "tas_sunk": true,
+      "tas_label": "Eagle",
+      "tas_hash": "sha256:13c9eb3860325b4079dea23538345a389097cb757dbd6f77d60637db2fb84eb9",
+      "min_dist_1shot": 125.65,
+      "search_evals": 88801,
+      "search_ms": 1141
+    }
+  ],
+  "course": {
+    "level_id": "edge-links-course",
+    "total_par": 9,
+    "baseline_file": "ext_js_golf_2d_demo_edge-links-course_baseline.json",
+    "baseline_strokes": 20,
+    "baseline_strokes_by_hole": [
+      3,
+      8,
+      9
+    ],
+    "baseline_all_sunk": false,
+    "baseline_hash": "sha256:3ccc9c1a3e9f8dd28a97d74b18e86d850ba483fd9c76f79c970c999e40440b04",
+    "tas_file": "ext_js_golf_2d_demo_edge-links-course_tas.json",
+    "tas_strokes": 4,
+    "tas_strokes_by_hole": [
+      1,
+      1,
+      2
+    ],
+    "tas_all_sunk": true,
+    "tas_hash": "sha256:1c8b8dce9705fd3256660872c7d4a801018dc0c1fcb5acfec74d375d08fefe55"
+  }
+}
