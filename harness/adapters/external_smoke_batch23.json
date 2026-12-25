@@ -1,0 +1,205 @@
+{
+  "generated_at": "2026-12-25T08:40:00-08:00",
+  "batch": 23,
+  "category": "pure_true_tas",
+  "clone_root": "pro5kvrdma2:/tmp/open-tas-ext-batch23",
+  "host": {
+    "hostname": "pro5kvrdma2 (VM-16-14-ubuntu)",
+    "os": "Linux x86_64",
+    "mac_cpu_load": "zero (all downloads, syntax checks, and smoke tests ran on pro5kvrdma2 with nice -n 10)",
+    "tools": {
+      "node": "v22.24.0 (/tmp/open-tas-bench-env/node-v22-linux-x64/bin/node)",
+      "python3": "3.10.12",
+      "fetch_method": "GitHub API HEAD SHA + exact-SHA codeload tarball via curl (no git clone)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15",
+    "batch16",
+    "batch17",
+    "batch18",
+    "batch19",
+    "batch20",
+    "batch21",
+    "batch22"
+  ],
+  "dedup_audit": {
+    "known_repo_slugs_checked": 338,
+    "sources": [
+      "data/*.json",
+      "harness/adapters/external_smoke*.json (including batch22)"
+    ],
+    "duplicates_found": 0
+  },
+  "repos": [
+    {
+      "repo": "triqui/triqui-engine",
+      "url": "https://github.com/triqui/triqui-engine",
+      "language": "JavaScript",
+      "genre": "2D Precision Platformer Engine (Variable Jump, Coyote Time, Jump Buffer, Wall Slide, Wall Jump, 8-Way Dash)",
+      "commit_sha": "24450a1cc3ce3926acf2dd22c6d579a55df250c7",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2026 Emanuele Feronato",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed 39/39 JS/MJS files",
+        "unit_tests": "node --test \"tests/*.test.js\" passed 66/66 in 167.8ms",
+        "smoke_script": "node tools/smoke.mjs ran 24/24 examples + game.js for 400 frames cleanly",
+        "rng_clock_scan": "0 RNG/clock calls in src/ (src/raycast.js, src/triqui.js); performance.now/requestAnimationFrame isolated in examples/",
+        "run1_smoke_sha256": "916ee3cba07509dd450ea3d556533341d69c7613ce2c2cd345fc79337d81b4ef",
+        "run2_smoke_sha256": "916ee3cba07509dd450ea3d556533341d69c7613ce2c2cd345fc79337d81b4ef",
+        "deterministic_double_run": true,
+        "true_tas_fit": "excellent"
+      }
+    },
+    {
+      "repo": "MarcoZorn/Metronomicon",
+      "url": "https://github.com/MarcoZorn/Metronomicon",
+      "language": "JavaScript",
+      "genre": "Rhythm Dungeon Crawler / Timing Game (Move One Tile Per Beat, Beat/Seconds Timing Core, Judge Windows)",
+      "commit_sha": "ae95130a5608338929931b72e5b5dc60ad054705",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2026 Marco Zorn",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed 8/8 JS/MJS files",
+        "unit_tests": "node test.mjs passed ('timing self-check ok')",
+        "rng_clock_scan": "0 RNG/clock calls in js/timing.js, js/level.js, js/music.js, js/sprites.js; Math.random/setInterval/setTimeout/rAF isolated in js/audio.js, js/game.js, js/main.js",
+        "run1_test_sha256": "8e15cff1e38e2bf3554aac28f8c347d37afc117d3ecfd31b3f8890306464552b",
+        "run2_test_sha256": "8e15cff1e38e2bf3554aac28f8c347d37afc117d3ecfd31b3f8890306464552b",
+        "deterministic_double_run": true,
+        "true_tas_fit": "very_good"
+      }
+    },
+    {
+      "repo": "oensed/webmaku",
+      "url": "https://github.com/oensed/webmaku",
+      "language": "JavaScript",
+      "genre": "Danmaku / Bullet-Hell Web Engine",
+      "commit_sha": "186f14400a661b0d5338334a6ffc2321dc66e724",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2026 oensed",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_static_core_clean",
+      "smoke_details": {
+        "syntax_check": "node --check passed 2/2 JS files (config.js, engine.js)",
+        "rng_clock_scan": "0 Math.random / Date.now calls anywhere; only performance.now (2) and requestAnimationFrame (2) in engine.js",
+        "headless_determinism_feasibility": "High: ultra-compact 2-file bullet-hell engine; replace rAF/performance.now loop with fixed dt step",
+        "true_tas_fit": "very_good"
+      }
+    },
+    {
+      "repo": "BenjaminWFox/unicorn-drift-js13kgames-2026",
+      "url": "https://github.com/BenjaminWFox/unicorn-drift-js13kgames-2026",
+      "language": "TypeScript",
+      "genre": "3D Drift Racing / Arcade Time-Trial Game (js13kGames 2026)",
+      "commit_sha": "c97ffe0c6cb6c5a63a540662092e2a8ff1882ffe",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2023 Cody Ebberson",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [
+        "npm devDependencies (tsc/vite) for full build"
+      ],
+      "smoke_status": "pass_static_core_needs_build",
+      "smoke_details": {
+        "syntax_check": "node --check passed 2/2 MJS tool files (tools/ensure-bins.mjs, tools/ladder-seed.mjs)",
+        "rng_clock_scan": "Math.random isolated to visual sparks (src/sparks.ts) and audio (src/audio.ts); performance.now in src/road.ts:142; rAF in src/index.ts:296",
+        "headless_determinism_feasibility": "Good: compile TS or run with Node type-stripping and inject fixed dt",
+        "true_tas_fit": "good"
+      }
+    },
+    {
+      "repo": "jvalecillos/js13kgames2020",
+      "url": "https://github.com/jvalecillos/js13kgames2020",
+      "language": "JavaScript",
+      "genre": "2D Platformer (13KB JS Arcade Entry)",
+      "commit_sha": "71bd5d8340a1b8d7dddb9c2ceba0f6f7e1a41cbc",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2020 Jos\u00e9 Valecillos",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [
+        "kontra npm dependency + rollup build"
+      ],
+      "smoke_status": "pass_syntax_needs_shim",
+      "smoke_details": {
+        "syntax_check": "node --check passed 14/14 JS files",
+        "rng_clock_scan": "0 RNG/clock calls in gameplay files; only 1 Math.random inside src/app/zzfx.js (SFX)",
+        "headless_determinism_feasibility": "Moderate: imports kontra (randInt, GameLoop, TileEngine); needs mock/bundle shim",
+        "true_tas_fit": "moderate"
+      }
+    },
+    {
+      "repo": "12D229D/cosmic-starlight-shmup",
+      "url": "https://github.com/12D229D/cosmic-starlight-shmup",
+      "language": "JavaScript",
+      "genre": "2D Arcade Bullet-Hell Shmup with Geometric Danmaku",
+      "commit_sha": "cc4c39e201a4c310bebc3ddf67949b8257e2776c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_header": "MIT License | Copyright (c) 2026 Fundaci\u00f3n Instituto Tecnol\u00f3gico del Atl\u00e1ntico",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v22.24.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_syntax_needs_shim",
+      "smoke_details": {
+        "syntax_check": "node --check passed 6/6 JS files",
+        "rng_clock_scan": "Math.random (41 hits across all 6 files), setTimeout (20 hits), performance.now (3), Date.now (1), rAF (2)",
+        "headless_determinism_feasibility": "Moderate: requires seeded Math.random and synthetic timer/clock shims",
+        "true_tas_fit": "moderate"
+      }
+    }
+  ],
+  "top_immediate_candidates": [
+    "triqui/triqui-engine",
+    "MarcoZorn/Metronomicon",
+    "oensed/webmaku",
+    "BenjaminWFox/unicorn-drift-js13kgames-2026"
+  ]
+}

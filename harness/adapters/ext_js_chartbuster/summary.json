@@ -1,0 +1,176 @@
+{
+  "game_id": "ext_js_chartbuster",
+  "upstream_repo": "mxthevs/chartbuster",
+  "commit_sha": "c79b8b3ffefe6ecc4c18924a55e142c7e9551686",
+  "license": "MIT",
+  "tick_rate_hz": 1000,
+  "verified_at": "2026-12-25T16:35:47.619Z",
+  "tracks": [
+    {
+      "song_id": "ode-to-joy",
+      "level": "Expert",
+      "total_notes": 547,
+      "song_length_s": 140,
+      "full_score_no_power": 110758.9,
+      "noop_baseline": {
+        "final_score": 0,
+        "hits": 0,
+        "failed": true,
+        "stopped_early_tick": 10726,
+        "judgments": {
+          "sharp": 0,
+          "early": 0,
+          "late": 0,
+          "missed": 17
+        },
+        "determinism_hash": "sha256:767a5068e7275821a47964d36c7682c9cb764be855e55322d668b651efacbb00"
+      },
+      "coarse_offset_75ms_baseline": {
+        "run_file": "submissions/runs/ext_js_chartbuster_ode_to_joy_expert_baseline_offset75ms.json",
+        "final_score": 110759,
+        "hits": 547,
+        "best_streak": 547,
+        "stars": 5,
+        "hit_accuracy_pct": 100,
+        "sharp_accuracy_pct": 0,
+        "judgments": {
+          "sharp": 0,
+          "early": 0,
+          "late": 547,
+          "missed": 0
+        },
+        "strays": {
+          "early": 0,
+          "late": 0,
+          "none": 0
+        },
+        "median_error_ms": 75,
+        "full_combo": true,
+        "all_perfect": false,
+        "determinism_hash": "sha256:f5bfd091fc428a3c1e4f2cf4cfe08120cfde0be7820a6c4acc8a8ef397c4fbdc"
+      },
+      "tas_no_power": {
+        "final_score": 110759,
+        "raw_score": 110758.9,
+        "matches_full_score": true,
+        "score_ratio": 1,
+        "determinism_hash": "sha256:390e3fc320f694d8e765158a6ac26c93307c432f86e7631f793427e12142eb80"
+      },
+      "tas_exact_optimal_power": {
+        "run_file": "submissions/runs/ext_js_chartbuster_ode_to_joy_expert_tas_perfect.json",
+        "final_score": 128509,
+        "raw_score": 128508.9,
+        "score_ratio": 1.160258,
+        "hits": 547,
+        "best_streak": 547,
+        "stars": 5,
+        "hit_accuracy_pct": 100,
+        "sharp_accuracy_pct": 100,
+        "judgments": {
+          "sharp": 547,
+          "early": 0,
+          "late": 0,
+          "missed": 0
+        },
+        "strays": {
+          "early": 0,
+          "late": 0,
+          "none": 0
+        },
+        "median_error_ms": 0,
+        "power_activations": 1,
+        "power_ticks_ms": [
+          122143
+        ],
+        "schedules_evaluated": 77,
+        "full_combo": true,
+        "all_perfect": true,
+        "action_count": 593,
+        "determinism_hash": "sha256:901a2d341a654fd28a703efdb8c4f564cd7eb238f542887091c16fa112602b4a"
+      }
+    },
+    {
+      "song_id": "toccata-and-fugue",
+      "level": "Expert",
+      "total_notes": 1116,
+      "song_length_s": 196.765,
+      "full_score_no_power": 224937.633333,
+      "noop_baseline": {
+        "final_score": 0,
+        "hits": 0,
+        "failed": true,
+        "stopped_early_tick": 7373,
+        "judgments": {
+          "sharp": 0,
+          "early": 0,
+          "late": 0,
+          "missed": 17
+        },
+        "determinism_hash": "sha256:62bdc49744cbc6653416aea1bafc442aa86687deaf6d59b8a07458ba5d13b4f0"
+      },
+      "coarse_offset_75ms_baseline": {
+        "run_file": "submissions/runs/ext_js_chartbuster_toccata_and_fugue_expert_baseline_offset75ms.json",
+        "final_score": 224938,
+        "hits": 1116,
+        "best_streak": 1116,
+        "stars": 5,
+        "hit_accuracy_pct": 100,
+        "sharp_accuracy_pct": 0,
+        "judgments": {
+          "sharp": 0,
+          "early": 0,
+          "late": 1116,
+          "missed": 0
+        },
+        "strays": {
+          "early": 0,
+          "late": 0,
+          "none": 0
+        },
+        "median_error_ms": 74.8612,
+        "full_combo": true,
+        "all_perfect": false,
+        "determinism_hash": "sha256:68cd02010d61bc3cd53ec84b7ad3875dd2e1a0ff63bf10fc9da8103d2feec5cb"
+      },
+      "tas_no_power": {
+        "final_score": 224938,
+        "raw_score": 224937.633333,
+        "matches_full_score": true,
+        "score_ratio": 1,
+        "determinism_hash": "sha256:1d9c91b883c3ca874a78b400d2a07ab14e69868bf0dcb4dc7e6279a860f6020c"
+      },
+      "tas_exact_optimal_power": {
+        "run_file": "submissions/runs/ext_js_chartbuster_toccata_and_fugue_expert_tas_perfect.json",
+        "final_score": 246938,
+        "raw_score": 246937.633333,
+        "score_ratio": 1.097805,
+        "hits": 1116,
+        "best_streak": 1116,
+        "stars": 5,
+        "hit_accuracy_pct": 100,
+        "sharp_accuracy_pct": 100,
+        "judgments": {
+          "sharp": 1116,
+          "early": 0,
+          "late": 0,
+          "missed": 0
+        },
+        "strays": {
+          "early": 0,
+          "late": 0,
+          "none": 0
+        },
+        "median_error_ms": -0.1388,
+        "power_activations": 1,
+        "power_ticks_ms": [
+          165970
+        ],
+        "schedules_evaluated": 104,
+        "full_combo": true,
+        "all_perfect": true,
+        "action_count": 1136,
+        "determinism_hash": "sha256:ed8efdbcdeb8875b8210cfd2e523f3e94a539ade53d3afddadcf93b4ae049727"
+      }
+    }
+  ]
+}
