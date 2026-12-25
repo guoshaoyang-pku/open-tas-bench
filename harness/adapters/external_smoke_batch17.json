@@ -1,0 +1,351 @@
+{
+  "generated_at": "2026-12-25T03:30:00-08:00",
+  "batch": 17,
+  "clone_root": "/tmp/open-tas-ext-batch17",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "Python 3.14.7",
+      "node": "v26.3.0",
+      "clang": "Apple clang version 15.0.0 (clang-1500.3.9.4)",
+      "clang++": "Apple clang version 15.0.0 (clang-1500.3.9.4)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10",
+    "batch11",
+    "batch12",
+    "batch13",
+    "batch14",
+    "batch15",
+    "batch16"
+  ],
+  "backup_candidates_not_selected": [
+    {
+      "repo": "cosinekitty/flywheel",
+      "url": "https://github.com/cosinekitty/flywheel",
+      "commit_sha": "feae32e0bb140581225579d2c45610c1bd37d3a5",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "note": "Cloned cleanly (9/9 .js passed node --check, 0 Math.random()); held as unused backup to maximize genre diversity because SoloEngine already covers Chess."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "yunusemreyldz07/SoloEngine",
+      "url": "https://github.com/yunusemreyldz07/SoloEngine",
+      "language": "C++",
+      "genre": "UCI Chess Engine (3100+ CCRL, Magic Bitboards + 512HL NNUE + HCE)",
+      "commit_sha": "a1df7595d970247f541db9df4cab7f6cb218c5f4",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang++ 15.0.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang++ -fsyntax-only -std=c++20 passed on 11/11 .cpp files",
+        "build": "Compiled cleanly to /tmp/open-tas-ext-batch17/_solo_bin (1013096 bytes, arm64 Mach-O) with clang++ -O2 -std=c++20 -pthread *.cpp",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "mt19937": 2,
+          "random_device": 0,
+          "chrono": 7,
+          "time": 0,
+          "clock": 1,
+          "sleep": 0
+        },
+        "headless_uci_test": "Passed headless UCI stdin replay with fixed depth 7 ('go depth 7'), hashing id + bestmove output lines (excluding timing/nps fields).",
+        "run1_pos_a_e2e4_e7e5_g1f3_b8c6": {
+          "rc": 0,
+          "stdout_bytes": 919,
+          "bestmove": "d2d4",
+          "sha256": "6e5184c4571a81362bbb433eb1cfc8504cf70e0313bb544ab12fafc690da2266"
+        },
+        "run2_pos_a_e2e4_e7e5_g1f3_b8c6": {
+          "rc": 0,
+          "stdout_bytes": 919,
+          "bestmove": "d2d4",
+          "sha256": "6e5184c4571a81362bbb433eb1cfc8504cf70e0313bb544ab12fafc690da2266"
+        },
+        "run3_pos_b_d2d4_d7d5_c2c4_e7e6": {
+          "rc": 0,
+          "stdout_bytes": 928,
+          "bestmove": "g1f3",
+          "sha256": "cc369ca2da2f0f5a2e858b83a458b6faad0a843ce4b0f5647676ff5ef3cf12c7"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "arakan94/othello",
+      "url": "https://github.com/arakan94/othello",
+      "language": "C++",
+      "genre": "Othello / Reversi Board Game with AI (C++11 CLI)",
+      "commit_sha": "ada654e337cbee5928185d4fcf8bd45da9b4d63b",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang++ 15.0.0"
+      ],
+      "host_deps_missing": [
+        "Qt5 (only needed for optional GUI target hra2016; CLI builds without Qt)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang++ -fsyntax-only -std=c++11 -Isrc passed on 11/11 CLI .cc files",
+        "build": "Compiled cleanly to /tmp/open-tas-ext-batch17/_othello_cli (109456 bytes, arm64 Mach-O) with clang++ -std=c++11 -O2 -Isrc",
+        "rng_clock_scan": {
+          "rand": 1,
+          "srand": 1,
+          "mt19937": 0,
+          "random_device": 0,
+          "chrono": 0,
+          "time": 1,
+          "clock": 0,
+          "sleep": 0
+        },
+        "headless_cli_test": "Passed headless stdin replay against compiled hra2016-cli binary using two distinct valid opening sequences.",
+        "run1_pos_a_d3_c3": {
+          "rc": 0,
+          "stdout_bytes": 3143,
+          "sha256": "8bdb1cd6f3b56e278d42bfd0a0d31dd1d0a8550ea145e7440d030565ce5d6d9a"
+        },
+        "run2_pos_a_d3_c3": {
+          "rc": 0,
+          "stdout_bytes": 3143,
+          "sha256": "8bdb1cd6f3b56e278d42bfd0a0d31dd1d0a8550ea145e7440d030565ce5d6d9a"
+        },
+        "run3_pos_b_c4_c5": {
+          "rc": 0,
+          "stdout_bytes": 3143,
+          "sha256": "af3a4fe874384fd57a43c2bd990b16a5f9eabd6e51a11d49267693c09edde6fa"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "ehgzao/DungeonScoundrel",
+      "url": "https://github.com/ehgzao/DungeonScoundrel",
+      "language": "JavaScript",
+      "genre": "Roguelike Deck-Building Card Game (6 Classes, Procedural 3-Act Map, Ascension)",
+      "commit_sha": "ea1642b5b0e094d887abc5e5508c24969ca23cc0",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "playwright (only needed for tests/smoke.mjs browser E2E test)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 38/38 .js files",
+        "unit_tests": "node tests/unit.mjs passed (ascensionEffects, runRand, economy; RC=0); tests/smoke.mjs requires playwright",
+        "rng_clock_scan": {
+          "math_random": 31,
+          "date_now": 19,
+          "new_date": 12,
+          "performance_now": 2,
+          "request_animation_frame": 2,
+          "timers": 71
+        },
+        "headless_esm_test": "Passed direct ES module import of public/src/js/modules/game-state.js calling seedRunRng(seed), 16x runRand(), and ascensionEffects(10).",
+        "run1_seed12345_a10": {
+          "first3": [
+            0.02040268573909998,
+            0.01654784823767841,
+            0.5431557944975793
+          ],
+          "sha256": "75fdc3d64505fd43c72f9330d992c03a57d84455baac4d311cea284aaec89ad8"
+        },
+        "run2_seed12345_a10": {
+          "first3": [
+            0.02040268573909998,
+            0.01654784823767841,
+            0.5431557944975793
+          ],
+          "sha256": "75fdc3d64505fd43c72f9330d992c03a57d84455baac4d311cea284aaec89ad8"
+        },
+        "run3_seed54321_a10": {
+          "first3": [
+            0.28830336686223745,
+            0.3977943386416882,
+            0.8575955289416015
+          ],
+          "sha256": "ad00a04ea13c62736e6ed8222bc2fa112cc63dca254b93249d56033298c16b87"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "chatton/Pacman",
+      "url": "https://github.com/chatton/Pacman",
+      "language": "JavaScript",
+      "genre": "Arcade Pac-Man Clone (HTML5 Canvas + BFS Ghost Pathfinding)",
+      "commit_sha": "127d13545f0b171d74d15f0f39e48b6c3e62ba8a",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Audio stubs for headless Node VM rAF loop"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (js/script.js)",
+        "rng_clock_scan": {
+          "math_random": 2,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 3
+        },
+        "headless_vm_test": "Passed 90-frame Node VM rAF loop with seeded LCG Math.random (seed=12345), mocked Date/performance (+16ms/frame), and Canvas/DOM/Audio stubs.",
+        "run1_trace_a": {
+          "initialRaf": 1,
+          "stepped": 90,
+          "rngCalls": 0,
+          "drawCalls": 1890,
+          "finalSeed": 12345,
+          "sha256": "4b7c61f9b28374d2b8cbbabb733a67ab789d84db494401a475bd39f95b90115d"
+        },
+        "run2_trace_a": {
+          "initialRaf": 1,
+          "stepped": 90,
+          "rngCalls": 0,
+          "drawCalls": 1890,
+          "finalSeed": 12345,
+          "sha256": "4b7c61f9b28374d2b8cbbabb733a67ab789d84db494401a475bd39f95b90115d"
+        },
+        "run3_trace_b": {
+          "initialRaf": 1,
+          "stepped": 90,
+          "rngCalls": 0,
+          "drawCalls": 1830,
+          "finalSeed": 12345,
+          "sha256": "b3d27bf69f3ddbe024a09a0a9f4413eb870a3831ca16181dfc6530b81b6b0196"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true
+      }
+    },
+    {
+      "repo": "manursutil/space-invaders",
+      "url": "https://github.com/manursutil/space-invaders",
+      "language": "JavaScript",
+      "genre": "Arcade Space Invaders Shooter (HTML5 Canvas + Levels & Power-Ups)",
+      "commit_sha": "b9fecd6daa626a0f02c7f22ae399676d26d74daa",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/Audio stubs for headless Node VM rAF loop"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (index.js)",
+        "rng_clock_scan": {
+          "math_random": 17,
+          "date_now": 0,
+          "new_date": 1,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 15
+        },
+        "headless_vm_test": "Passed 120-frame Node VM rAF loop after firing #start click event with seeded LCG Math.random (seed=12345), mocked Date/performance (+16ms/frame), and Canvas/DOM/Audio stubs.",
+        "run1_trace_a": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 1664,
+          "drawCalls": 112268,
+          "finalSeed": 3007974073,
+          "sha256": "ea1ab74ea68ec62656e930b3528afed71f7efc712c8298afe709aaed43c01932"
+        },
+        "run2_trace_a": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 1664,
+          "drawCalls": 112268,
+          "finalSeed": 3007974073,
+          "sha256": "ea1ab74ea68ec62656e930b3528afed71f7efc712c8298afe709aaed43c01932"
+        },
+        "run3_trace_b": {
+          "initialRaf": 1,
+          "stepped": 120,
+          "rngCalls": 1664,
+          "drawCalls": 112268,
+          "finalSeed": 3007974073,
+          "sha256": "91b0eb131f7d2e6c615308db874eac0b50a2d15cb872f6677267d7665811f444"
+        },
+        "deterministic_double_run": true,
+        "input_sensitive": true
+      }
+    },
+    {
+      "repo": "duanegoodner/xiangqigame",
+      "url": "https://github.com/duanegoodner/xiangqigame",
+      "language": "C++",
+      "genre": "Xiangqi (Chinese Chess) AI Engine (C++20 Alpha-Beta + Zobrist TT + pybind11)",
+      "commit_sha": "95f8da5c8b64712ab44a177d13bcbbb550070940",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang++ 15.0.0",
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "CMake-fetched C++ dependencies (pybind11, nlohmann/json, json-schema-validator)"
+      ],
+      "smoke_status": "fail_missing_cmake_deps",
+      "smoke_details": {
+        "syntax_check": "0/22 src/*.cpp passed standalone clang++ -fsyntax-only -std=c++20 (missing pybind11 and CMake-fetched headers); 6/6 .js files passed node --check",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "mt19937": 13,
+          "random_device": 27,
+          "chrono": 15,
+          "time": 1,
+          "clock": 0,
+          "sleep": 2
+        },
+        "notes": "Requires full CMake + scikit-build-core dependency graph (pybind11, nlohmann/json) before headless build/replay.",
+        "deterministic_double_run": null,
+        "position_sensitive": null
+      }
+    }
+  ]
+}

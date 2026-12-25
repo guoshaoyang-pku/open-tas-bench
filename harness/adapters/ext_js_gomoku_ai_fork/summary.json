@@ -1,0 +1,319 @@
+{
+  "game_id": "ext_js_gomoku_ai_fork",
+  "upstream_repo": "https://github.com/sen-ltd/gomoku-ai",
+  "license": "MIT",
+  "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+  "local_source": "/tmp/open-tas-ext-batch16/gomoku-ai",
+  "ruleset": "freestyle_gomoku_15x15_5plus",
+  "agent_id": "gomoku_ai_fork_ts_ab",
+  "baseline_opponent": "gomoku_ai_medium_d2",
+  "verified_at": "2026-12-25T11:26:30Z",
+  "tactical": {
+    "suite": "hard-tactical-v1",
+    "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_hard_tactical_v1.json",
+    "fork_solved": 9,
+    "medium_solved": 8,
+    "total": 10,
+    "determinism_hash": "sha256:33454a3ff3358828268fc9098951bc592b78890a893b6d52043783dbd288f27f",
+    "verified_double_run": true,
+    "missed_by_fork": [
+      "p08_double_three_fork"
+    ],
+    "missed_by_medium": [
+      "p08_double_three_fork",
+      "p10_block_four_three_trap"
+    ],
+    "puzzles": [
+      {
+        "id": "p01_open_four_win",
+        "kind": "open_four_immediate_win",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "fork_ms": 1,
+        "medium_move": [
+          7,
+          4
+        ],
+        "medium_solved": true,
+        "medium_ms": 29
+      },
+      {
+        "id": "p02_closed_four_win",
+        "kind": "closed_four_immediate_win",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "fork_ms": 1,
+        "medium_move": [
+          7,
+          9
+        ],
+        "medium_solved": true,
+        "medium_ms": 30
+      },
+      {
+        "id": "p03_gapped_four_h_win",
+        "kind": "horizontal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "fork_ms": 0,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true,
+        "medium_ms": 32
+      },
+      {
+        "id": "p04_gapped_four_d_win",
+        "kind": "diagonal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "fork_ms": 0,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true,
+        "medium_ms": 42
+      },
+      {
+        "id": "p05_block_open_four",
+        "kind": "open_four_block",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "fork_ms": 1,
+        "medium_move": [
+          7,
+          4
+        ],
+        "medium_solved": true,
+        "medium_ms": 18
+      },
+      {
+        "id": "p06_block_closed_four",
+        "kind": "closed_four_block",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "fork_ms": 0,
+        "medium_move": [
+          7,
+          9
+        ],
+        "medium_solved": true,
+        "medium_ms": 22
+      },
+      {
+        "id": "p07_block_gapped_four_d",
+        "kind": "diagonal_gapped_four_block",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "fork_ms": 0,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true,
+        "medium_ms": 32
+      },
+      {
+        "id": "p08_double_three_fork",
+        "kind": "double_open_three_fork",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          10
+        ],
+        "fork_solved": false,
+        "fork_ms": 0,
+        "medium_move": [
+          7,
+          10
+        ],
+        "medium_solved": false,
+        "medium_ms": 56
+      },
+      {
+        "id": "p09_four_three_vcf",
+        "kind": "four_three_vcf_win",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "fork_move": [
+          7,
+          8
+        ],
+        "fork_solved": true,
+        "fork_ms": 1,
+        "medium_move": [
+          7,
+          8
+        ],
+        "medium_solved": true,
+        "medium_ms": 69
+      },
+      {
+        "id": "p10_block_four_three_trap",
+        "kind": "anti_four_three_block",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "fork_move": [
+          7,
+          8
+        ],
+        "fork_solved": true,
+        "fork_ms": 1,
+        "medium_move": [
+          8,
+          5
+        ],
+        "medium_solved": false,
+        "medium_ms": 91
+      }
+    ]
+  },
+  "matches": [
+    {
+      "match_id": "match-fork-vs-medium-black-v1",
+      "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_match_fork_vs_medium_black_v1.json",
+      "black_agent": "gomoku_ai_fork_ts_ab",
+      "white_agent": "gomoku_ai_medium_d2",
+      "winner": "black",
+      "reason": "five_in_a_row",
+      "plies": 23,
+      "fork_score": 1,
+      "determinism_hash": "sha256:b34ca236d1dac2c24e194081e7050862129ccf32039a5cc36ac8d87c95856dab",
+      "verified_double_run": true
+    },
+    {
+      "match_id": "match-fork-vs-medium-white-v1",
+      "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_match_fork_vs_medium_white_v1.json",
+      "black_agent": "gomoku_ai_medium_d2",
+      "white_agent": "gomoku_ai_fork_ts_ab",
+      "winner": "white",
+      "reason": "five_in_a_row",
+      "plies": 62,
+      "fork_score": 1,
+      "determinism_hash": "sha256:50e32e38ab610f6ab2aef8208251face4f37c9cb06eb49baf58e09ebffb69c19",
+      "verified_double_run": true
+    },
+    {
+      "match_id": "match-fork-vs-greedy-black-v1",
+      "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_match_fork_vs_greedy_black_v1.json",
+      "black_agent": "gomoku_ai_fork_ts_ab",
+      "white_agent": "greedy_threat",
+      "winner": "black",
+      "reason": "five_in_a_row",
+      "plies": 19,
+      "fork_score": 1,
+      "determinism_hash": "sha256:84f03cec3a58d05e2f1d8da6cbb5ab99a1fe2223ca36bd694724ea27060ec047",
+      "verified_double_run": true
+    },
+    {
+      "match_id": "match-fork-vs-greedy-white-v1",
+      "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_match_fork_vs_greedy_white_v1.json",
+      "black_agent": "greedy_threat",
+      "white_agent": "gomoku_ai_fork_ts_ab",
+      "winner": "white",
+      "reason": "five_in_a_row",
+      "plies": 26,
+      "fork_score": 1,
+      "determinism_hash": "sha256:362dc78447cd1eba38132d23dcbabe0cdf2a7f02220fedd79cc0f0a6112d2002",
+      "verified_double_run": true
+    },
+    {
+      "match_id": "match-fork-selfplay-v1",
+      "replay_file": "submissions/runs/ext_js_gomoku_ai_fork_match_fork_selfplay_v1.json",
+      "black_agent": "gomoku_ai_fork_ts_ab",
+      "white_agent": "gomoku_ai_fork_ts_ab",
+      "winner": "black",
+      "reason": "five_in_a_row",
+      "plies": 39,
+      "fork_score": 1,
+      "determinism_hash": "sha256:08a38a5fdc2ab80602e65c0b6cd71dbb78c2885a9e50f328969bc1d8ffd8d68d",
+      "verified_double_run": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "game_id": "ext_js_asteroids",
+  "agent_suite": "ext_js_asteroids_ace",
+  "adapter_reused": "harness/adapters/ext_js_asteroids/adapter.js",
+  "upstream_repo": "https://github.com/7affer/asteroids-html5",
+  "commit_sha": "ae7ac445c8a48292313e09a22f6def15c8a3d57e",
+  "upstream_license": "MIT",
+  "level_id": "arcade_survival_wave10_6000pts_0death",
+  "win_condition": {
+    "description": "Strict hard arcade survival/clear: reach score >= 6000 AND clear >= 10 waves (>= 100 asteroid kills) with 0 deaths within 1800 ticks (45.0s @ 40 Hz).",
+    "target_score": 6000,
+    "target_waves": 10,
+    "kills_per_wave": 10,
+    "ship_radius": 12,
+    "max_ticks_budget": 1800
+  },
+  "baseline_comparison": {
+    "previous_agent": "scripted_aim_dodge",
+    "seed42": {
+      "final_score": 3420,
+      "waves_cleared": 8,
+      "death_tick": 1105,
+      "solved": false
+    },
+    "seed99": {
+      "final_score": 3160,
+      "waves_cleared": 7,
+      "death_tick": 1368,
+      "solved": false
+    }
+  },
+  "tick_rate_hz": 40,
+  "step_ms": 25,
+  "seed_divergence_verified": true,
+  "generated_at": "2026-12-25T11:25:44.443Z",
+  "runs": [
+    {
+      "name": "ace_lead_predict_seed42",
+      "agent_id": "ace_lead_predict",
+      "agent_tier": "scripted_ace",
+      "rng_seed": 42,
+      "replay_file": "submissions/runs/ext_js_asteroids_ace_seed42.json",
+      "solved": true,
+      "end_reason": "target_cleared",
+      "death_tick": null,
+      "frames_or_moves": 1176,
+      "final_score": 6000,
+      "dead": false,
+      "won": true,
+      "kills": 124,
+      "large_kills": 80,
+      "small_kills": 44,
+      "waves_cleared": 12,
+      "shots_fired": 126,
+      "objects_target_at_end": 12,
+      "actions_sha256": "sha256:d91a2485db1641c8f7f09206c5758819975443dd0d4691ad3436ff4c773ea4b6",
+      "determinism_hash": "sha256:f222f339ba9db2956f17b158981087f74d4352a2dd9bf134a0bb5c4efce67a67",
+      "verified_double_run": true,
+      "elapsed_sec": 0.205
+    },
+    {
+      "name": "ace_lead_predict_seed99",
+      "agent_id": "ace_lead_predict",
+      "agent_tier": "scripted_ace",
+      "rng_seed": 99,
+      "replay_file": "submissions/runs/ext_js_asteroids_ace_seed99.json",
+      "solved": true,
+      "end_reason": "target_cleared",
+      "death_tick": null,
+      "frames_or_moves": 1256,
+      "final_score": 6160,
+      "dead": false,
+      "won": true,
+      "kills": 132,
+      "large_kills": 88,
+      "small_kills": 44,
+      "waves_cleared": 13,
+      "shots_fired": 137,
+      "objects_target_at_end": 12,
+      "actions_sha256": "sha256:3be7f5901ab80fe352e5ce23f8076ef6061e5eff31cc8dbb44deee44eef564b0",
+      "determinism_hash": "sha256:9dcf8ba5372dcda2eda4a0615298d61c0c7db2073c3a21232f5bb91a1c851a67",
+      "verified_double_run": true,
+      "elapsed_sec": 0.215
+    }
+  ]
+}

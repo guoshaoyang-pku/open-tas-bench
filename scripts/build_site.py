@@ -792,7 +792,8 @@ def build_theater_data() -> dict[str, Any]:
     iw_path = ROOT / "submissions/runs/ext_iwanna_aiwana_level1_clear.json"
     if iw_path.exists():
         d = json.loads(iw_path.read_text(encoding="utf-8"))
-        trace_path = Path("/tmp/aiwana_trace.json")
+        repo_trace_path = ROOT / "data/aiwana_trace.json"
+        trace_path = repo_trace_path if repo_trace_path.exists() else Path("/tmp/aiwana_trace.json")
         trace_data = json.loads(trace_path.read_text(encoding="utf-8")) if trace_path.exists() else None
         theater["aiwana"] = {
             "id": "aiwana",

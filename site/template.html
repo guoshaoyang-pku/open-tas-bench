@@ -855,11 +855,14 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
 
   function maxFramesFor(key) {
     if (key === "sokoban") return Math.max(1, sokobanFrames.length - 1);
-    if (key === "snake") return TH.snake.total_steps;
-    if (key === "aiwana") return Math.max(1, TH.aiwana.trace.length - 1);
-    if (key === "pvz") return TH.pvz.total_cs;
+    if (key === "snake") return TH.snake ? Math.max(1, TH.snake.total_steps || 1) : 1;
+    if (key === "aiwana") return Math.max(1, (TH.aiwana && Array.isArray(TH.aiwana.trace) ? TH.aiwana.trace.length : 0) - 1);
+    if (key === "pvz") return TH.pvz ? Math.max(1, TH.pvz.total_cs || 1) : 1;
     if (key === "clash") return 180;
-    if (key === "arcade") return arcadeMode === "racer" ? TH.arcade.racer.samples.length - 1 : TH.arcade.actions_2048.length;
+    if (key === "arcade") {
+      if (arcadeMode === "racer") return Math.max(1, (TH.arcade && TH.arcade.racer && Array.isArray(TH.arcade.racer.samples) ? TH.arcade.racer.samples.length : 0) - 1);
+      return TH.arcade && Array.isArray(TH.arcade.actions_2048) ? Math.max(1, TH.arcade.actions_2048.length) : 1;
+    }
     return 100;
   }
   function baseFpsFor(key) {
@@ -1026,8 +1029,13 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
 
   function drawAiwana(W, H, idx) {
     const A = TH.aiwana;
-    const i = Math.min(A.trace.length - 1, Math.floor(idx));
     ctx.fillStyle = "#080b14"; ctx.fillRect(0, 0, W, H);
+    if (!A || !Array.isArray(A.trace) || A.trace.length === 0) {
+      ctx.fillStyle = "#94a3b8"; ctx.font = "700 13px monospace";
+      ctx.fillText("No aiwana trace loaded", 24, 36);
+      return;
+    }
+    const i = Math.max(0, Math.min(A.trace.length - 1, Math.floor(idx)));
     // Subtle level grid
     const pad = 28;
     const bx = 0, by = 0, bw = 800, bh = 608;
@@ -1238,10 +1246,15 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
   }
 
   function drawRacer(W, H, idx) {
-    const R = TH.arcade.racer;
-    const i = Math.min(R.samples.length - 1, Math.floor(idx));
-    const cur = R.samples[i];
+    const R = TH.arcade && TH.arcade.racer;
     ctx.fillStyle = "#080b14"; ctx.fillRect(0, 0, W, H);
+    if (!R || !Array.isArray(R.samples) || R.samples.length === 0) {
+      ctx.fillStyle = "#94a3b8"; ctx.font = "700 13px monospace";
+      ctx.fillText("No racer samples loaded", 24, 36);
+      return;
+    }
+    const i = Math.max(0, Math.min(R.samples.length - 1, Math.floor(idx)));
+    const cur = R.samples[i];
 
     // Pseudo-3D horizon highway curve
     const hy = H * 0.44;
@@ -1288,19 +1301,24 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
       progress += dt * baseFpsFor(activeKey) * speed;
       if (progress >= m) progress = 0;
     }
-    const W = canvas.clientWidth, H = canvas.clientHeight;
-    if (activeKey === "sokoban") drawSokoban(W, H, progress);
-    else if (activeKey === "snake") drawSnake(W, H, progress);
-    else if (activeKey === "aiwana") drawAiwana(W, H, progress);
-    else if (activeKey === "pvz") drawPvZ(W, H, progress);
-    else if (activeKey === "clash") drawClash(W, H, progress);
-    else if (activeKey === "arcade") {
-      if (arcadeMode === "racer" && TH.arcade.racer) drawRacer(W, H, progress);
-      else draw2048(W, H, progress);
+    try {
+      const W = canvas.clientWidth, H = canvas.clientHeight;
+      if (activeKey === "sokoban") drawSokoban(W, H, progress);
+      else if (activeKey === "snake" && TH.snake) drawSnake(W, H, progress);
+      else if (activeKey === "aiwana") drawAiwana(W, H, progress);
+      else if (activeKey === "pvz") drawPvZ(W, H, progress);
+      else if (activeKey === "clash") drawClash(W, H, progress);
+      else if (activeKey === "arcade") {
+        if (arcadeMode === "racer" && TH.arcade && TH.arcade.racer) drawRacer(W, H, progress);
+        else draw2048(W, H, progress);
+      }
+      document.getElementById("scrub-slider").value = Math.floor(progress);
+      document.getElementById("frame-readout").textContent = `${Math.floor(progress)} / ${m}`;
+    } catch (err) {
+      console.error("Theater render error:", activeKey, err);
+    } finally {
+      requestAnimationFrame(loop);
     }
-    document.getElementById("scrub-slider").value = Math.floor(progress);
-    document.getElementById("frame-readout").textContent = `${Math.floor(progress)} / ${m}`;
-    requestAnimationFrame(loop);
   }
 
   renderTheaterCards();
