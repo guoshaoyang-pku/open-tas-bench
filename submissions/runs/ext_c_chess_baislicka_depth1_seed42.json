@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_baislicka",
+  "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+  "level_id": "hard-tactical-endgame-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "wac018_q_sac_m4:d3e2:cp=-3:n=82:ok=0",
+    "discovered_mate_m3:f6f7:cp=446:n=65:ok=0",
+    "qh8_sac_m3:e1e5:cp=33:n=54:ok=0",
+    "qd1_sac_m3:g6g5:cp=-306:n=131:ok=0",
+    "reti_1921_endgame:c6c7:cp=143:n=4:ok=0",
+    "wac002_hard_rook_sac:h7h5:cp=131:n=39:ok=0"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 375,
+  "metric_label": "tactics_solved_of_6",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+  "agent_id": "baislicka_depth1",
+  "verified_at": "2026-12-25T09:57:45Z",
+  "verified_double_run": true,
+  "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) UCI fixed depth 1 (Hash=32MB, fresh subprocess per FEN, time/nps stripped). Solved 0/6 positions (375 nodes).",
+  "extra": {
+    "upstream_repo": "https://github.com/kz04px/Baislicka",
+    "license": "MIT",
+    "depth": 1,
+    "hash_mb": 32,
+    "solved_count": 0,
+    "total_positions": 6,
+    "total_nodes": 375,
+    "double_run_match": true,
+    "run2_hash": "sha256:9826fdb17c8ac74722b768963959e1aa07f8966f21c3537ff280e0ca88a54021",
+    "timing_fields_stripped": [
+      "time",
+      "nps"
+    ],
+    "positions": [
+      {
+        "id": "wac018_q_sac_m4",
+        "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+        "targets": [
+          "d3h7"
+        ],
+        "bestmove": "d3e2",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -3,
+        "nodes": 82,
+        "pv": "d3e2"
+      },
+      {
+        "id": "discovered_mate_m3",
+        "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+        "targets": [
+          "f6a6",
+          "f6g6"
+        ],
+        "bestmove": "f6f7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 446,
+        "nodes": 65,
+        "pv": "f6f7 g8g7"
+      },
+      {
+        "id": "qh8_sac_m3",
+        "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+        "targets": [
+          "c3h8"
+        ],
+        "bestmove": "e1e5",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 33,
+        "nodes": 54,
+        "pv": "e1e5"
+      },
+      {
+        "id": "qd1_sac_m3",
+        "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+        "targets": [
+          "d6d1"
+        ],
+        "bestmove": "g6g5",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -306,
+        "nodes": 131,
+        "pv": "g6g5"
+      },
+      {
+        "id": "reti_1921_endgame",
+        "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+        "targets": [
+          "h8g7"
+        ],
+        "bestmove": "c6c7",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 143,
+        "nodes": 4,
+        "pv": "c6c7"
+      },
+      {
+        "id": "wac002_hard_rook_sac",
+        "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+        "targets": [
+          "b3b2"
+        ],
+        "bestmove": "h7h5",
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 131,
+        "nodes": 39,
+        "pv": "h7h5"
+      }
+    ]
+  }
+}

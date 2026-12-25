@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_misterqueen",
+  "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+  "level_id": "bk05-tactical-qc4-d4",
+  "rng_seed": 0,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "c6c4",
+    "d6c4",
+    "b5c4",
+    "a1a1"
+  ],
+  "final_score": 99997,
+  "frames_or_moves": 4,
+  "metric_label": "centipawn_eval",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8da3f14bb423192a66897b8fa7fa3a3d52aaafd670e7760bff4b65b369bda78d",
+  "agent_id": "misterqueen_c99_infinite_d4",
+  "verified_at": "2026-12-25T09:58:28Z",
+  "verified_double_run": true,
+  "notes": "Bratko-Kopec 05 Qc4+ mating net at deeper cap d=4 (finds forced mate)",
+  "extra": {
+    "upstream_repo": "https://github.com/fogleman/MisterQueen",
+    "license": "MIT",
+    "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+    "task_kind": "tactical",
+    "depth_cap": 4,
+    "expected_bestmove": "c6c4",
+    "bestmove": "c6c4",
+    "solved": true,
+    "mate_found": true,
+    "nodes": 5196,
+    "book_used": false,
+    "time_nps_stripped_for_hash": true,
+    "stripped_info_lines": [
+      "info depth 1 score cp 20 nodes 70 pv c6d6",
+      "info depth 2 score cp 40 nodes 500 pv c6d6 h3h7",
+      "info depth 3 score cp 55 nodes 1486 pv c6d6 h3c8 f8e7",
+      "info depth 4 score cp 99997 nodes 5196 pv c6c4 d6c4 b5c4 a1a1"
+    ],
+    "wall_elapsed_s_run1": 0.0068,
+    "wall_elapsed_s_run2": 0.0071
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_misterqueen",
+  "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+  "level_id": "kiwipete-perft-tactical-d6",
+  "rng_seed": 0,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "e2a6",
+    "b4c3",
+    "d2c3",
+    "e6d5",
+    "e5g4",
+    "f6g4"
+  ],
+  "final_score": 95,
+  "frames_or_moves": 6,
+  "metric_label": "centipawn_eval",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:6fdbbc0145a2acc0f69100c5fcee95be49a117586b1c91a3580048cae38e0d6d",
+  "agent_id": "misterqueen_c99_infinite_d6",
+  "verified_at": "2026-12-25T09:58:28Z",
+  "verified_double_run": true,
+  "notes": "Kiwipete out-of-book deep tactical search completion at d=6",
+  "extra": {
+    "upstream_repo": "https://github.com/fogleman/MisterQueen",
+    "license": "MIT",
+    "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+    "task_kind": "search",
+    "depth_cap": 6,
+    "expected_bestmove": null,
+    "bestmove": "e2a6",
+    "solved": true,
+    "mate_found": false,
+    "nodes": 523315,
+    "book_used": false,
+    "time_nps_stripped_for_hash": true,
+    "stripped_info_lines": [
+      "info depth 1 score cp 20 nodes 307 pv e2a6",
+      "info depth 2 score cp 40 nodes 826 pv e2a6 b4c3",
+      "info depth 3 score cp 60 nodes 6659 pv e2a6 b4c3 d2c3",
+      "info depth 4 score cp 80 nodes 136125 pv e2a6 b4c3 d2c3 h3g2",
+      "info depth 5 score cp 85 nodes 254419 pv e2a6 b4c3 d2c3 e6d5 e5g4",
+      "info depth 6 score cp 95 nodes 523315 pv e2a6 b4c3 d2c3 e6d5 e5g4 f6g4"
+    ],
+    "wall_elapsed_s_run1": 0.0508,
+    "wall_elapsed_s_run2": 0.0518
+  }
+}

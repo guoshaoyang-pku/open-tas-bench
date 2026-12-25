@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_misterqueen",
+  "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+  "level_id": "wac004-mate-qxh7-d4",
+  "rng_seed": 0,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "h6h7",
+    "h8h7",
+    "h5g6",
+    "a1a1"
+  ],
+  "final_score": 99997,
+  "frames_or_moves": 4,
+  "metric_label": "centipawn_eval",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:87981126efe5c4b9e6f6c67bbb63b856050c0d2cb86147b9b578cac69618c97a",
+  "agent_id": "misterqueen_c99_infinite_d4",
+  "verified_at": "2026-12-25T09:58:28Z",
+  "verified_double_run": true,
+  "notes": "WAC.004 Qxh7+ forced mate at deeper cap d=4 (finds forced mate)",
+  "extra": {
+    "upstream_repo": "https://github.com/fogleman/MisterQueen",
+    "license": "MIT",
+    "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+    "task_kind": "mate",
+    "depth_cap": 4,
+    "expected_bestmove": "h6h7",
+    "bestmove": "h6h7",
+    "solved": true,
+    "mate_found": true,
+    "nodes": 7968,
+    "book_used": false,
+    "time_nps_stripped_for_hash": true,
+    "stripped_info_lines": [
+      "info depth 1 score cp 20 nodes 213 pv h6e3",
+      "info depth 2 score cp 40 nodes 1207 pv h6e3 d8d4",
+      "info depth 3 score cp 40 nodes 3588 pv h6e3 g6h5 h2h5",
+      "info depth 4 score cp 99997 nodes 7968 pv h6h7 h8h7 h5g6 a1a1"
+    ],
+    "wall_elapsed_s_run1": 0.0068,
+    "wall_elapsed_s_run2": 0.0069
+  }
+}

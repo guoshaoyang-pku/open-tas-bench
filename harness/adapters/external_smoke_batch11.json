@@ -1,0 +1,287 @@
+{
+  "generated_at": "2026-12-25T02:00:00-08:00",
+  "batch": 11,
+  "clone_root": "/tmp/open-tas-ext-batch11",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang (/usr/bin/clang)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9",
+    "batch10"
+  ],
+  "repos": [
+    {
+      "repo": "SMANahian/ssehC",
+      "url": "https://github.com/SMANahian/ssehC",
+      "language": "C",
+      "genre": "UCI/XBoard Chess Engine",
+      "commit_sha": "4576dd02ab2c34cf8db61ea73c147e8baaff2a37",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "clang"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 -I src passed on 20/20 .c files",
+        "build_check": "clang -O2 -Wno-everything -o /tmp/open-tas-ext-batch11/_ssehc_bin src/*.c succeeded (rc=0)",
+        "rng_clock_scan": {
+          "rand": 6,
+          "srand": 0,
+          "random": 0,
+          "time": 0,
+          "gettimeofday": 1,
+          "clock": 0,
+          "sleep_usleep": 0,
+          "getch": 0
+        },
+        "headless_determinism_test": "Passed via interactive UCI session (setoption name Book value false, go depth 5, normalizing time/nps fields)",
+        "run1_startpos_depth5": {
+          "bestmove": "d2d4",
+          "score_cp": 28,
+          "nodes": 10419,
+          "pv": "d2d4 d7d5 c1e3 c8e6 g1f3",
+          "sha256": "8c97ae35bbe42d1d385f474503d79cac273ac76365bad46ed21cf26042c98408"
+        },
+        "run2_startpos_depth5": {
+          "bestmove": "d2d4",
+          "score_cp": 28,
+          "nodes": 10419,
+          "pv": "d2d4 d7d5 c1e3 c8e6 g1f3",
+          "sha256": "8c97ae35bbe42d1d385f474503d79cac273ac76365bad46ed21cf26042c98408"
+        },
+        "run3_altpos_depth5": {
+          "moves": "e2e4 e7e5 g1f3 b8c6",
+          "bestmove": "f1d3",
+          "score_cp": 23,
+          "nodes": 23397,
+          "pv": "f1d3 d7d5 e1g1 c8e6 b1c3",
+          "sha256": "45b37d3f9afe465050ad76bfecf6ced2081086a00c056db4b3965acc9989401a"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true,
+        "notes": "Piping quit immediately after go depth 5 before search returns yields bestmove garbage bytes; interactive wait until bestmove before quit works cleanly."
+      }
+    },
+    {
+      "repo": "multiplayeragent/mini-rts",
+      "url": "https://github.com/multiplayeragent/mini-rts",
+      "language": "JavaScript",
+      "genre": "Real-Time Strategy (HTML5 Canvas)",
+      "commit_sha": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM/queueMicrotask stubs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 extracted inline script (/tmp/open-tas-ext-batch11/_mini_rts_inline.js, 68372 bytes)",
+        "rng_clock_scan": {
+          "math_random": 12,
+          "date_now": 7,
+          "new_date": 0,
+          "performance_now": 16,
+          "request_animation_frame": 2,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed in Node VM with queueMicrotask, seeded LCG Math.random, fixed clock, and Canvas/DOM stubs stepping 180 rAF frames",
+        "run1_seed42": {
+          "frames": 180,
+          "err": null,
+          "draw_calls": 5717,
+          "rng_calls": 2,
+          "raf_queued": 0,
+          "sha256": "5cff8f84f3dc19e05cdf13e8063d66fc98e0802f2122097bb96e10574ac542a0"
+        },
+        "run2_seed42": {
+          "frames": 180,
+          "err": null,
+          "draw_calls": 5717,
+          "rng_calls": 2,
+          "raf_queued": 0,
+          "sha256": "5cff8f84f3dc19e05cdf13e8063d66fc98e0802f2122097bb96e10574ac542a0"
+        },
+        "run3_seed99": {
+          "frames": 180,
+          "err": null,
+          "draw_calls": 5717,
+          "rng_calls": 2,
+          "raf_queued": 0,
+          "sha256": "5cff8f84f3dc19e05cdf13e8063d66fc98e0802f2122097bb96e10574ac542a0"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": false
+      }
+    },
+    {
+      "repo": "jakesgordon/javascript-delta",
+      "url": "https://github.com/jakesgordon/javascript-delta",
+      "language": "JavaScript",
+      "genre": "Horizontal Shmup / Bullet-Hell (C64 Delta-style, HTML5 Canvas)",
+      "commit_sha": "ef19b22f9afe7f6054dae3fbf7dc8a4510725c88",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Browser Canvas/DOM/Audio for full game loop"
+      ],
+      "smoke_status": "pass_headless_module_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 17/17 .js files",
+        "rng_clock_scan": {
+          "math_random": 17,
+          "date_now": 0,
+          "new_date": 6,
+          "performance_now": 2,
+          "request_animation_frame": 8,
+          "timers": 10
+        },
+        "headless_vm_test": "Passed in Node VM testing js/game/math.js (Game.Math.random & Game.Math.randomChoice) with seeded LCG Math.random",
+        "run1_seed42": {
+          "rng_calls": 30,
+          "sample": [252.345, 88.125, 577.281, 222.554],
+          "choices": ["gamma", "beta", "gamma", "beta"],
+          "sha256": "9e590c481741640e92cfa08b0b051f62f963ad2f141358cf79ef9f62791d01e9"
+        },
+        "run2_seed42": {
+          "rng_calls": 30,
+          "sample": [252.345, 88.125, 577.281, 222.554],
+          "choices": ["gamma", "beta", "gamma", "beta"],
+          "sha256": "9e590c481741640e92cfa08b0b051f62f963ad2f141358cf79ef9f62791d01e9"
+        },
+        "run3_seed99": {
+          "rng_calls": 30,
+          "sample": [274.436, 258.24, 605.653, 332.487],
+          "choices": ["delta", "beta", "gamma", "beta"],
+          "sha256": "b9299e17d2b98e4557cc1e23d2ae5d0a4a2d63624790015c1345abad83ad3638"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "Davidslv/rogue",
+      "url": "https://github.com/Davidslv/rogue",
+      "language": "C",
+      "genre": "Classic Procedural Roguelike (Rogue 5.4.4, ncurses)",
+      "commit_sha": "f4653c2a2ee6981a73abe9dfda055134285e1e79",
+      "license_file": "LICENSE.TXT",
+      "license": "BSD-3-Clause",
+      "license_verified": true,
+      "dedup_verified": true,
+      "dedup_note": "Substring 'rogue' only matched BrogueCE/BrogueCE, zenorogue/hyperrogue, and statico/godot-roguelike-example in data/games.json.",
+      "host_deps_available": [
+        "clang"
+      ],
+      "host_deps_missing": [
+        "ncurses configure/build (pass -DNCURSES_OPAQUE=0 on macOS SDK)"
+      ],
+      "smoke_status": "pass_clang_syntax_ncurses_opaque",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=gnu89 passed 32/33 .c files (main.c:241 hits opaque struct _win_st); 33/33 pass with -DNCURSES_OPAQUE=0",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 1,
+          "random": 0,
+          "time": 4,
+          "gettimeofday": 0,
+          "clock": 0,
+          "sleep_usleep": 2,
+          "getch": 1
+        },
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "fuboki10/AngryBirds",
+      "url": "https://github.com/fuboki10/AngryBirds",
+      "language": "JavaScript",
+      "genre": "Physics Slingshot Puzzle (p5.js + Matter.js)",
+      "commit_sha": "d8b75cb1db52a90449793d30c707f834d0bc0351",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "p5.js + Matter.js browser DOM runtime"
+      ],
+      "smoke_status": "pass_syntax_requires_p5_matter_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 5/5 .js files",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "pmndrs/racing-game",
+      "url": "https://github.com/pmndrs/racing-game",
+      "language": "JavaScript/TypeScript",
+      "genre": "3D Physics Racing (Three.js + cannon-es / React)",
+      "commit_sha": "7816a5d954b75e6ad853ae4e4f0cbbd628072643",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "yarn/node_modules (Vite + Three.js + cannon-es + React + WebGL)"
+      ],
+      "smoke_status": "pass_syntax_requires_vite_threejs",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (vite.config.js); 49 .js/.ts/.tsx files scanned",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 6,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    }
+  ]
+}

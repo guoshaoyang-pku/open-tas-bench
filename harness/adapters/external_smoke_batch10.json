@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-25T01:55:00-08:00",
+  "batch": 10,
+  "clone_root": "/tmp/open-tas-ext-batch10",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "kernel": "Darwin 25.5.0 RELEASE_ARM64_T6050",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "Python 3.14.7",
+      "node": "v26.3.0",
+      "clang": "Apple clang version 15.0.0 (clang-1500.3.9.4)"
+    }
+  },
+  "excluded_previous_batches": [
+    "batch1",
+    "batch2",
+    "batch3",
+    "batch4",
+    "batch5",
+    "batch6",
+    "batch7",
+    "batch8",
+    "batch9"
+  ],
+  "repos": [
+    {
+      "repo": "kz04px/Baislicka",
+      "url": "https://github.com/kz04px/Baislicka",
+      "language": "C",
+      "genre": "UCI Bitboard Chess Engine (AI / Board)",
+      "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang version 15.0.0"
+      ],
+      "host_deps_missing": [
+        "None (builds directly with clang -O2 -std=gnu11 -Isrc -Isrc/chess -Isrc/eval -Isrc/search -lm; Makefile omits -Isrc)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=gnu11 passed on 25/25 .c files",
+        "build_check": "Direct clang -O2 build succeeded into /tmp/open-tas-ext-batch10/baislicka_bin (4 PRIu64 format warnings in src/main.c on arm64)",
+        "rng_clock_scan": {
+          "rand": 5,
+          "srand": 2,
+          "time": 0,
+          "clock": 5,
+          "gettimeofday": 0,
+          "sleep": 0
+        },
+        "headless_uci_test": "Passed UCI interactive double-run (time/nps stripped for deterministic hash)",
+        "run1_startpos_d5": {
+          "lines": 6,
+          "bestmove": "g1f3",
+          "sha256": "3047cf3d8ee80e8bc9f61815c258461dc6b2a15355faa1dd76c346d491491ad2"
+        },
+        "run2_startpos_d5": {
+          "lines": 6,
+          "bestmove": "g1f3",
+          "sha256": "3047cf3d8ee80e8bc9f61815c258461dc6b2a15355faa1dd76c346d491491ad2"
+        },
+        "run3_kiwipete_d4": {
+          "lines": 5,
+          "bestmove": "e2a6",
+          "sha256": "113d5becc12fe2eda229135980cd15a399040a9be65614961b47e1ce2282ec1c"
+        },
+        "deterministic_double_run": true,
+        "position_sensitive": true
+      }
+    },
+    {
+      "repo": "fogleman/MisterQueen",
+      "url": "https://github.com/fogleman/MisterQueen",
+      "language": "C",
+      "genre": "Alpha-Beta Chess Engine (AI / Board)",
+      "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "Apple clang version 15.0.0",
+        "make"
+      ],
+      "host_deps_missing": [
+        "None (make -j4 builds cleanly on first attempt)"
+      ],
+      "smoke_status": "pass_headless_deterministic_with_book_rng",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=gnu11 passed on 15/15 .c files",
+        "build_check": "make -j4 succeeded cleanly -> ./main (bin/release/main, 1 unused-variable warning in src/move.c:162)",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "time": 1,
+          "clock": 1,
+          "gettimeofday": 1,
+          "sleep": 5
+        },
+        "headless_uci_test": "Out-of-book Kiwipete position matched identically across runs; startpos uses randomized opening book (e2e4 vs d2d4)",
+        "run1_startpos_d5_book": {
+          "lines": 1,
+          "bestmove": "e2e4",
+          "sha256": "7bc8af7eb2249f983f17d8b080f6b93c0bb566d02a6484471d0f15a04ae061be"
+        },
+        "run2_startpos_d5_book": {
+          "lines": 1,
+          "bestmove": "d2d4",
+          "sha256": "1eb3fa9b33277c0e68cc67b62ae18a58182cfce240e26fac2ec98388b5f4be9e"
+        },
+        "kiwipete_d4_run1": {
+          "lines": 11,
+          "bestmove": "e2a6",
+          "sha256": "e4938bf3204ed3c278d1ef72c5eea3334ab2c1a42f39503d7284dc189ed56289"
+        },
+        "kiwipete_d4_run2": {
+          "lines": 11,
+          "bestmove": "e2a6",
+          "sha256": "e4938bf3204ed3c278d1ef72c5eea3334ab2c1a42f39503d7284dc189ed56289"
+        },
+        "deterministic_double_run": true,
+        "opening_book_randomized": true
+      }
+    },
+    {
+      "repo": "stared/quantum-game",
+      "url": "https://github.com/stared/quantum-game",
+      "language": "JavaScript",
+      "genre": "Quantum Mechanics Optics Physics Puzzle (HTML5 Canvas / SVG)",
+      "commit_sha": "531710c7b2eff76f61ea2afc036398abf4741b34",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "jspm / lodash module resolution & Karma/Jasmine browser runner"
+      ],
+      "smoke_status": "pass_syntax_requires_jspm_bundle",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 47/47 .js files",
+        "rng_clock_scan": {
+          "math_random": 12,
+          "date_now": 5,
+          "new_date": 22,
+          "performance_now": 0,
+          "request_animation_frame": 3,
+          "timers": 27
+        },
+        "headless_vm_test": "Skipped (js/tensor/*.js imports lodash via jspm; no node_modules installed)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "eguneys/js2020",
+      "url": "https://github.com/eguneys/js2020",
+      "language": "JavaScript",
+      "genre": "Precision Platformer (Celeste PICO-8 inspired: wall jump, coyote time)",
+      "commit_sha": "616e588e735c186880e29a5ffd29a125e7980ca1",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "npm/yarn deps (poolf, webpack, babel-loader)"
+      ],
+      "smoke_status": "pass_syntax_requires_webpack_build",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 43/43 .js files",
+        "rng_clock_scan": {
+          "math_random": 24,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 1,
+          "timers": 2
+        },
+        "headless_vm_test": "Skipped (requires webpack/babel bundle and poolf)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "jjayeon/bullet-hell-js",
+      "url": "https://github.com/jjayeon/bullet-hell-js",
+      "language": "JavaScript",
+      "genre": "Bullet-Hell Arcade Shmup (HTML5 Canvas + Input.js)",
+      "commit_sha": "92a61a72874cd513f83a70b262766a46d3795a1e",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "npm/yarn deps (@jjy/input, @jjy/canvas-sprite-animations, mainloop.js, webpack, mocha)"
+      ],
+      "smoke_status": "pass_syntax_requires_npm_build",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 10/10 .js files",
+        "rng_clock_scan": {
+          "math_random": 4,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 0
+        },
+        "headless_vm_test": "Skipped (requires npm deps and webpack/babel build)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    },
+    {
+      "repo": "chr15m/roguelike-browser-boilerplate",
+      "url": "https://github.com/chr15m/roguelike-browser-boilerplate",
+      "language": "JavaScript",
+      "genre": "Procedural Roguelike (ROT.js + HTML5 Canvas)",
+      "commit_sha": "424ac4588c1e86a45b490ad67541506ac166897a",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "dedup_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "CDN runtime scripts (rot-js@2, jsfxr) and browser DOM"
+      ],
+      "smoke_status": "pass_syntax_requires_rotjs_cdn_dom",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 2/2 .js files (compile.js, main.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 5
+        },
+        "headless_vm_test": "Skipped (index.html loads rot-js@2 and jsfxr from CDN)",
+        "deterministic_double_run": null,
+        "seed_sensitive": null
+      }
+    }
+  ]
+}

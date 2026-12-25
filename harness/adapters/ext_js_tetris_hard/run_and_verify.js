@@ -1,0 +1,418 @@
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+const { performance } = require('perf_hooks');
+const {
+  PINNED_SHA,
+  TICK_RATE_HZ,
+  createTetrisEnv,
+} = require('../ext_js_tetris/adapter');
+
+const REPO_ROOT = path.resolve(__dirname, '..', '..', '..');
+const RUNS_DIR = path.join(REPO_ROOT, 'submissions', 'runs');
+const SUMMARY_PATH = path.join(__dirname, 'summary.json');
+
+const GAME_ID = 'ext_js_tetris_hard';
+const LEVEL_ID = 'sprint-40l-1800t';
+const TARGET_ROWS = 40;
+const MAX_TICKS = 1800; // 30.0s @ 60 Hz strict sprint cap
+const SEEDS = [42, 99];
+
+function eachBlock(blocksArr, dir, x, y, fn) {
+  const mask = blocksArr[dir];
+  let row = 0;
+  let col = 0;
+  for (let bit = 0x8000; bit > 0; bit >>= 1) {
+    if (mask & bit) fn(x + col, y + row);
+    if (++col === 4) {
+      col = 0;
+      row += 1;
+    }
+  }
+}
+
+function isOccupied(grid, nx, ny, blocksArr, dir, x, y) {
+  let occ = false;
+  eachBlock(blocksArr, dir, x, y, (bx, by) => {
+    if (bx < 0 || bx >= nx || by < 0 || by >= ny || grid[by][bx]) {
+      occ = true;
+    }
+  });
+  return occ;
+}
+
+function simulateClearLinesUpstream(grid, nx, ny) {
+  // Mirrors upstream removeLines() verbatim: for (y = ny; y > 0; --y)
+  let cleared = 0;
+  const g = grid.map((row) => row.slice());
+  for (let y = ny; y > 0; --y) {
+    if (y >= ny) continue;
+    let complete = true;
+    for (let x = 0; x < nx; x++) {
+      if (!g[y][x]) {
+        complete = false;
+        break;
+      }
+    }
+    if (complete) {
+      for (let yy = y; yy >= 0; --yy) {
+        for (let x = 0; x < nx; x++) {
+          g[yy][x] = yy === 0 ? 0 : g[yy - 1][x];
+        }
+      }
+      y += 1;
+      cleared += 1;
+    }
+  }
+  return { grid: g, cleared };
+}
+
+function evaluatePierreDellacherie(grid, nx, ny, landingHeight, erodedPieceCells) {
+  let rowTransitions = 0;
+  let colTransitions = 0;
+  let holes = 0;
+  let wellSums = 0;
+
+  for (let y = 0; y < ny; y++) {
+    let prev = 1;
+    for (let x = 0; x < nx; x++) {
+      const cur = grid[y][x] ? 1 : 0;
+      if (cur !== prev) rowTransitions += 1;
+      prev = cur;
+    }
+    if (prev !== 1) rowTransitions += 1;
+  }
+
+  for (let x = 0; x < nx; x++) {
+    let prev = 1;
+    let seenBlock = false;
+    for (let y = 0; y < ny; y++) {
+      const cur = grid[y][x] ? 1 : 0;
+      if (cur !== prev) colTransitions += 1;
+      prev = cur;
+      if (cur) {
+        seenBlock = true;
+      } else if (seenBlock) {
+        holes += 1;
+      }
+    }
+    if (prev !== 1) colTransitions += 1;
+  }
+
+  for (let x = 0; x < nx; x++) {
+    for (let y = 0; y < ny; y++) {
+      if (!grid[y][x]) {
+        const left = x === 0 ? 1 : grid[y][x - 1];
+        const right = x === nx - 1 ? 1 : grid[y][x + 1];
+        if (left && right) {
+          let depth = 1;
+          for (let yy = y + 1; yy < ny && !grid[yy][x]; yy++) {
+            depth += 1;
+          }
+          wellSums += depth;
+        }
+      }
+    }
+  }
+
+  // Standard Pierre Dellacherie 6-feature weights (no lookahead)
+  return (
+    -4.500158825082766 * landingHeight +
+    3.4181268101392694 * erodedPieceCells -
+    3.2178882868487753 * rowTransitions -
+    9.348695305445199 * colTransitions -
+    7.899265427351652 * holes -
+    3.3855972247263626 * wellSums
+  );
+}
+
+function choosePlanPD(rawState) {
+  const { nx, ny, current, board } = rawState;
+  const grid = board.map((rowStr) => Array.from(rowStr, (ch) => (ch === '.' ? 0 : 1)));
+  const blocksArr = current.blocks;
+
+  let bestScore = -Infinity;
+  let bestPlan = { targetDir: current.dir, targetX: current.x };
+
+  for (let rotSteps = 0; rotSteps < 4; rotSteps++) {
+    let dir = current.dir;
+    let rotOk = true;
+    for (let r = 0; r < rotSteps; r++) {
+      const nextDir = dir === 3 ? 0 : dir + 1;
+      if (isOccupied(grid, nx, ny, blocksArr, nextDir, current.x, current.y)) {
+        rotOk = false;
+        break;
+      }
+      dir = nextDir;
+    }
+    if (!rotOk) continue;
+
+    for (let targetX = -2; targetX < nx + 2; targetX++) {
+      if (isOccupied(grid, nx, ny, blocksArr, dir, targetX, current.y)) continue;
+
+      const stepX = targetX > current.x ? 1 : -1;
+      let pathOk = true;
+      for (let x = current.x; x !== targetX; x += stepX) {
+        if (isOccupied(grid, nx, ny, blocksArr, dir, x + stepX, current.y)) {
+          pathOk = false;
+          break;
+        }
+      }
+      if (!pathOk) continue;
+
+      let dropY = current.y;
+      while (!isOccupied(grid, nx, ny, blocksArr, dir, targetX, dropY + 1)) {
+        dropY += 1;
+      }
+
+      const placed = grid.map((row) => row.slice());
+      const pieceCells = [];
+      eachBlock(blocksArr, dir, targetX, dropY, (bx, by) => {
+        if (by >= 0 && by < ny && bx >= 0 && bx < nx) {
+          placed[by][bx] = 1;
+          pieceCells.push([bx, by]);
+        }
+      });
+      if (pieceCells.length === 0) continue;
+
+      let minY = Infinity;
+      let maxY = -Infinity;
+      for (const [, py] of pieceCells) {
+        if (py < minY) minY = py;
+        if (py > maxY) maxY = py;
+      }
+      const landingHeight = ny - (minY + maxY) / 2;
+
+      const fullRows = new Set();
+      for (let y = ny - 1; y > 0; y--) {
+        if (placed[y].every(Boolean)) fullRows.add(y);
+      }
+      const pieceInCleared = pieceCells.filter(([, py]) => fullRows.has(py)).length;
+      const erodedPieceCells = fullRows.size * pieceInCleared;
+
+      const { grid: clearedGrid } = simulateClearLinesUpstream(placed, nx, ny);
+      const val = evaluatePierreDellacherie(clearedGrid, nx, ny, landingHeight, erodedPieceCells);
+      if (val > bestScore) {
+        bestScore = val;
+        bestPlan = { targetDir: dir, targetX };
+      }
+    }
+  }
+
+  return bestPlan;
+}
+
+function computeHardHash(seed, metrics, solved, actions) {
+  const payload = {
+    game_id: GAME_ID,
+    commit_sha: PINNED_SHA,
+    level_id: LEVEL_ID,
+    seed,
+    tick_rate_hz: TICK_RATE_HZ,
+    score: metrics.score,
+    rows: metrics.rows,
+    tick: metrics.tick,
+    pieces_locked: metrics.pieces_locked,
+    playing: metrics.playing,
+    solved,
+    current: metrics.current,
+    next: metrics.next,
+    board: metrics.board,
+    actions,
+  };
+  return crypto.createHash('sha256').update(JSON.stringify(payload)).digest('hex');
+}
+
+function runEpisode(seed, policy) {
+  const t0 = performance.now();
+  const env = createTetrisEnv({ seed });
+  const actions = [];
+  let lastPiecesLocked = -1;
+  let plan = null;
+
+  while (env.isPlaying() && env.getTick() < MAX_TICKS && env.getRows() < TARGET_ROWS) {
+    let a = 'N';
+    if (policy === 'pierre_dellacherie_1ply') {
+      const st = env.getRawState();
+      const locked = env.getPiecesLocked();
+      if (locked !== lastPiecesLocked && st.current) {
+        plan = choosePlanPD(st);
+        lastPiecesLocked = locked;
+      }
+      a = 'D';
+      if (plan && st.current) {
+        if (st.current.dir !== plan.targetDir) {
+          a = 'U';
+        } else if (st.current.x > plan.targetX) {
+          a = 'L';
+        } else if (st.current.x < plan.targetX) {
+          a = 'R';
+        } else {
+          a = 'D';
+        }
+      }
+    }
+    actions.push(a);
+    env.step(a);
+  }
+
+  const elapsedSec = (performance.now() - t0) / 1000;
+  const metrics = env.getMetrics();
+  const solved = metrics.rows >= TARGET_ROWS && metrics.playing && metrics.tick <= MAX_TICKS;
+  const endReason = solved ? 'solved' : !metrics.playing ? 'top_out' : 'tick_cap';
+  const topOutTick = metrics.playing ? null : metrics.tick;
+  const hash = computeHardHash(seed, metrics, solved, actions);
+
+  return { actions, metrics, solved, endReason, topOutTick, hash, elapsedSec };
+}
+
+function replayAndVerify(seed, actions) {
+  const env = createTetrisEnv({ seed });
+  for (const a of actions) {
+    if (!env.isPlaying() || env.getRows() >= TARGET_ROWS) break;
+    env.step(a);
+  }
+  const metrics = env.getMetrics();
+  const solved = metrics.rows >= TARGET_ROWS && metrics.playing && metrics.tick <= MAX_TICKS;
+  return {
+    metrics,
+    solved,
+    hash: computeHardHash(seed, metrics, solved, actions),
+  };
+}
+
+function buildReplayJson({ agentId, agentTier, policy, seed, notes, run, verifyHash }) {
+  return {
+    schema_version: '1.0',
+    game_id: GAME_ID,
+    commit_sha: PINNED_SHA,
+    level_id: LEVEL_ID,
+    rng_seed: seed,
+    tick_rate_hz: TICK_RATE_HZ,
+    actions: run.actions,
+    final_score: run.metrics.rows,
+    frames_or_moves: run.metrics.tick,
+    metric_label: 'rows_cleared',
+    higher_is_better: true,
+    determinism_hash: `sha256:${run.hash}`,
+    agent_id: agentId,
+    agent_tier: agentTier,
+    verified_at: new Date().toISOString(),
+    verified_double_run: run.hash === verifyHash,
+    notes,
+    extra: {
+      solved: run.solved,
+      target_rows: TARGET_ROWS,
+      max_ticks: MAX_TICKS,
+      rows_cleared: run.metrics.rows,
+      game_score: run.metrics.score,
+      pieces_locked: run.metrics.pieces_locked,
+      top_out_tick: run.topOutTick,
+      end_reason: run.endReason,
+      playing: run.metrics.playing,
+      policy,
+      upstream_repo: 'https://github.com/jakesgordon/javascript-tetris',
+      upstream_license: 'MIT',
+      reused_adapter: 'harness/adapters/ext_js_tetris/adapter.js',
+      rng_algo: 'mulberry32',
+      elapsed_sec: Number(run.elapsedSec.toFixed(4)),
+      throughput_ticks_per_sec: Number((run.metrics.tick / Math.max(run.elapsedSec, 1e-6)).toFixed(2)),
+      verified_double_run_hashes: [run.hash, verifyHash],
+      final_current: run.metrics.current,
+      final_next: run.metrics.next,
+    },
+  };
+}
+
+function main() {
+  fs.mkdirSync(RUNS_DIR, { recursive: true });
+
+  const specs = [
+    {
+      agentId: 'baseline_noop',
+      agentTier: 'baseline',
+      policy: 'noop_gravity_only',
+      notes: 'No-input baseline under strict 40-line / 1800-tick sprint target over unmodified jakesgordon/javascript-tetris.',
+    },
+    {
+      agentId: 'pierre_dellacherie_1ply',
+      agentTier: 'heuristic',
+      policy: 'pierre_dellacherie_1ply',
+      notes: '1-piece greedy Pierre Dellacherie 6-feature heuristic (zero lookahead) under strict 40-line / 1800-tick sprint target.',
+    },
+  ];
+
+  const results = [];
+  for (const spec of specs) {
+    for (const seed of SEEDS) {
+      const run = runEpisode(seed, spec.policy);
+      const verify = replayAndVerify(seed, run.actions);
+      if (run.hash !== verify.hash) {
+        throw new Error(
+          `Determinism mismatch for ${spec.agentId} seed=${seed}: ${run.hash} !== ${verify.hash}`
+        );
+      }
+
+      const filename = `${GAME_ID}_${spec.agentId}_seed${seed}.json`;
+      const outPath = path.join(RUNS_DIR, filename);
+      const replayJson = buildReplayJson({
+        agentId: spec.agentId,
+        agentTier: spec.agentTier,
+        policy: spec.policy,
+        seed,
+        notes: `${spec.notes} (seed=${seed}, Mulberry32, 60 Hz, solved=${run.solved}).`,
+        run,
+        verifyHash: verify.hash,
+      });
+      fs.writeFileSync(outPath, JSON.stringify(replayJson, null, 2) + '\n', 'utf8');
+
+      results.push({
+        agent_id: spec.agentId,
+        agent_tier: spec.agentTier,
+        seed,
+        replay_file: path.relative(REPO_ROOT, outPath),
+        solved: run.solved,
+        rows_cleared: run.metrics.rows,
+        target_rows: TARGET_ROWS,
+        game_score: run.metrics.score,
+        pieces_locked: run.metrics.pieces_locked,
+        ticks: run.metrics.tick,
+        max_ticks: MAX_TICKS,
+        top_out_tick: run.topOutTick,
+        end_reason: run.endReason,
+        playing: run.metrics.playing,
+        determinism_hash: `sha256:${run.hash}`,
+        verified_double_run: run.hash === verify.hash,
+        elapsed_sec: Number(run.elapsedSec.toFixed(4)),
+      });
+    }
+  }
+
+  const summary = {
+    game_id: GAME_ID,
+    level_id: LEVEL_ID,
+    upstream_repo: 'https://github.com/jakesgordon/javascript-tetris',
+    commit_sha: PINNED_SHA,
+    reused_adapter: 'harness/adapters/ext_js_tetris/adapter.js',
+    target: {
+      type: 'high_speed_40l_sprint',
+      target_rows: TARGET_ROWS,
+      max_ticks: MAX_TICKS,
+      tick_rate_hz: TICK_RATE_HZ,
+      zero_top_out: true,
+    },
+    seeds: SEEDS,
+    total_runs: results.length,
+    solved_runs: results.filter((r) => r.solved).length,
+    all_double_run_verified: results.every((r) => r.verified_double_run),
+    verified_at: new Date().toISOString(),
+    runs: results,
+  };
+
+  fs.writeFileSync(SUMMARY_PATH, JSON.stringify(summary, null, 2) + '\n', 'utf8');
+  console.log(JSON.stringify(summary, null, 2));
+}
+
+main();

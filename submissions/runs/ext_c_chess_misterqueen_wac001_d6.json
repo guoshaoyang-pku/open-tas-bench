@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_misterqueen",
+  "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+  "level_id": "wac001-tactical-qg6-d6",
+  "rng_seed": 0,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "g3g6",
+    "f7g6",
+    "e5g6"
+  ],
+  "final_score": 99997,
+  "frames_or_moves": 6,
+  "metric_label": "centipawn_eval",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4bee0497b40453fc655f349cc29108c5c30a2391cb384a427cc2757a8b19e30d",
+  "agent_id": "misterqueen_c99_infinite_d6",
+  "verified_at": "2026-12-25T09:58:28Z",
+  "verified_double_run": true,
+  "notes": "WAC.001 queen sacrifice Qg6! at deeper cap d=6 (finds forced mate)",
+  "extra": {
+    "upstream_repo": "https://github.com/fogleman/MisterQueen",
+    "license": "MIT",
+    "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+    "task_kind": "tactical",
+    "depth_cap": 6,
+    "expected_bestmove": "g3g6",
+    "bestmove": "g3g6",
+    "solved": true,
+    "mate_found": true,
+    "nodes": 270791,
+    "book_used": false,
+    "time_nps_stripped_for_hash": true,
+    "stripped_info_lines": [
+      "info depth 1 score cp -20 nodes 125 pv e5c6",
+      "info depth 2 score cp -40 nodes 1316 pv g3g7 h8g7",
+      "info depth 3 score cp -60 nodes 2981 pv g3g7 h8g7 e5c6",
+      "info depth 4 score cp -40 nodes 11359 pv f6e8 d6e5 d4e5 d8e8",
+      "info depth 5 score cp -20 nodes 29914 pv f6e8 d6f8 e5g6 f7g6 f1f8",
+      "info depth 6 score cp 99997 nodes 270791 pv g3g6 f7g6 e5g6"
+    ],
+    "wall_elapsed_s_run1": 0.0291,
+    "wall_elapsed_s_run2": 0.0286
+  }
+}
