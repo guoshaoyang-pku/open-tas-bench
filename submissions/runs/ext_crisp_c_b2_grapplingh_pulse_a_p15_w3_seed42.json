@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b2_grapplingh",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      3,
+      1
+    ],
+    [
+      15,
+      3,
+      1
+    ],
+    [
+      30,
+      3,
+      1
+    ],
+    [
+      45,
+      3,
+      1
+    ],
+    [
+      60,
+      3,
+      1
+    ],
+    [
+      75,
+      3,
+      1
+    ],
+    [
+      90,
+      3,
+      1
+    ],
+    [
+      105,
+      3,
+      1
+    ],
+    [
+      120,
+      3,
+      1
+    ]
+  ],
+  "final_score": 10.0,
+  "frames_or_moves": 135,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d3a2dac6a5f3ce4b8385523020f22ea579141e1f8dba80091e1e841ba7d328d9",
+  "agent_id": "pulse_a_p15_w3",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable batch-2 headless native C adapter (src/games/gameGrapplingH.c, reusing ext_crisp_c/headless_driver.c read-only); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      150
+    ],
+    "draw_calls": 11466,
+    "seed99_hash": "sha256:e5b08294db22d92ba1d26efeebe61850f5ef9952e81078ec79947b8be04ca261",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

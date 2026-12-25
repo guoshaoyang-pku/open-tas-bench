@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext-puzzlescript-sokoban-sticky",
+  "commit_sha": "8abf7da0ba8a5d183751933387fb23f2be890999",
+  "level_id": "level-0",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    0,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3
+  ],
+  "final_score": 1,
+  "frames_or_moves": 7,
+  "metric_label": "moves (lower is better; solved=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:313e5322f8b227dd3a5e10d812d228736a3b2603924b2951e97ac1833870a641",
+  "agent_id": "bfs-optimal-solver",
+  "verified_at": "2026-12-25T09:14:43.231Z",
+  "verified_double_run": true,
+  "notes": "Exact BFS shortest-move solution on unmodified src/demo/sokoban_sticky.txt (expanded 65 nodes, visited 101 states in 3.133ms).",
+  "extra": {
+    "upstream_repo": "increpare/PuzzleScript",
+    "upstream_url": "https://github.com/increpare/PuzzleScript",
+    "upstream_license": "MIT",
+    "upstream_demo_file": "src/demo/sokoban_sticky.txt",
+    "game_name": "Sticky Blocks (sokoban_sticky.txt)",
+    "game_author": "increpare",
+    "level_index": 0,
+    "grid_size": "9x7",
+    "solved": true,
+    "action_encoding": {
+      "0": "up",
+      "1": "left",
+      "2": "down",
+      "3": "right",
+      "4": "action"
+    },
+    "final_state_hash": "sha256:94d830161b8519afe4f4ec655281e191ce99e22d107c4709d6575f479c3d9c44",
+    "run1_ms": 0.582,
+    "policy": "bfs_optimal",
+    "solver_expanded_nodes": 65,
+    "solver_visited_states": 101,
+    "solver_elapsed_ms": 3.133,
+    "action_names": [
+      "up",
+      "right",
+      "right",
+      "right",
+      "down",
+      "right",
+      "right"
+    ]
+  }
+}

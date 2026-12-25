@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b3_intow",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      45,
+      4,
+      1
+    ],
+    [
+      90,
+      4,
+      1
+    ],
+    [
+      135,
+      4,
+      1
+    ],
+    [
+      180,
+      4,
+      1
+    ],
+    [
+      225,
+      4,
+      1
+    ]
+  ],
+  "final_score": 4.0,
+  "frames_or_moves": 261,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:721a5d95865c678f738bb2960e5beaa8b271ff5c41bb0bd68c175fdb7805b5da",
+  "agent_id": "tap_a_p45_w4",
+  "verified_at": "2026-12-25T09:15:12Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter batch 3 (src/games/gameInTow.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      200,
+      100
+    ],
+    "draw_calls": 4902,
+    "seed99_hash": "sha256:92e6501bc77e356ae9efea96974b7b3d98d7b20bda63c3f089492531edf71a96",
+    "seed99_distinct": true,
+    "max_frames": 1800,
+    "is_template": false
+  }
+}

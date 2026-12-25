@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b2_castn",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 1800,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2d58367d0e5f7b705faa0842dbba1c263248f43594ad1952c73105323c6b1975",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable batch-2 headless native C adapter (src/games/gameCastN.c, reusing ext_crisp_c/headless_driver.c read-only); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": false,
+    "view": [
+      150,
+      100
+    ],
+    "draw_calls": 123300,
+    "seed99_hash": "sha256:6c156a61c2a1998386e986befedf6c95d20c59e6246186481e415f7c327afb39",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

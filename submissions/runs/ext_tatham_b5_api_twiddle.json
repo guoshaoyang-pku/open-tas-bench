@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-twiddle",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-3x3n2-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:bb98fdcbb726cdcd22d579ac4ce6b85e9849fdc70ca9d8547b9ec4ffbb6b85fa",
+  "agent_id": "tatham_native_c_api_solver:twiddle",
+  "verified_at": "2026-12-25T09:15:16Z",
+  "verified_double_run": true,
+  "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + ext_tatham_b4_api/headless_solve.c (read-only) + nullfe.c; seed=42 double-run SHA-256 verified with status_solved=+1.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "twiddle",
+    "driver": "ext_tatham_b4_api/headless_solve.c",
+    "params": "3x3n2",
+    "generated_game_id": "3x3n2:8,4,5,9,7,3,6,1,2",
+    "status_orig": 0,
+    "status_solved": 1,
+    "stdout_sha256": "61133c32f226799e7f674623ec0250e0761cca532916d4073a963655b9eb4e1b",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "7d6f80f95502579fed7ac16ca175272580ad27f907755218a30155c8b97fd876",
+    "run1_time_ms": 284.11,
+    "run2_time_ms": 2.21,
+    "binary_bytes": 55792
+  }
+}

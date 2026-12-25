@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b2_fracave",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      90,
+      2,
+      1
+    ],
+    [
+      180,
+      2,
+      1
+    ],
+    [
+      270,
+      2,
+      1
+    ],
+    [
+      360,
+      2,
+      1
+    ],
+    [
+      450,
+      2,
+      1
+    ],
+    [
+      540,
+      2,
+      1
+    ],
+    [
+      630,
+      2,
+      1
+    ],
+    [
+      720,
+      2,
+      1
+    ],
+    [
+      810,
+      2,
+      1
+    ],
+    [
+      900,
+      2,
+      1
+    ],
+    [
+      990,
+      2,
+      1
+    ],
+    [
+      1080,
+      2,
+      1
+    ],
+    [
+      1170,
+      2,
+      1
+    ],
+    [
+      1260,
+      2,
+      1
+    ],
+    [
+      1350,
+      2,
+      1
+    ]
+  ],
+  "final_score": 5.0,
+  "frames_or_moves": 1361,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b24a7e9ca558d84cab3d945ee22f2d7975573c9ebd078c73bd9ed834fee2b000",
+  "agent_id": "pulse_a_p90_w2",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable batch-2 headless native C adapter (src/games/gameFracave.c, reusing ext_crisp_c/headless_driver.c read-only); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      150
+    ],
+    "draw_calls": 157740,
+    "seed99_hash": "sha256:2aaf17266386d400eb06feccafd723f82ebab7f2fe51840b6185a817ec3ecb92",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

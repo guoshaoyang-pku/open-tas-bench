@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-netslide",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-3x3-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S1c8976354"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:fe7f5cdb8db8ccb97528119dfe452da857765308d2ec49e2b3c2a0257c4b5c0a",
+  "agent_id": "tatham_native_c_api_solver:netslide",
+  "verified_at": "2026-12-25T09:15:15Z",
+  "verified_double_run": true,
+  "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + ext_tatham_b4_api/headless_solve.c (read-only) + nullfe.c; seed=42 double-run SHA-256 verified with status_solved=+1.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "netslide",
+    "driver": "ext_tatham_b4_api/headless_solve.c",
+    "params": "3x3",
+    "generated_game_id": "3x3:1h6v937h4hc85",
+    "status_orig": 0,
+    "status_solved": 1,
+    "stdout_sha256": "9a6a66204fe0eeca2d5f3a9dd646ebacefb8cbd6dcaa0e978167670e2c333821",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "571ccde51d679962031421a7d5c8c40b03e26c1e87476d144e4f72327fe618b8",
+    "run1_time_ms": 286.12,
+    "run2_time_ms": 2.37,
+    "binary_bytes": 74128
+  }
+}

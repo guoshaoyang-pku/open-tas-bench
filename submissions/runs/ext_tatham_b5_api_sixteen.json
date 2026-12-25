@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-sixteen",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-4x4-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b6faf3615a863a096936b5c7bc17163815237eff97145afe09ca48ff06366b4f",
+  "agent_id": "tatham_native_c_api_solver:sixteen",
+  "verified_at": "2026-12-25T09:15:16Z",
+  "verified_double_run": true,
+  "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + ext_tatham_b4_api/headless_solve.c (read-only) + nullfe.c; seed=42 double-run SHA-256 verified with status_solved=+1.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "sixteen",
+    "driver": "ext_tatham_b4_api/headless_solve.c",
+    "params": "4x4",
+    "generated_game_id": "4x4:7,4,2,3,6,13,15,8,12,9,16,11,5,1,14,10",
+    "status_orig": 0,
+    "status_solved": 1,
+    "stdout_sha256": "c303d8fbb3c3cc9232789031b4c2f0cef2cd221173b2a19e6389cf53563ce987",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "4afd3ab75970213a65ad0f59201c564e32fff755d721ce019cb0f95c45f14958",
+    "run1_time_ms": 281.79,
+    "run2_time_ms": 2.36,
+    "binary_bytes": 56016
+  }
+}

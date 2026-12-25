@@ -1,0 +1,193 @@
+{
+  "adapter_id": "ext_crisp_c_b2",
+  "upstream_repo": "https://github.com/abagames/crisp-game-lib-portable",
+  "license": "MIT",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "driver_reused_readonly": "harness/adapters/ext_crisp_c/headless_driver.c",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "all_passed": true,
+  "game_count": 6,
+  "replay_count": 12,
+  "games": [
+    {
+      "game_id": "castn",
+      "source": "src/games/gameCastN.c",
+      "register_fn": "addGameCastN",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 123300,
+        "sha256": "sha256:2d58367d0e5f7b705faa0842dbba1c263248f43594ad1952c73105323c6b1975",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:6c156a61c2a1998386e986befedf6c95d20c59e6246186481e415f7c327afb39",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_castn_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p45_w4",
+        "score": 1.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 190444,
+        "sha256": "sha256:faed284d9d48e1f33b157354ba4c95c52e90115b4779531ede604f0180261d0e",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:2f45adb5e5d5ca2525e8405b4266b695397314690b810551e8956077a718b7d1",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_castn_pulse_a_p45_w4_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "colorroll",
+      "source": "src/games/gameColorRoll.c",
+      "register_fn": "addGameColorRoll",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 17826,
+        "sha256": "sha256:3f2c96e18a0ce3a8ea2e65613ee376ff905e540f5ce4ad83811e191b358073fa",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:08f3ee71f5aecff16c83ce0212147db1eae7e8b0c287239a3125671e2bc41c65",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_colorroll_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p30_w3",
+        "score": 396.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 44629,
+        "sha256": "sha256:5525ea6d892a26c7476362ceefa6139e08a2d0601a9aec0bf1355b64aefad116",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:d5726035ec23a3713d754eb5afe7f5af243b0dc569b905c09f50356b906ec9ff",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_colorroll_pulse_a_p30_w3_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "fracave",
+      "source": "src/games/gameFracave.c",
+      "register_fn": "addGameFracave",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 4.0,
+        "frames": 1113,
+        "game_over": true,
+        "draw_calls": 128600,
+        "sha256": "sha256:f5c1171d7cb37913a1a76d52070fbdeddd2af061d06a51bec7e3116e0f950c25",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:6cb3c7634147e222c3cea0bcbfe552419345def96fc33ad43364907af187892e",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_fracave_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p90_w2",
+        "score": 5.0,
+        "frames": 1361,
+        "game_over": true,
+        "draw_calls": 157740,
+        "sha256": "sha256:b24a7e9ca558d84cab3d945ee22f2d7975573c9ebd078c73bd9ed834fee2b000",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:2aaf17266386d400eb06feccafd723f82ebab7f2fe51840b6185a817ec3ecb92",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_fracave_pulse_a_p90_w2_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "froooog",
+      "source": "src/games/gameFroooog.c",
+      "register_fn": "addGameFroooog",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 381,
+        "game_over": true,
+        "draw_calls": 11800,
+        "sha256": "sha256:2d6bdc093de3b6088d4b8f37833f246e57cb1ec77b2b84ece6e54f88993ec60c",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:27de54bbe28e5125eec14a954372597536d34de5a362c72004f6e2af1f79f85e",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_froooog_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p45_w4",
+        "score": 4.0,
+        "frames": 282,
+        "game_over": true,
+        "draw_calls": 10266,
+        "sha256": "sha256:8e6b219e1351493c44d6d1d4c27ee417e6f9e8debbb698e28d9638ba27abcae5",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:c1c94fceef52f98b4101fcdd63834fc4927d743afbf339cb3ae8c03f799158e1",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_froooog_pulse_a_p45_w4_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "grapplingh",
+      "source": "src/games/gameGrapplingH.c",
+      "register_fn": "addGameGrapplingH",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 685,
+        "game_over": true,
+        "draw_calls": 66582,
+        "sha256": "sha256:26434967caf41ada3de5d8c8d7a9b042feddc3f0a5f88b5f7c48e53387aadf97",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:7c9be248eea83a4c6079bbcad4d9f7224b55a203288a299d374b91011259428a",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_grapplingh_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p15_w3",
+        "score": 10.0,
+        "frames": 135,
+        "game_over": true,
+        "draw_calls": 11466,
+        "sha256": "sha256:d3a2dac6a5f3ce4b8385523020f22ea579141e1f8dba80091e1e841ba7d328d9",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:e5b08294db22d92ba1d26efeebe61850f5ef9952e81078ec79947b8be04ca261",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_grapplingh_pulse_a_p15_w3_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "hexmin",
+      "source": "src/games/gameHexmin.c",
+      "register_fn": "addGameHexmin",
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 1.0,
+        "frames": 149,
+        "game_over": true,
+        "draw_calls": 27372,
+        "sha256": "sha256:59feb4bcc7dea1e406bd9d7bf4da822e878e898ed1ce02f6719c52120550052d",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:cf52fa84a79279030240a67c84eedd3c4cc8c0317a318366148b17a6b4dc95b2",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_hexmin_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p15_w3",
+        "score": 67.0,
+        "frames": 826,
+        "game_over": true,
+        "draw_calls": 143890,
+        "sha256": "sha256:2b34a48a1edfbe7a8389a936fed596b629e951f81bd110c07d09c5b67df2b766",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:de4b846fe90cc48225b256a23291f3c8b41b036c864fb2435e33fffdcd059a99",
+        "replay_file": "submissions/runs/ext_crisp_c_b2_hexmin_pulse_a_p15_w3_seed42.json"
+      },
+      "beats_baseline": true
+    }
+  ]
+}

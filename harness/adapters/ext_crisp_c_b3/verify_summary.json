@@ -1,0 +1,169 @@
+{
+  "adapter_id": "ext_crisp_c_b3",
+  "upstream_repo": "https://github.com/abagames/crisp-game-lib-portable",
+  "license": "MIT",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "verified_at": "2026-12-25T09:15:12Z",
+  "all_passed": true,
+  "playable_all_beat_baseline": true,
+  "game_count": 5,
+  "playable_game_count": 4,
+  "replay_count": 10,
+  "games": [
+    {
+      "game_id": "intow",
+      "source": "src/games/gameInTow.c",
+      "register_fn": "addGameInTow",
+      "is_template": false,
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 73,
+        "game_over": true,
+        "draw_calls": 1122,
+        "sha256": "sha256:90ba6e7e9a908603bc139587f00030b2938c25b63a847eeabad264bbad69ef70",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:66eb8bbacd0a1c422bc848210fc7006b4102d17e8db984ec10027889403167d2",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_intow_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "tap_a_p45_w4",
+        "score": 4.0,
+        "frames": 261,
+        "game_over": true,
+        "draw_calls": 4902,
+        "sha256": "sha256:721a5d95865c678f738bb2960e5beaa8b271ff5c41bb0bd68c175fdb7805b5da",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:92e6501bc77e356ae9efea96974b7b3d98d7b20bda63c3f089492531edf71a96",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_intow_tap_a_p45_w4_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "ladderdrop",
+      "source": "src/games/gameLadderDrop.c",
+      "register_fn": "addGameLadderDrop",
+      "is_template": false,
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 728,
+        "game_over": true,
+        "draw_calls": 18292,
+        "sha256": "sha256:979eaa3df3c8b481d7b17f170bfdb65b72b1a02d048535607f101b616abe1bd7",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:4f890f00ea0b16db9ffe574cb80f4709e93d09ec9ea124a1842e364f6da92fe0",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_ladderdrop_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "tap_a_p45_w4",
+        "score": 21.0,
+        "frames": 552,
+        "game_over": true,
+        "draw_calls": 36652,
+        "sha256": "sha256:a6e1c09717aabd194707ee312bb9ebeb303b58ec4e304f82b88e9bcebdf47867",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:82a1d1a5a2b39e3882c889611f7ef249f5a282550b26894c2fd4be76922292ee",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_ladderdrop_tap_a_p45_w4_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "reflector",
+      "source": "src/games/gameReflector.c",
+      "register_fn": "addGameReflector",
+      "is_template": false,
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 143021,
+        "sha256": "sha256:7869edd1e2a2dec8bd14ed628877ec49925a7abc0fe9bb800ac2edaef9dd004d",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:d4639d0b3a7337d5f92b3e7f95630e75e1bc7554e2db4c2c273e230d95ec7d60",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_reflector_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "tap_a_p60_w2",
+        "score": 3.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 137026,
+        "sha256": "sha256:93a0105fd7c27dd7faa75550bce920546978ea31951958cafbb313fad77dbf9e",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:1d8084078211ea9aadf9a971238a62d6951e5846299aeb47b4feff2f1c1805ba",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_reflector_tap_a_p60_w2_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "timbertest",
+      "source": "src/games/gameTimberTest.c",
+      "register_fn": "addGameTimberTest",
+      "is_template": false,
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 165,
+        "game_over": true,
+        "draw_calls": 3434,
+        "sha256": "sha256:52c6271f744d8185256a75f3a45831234763e191013012e338f3f76fab048dbb",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:8f134eb25ed44eda7c042f4b2e219a88ae6a9ee0df2580a5cf235cb847b5aa74",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_timbertest_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "pulse_a_p20_w2",
+        "score": 90.0,
+        "frames": 294,
+        "game_over": true,
+        "draw_calls": 4012,
+        "sha256": "sha256:9d7143ac5fb029de2b33908b5fb7f2d79c85c1bd55ed9c8df59ba5a3fa141284",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:4f6307de92f966db710dc1b8e76f79f980c9b103eff1fc6ff69ac6f58b39de96",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_timbertest_pulse_a_p20_w2_seed42.json"
+      },
+      "beats_baseline": true
+    },
+    {
+      "game_id": "template",
+      "source": "src/games/game_Template.c",
+      "register_fn": "addGame_Template",
+      "is_template": true,
+      "baseline": {
+        "agent_id": "baseline_noop",
+        "score": 0.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 7204,
+        "sha256": "sha256:2ed3776d3dc9190f48c24708a0b93889da8763634d52a0b3066b9ebe22effcb4",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:d8eb1085a11dafff13b6929474158ec48c73875b4e07304d37d966b01a4d02f5",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_template_baseline_noop_seed42.json"
+      },
+      "scripted": {
+        "agent_id": "tap_a_p60_w2",
+        "score": 0.0,
+        "frames": 1800,
+        "game_over": false,
+        "draw_calls": 7204,
+        "sha256": "sha256:2ed3776d3dc9190f48c24708a0b93889da8763634d52a0b3066b9ebe22effcb4",
+        "double_run_match": true,
+        "seed99_distinct": true,
+        "seed99_sha256": "sha256:d8eb1085a11dafff13b6929474158ec48c73875b4e07304d37d966b01a4d02f5",
+        "replay_file": "submissions/runs/ext_crisp_c_b3_template_tap_a_p60_w2_seed42.json"
+      },
+      "beats_baseline": false
+    }
+  ]
+}

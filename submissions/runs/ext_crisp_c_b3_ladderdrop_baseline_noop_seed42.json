@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b3_ladderdrop",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 728,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:979eaa3df3c8b481d7b17f170bfdb65b72b1a02d048535607f101b616abe1bd7",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:15:12Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter batch 3 (src/games/gameLadderDrop.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 18292,
+    "seed99_hash": "sha256:4f890f00ea0b16db9ffe574cb80f4709e93d09ec9ea124a1842e364f6da92fe0",
+    "seed99_distinct": true,
+    "max_frames": 1800,
+    "is_template": false
+  }
+}

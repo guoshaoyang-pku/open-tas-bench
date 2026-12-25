@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b2_hexmin",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 1.0,
+  "frames_or_moves": 149,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:59feb4bcc7dea1e406bd9d7bf4da822e878e898ed1ce02f6719c52120550052d",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable batch-2 headless native C adapter (src/games/gameHexmin.c, reusing ext_crisp_c/headless_driver.c read-only); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 27372,
+    "seed99_hash": "sha256:cf52fa84a79279030240a67c84eedd3c4cc8c0317a318366148b17a6b4dc95b2",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

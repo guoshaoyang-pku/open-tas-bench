@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-12-25T17:17:00+08:00",
+  "batch": 7,
+  "clone_root": "/tmp/open-tas-ext-batch7",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "kernel": "Darwin 25.5.0 RELEASE_ARM64_T6050",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang version 15.0.0 (/usr/bin/clang)"
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "excluded_batch3_repos": [
+    "jakesgordon/javascript-racer",
+    "jakesgordon/javascript-tetris",
+    "phoboslab/underrun",
+    "dmcinnes/HTML5-Asteroids",
+    "Fragsurf/airaccel",
+    "nullpomino/nullpomino"
+  ],
+  "excluded_batch4_repos": [
+    "taniarascia/sokoban",
+    "jakesgordon/javascript-breakout",
+    "ghewgill/puzzles",
+    "patorjk/JavaScript-Snake",
+    "iamkun/tower_game",
+    "js13kGames/13th-floor"
+  ],
+  "excluded_batch5_repos": [
+    "js13kGames/xx142-b2exe",
+    "giotiskl/Canvas-Bird",
+    "ctbot000/rhythm-game",
+    "StrykerKKD/SpaceInvaders",
+    "js13kGames/radius-raid",
+    "fabiottini/ricochet-robot"
+  ],
+  "excluded_batch6_repos": [
+    "abagames/crisp-game-lib-portable",
+    "jakesgordon/javascript-pong",
+    "jakesgordon/javascript-snakes",
+    "jakesgordon/javascript-gauntlet",
+    "coding-pelican/game2048-c",
+    "svedev0/tetris-c"
+  ],
+  "screened_out_no_license_file": [
+    {
+      "repo": "gamersi/jspong",
+      "commit_sha": "79bd2614dbbef08c7d0dab0dc50f25e068753ad8",
+      "reason": "README claims MIT license, but repository contains no LICENSE file."
+    }
+  ],
+  "repos": [
+    {
+      "repo": "js13kGames/out-of-office",
+      "url": "https://github.com/js13kGames/out-of-office",
+      "language": "JavaScript",
+      "genre": "Top-Down Arena Survival Shooter (js13kGames 2026)",
+      "stars_in_catalog": null,
+      "commit_sha": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+      "license_file": "LICENSE",
+      "license": "Apache-2.0",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal DOM/Canvas stubs (or node-canvas for tools/sim.js)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 23/23 .js files (17 src/*.js + 6 tools/*.js)",
+        "rng_clock_scan": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 6,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed in Node VM loading all 17 src/*.js files in sorted order with minimal Canvas/DOM Proxy stubs (no node-canvas needed), seed=42, dif=1, newGame(), fire=1, stepping tick() for 120 ticks",
+        "run1_mode0": {
+          "t": 120,
+          "tm": 120,
+          "wave": 1,
+          "kills": 0,
+          "px": 1454,
+          "py": 720,
+          "hp": 100,
+          "enemies": 12,
+          "bullets": 28,
+          "gry": 0,
+          "sha256": "d44506799a69581df93931aacff687dd1c3999e5bb2af08287fca90d47d10a6a"
+        },
+        "run2_mode0": {
+          "t": 120,
+          "tm": 120,
+          "wave": 1,
+          "kills": 0,
+          "px": 1454,
+          "py": 720,
+          "hp": 100,
+          "enemies": 12,
+          "bullets": 28,
+          "gry": 0,
+          "sha256": "d44506799a69581df93931aacff687dd1c3999e5bb2af08287fca90d47d10a6a"
+        },
+        "run3_mode1": {
+          "t": 120,
+          "tm": 120,
+          "wave": 1,
+          "kills": 0,
+          "px": 1106,
+          "py": 720,
+          "hp": 100,
+          "enemies": 12,
+          "bullets": 28,
+          "gry": 0,
+          "sha256": "5c75fe2c1a1772983384dca531225251d5202c5b2ddcff9491bf536405f184d7"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Clean fixed-tick survival shooter with built-in Lehmer PRNG (seed), zero clock/timer calls, and an existing headless tools/sim.js bot harness. Only 1 Math.random() call across the entire repo.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "js13kGames/rainbowball-2",
+      "url": "https://github.com/js13kGames/rainbowball-2",
+      "language": "JavaScript",
+      "genre": "Arcade Sports / Action (js13kGames 2026)",
+      "stars_in_catalog": null,
+      "commit_sha": "c206d73c1282f97bd2804a4bee883038c26e8595",
+      "license_file": "LICENSE",
+      "license": "Apache-2.0",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal DOM/Canvas stubs for headless stepping"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 25/25 .js files (20 src/*.js + 5 tools/*.js)",
+        "rng_clock_scan": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 4,
+          "timers": 0,
+          "crypto_random": 0
+        },
+        "headless_vm_test": "Passed in Node VM loading all 20 src/*.js files in sorted order with minimal Canvas/DOM Proxy stubs, seed=1337, tutSeen=1, tipI=-1, newSquad(), newMatch(), st='play', stepping tick() for 120 ticks",
+        "run1_mode0": {
+          "t": 120,
+          "clock": 88,
+          "bx": 247.3992,
+          "by": 236.4101,
+          "sc0": 0,
+          "sc1": 0,
+          "p0x": 213.3631,
+          "p0y": 526.8669,
+          "hx": 242.4495,
+          "hy": 241.3598,
+          "sha256": "3e44940829557a0426a43a5503d6db40ecc402e874fbeba326a1d97390ec7b24"
+        },
+        "run2_mode0": {
+          "t": 120,
+          "clock": 88,
+          "bx": 247.3992,
+          "by": 236.4101,
+          "sc0": 0,
+          "sc1": 0,
+          "p0x": 213.3631,
+          "p0y": 526.8669,
+          "hx": 242.4495,
+          "hy": 241.3598,
+          "sha256": "3e44940829557a0426a43a5503d6db40ecc402e874fbeba326a1d97390ec7b24"
+        },
+        "run3_mode1": {
+          "t": 120,
+          "clock": 88,
+          "bx": 156.804,
+          "by": 451.2192,
+          "sc0": 0,
+          "sc1": 0,
+          "p0x": 155.8527,
+          "p0y": 627.2882,
+          "hx": 93.515,
+          "hy": 444.8994,
+          "sha256": "c485bd9946fd59c26b72e2dca7d3ffd1ee01b9e6f9d2455204290803818af48a"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Zero Math.random(), zero Date/performance.now(), zero timers, zero crypto.getRandomValues across all 25 JS files. Uses built-in Lehmer PRNG (seed = seed * 16807 % 2147483647) with clean tick() loop.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "kereszteszsolt/clear-field",
+      "url": "https://github.com/kereszteszsolt/clear-field",
+      "language": "JavaScript",
+      "genre": "Puzzle (Minesweeper)",
+      "stars_in_catalog": null,
+      "commit_sha": "edd9b1a4d2144e4f626f76995b7e27ad8b761635",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 2/2 .js files (js/app.js, js/game.js)",
+        "rng_clock_scan_repo": {
+          "math_random": 0,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 5
+        },
+        "headless_node_test": "Direct CommonJS require('./js/game.js') exporting { Game, STATUS } with zero DOM stubs; constructor supports dependency-injected RNG ({ rows: 9, columns: 9, mines: 10, random: mulberry32(42) })",
+        "run1_mode0": {
+          "status": "playing",
+          "revealed": 63,
+          "flagged": 0,
+          "sha256": "051f19f85ef4decec9859a8129218ce66725ce5b1a33ef20955d166829944fd8"
+        },
+        "run2_mode0": {
+          "status": "playing",
+          "revealed": 63,
+          "flagged": 0,
+          "sha256": "051f19f85ef4decec9859a8129218ce66725ce5b1a33ef20955d166829944fd8"
+        },
+        "run3_mode1": {
+          "status": "playing",
+          "revealed": 63,
+          "flagged": 1,
+          "sha256": "6c7c6f854466359ccd9974221138985a029b142d9c5801cbfb21a8263469c582"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Gold-standard modular JS puzzle core: js/game.js exports { Game, STATUS } via module.exports with zero DOM/timer/clock dependencies and injectable random function (defaults to Math.random reference).",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jvns/snake",
+      "url": "https://github.com/jvns/snake",
+      "language": "C",
+      "genre": "Classic Arcade (Snake)",
+      "stars_in_catalog": null,
+      "commit_sha": "7b900e732b39c58bccfa8fab9fef9a36d4161392",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 3/3 .c files (src/backend.c, src/frontend.c, src/main.c)",
+        "rng_clock_scan": {
+          "rand": 2,
+          "srand": 0,
+          "time": 0,
+          "clock": 0,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 0,
+          "ncurses": 3
+        },
+        "headless_c_test": "Compiled /tmp/snake_smoke with clang -std=c11 -O2 linking src/backend.c (zero ncurses dependency) and fixed srand(42), stepping move_snake() for 18 ticks on a 40x20 board and hashing snake/food coordinates with FNV-1a64",
+        "run1_mode0": {
+          "steps": 18,
+          "head": [5, 6],
+          "fnv1a64": "e2a0e162ecad5f57"
+        },
+        "run2_mode0": {
+          "steps": 18,
+          "head": [5, 6],
+          "fnv1a64": "e2a0e162ecad5f57"
+        },
+        "run3_mode1": {
+          "steps": 18,
+          "head": [8, 4],
+          "fnv1a64": "76268989a2067109"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Cleanly decoupled src/backend.c compiles standalone without ncurses. Gotcha discovered: src/backend.h declares create_board(PointList* foods, PointList* snake, ...) while src/backend.c defines create_board(PointList* snake, PointList* foods, ...) (swapped parameter order).",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "JoshuaS3/ncurses-minesweeper",
+      "url": "https://github.com/JoshuaS3/ncurses-minesweeper",
+      "language": "C",
+      "genre": "Puzzle (Minesweeper)",
+      "stars_in_catalog": null,
+      "commit_sha": "48085a200e5ba1b0431b64474d1c19da5226db1d",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)",
+        "ncurses"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 20/20 .c files",
+        "rng_clock_scan": {
+          "rand": 1,
+          "srand": 1,
+          "time": 0,
+          "clock": 0,
+          "gettimeofday": 1,
+          "arc4random": 0,
+          "conio_or_win": 1,
+          "ncurses": 14
+        }
+      },
+      "determinism_notes": "All 20 C files pass C11 syntax check on Darwin arm64. The single <windows.h> hit in src/time.c:26 is platform-guarded. Only 1 rand(), 1 srand(), and 1 gettimeofday() call; game logic lives under src/game/*.c.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "vicentebolea/Pong-curses",
+      "url": "https://github.com/vicentebolea/Pong-curses",
+      "language": "C",
+      "genre": "Classic Arcade (Pong)",
+      "stars_in_catalog": null,
+      "commit_sha": "49176bc88439d461289737c74a7bb1f22948ac05",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)",
+        "ncurses"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "syntax_fail_legacy_c",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 failed on 1/1 .c file (pong.c:4:1: error: implicit int); -std=c89 failed at pong.c:25:33 (implicit declaration of 'usleep')",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 0,
+          "time": 0,
+          "clock": 0,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 0,
+          "ncurses": 1
+        }
+      },
+      "determinism_notes": "Tiny ~71-line K&R/legacy-C Pong implementation with zero RNG/clock calls. Minor modernization (explicit int + #include <unistd.h>) and an ncurses stub would make it trivially deterministic on Darwin arm64.",
+      "integration_effort": "easy"
+    }
+  ]
+}

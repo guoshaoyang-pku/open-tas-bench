@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b3_reflector",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 1800,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7869edd1e2a2dec8bd14ed628877ec49925a7abc0fe9bb800ac2edaef9dd004d",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:15:12Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter batch 3 (src/games/gameReflector.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": false,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 143021,
+    "seed99_hash": "sha256:d4639d0b3a7337d5f92b3e7f95630e75e1bc7554e2db4c2c273e230d95ec7d60",
+    "seed99_distinct": true,
+    "max_frames": 1800,
+    "is_template": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_b2_fracave",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 4.0,
+  "frames_or_moves": 1113,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f5c1171d7cb37913a1a76d52070fbdeddd2af061d06a51bec7e3116e0f950c25",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:15:07Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable batch-2 headless native C adapter (src/games/gameFracave.c, reusing ext_crisp_c/headless_driver.c read-only); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      150
+    ],
+    "draw_calls": 128600,
+    "seed99_hash": "sha256:6cb3c7634147e222c3cea0bcbfe552419345def96fc33ad43364907af187892e",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}
