@@ -1,0 +1,318 @@
+{
+  "game_id": "ext_js_s1awek_roguelike",
+  "upstream_repo": "https://github.com/s1awek/roguelike",
+  "license": "MIT",
+  "commit_sha": "80e69f76007f2b46014a312b010fec0d8cea582a",
+  "level_id": "abyss-8f",
+  "tick_rate_hz": 1,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "dungeon": {
+    "width": 76,
+    "height": 20,
+    "max_depth": 8
+  },
+  "verified_at": "2026-12-25T21:18:55Z",
+  "runs": [
+    {
+      "seed": "s42",
+      "baseline": {
+        "file": "ext_js_s1awek_roguelike_abyss-8f_s42_baseline.json",
+        "score": 732,
+        "turns": 2266,
+        "solved": false,
+        "is_cleared": false,
+        "status": "dead",
+        "cause": "zabity przez: troll",
+        "depth": 6,
+        "level": 8,
+        "kills": 37,
+        "has_amulet": false,
+        "upstream_fingerprint": "008223592abbc6cd288c62f2dbd0ff4d",
+        "determinism_hash": "sha256:7eda9b3b3c46a5f1226a09ccaf7bf48b7e89d4d44b0405a8a7c59f558329deaa",
+        "actions_sha256": "sha256:f23e50d0349618ded1ec5307cdb8fc390d491809b17b675b054609c930c358ab"
+      },
+      "tas": {
+        "file": "ext_js_s1awek_roguelike_abyss-8f_s42_tas.json",
+        "score": 5603,
+        "turns": 7847,
+        "solved": true,
+        "is_cleared": true,
+        "status": "won",
+        "cause": "wyniesiono Amulet Otchłani",
+        "depth": 1,
+        "level": 19,
+        "kills": 92,
+        "has_amulet": true,
+        "delta_score_vs_baseline": 4871,
+        "delta_turns_vs_baseline": 5581,
+        "search_profile": "safe_descend_0",
+        "rescues_used": 0,
+        "profiles_evaluated": 12,
+        "upstream_fingerprint": "37c0618bc04065fa8c2941b5c97562ef",
+        "determinism_hash": "sha256:b34ee6e0648fec986d2c4e41a27ababc5a440efb37828e627747758c5c4baa79",
+        "actions_sha256": "sha256:caa1aff15004723a2f22c32f0bf555721a1b49decd686798ca11a86c1033d58c"
+      },
+      "tried": [
+        {
+          "profile": "balanced_rest80",
+          "status": "dead",
+          "score": 677,
+          "turns": 3849,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 12
+        },
+        {
+          "profile": "cautious_rest90",
+          "status": "dead",
+          "score": 1305,
+          "turns": 8364,
+          "depth": 8,
+          "hasAmulet": false,
+          "rescues": 10
+        },
+        {
+          "profile": "farm_rest85",
+          "status": "dead",
+          "score": 1231,
+          "turns": 5764,
+          "depth": 8,
+          "hasAmulet": false,
+          "rescues": 14
+        },
+        {
+          "profile": "rush_rest70",
+          "status": "dead",
+          "score": 732,
+          "turns": 2683,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 8
+        },
+        {
+          "profile": "tank_rest92",
+          "status": "dead",
+          "score": 732,
+          "turns": 3687,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 4
+        },
+        {
+          "profile": "safe_descend_0",
+          "status": "won",
+          "score": 5603,
+          "turns": 7847,
+          "depth": 1,
+          "hasAmulet": true,
+          "rescues": 0
+        },
+        {
+          "profile": "mid_rest75",
+          "status": "dead",
+          "score": 714,
+          "turns": 2841,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 28
+        },
+        {
+          "profile": "full_farm",
+          "status": "dead",
+          "score": 3667,
+          "turns": 9075,
+          "depth": 6,
+          "hasAmulet": true,
+          "rescues": 9
+        },
+        {
+          "profile": "mid_rest75_rush",
+          "status": "dead",
+          "score": 714,
+          "turns": 2841,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 28
+        },
+        {
+          "profile": "mid_rest70_lean",
+          "status": "dead",
+          "score": 732,
+          "turns": 2839,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 26
+        },
+        {
+          "profile": "fast_ascent_80",
+          "status": "dead",
+          "score": 714,
+          "turns": 2841,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 29
+        },
+        {
+          "profile": "food_saver_75",
+          "status": "dead",
+          "score": 714,
+          "turns": 2841,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 28
+        }
+      ]
+    },
+    {
+      "seed": "s99",
+      "baseline": {
+        "file": "ext_js_s1awek_roguelike_abyss-8f_s99_baseline.json",
+        "score": 547,
+        "turns": 1821,
+        "solved": false,
+        "is_cleared": false,
+        "status": "dead",
+        "cause": "zabity przez: troll",
+        "depth": 6,
+        "level": 6,
+        "kills": 33,
+        "has_amulet": false,
+        "upstream_fingerprint": "55773a9d29109578ef51b6383270eb3d",
+        "determinism_hash": "sha256:b636651650b35958d285c2bb2793022cccb2c1cdc1eabcbd22d06bbffab4d4ce",
+        "actions_sha256": "sha256:17fc327f3b41df28d0075f2c08799d144f9853a82b5116b9edd55ceee0aad642"
+      },
+      "tas": {
+        "file": "ext_js_s1awek_roguelike_abyss-8f_s99_tas.json",
+        "score": 6294,
+        "turns": 8317,
+        "solved": true,
+        "is_cleared": true,
+        "status": "won",
+        "cause": "wyniesiono Amulet Otchłani",
+        "depth": 1,
+        "level": 21,
+        "kills": 106,
+        "has_amulet": true,
+        "delta_score_vs_baseline": 5747,
+        "delta_turns_vs_baseline": 6496,
+        "search_profile": "mid_rest75_rush",
+        "rescues_used": 0,
+        "profiles_evaluated": 12,
+        "upstream_fingerprint": "8404485fa633f8f7cde36c5584549456",
+        "determinism_hash": "sha256:854a93bc5b572898c6604403221eb0bf8d9aa831d61c6e555a983c3dcc222082",
+        "actions_sha256": "sha256:69ec0cf1982704189e1c767a91c3d9ed81be89823126ac96af4e3fc151dd7c97"
+      },
+      "tried": [
+        {
+          "profile": "balanced_rest80",
+          "status": "dead",
+          "score": 4217,
+          "turns": 8163,
+          "depth": 3,
+          "hasAmulet": true,
+          "rescues": 1
+        },
+        {
+          "profile": "cautious_rest90",
+          "status": "dead",
+          "score": 399,
+          "turns": 2177,
+          "depth": 5,
+          "hasAmulet": false,
+          "rescues": 4
+        },
+        {
+          "profile": "farm_rest85",
+          "status": "dead",
+          "score": 506,
+          "turns": 4716,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 4
+        },
+        {
+          "profile": "rush_rest70",
+          "status": "dead",
+          "score": 1233,
+          "turns": 6883,
+          "depth": 8,
+          "hasAmulet": false,
+          "rescues": 7
+        },
+        {
+          "profile": "tank_rest92",
+          "status": "dead",
+          "score": 394,
+          "turns": 821,
+          "depth": 5,
+          "hasAmulet": false,
+          "rescues": 7
+        },
+        {
+          "profile": "safe_descend_0",
+          "status": "dead",
+          "score": 666,
+          "turns": 4990,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 9
+        },
+        {
+          "profile": "mid_rest75",
+          "status": "dead",
+          "score": 4348,
+          "turns": 8304,
+          "depth": 1,
+          "hasAmulet": true,
+          "rescues": 1
+        },
+        {
+          "profile": "full_farm",
+          "status": "dead",
+          "score": 623,
+          "turns": 5577,
+          "depth": 6,
+          "hasAmulet": false,
+          "rescues": 9
+        },
+        {
+          "profile": "mid_rest75_rush",
+          "status": "won",
+          "score": 6294,
+          "turns": 8317,
+          "depth": 1,
+          "hasAmulet": true,
+          "rescues": 0
+        },
+        {
+          "profile": "mid_rest70_lean",
+          "status": "dead",
+          "score": 1272,
+          "turns": 5111,
+          "depth": 8,
+          "hasAmulet": false,
+          "rescues": 6
+        },
+        {
+          "profile": "fast_ascent_80",
+          "status": "dead",
+          "score": 4027,
+          "turns": 8004,
+          "depth": 3,
+          "hasAmulet": true,
+          "rescues": 2
+        },
+        {
+          "profile": "food_saver_75",
+          "status": "won",
+          "score": 6294,
+          "turns": 8317,
+          "depth": 1,
+          "hasAmulet": true,
+          "rescues": 0
+        }
+      ]
+    }
+  ]
+}

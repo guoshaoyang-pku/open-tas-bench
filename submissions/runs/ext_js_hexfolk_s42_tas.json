@@ -1,0 +1,4320 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_hexfolk",
+  "commit_sha": "1127da69f76f90202015aab0798aee11f8eb8be1",
+  "level_id": "s42_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "turn": 1,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": 0,
+          "r": 4
+        }
+      }
+    },
+    {
+      "i": 1,
+      "turn": 1,
+      "player": 0,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": -1,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 2,
+      "turn": 1,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -2,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 3,
+      "turn": 1,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 4,
+      "turn": 1,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "hunting"
+      }
+    },
+    {
+      "i": 5,
+      "turn": 1,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 4,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 6,
+      "turn": 1,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 7,
+      "turn": 2,
+      "player": 0,
+      "action": {
+        "type": "capture",
+        "unit": 1
+      }
+    },
+    {
+      "i": 8,
+      "turn": 2,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 9,
+      "turn": 2,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": -2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 10,
+      "turn": 2,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 11,
+      "turn": 2,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 12,
+      "turn": 2,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 5,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 13,
+      "turn": 2,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 14,
+      "turn": 3,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "climbing"
+      }
+    },
+    {
+      "i": 15,
+      "turn": 3,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": -1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 16,
+      "turn": 3,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 17,
+      "turn": 3,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 18,
+      "turn": 3,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 19,
+      "turn": 3,
+      "player": 1,
+      "action": {
+        "type": "capture",
+        "unit": 2
+      }
+    },
+    {
+      "i": 20,
+      "turn": 3,
+      "player": 1,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": 6,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 21,
+      "turn": 3,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 4,
+        "to": {
+          "q": 3,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 22,
+      "turn": 3,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 23,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "hunting"
+      }
+    },
+    {
+      "i": 24,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": -1,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 25,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 26,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 27,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 5,
+        "to": {
+          "q": -2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 28,
+      "turn": 4,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 29,
+      "turn": 4,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "riding"
+      }
+    },
+    {
+      "i": 30,
+      "turn": 4,
+      "player": 1,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": 4,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 31,
+      "turn": 4,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 32,
+      "turn": 4,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 4,
+        "to": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 33,
+      "turn": 4,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 34,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "capture",
+        "unit": 1
+      }
+    },
+    {
+      "i": 35,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 36,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 37,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": 0,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 38,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": -2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 39,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 5,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 40,
+      "turn": 5,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 41,
+      "turn": 5,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 42,
+      "turn": 5,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 4,
+        "to": {
+          "q": 1,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 43,
+      "turn": 5,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 44,
+      "turn": 5,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 45,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "riding"
+      }
+    },
+    {
+      "i": 46,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "archery"
+      }
+    },
+    {
+      "i": 47,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 48,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 49,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": 0,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 50,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": -2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 51,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 52,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 5,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 53,
+      "turn": 6,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 54,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "capture",
+        "unit": 4
+      }
+    },
+    {
+      "i": 55,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "archery"
+      }
+    },
+    {
+      "i": 56,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "fortification"
+      }
+    },
+    {
+      "i": 57,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 8,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 58,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 59,
+      "turn": 6,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 60,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "fortification"
+      }
+    },
+    {
+      "i": 61,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": -1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 62,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "research",
+        "tech": "fishing"
+      }
+    },
+    {
+      "i": 63,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": -3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 64,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 65,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 66,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 5,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 67,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 68,
+      "turn": 7,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 69,
+      "turn": 7,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 70,
+      "turn": 7,
+      "player": 1,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 71,
+      "turn": 7,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 2,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 72,
+      "turn": 7,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 8,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 73,
+      "turn": 7,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 74,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 4,
+        "unit": "archer"
+      }
+    },
+    {
+      "i": 75,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -2,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 76,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": -2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 77,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": -3,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 78,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 79,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": -1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 80,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 81,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 82,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 3,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 83,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 3,
+        "target": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 84,
+      "turn": 8,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 85,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 2,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 86,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 8,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 87,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "climbing"
+      }
+    },
+    {
+      "i": 88,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "build_road",
+        "at": {
+          "q": 3,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 89,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 9,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 90,
+      "turn": 8,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 91,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 5,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 92,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 93,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 11,
+        "to": {
+          "q": 0,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 94,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 95,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 96,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": -2,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 97,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 10,
+        "to": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 98,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 4,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 99,
+      "turn": 9,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 100,
+      "turn": 9,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 101,
+      "turn": 9,
+      "player": 1,
+      "action": {
+        "type": "research",
+        "tech": "fishing"
+      }
+    },
+    {
+      "i": 102,
+      "turn": 9,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 8,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 103,
+      "turn": 9,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 9,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 104,
+      "turn": 9,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 105,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 5,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 106,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 10,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 107,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 108,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 109,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 110,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": -1,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 111,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 13,
+        "to": {
+          "q": -2,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 112,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 4,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 113,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 11,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 114,
+      "turn": 10,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 115,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 116,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": 5,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 117,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "harvest",
+        "at": {
+          "q": 4,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 118,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 14,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 119,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 120,
+      "turn": 10,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 121,
+      "turn": 11,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 6,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 122,
+      "turn": 11,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 123,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "build_walls",
+        "city": 3
+      }
+    },
+    {
+      "i": 124,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 16,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 125,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 126,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 17,
+        "to": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 127,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 14,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 128,
+      "turn": 11,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 129,
+      "turn": 12,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 130,
+      "turn": 12,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 18,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 131,
+      "turn": 12,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 16,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 132,
+      "turn": 12,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 16,
+        "target": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 133,
+      "turn": 12,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 17,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 134,
+      "turn": 12,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 135,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 6,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 136,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 5,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 137,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 10,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 138,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 7,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 139,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 1,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 140,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 15,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 141,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 11,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 142,
+      "turn": 13,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 143,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 17,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 144,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 145,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 146,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 18,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 147,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 18,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 148,
+      "turn": 13,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 149,
+      "turn": 14,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 0,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 150,
+      "turn": 14,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 151,
+      "turn": 14,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 152,
+      "turn": 14,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 153,
+      "turn": 14,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 19,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 154,
+      "turn": 14,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 155,
+      "turn": 14,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 20,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 156,
+      "turn": 14,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 18,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 157,
+      "turn": 14,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 158,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 5,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 159,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 2,
+          "r": 4
+        }
+      }
+    },
+    {
+      "i": 160,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 161,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 21,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 162,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 11,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 163,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 11,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 164,
+      "turn": 15,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 165,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 166,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 22,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 167,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 22,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 168,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 19,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 169,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 20,
+        "to": {
+          "q": 2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 170,
+      "turn": 15,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 171,
+      "turn": 16,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 1,
+          "r": 4
+        }
+      }
+    },
+    {
+      "i": 172,
+      "turn": 16,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 173,
+      "turn": 16,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 174,
+      "turn": 16,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 175,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 176,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 23,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 177,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 20,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 178,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 20,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 179,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 22,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 180,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 22,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 181,
+      "turn": 16,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 182,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 0,
+          "r": 4
+        }
+      }
+    },
+    {
+      "i": 183,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 184,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 10,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 185,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 21,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 186,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 21,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 187,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 24,
+        "to": {
+          "q": 0,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 188,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 189,
+      "turn": 17,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 190,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 23,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 191,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 192,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 25,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 193,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 25,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 194,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 195,
+      "turn": 17,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 196,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 197,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 26,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 198,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 199,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 24,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 200,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 1,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 201,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 10,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 202,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 10,
+        "target": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 203,
+      "turn": 18,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 204,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 27,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 205,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 206,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 28,
+        "to": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 207,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 25,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 208,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 25,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 209,
+      "turn": 18,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 210,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": -1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 211,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 212,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 10,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 213,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 26,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 214,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 29,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 215,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 24,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 216,
+      "turn": 19,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 217,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 218,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 30,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 219,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 27,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 220,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 27,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 221,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 28,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 222,
+      "turn": 19,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 223,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 224,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 1,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 225,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 4,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 226,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 26,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 227,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 29,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 228,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 24,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 229,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 24,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 230,
+      "turn": 20,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 231,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 232,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 31,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 233,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 31,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 234,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 28,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 235,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 30,
+        "to": {
+          "q": 2,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 236,
+      "turn": 20,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 237,
+      "turn": 21,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 238,
+      "turn": 21,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 239,
+      "turn": 21,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 240,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 241,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 33,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 242,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 30,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 243,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 30,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 244,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 31,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 245,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 31,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 246,
+      "turn": 21,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 247,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 248,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 0,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 249,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 26,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 250,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "build_walls",
+        "city": 4
+      }
+    },
+    {
+      "i": 251,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 252,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 34,
+        "to": {
+          "q": 0,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 253,
+      "turn": 22,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 254,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 35,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 255,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 256,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 30,
+        "to": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 257,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 30,
+        "target": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 258,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 33,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 259,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 33,
+        "target": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 260,
+      "turn": 22,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 261,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": -1,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 262,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 32,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 263,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 36,
+        "to": {
+          "q": 0,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 264,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 4,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 265,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 34,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 266,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 26,
+        "target": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 267,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 1,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 268,
+      "turn": 23,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 269,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 270,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 37,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 271,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 37,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 272,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 35,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 273,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 35,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 274,
+      "turn": 23,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 275,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 36,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 276,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 26,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 277,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 32,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 278,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 26,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 279,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 280,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 12,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 281,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 34,
+        "to": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 282,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 38,
+        "to": {
+          "q": -2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 283,
+      "turn": 24,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 284,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 285,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 39,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 286,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 287,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 37,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 288,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 37,
+        "target": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 289,
+      "turn": 24,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 290,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 32,
+        "target": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 291,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 40,
+        "to": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 292,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 7,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 293,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 36,
+        "to": {
+          "q": 2,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 294,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 295,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 26,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 296,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 26,
+        "target": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 297,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 13,
+        "to": {
+          "q": -1,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 298,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 34,
+        "to": {
+          "q": 0,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 299,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 38,
+        "to": {
+          "q": -2,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 300,
+      "turn": 25,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 301,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 4,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 302,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 39,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 303,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 41,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 304,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 305,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 42,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 306,
+      "turn": 25,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 307,
+      "turn": 26,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 36,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 308,
+      "turn": 26,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 7,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 309,
+      "turn": 26,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 310,
+      "turn": 26,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 311,
+      "turn": 26,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 44,
+        "to": {
+          "q": 2,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 312,
+      "turn": 26,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 39,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 313,
+      "turn": 26,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 42,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 314,
+      "turn": 26,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 315,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 7,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 316,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 32,
+        "to": {
+          "q": -2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 317,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 13,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 318,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 34,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 319,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 43,
+        "to": {
+          "q": -1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 320,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 36,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 321,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 45,
+        "to": {
+          "q": 1,
+          "r": 6
+        }
+      }
+    },
+    {
+      "i": 322,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 38,
+        "to": {
+          "q": -1,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 323,
+      "turn": 27,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 324,
+      "turn": 27,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 325,
+      "turn": 27,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 326,
+      "turn": 27,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 44,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 327,
+      "turn": 27,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 44,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 328,
+      "turn": 27,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 329,
+      "turn": 28,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 36,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 330,
+      "turn": 28,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 331,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 44,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 332,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 46,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 333,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 46,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 334,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 47,
+        "to": {
+          "q": 3,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 335,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 42,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 336,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 42,
+        "target": {
+          "q": 0,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 337,
+      "turn": 28,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 338,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 0,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 339,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 40,
+        "to": {
+          "q": -1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 340,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 45,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 341,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 7,
+        "target": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 342,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 34,
+        "target": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 343,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 32,
+        "to": {
+          "q": -2,
+          "r": 10
+        }
+      }
+    },
+    {
+      "i": 344,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 43,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 345,
+      "turn": 29,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 346,
+      "turn": 29,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 46,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 347,
+      "turn": 29,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 348,
+      "turn": 29,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 349,
+      "turn": 29,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 47,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 350,
+      "turn": 29,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 351,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "train",
+        "city": 5,
+        "unit": "warrior"
+      }
+    },
+    {
+      "i": 352,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 48,
+        "to": {
+          "q": 0,
+          "r": 5
+        }
+      }
+    },
+    {
+      "i": 353,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 13,
+        "to": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 354,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 13,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 355,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 40,
+        "to": {
+          "q": -1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 356,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 43,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 357,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 43,
+        "target": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 358,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 34,
+        "to": {
+          "q": 1,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 359,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "attack",
+        "unit": 34,
+        "target": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 360,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "move",
+        "unit": 45,
+        "to": {
+          "q": 1,
+          "r": 7
+        }
+      }
+    },
+    {
+      "i": 361,
+      "turn": 30,
+      "player": 0,
+      "action": {
+        "type": "end_turn"
+      }
+    },
+    {
+      "i": 362,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 4,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 363,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "build_walls",
+        "city": 1
+      }
+    },
+    {
+      "i": 364,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 50,
+        "to": {
+          "q": 2,
+          "r": 8
+        }
+      }
+    },
+    {
+      "i": 365,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 50,
+        "target": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 366,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 2,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 367,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "move",
+        "unit": 49,
+        "to": {
+          "q": 1,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 368,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "attack",
+        "unit": 49,
+        "target": {
+          "q": 0,
+          "r": 9
+        }
+      }
+    },
+    {
+      "i": 369,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "train",
+        "city": 1,
+        "unit": "rider"
+      }
+    },
+    {
+      "i": 370,
+      "turn": 30,
+      "player": 1,
+      "action": {
+        "type": "end_turn"
+      }
+    }
+  ],
+  "final_score": 1006,
+  "frames_or_moves": 371,
+  "metric_label": "win_bonus_plus_score_diff (win=+1000, draw=0, loss=-1000, +score_diff)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ce9fe149b3ec12d402ccabd854d75fb0d691145db32b1b1538f3394408baf1bc",
+  "agent_id": "tas_rollout_search_w6_d5",
+  "verified_at": "2026-12-25T21:18:36.247Z",
+  "verified_double_run": true,
+  "notes": "hexfolk 2P turnLimit=30 seed=42 (tas) vs fixed upstream greedy-normal opponent. Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "federicolucca/hexfolk",
+    "license": "MIT",
+    "policy": "tas",
+    "seat": 0,
+    "opponent_policy": "greedy-normal",
+    "winner": 0,
+    "solved": true,
+    "termination_reason": "turn_limit",
+    "turns_played": 30,
+    "turn_limit": 30,
+    "p0_score": 41,
+    "p1_score": 35,
+    "score_diff": 6,
+    "win_bonus": 1000,
+    "p0_actions": 203,
+    "p1_actions": 168,
+    "rejected_actions": 0,
+    "capped_turns": 0,
+    "state_sha256": "sha256:7a66f30dde67286848f575a3ab01a53bf7a95451befc1e9450793a8091e3bd60",
+    "actions_sha256": "sha256:42de927de2fbba1426d03020f3c1d3713f5a464f80d0681e6b54dcf52db5a26d",
+    "double_run_elapsed_ms": 32940
+  }
+}

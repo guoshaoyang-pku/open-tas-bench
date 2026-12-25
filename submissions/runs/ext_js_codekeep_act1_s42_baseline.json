@@ -1,0 +1,802 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_codekeep",
+  "commit_sha": "e3407129459d120c73becce13536aa4be405e0f5",
+  "level_id": "act1_s42_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "kind": "node",
+      "nodeId": "node-1-0-3",
+      "nodeType": "combat"
+    },
+    {
+      "i": 1,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 2,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 3,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 4,
+      "kind": "end_turn"
+    },
+    {
+      "i": 5,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 6,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "bolster",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 7,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 8,
+      "kind": "end_turn"
+    },
+    {
+      "i": 9,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "mend",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 10,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 11,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "bolster",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 12,
+      "kind": "end_turn"
+    },
+    {
+      "i": 13,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 14,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 15,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 16,
+      "kind": "end_turn"
+    },
+    {
+      "i": 17,
+      "kind": "reward_card",
+      "cardId": "scout"
+    },
+    {
+      "i": 18,
+      "kind": "node",
+      "nodeId": "node-1-1-2",
+      "nodeType": "shop"
+    },
+    {
+      "i": 19,
+      "kind": "shop_skip"
+    },
+    {
+      "i": 20,
+      "kind": "node",
+      "nodeId": "node-1-2-2",
+      "nodeType": "combat"
+    },
+    {
+      "i": 21,
+      "kind": "play",
+      "cardIndex": 1,
+      "cardId": "guard",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 22,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 23,
+      "kind": "end_turn"
+    },
+    {
+      "i": 24,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 25,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 26,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 27,
+      "kind": "end_turn"
+    },
+    {
+      "i": 28,
+      "kind": "reward_card",
+      "cardId": "ignite"
+    },
+    {
+      "i": 29,
+      "kind": "node",
+      "nodeId": "node-1-3-2",
+      "nodeType": "rest"
+    },
+    {
+      "i": 30,
+      "kind": "rest",
+      "heal": 21
+    },
+    {
+      "i": 31,
+      "kind": "node",
+      "nodeId": "node-1-4-2",
+      "nodeType": "rest"
+    },
+    {
+      "i": 32,
+      "kind": "rest",
+      "heal": 21
+    },
+    {
+      "i": 33,
+      "kind": "node",
+      "nodeId": "node-1-5-2",
+      "nodeType": "event"
+    },
+    {
+      "i": 34,
+      "kind": "event",
+      "eventId": "abandoned_cache",
+      "choiceIdx": 0
+    },
+    {
+      "i": 35,
+      "kind": "node",
+      "nodeId": "node-1-6-2",
+      "nodeType": "shop"
+    },
+    {
+      "i": 36,
+      "kind": "shop_skip"
+    },
+    {
+      "i": 37,
+      "kind": "node",
+      "nodeId": "node-1-7-2",
+      "nodeType": "combat"
+    },
+    {
+      "i": 38,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 39,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 40,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 41,
+      "kind": "end_turn"
+    },
+    {
+      "i": 42,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 43,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "bolster",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 44,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 45,
+      "kind": "end_turn"
+    },
+    {
+      "i": 46,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 47,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ignite",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 48,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 49,
+      "kind": "end_turn"
+    },
+    {
+      "i": 50,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 51,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 52,
+      "kind": "end_turn"
+    },
+    {
+      "i": 53,
+      "kind": "reward_card",
+      "cardId": "pale_fire"
+    },
+    {
+      "i": 54,
+      "kind": "node",
+      "nodeId": "node-1-8-1",
+      "nodeType": "elite"
+    },
+    {
+      "i": 55,
+      "kind": "play",
+      "cardIndex": 1,
+      "cardId": "strike",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 56,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "pale_fire",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 57,
+      "kind": "end_turn"
+    },
+    {
+      "i": 58,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ignite",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 59,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 60,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "mend",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 61,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 0,
+      "asEmplace": false
+    },
+    {
+      "i": 62,
+      "kind": "end_turn"
+    },
+    {
+      "i": 63,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 64,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "mend",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 65,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 66,
+      "kind": "end_turn"
+    },
+    {
+      "i": 67,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "pale_fire",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 68,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 69,
+      "kind": "end_turn"
+    },
+    {
+      "i": 70,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 71,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 72,
+      "kind": "end_turn"
+    },
+    {
+      "i": 73,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "mend",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 74,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 75,
+      "kind": "play",
+      "cardIndex": 1,
+      "cardId": "strike",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 76,
+      "kind": "end_turn"
+    },
+    {
+      "i": 77,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 4,
+      "asEmplace": false
+    },
+    {
+      "i": 78,
+      "kind": "end_turn"
+    },
+    {
+      "i": 79,
+      "kind": "relic",
+      "relicId": "wardens_signet"
+    },
+    {
+      "i": 80,
+      "kind": "reward_card",
+      "cardId": "salvo"
+    },
+    {
+      "i": 81,
+      "kind": "node",
+      "nodeId": "node-1-9-1",
+      "nodeType": "shop"
+    },
+    {
+      "i": 82,
+      "kind": "shop_skip"
+    },
+    {
+      "i": 83,
+      "kind": "node",
+      "nodeId": "node-1-10-1",
+      "nodeType": "combat"
+    },
+    {
+      "i": 84,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 85,
+      "kind": "play",
+      "cardIndex": 1,
+      "cardId": "ember",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 86,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ignite",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 87,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 1,
+      "asEmplace": false
+    },
+    {
+      "i": 88,
+      "kind": "end_turn"
+    },
+    {
+      "i": 89,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "salvo",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 90,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 91,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "pale_fire",
+      "targetColumn": 3,
+      "asEmplace": false
+    },
+    {
+      "i": 92,
+      "kind": "end_turn"
+    },
+    {
+      "i": 93,
+      "kind": "reward_card",
+      "cardId": "annihilate"
+    },
+    {
+      "i": 94,
+      "kind": "node",
+      "nodeId": "node-1-11-3",
+      "nodeType": "boss"
+    },
+    {
+      "i": 95,
+      "kind": "play",
+      "cardIndex": 1,
+      "cardId": "salvo",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 96,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 97,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "spark",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 98,
+      "kind": "end_turn"
+    },
+    {
+      "i": 99,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 100,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 101,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "annihilate",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 102,
+      "kind": "end_turn"
+    },
+    {
+      "i": 103,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "mend",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 104,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "ember",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 105,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "pale_fire",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 106,
+      "kind": "end_turn"
+    },
+    {
+      "i": 107,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "annihilate",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 108,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 109,
+      "kind": "end_turn"
+    },
+    {
+      "i": 110,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "guard",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 111,
+      "kind": "play",
+      "cardIndex": 2,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 112,
+      "kind": "end_turn"
+    },
+    {
+      "i": 113,
+      "kind": "play",
+      "cardIndex": 0,
+      "cardId": "strike",
+      "targetColumn": 2,
+      "asEmplace": false
+    },
+    {
+      "i": 114,
+      "kind": "end_turn"
+    }
+  ],
+  "final_score": 2965,
+  "frames_or_moves": 115,
+  "metric_label": "campaign_score (clear=+1000, node=+100, elite=+150, kill=+20, hp=+5, relic=+75, frag=+1)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a0011277389cfe2d81e4bb43e3e872cdbb0f1bb5c3f44189c5126728bba95a04",
+  "agent_id": "baseline_simple_leftmost",
+  "verified_at": "2026-12-25T21:18:43.878Z",
+  "verified_double_run": true,
+  "notes": "Act 1 normal (baseline) on tooyipjee/codekeep @ e3407129. Date.now() stubbed to 1700000000000. Double-run & action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "tooyipjee/codekeep",
+    "license": "MIT",
+    "policy": "baseline",
+    "fixed_epoch_ms": 1700000000000,
+    "beam_width": 0,
+    "cleared": true,
+    "termination_reason": "boss_defeated",
+    "nodes_cleared": 12,
+    "elites_defeated": 1,
+    "total_kills": 15,
+    "total_turns": 25,
+    "cards_played": 66,
+    "emplacements_placed": 0,
+    "final_gate_hp": 20,
+    "gate_max_hp": 70,
+    "deck_size": 15,
+    "relics_count": 1,
+    "relics": [
+      "wardens_signet"
+    ],
+    "fragments": 140,
+    "actions_sha256": "sha256:e25eb70a38bad64f9fa659c1ce540567a537ee94998645f89bb026b978121ee5",
+    "double_run_elapsed_ms": 11
+  }
+}
