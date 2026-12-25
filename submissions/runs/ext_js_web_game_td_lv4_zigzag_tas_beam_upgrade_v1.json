@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv4_zigzag",
+  "rng_seed": 20260494,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 7
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 9
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 894,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 9
+    },
+    {
+      "tick": 894,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1090,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 10
+    },
+    {
+      "tick": 1290,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "tick": 1529,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 10
+    },
+    {
+      "tick": 1529,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 2240,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 4,
+      "y": 10
+    }
+  ],
+  "final_score": 2,
+  "frames_or_moves": 2768,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:59ab8dd60fbe812b7879c565ca674c5c5f7d89ae357982c37da09097b7d757fa",
+  "agent_id": "tas_beam_upgrade_v1",
+  "verified_at": "2026-12-25T23:40:45.341Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv4_zigzag, status=loss, waves=2/10, lives=0/20, gold_spent=400, score=25, path_len=25, towers=8, actions=11.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:d9ea317fea3f699bf3336e90543aafad0f3b477e198dd1130e7d7725521d5345",
+    "state_sha256": "sha256:a2fabbde70f98d59a6f895d0c02270f0a89d3dd809a116f602c4b40ae9a9e467",
+    "replay_verified": true,
+    "solved": false,
+    "status": "loss",
+    "waves_cleared": 2,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 20,
+    "gold_spent": 400,
+    "money_remaining": 25,
+    "game_score": 25,
+    "enemies_killed": 14,
+    "enemies_leaked": 20,
+    "enemies_spawned": 35,
+    "final_path_length": 25,
+    "towers_count": 8,
+    "valid_actions": 11,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.2129
+  }
+}

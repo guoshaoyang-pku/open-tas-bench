@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv2_scurve",
+  "rng_seed": 20260492,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 13,
+      "y": 7
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 798,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "tick": 798,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1120,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "tick": 1270,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "tick": 1280,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 6
+    },
+    {
+      "tick": 1280,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1920,
+      "type": "upgradeTower",
+      "x": 13,
+      "y": 7
+    },
+    {
+      "tick": 1981,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 3030,
+      "type": "upgradeTower",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "tick": 3123,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 3380,
+      "type": "upgradeTower",
+      "x": 14,
+      "y": 9
+    },
+    {
+      "tick": 3570,
+      "type": "upgradeTower",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "tick": 3956,
+      "type": "upgradeTower",
+      "x": 13,
+      "y": 9
+    },
+    {
+      "tick": 3956,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 4850,
+      "type": "upgradeTower",
+      "x": 12,
+      "y": 9
+    },
+    {
+      "tick": 5073,
+      "type": "upgradeTower",
+      "x": 3,
+      "y": 6
+    },
+    {
+      "tick": 5073,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 5650,
+      "type": "placeTower",
+      "towerType": "cannon",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "tick": 5880,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "tick": 5981,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "tick": 5981,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 6080,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 8,
+      "y": 7
+    },
+    {
+      "tick": 6440,
+      "type": "placeTower",
+      "towerType": "frost",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "tick": 6640,
+      "type": "upgradeTower",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "tick": 6680,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 7190,
+      "type": "upgradeTower",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "tick": 7300,
+      "type": "upgradeTower",
+      "x": 1,
+      "y": 4
+    },
+    {
+      "tick": 7610,
+      "type": "upgradeTower",
+      "x": 8,
+      "y": 7
+    },
+    {
+      "tick": 7641,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 7780,
+      "type": "upgradeTower",
+      "x": 2,
+      "y": 7
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 8270,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:d2ba161602fc1c961b6ac39c15cc1cf0860fa16e280e0ea0ec72fdef362aeefc",
+  "agent_id": "tas_beam_upgrade_v1",
+  "verified_at": "2026-12-25T23:40:44.877Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv2_scurve, status=win, waves=10/10, lives=11/20, gold_spent=1875, score=1390, path_len=24, towers=12, actions=34.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:edde688fd2f01b0b9ce8702356a985d2811adaa47abfc6304bd597a09ed355da",
+    "state_sha256": "sha256:056e8ec5d71a1996407048daee4760d4e58520204047aba0aad8a9fc8a64e2c5",
+    "replay_verified": true,
+    "solved": true,
+    "status": "win",
+    "waves_cleared": 10,
+    "total_waves": 10,
+    "lives_remaining": 11,
+    "starting_life": 20,
+    "gold_spent": 1875,
+    "money_remaining": 290,
+    "game_score": 1390,
+    "enemies_killed": 105,
+    "enemies_leaked": 9,
+    "enemies_spawned": 114,
+    "final_path_length": 24,
+    "towers_count": 12,
+    "valid_actions": 34,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.467
+  }
+}

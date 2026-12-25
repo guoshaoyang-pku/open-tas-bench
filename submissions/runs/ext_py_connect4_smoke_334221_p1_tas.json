@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "smoke_334221_p1_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "agent",
+      "column": 5
+    }
+  ],
+  "final_score": 89,
+  "frames_or_moves": 11,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:499b331f2363ee5678ef3df74e107c1ba2cec993ea9d64c591e092bb7694397c",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-25T23:38:51.660207Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Batch 49 Smoke 334221 (P1) | init='334221' | agent=P1 | policy=tas | opp=upstream_d3 | outcome=win | plies_from_opening=11 | score=89 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "smoke_334221_p1",
+    "opening_name": "Batch 49 Smoke 334221 (P1)",
+    "opening_history": "334221",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "medium",
+    "policy": "tas",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 1,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 11,
+    "total_plies": 17,
+    "agent_moves": 6,
+    "final_history": "33422132243344605",
+    "search_nodes": 44027,
+    "tt_hits": 3033,
+    "max_depth_reached": 8,
+    "avg_completed_depth": 5.83,
+    "tas_node_budget": 120000,
+    "elapsed_ms": 399.746,
+    "actions_sha256": "sha256:f8cc167a7e395232c259d3fa474ba2d074ee28baf88e128002227f322638b53b",
+    "state_sha256": "sha256:f6c8d41ecbb444c5d00441154cfb16d6843be6006b88e4e97d6b81d2c1131dac"
+  }
+}

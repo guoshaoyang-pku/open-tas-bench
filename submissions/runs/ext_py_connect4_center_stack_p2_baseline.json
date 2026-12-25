@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "center_stack_p2_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "opponent",
+      "column": 5
+    }
+  ],
+  "final_score": -92,
+  "frames_or_moves": 8,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:72d39046bf8b0e7369293f943a4435818e28b4c052ebbb4ae168e6ed6cd74563",
+  "agent_id": "baseline_shallow_greedy",
+  "verified_at": "2026-12-25T23:38:54.221986Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Center Stack 3332244 (P2) | init='3332244' | agent=P2 | policy=baseline | opp=upstream_d3 | outcome=loss | plies_from_opening=8 | score=-92 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "center_stack_p2",
+    "opening_name": "Center Stack 3332244 (P2)",
+    "opening_history": "3332244",
+    "starter": 1,
+    "agent_player": 2,
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "loss",
+    "winner": 1,
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 8,
+    "total_plies": 15,
+    "agent_moves": 4,
+    "final_history": "333224424344215",
+    "search_nodes": null,
+    "tt_hits": null,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 103.485,
+    "actions_sha256": "sha256:9efa8b894f86f4779bb0bbb33954ea298438219c26c35917d683e3401faaadfd",
+    "state_sha256": "sha256:26e27347588e08c7d96a97434b7efca63533f08c67d2cd34077d315a1bc0ae21"
+  }
+}

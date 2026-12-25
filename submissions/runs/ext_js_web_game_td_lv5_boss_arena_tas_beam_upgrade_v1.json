@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv5_boss_arena",
+  "rng_seed": 20260495,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 14,
+      "y": 6
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 15,
+      "y": 6
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 13,
+      "y": 6
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 900,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1120,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 14,
+      "y": 4
+    },
+    {
+      "tick": 1300,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 13,
+      "y": 4
+    },
+    {
+      "tick": 1420,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 14,
+      "y": 8
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 1453,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:f75bad0f5971953c73013dffd91a8ee0687191eedba985ae1c0e98fb5a96f443",
+  "agent_id": "tas_beam_upgrade_v1",
+  "verified_at": "2026-12-25T23:40:45.562Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv5_boss_arena, status=loss, waves=1/10, lives=0/20, gold_spent=300, score=30, path_len=26, towers=6, actions=8.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:40e330200a66c604808c011d9e0d2258065f3fd8007733ae653943bfea36f11d",
+    "state_sha256": "sha256:37ce4f03570e204131c7b08793dd1a5a1e6dd0d677f874c2d62d77c996737f01",
+    "replay_verified": true,
+    "solved": false,
+    "status": "loss",
+    "waves_cleared": 1,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 20,
+    "gold_spent": 300,
+    "money_remaining": 30,
+    "game_score": 30,
+    "enemies_killed": 11,
+    "enemies_leaked": 20,
+    "enemies_spawned": 35,
+    "final_path_length": 26,
+    "towers_count": 6,
+    "valid_actions": 8,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.218
+  }
+}

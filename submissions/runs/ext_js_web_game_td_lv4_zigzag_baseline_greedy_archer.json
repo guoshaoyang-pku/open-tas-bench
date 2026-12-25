@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv4_zigzag",
+  "rng_seed": 20260494,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 3
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 894,
+      "type": "startNextWave"
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 1385,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:07d81a7d8df04ab5c1cb804ba654db858f8f732b1aa0d9cd4c537b3fd1116937",
+  "agent_id": "baseline_greedy_archer",
+  "verified_at": "2026-12-25T23:40:45.126Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv4_zigzag, status=loss, waves=1/10, lives=0/20, gold_spent=150, score=40, path_len=25, towers=3, actions=5.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:1d4df59a8e3dc92c20df4a383d519233a0eb8615bbf15087e688261c0fdf98c0",
+    "state_sha256": "sha256:f348f76493f2552c6f26f088149a89afeb4e419f5d1dcbe3e7e74e4041a6628f",
+    "replay_verified": true,
+    "solved": false,
+    "status": "loss",
+    "waves_cleared": 1,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 20,
+    "gold_spent": 150,
+    "money_remaining": 40,
+    "game_score": 40,
+    "enemies_killed": 1,
+    "enemies_leaked": 20,
+    "enemies_spawned": 27,
+    "final_path_length": 25,
+    "towers_count": 3,
+    "valid_actions": 5,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0008
+  }
+}

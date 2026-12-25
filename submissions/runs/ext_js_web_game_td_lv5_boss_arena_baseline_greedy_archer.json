@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv5_boss_arena",
+  "rng_seed": 20260495,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 1
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 1
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 1
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 930,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1060,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 4,
+      "y": 1
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 1350,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:f0cd442de3d65cd4dd77364912984c8fd7ce2389582d6e4e7e9c3b09c05bd27c",
+  "agent_id": "baseline_greedy_archer",
+  "verified_at": "2026-12-25T23:40:45.343Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv5_boss_arena, status=loss, waves=1/10, lives=0/20, gold_spent=200, score=35, path_len=26, towers=4, actions=6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:89653b277ca2315a826b328908f8f2a6ea3361a08f79b0717aa96be4787a1210",
+    "state_sha256": "sha256:ec94525b0fc79f4c5189d630851330b4ecb700168f5edb7abb6168d9039ea937",
+    "replay_verified": true,
+    "solved": false,
+    "status": "loss",
+    "waves_cleared": 1,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 20,
+    "gold_spent": 200,
+    "money_remaining": 35,
+    "game_score": 35,
+    "enemies_killed": 4,
+    "enemies_leaked": 20,
+    "enemies_spawned": 35,
+    "final_path_length": 26,
+    "towers_count": 4,
+    "valid_actions": 6,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0008
+  }
+}

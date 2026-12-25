@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "diagonal_clash_p2_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "opponent",
+      "column": 5
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "agent",
+      "column": 5
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "opponent",
+      "column": 5
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 18,
+      "player": 2,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 19,
+      "player": 1,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 20,
+      "player": 2,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 21,
+      "player": 1,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 22,
+      "player": 2,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 23,
+      "player": 1,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 24,
+      "player": 2,
+      "role": "agent",
+      "column": 2
+    }
+  ],
+  "final_score": 81,
+  "frames_or_moves": 19,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:bbf33e45e4719cf4cd28b918d2861de0687574034808a2e212d38a66bf0e0a35",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-25T23:38:53.158760Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Diagonal Clash 33245 (P2) | init='33245' | agent=P2 | policy=tas | opp=upstream_d3 | outcome=win | plies_from_opening=19 | score=81 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "diagonal_clash_p2",
+    "opening_name": "Diagonal Clash 33245 (P2)",
+    "opening_history": "33245",
+    "starter": 1,
+    "agent_player": 2,
+    "difficulty_tier": "hard",
+    "policy": "tas",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 2,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 19,
+    "total_plies": 24,
+    "agent_moves": 10,
+    "final_history": "332453305563506612111202",
+    "search_nodes": 113016,
+    "tt_hits": 5613,
+    "max_depth_reached": 8,
+    "avg_completed_depth": 6.1,
+    "tas_node_budget": 120000,
+    "elapsed_ms": 960.841,
+    "actions_sha256": "sha256:7e22dd80e075a564859d55ee8b2d75489ce82856412e19f7135d0a75edbaf928",
+    "state_sha256": "sha256:93cf32fb69590068b056bb2306a1682e54dfe431a474dd4f092828ba3d9cf078"
+  }
+}

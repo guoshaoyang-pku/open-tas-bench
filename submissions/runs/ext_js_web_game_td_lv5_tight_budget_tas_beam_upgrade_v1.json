@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv5_tight_budget",
+  "rng_seed": 20260496,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 14,
+      "y": 6
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 810,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:75225f0e03252120259dbc4057f94f560768e1b16311bc831417bd8a5305b8ac",
+  "agent_id": "tas_beam_upgrade_v1",
+  "verified_at": "2026-12-25T23:40:45.696Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv5_tight_budget, status=loss, waves=0/10, lives=0/10, gold_spent=100, score=10, path_len=26, towers=2, actions=3.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:8b2a3fe4ffbbae09d787bca4571aa257711844e5cb0e35d7e7022685896f2e09",
+    "state_sha256": "sha256:5c27d2d159ff0917bb19b3c20b349a2d32e27500a1f0dd8c68b5ddf27cac327e",
+    "replay_verified": true,
+    "solved": false,
+    "status": "loss",
+    "waves_cleared": 0,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 10,
+    "gold_spent": 100,
+    "money_remaining": 10,
+    "game_score": 10,
+    "enemies_killed": 1,
+    "enemies_leaked": 10,
+    "enemies_spawned": 15,
+    "final_path_length": 26,
+    "towers_count": 2,
+    "valid_actions": 3,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.1315
+  }
+}

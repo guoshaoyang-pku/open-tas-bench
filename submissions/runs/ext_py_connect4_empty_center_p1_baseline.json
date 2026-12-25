@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "empty_center_p1_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 2,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 3,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 4,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 5,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 18,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 19,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 20,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 21,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 22,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 23,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 24,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 25,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 26,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 27,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 28,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 29,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 30,
+      "player": 2,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 31,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    }
+  ],
+  "final_score": 69,
+  "frames_or_moves": 31,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:fb3fd5743157e50e50a27d4690c17f5f57c0c0b2eb1c9a42e702c7c4aa84da62",
+  "agent_id": "baseline_shallow_greedy",
+  "verified_at": "2026-12-25T23:38:42.923769Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Empty Board (P1 to move) | init='' | agent=P1 | policy=baseline | opp=upstream_d3 | outcome=win | plies_from_opening=31 | score=69 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "empty_center_p1",
+    "opening_name": "Empty Board (P1 to move)",
+    "opening_history": "",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "standard",
+    "policy": "baseline",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 1,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 31,
+    "total_plies": 31,
+    "agent_moves": 16,
+    "final_history": "3324102234334466602243020400111",
+    "search_nodes": null,
+    "tt_hits": null,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 449.661,
+    "actions_sha256": "sha256:9807de33ab67d9d14de3b4c8d6ab0c1c885316ede62fa31ac61a5d6200b579e3",
+    "state_sha256": "sha256:340d636ab92d22f63ef2f3e467ee65701e60aa567c949d8387538049322dc101"
+  }
+}

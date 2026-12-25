@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "offcenter_flank_p1_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 5,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 5
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    }
+  ],
+  "final_score": 91,
+  "frames_or_moves": 9,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:77f6cf9ccc0ce2da0803b9d817b77c0df860044a2ec6fcf9aea61ac32a0dd114",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-25T23:38:49.281967Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Off-Center Flank 3242 (P1) | init='3242' | agent=P1 | policy=tas | opp=upstream_d3 | outcome=win | plies_from_opening=9 | score=91 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "offcenter_flank_p1",
+    "opening_name": "Off-Center Flank 3242 (P1)",
+    "opening_history": "3242",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "medium",
+    "policy": "tas",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 1,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 9,
+    "total_plies": 13,
+    "agent_moves": 5,
+    "final_history": "3242233322504",
+    "search_nodes": 30631,
+    "tt_hits": 1682,
+    "max_depth_reached": 8,
+    "avg_completed_depth": 5.4,
+    "tas_node_budget": 120000,
+    "elapsed_ms": 275.181,
+    "actions_sha256": "sha256:932bea5bf1dba9c71582504f5f29db4e18627ccf3fd040f09a570da8fbda06e5",
+    "state_sha256": "sha256:798a9b403f998c13fd2fce7f9f0dc27dfed567e10f0d83096b1feaeaf4d286d7"
+  }
+}

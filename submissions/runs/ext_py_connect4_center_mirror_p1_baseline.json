@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "center_mirror_p1_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 3,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 4,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 5,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 18,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 19,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 20,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 21,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 22,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 23,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 24,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 25,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 26,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 27,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 28,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 29,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 30,
+      "player": 2,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 31,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    }
+  ],
+  "final_score": 71,
+  "frames_or_moves": 29,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:049ae7189452a72345a83b1263c9e87f781df86b60a297a3c6220184c3037d0d",
+  "agent_id": "baseline_shallow_greedy",
+  "verified_at": "2026-12-25T23:38:46.199875Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Center Mirror 33 (P1) | init='33' | agent=P1 | policy=baseline | opp=upstream_d3 | outcome=win | plies_from_opening=29 | score=71 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "center_mirror_p1",
+    "opening_name": "Center Mirror 33 (P1)",
+    "opening_history": "33",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "standard",
+    "policy": "baseline",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 1,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 29,
+    "total_plies": 31,
+    "agent_moves": 15,
+    "final_history": "3324102234334466602243020400111",
+    "search_nodes": null,
+    "tt_hits": null,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 421.68,
+    "actions_sha256": "sha256:bb6aa47588ec65c94c6cac20be8943931e096b764e00ba8dfa447f2f17e6fea3",
+    "state_sha256": "sha256:090f4ffe0c0e4df9ed941ba725c0893a78eaef9f52246d6d1d797aa22ed31ef1"
+  }
+}

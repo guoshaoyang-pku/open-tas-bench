@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_web_game_td",
+  "commit_sha": "f2eb082a21bd42ed37794ba6eea766610080f2f9",
+  "level_id": "lv1_grasslands",
+  "rng_seed": 20260491,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 7
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 4,
+      "y": 9
+    },
+    {
+      "tick": 0,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 9
+    },
+    {
+      "tick": 0,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 718,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 4,
+      "y": 7
+    },
+    {
+      "tick": 718,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1300,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 7
+    },
+    {
+      "tick": 1486,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1640,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 8
+    },
+    {
+      "tick": 1770,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 3,
+      "y": 10
+    },
+    {
+      "tick": 1800,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 1970,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 9
+    },
+    {
+      "tick": 2170,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 4,
+      "y": 10
+    },
+    {
+      "tick": 2245,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 5,
+      "y": 10
+    },
+    {
+      "tick": 2245,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 2580,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 5,
+      "y": 9
+    },
+    {
+      "tick": 2750,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 7,
+      "y": 9
+    },
+    {
+      "tick": 2846,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 6,
+      "y": 9
+    },
+    {
+      "tick": 2846,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 3020,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 8
+    },
+    {
+      "tick": 3100,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 6,
+      "y": 10
+    },
+    {
+      "tick": 3217,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 7
+    },
+    {
+      "tick": 3217,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 3570,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 1,
+      "y": 6
+    },
+    {
+      "tick": 3690,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 7,
+      "y": 10
+    },
+    {
+      "tick": 3758,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 2,
+      "y": 6
+    },
+    {
+      "tick": 3758,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 3900,
+      "type": "placeTower",
+      "towerType": "archer",
+      "x": 8,
+      "y": 10
+    },
+    {
+      "tick": 4190,
+      "type": "startNextWave"
+    },
+    {
+      "tick": 4917,
+      "type": "startNextWave"
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 5465,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:322da0d13cca41290ee9dc6924c92b3fa8341f8bc1c8605d47a801ac0aaee596",
+  "agent_id": "tas_beam_upgrade_v1",
+  "verified_at": "2026-12-25T23:40:44.398Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense (MIT, commit f2eb082a21, 7 tests). scenario=lv1_grasslands, status=win, waves=10/10, lives=15/20, gold_spent=1000, score=2115, path_len=23, towers=20, actions=30.",
+  "extra": {
+    "upstream_repo": "https://github.com/NOSOLUTIONLOVE/Web_Game_06_Tower_Defense",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:038d0514571336ffa88209db13c77f9e771462566934885f8275724689bf1619",
+    "state_sha256": "sha256:ed717dc35ab59e26494f0563d11aa285b85545b091a8d7f0dd51da2096019d2b",
+    "replay_verified": true,
+    "solved": true,
+    "status": "win",
+    "waves_cleared": 10,
+    "total_waves": 10,
+    "lives_remaining": 15,
+    "starting_life": 20,
+    "gold_spent": 1000,
+    "money_remaining": 615,
+    "game_score": 2115,
+    "enemies_killed": 79,
+    "enemies_leaked": 5,
+    "enemies_spawned": 84,
+    "final_path_length": 23,
+    "towers_count": 20,
+    "valid_actions": 30,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.5036
+  }
+}

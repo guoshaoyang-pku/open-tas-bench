@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "tactical_double_p1_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 18,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 19,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 20,
+      "player": 2,
+      "role": "opponent",
+      "column": 4
+    },
+    {
+      "ply": 21,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 22,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 23,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 24,
+      "player": 2,
+      "role": "opponent",
+      "column": 1
+    }
+  ],
+  "final_score": -84,
+  "frames_or_moves": 16,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1819c6f62582620ff0140ca37a54fe88f5e575f14f7ea8cb72ee59587f8ac30c",
+  "agent_id": "baseline_shallow_greedy",
+  "verified_at": "2026-12-25T23:38:55.264605Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Tactical Mid-Opening 32344213 (P1) | init='32344213' | agent=P1 | policy=baseline | opp=upstream_d3 | outcome=loss | plies_from_opening=16 | score=-84 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "tactical_double_p1",
+    "opening_name": "Tactical Mid-Opening 32344213 (P1)",
+    "opening_history": "32344213",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "loss",
+    "winner": 2,
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 16,
+    "total_plies": 24,
+    "agent_moves": 8,
+    "final_history": "323442132434413322141211",
+    "search_nodes": null,
+    "tt_hits": null,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 186.315,
+    "actions_sha256": "sha256:4ff0d07e367184fb12ed0bcea5a21f326b2b5356d9164ce80e1f2e1790738d35",
+    "state_sha256": "sha256:90de55519ee264884f736233e0cad94f27aaaeb1df6e1e88d00af70edc348dcc"
+  }
+}

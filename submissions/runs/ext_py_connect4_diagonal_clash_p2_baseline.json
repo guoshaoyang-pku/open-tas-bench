@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "diagonal_clash_p2_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "agent",
+      "column": 4
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "opponent",
+      "column": 0
+    }
+  ],
+  "final_score": -96,
+  "frames_or_moves": 4,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f0ba3b7c146c8166f3488267f8d223783a9faf582174b4c535869c3c4da249b3",
+  "agent_id": "baseline_shallow_greedy",
+  "verified_at": "2026-12-25T23:38:52.129220Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Diagonal Clash 33245 (P2) | init='33245' | agent=P2 | policy=baseline | opp=upstream_d3 | outcome=loss | plies_from_opening=4 | score=-96 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "diagonal_clash_p2",
+    "opening_name": "Diagonal Clash 33245 (P2)",
+    "opening_history": "33245",
+    "starter": 1,
+    "agent_player": 2,
+    "difficulty_tier": "hard",
+    "policy": "baseline",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "loss",
+    "winner": 1,
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 4,
+    "total_plies": 9,
+    "agent_moves": 2,
+    "final_history": "332454120",
+    "search_nodes": null,
+    "tt_hits": null,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 67.996,
+    "actions_sha256": "sha256:c9e9b1551c9913f914b31100a8a20317e9fb211863e38f3c8a97041fc29c87fc",
+    "state_sha256": "sha256:58d41dde9ef6db8443097e0d9ddd06c5ba2a6f20bae62de4eea11178424873b9"
+  }
+}

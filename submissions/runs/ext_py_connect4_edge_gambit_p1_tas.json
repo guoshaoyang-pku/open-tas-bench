@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_connect4",
+  "commit_sha": "f631fcfc9f00d2194833986837ce81d07ee78b9e",
+  "level_id": "edge_gambit_p1_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 5,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 6,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 7,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 8,
+      "player": 2,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 9,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 10,
+      "player": 2,
+      "role": "opponent",
+      "column": 6
+    },
+    {
+      "ply": 11,
+      "player": 1,
+      "role": "agent",
+      "column": 6
+    },
+    {
+      "ply": 12,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 13,
+      "player": 1,
+      "role": "agent",
+      "column": 1
+    },
+    {
+      "ply": 14,
+      "player": 2,
+      "role": "opponent",
+      "column": 1
+    },
+    {
+      "ply": 15,
+      "player": 1,
+      "role": "agent",
+      "column": 2
+    },
+    {
+      "ply": 16,
+      "player": 2,
+      "role": "opponent",
+      "column": 2
+    },
+    {
+      "ply": 17,
+      "player": 1,
+      "role": "agent",
+      "column": 3
+    },
+    {
+      "ply": 18,
+      "player": 2,
+      "role": "opponent",
+      "column": 3
+    },
+    {
+      "ply": 19,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    },
+    {
+      "ply": 20,
+      "player": 2,
+      "role": "opponent",
+      "column": 0
+    },
+    {
+      "ply": 21,
+      "player": 1,
+      "role": "agent",
+      "column": 0
+    }
+  ],
+  "final_score": 83,
+  "frames_or_moves": 17,
+  "metric_label": "win_speed_score (win: 100-plies, draw: 0, loss: plies-100)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:dbb55eeeddd42af263f39537638b2b1d93238681cf832419e4ff9a8655559052",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-25T23:38:50.251052Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Edge Gambit 0615 (P1) | init='0615' | agent=P1 | policy=tas | opp=upstream_d3 | outcome=win | plies_from_opening=17 | score=83 | verified step-by-step against unmodified upstream history.py/board.py.",
+  "extra": {
+    "upstream_repo": "RenaudGaudron/connect-4-game-engine",
+    "upstream_url": "https://github.com/RenaudGaudron/connect-4-game-engine",
+    "license": "MIT",
+    "opening_id": "edge_gambit_p1",
+    "opening_name": "Edge Gambit 0615 (P1)",
+    "opening_history": "0615",
+    "starter": 1,
+    "agent_player": 1,
+    "difficulty_tier": "medium",
+    "policy": "tas",
+    "opponent": "upstream_minimax_d3",
+    "outcome": "win",
+    "winner": 1,
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies_from_opening": 17,
+    "total_plies": 21,
+    "agent_moves": 9,
+    "final_history": "061532261663112233000",
+    "search_nodes": 44341,
+    "tt_hits": 2544,
+    "max_depth_reached": 8,
+    "avg_completed_depth": 5.89,
+    "tas_node_budget": 120000,
+    "elapsed_ms": 463.801,
+    "actions_sha256": "sha256:b76178dbaa33f1dc74ae565fccb9a20f50a13f600ddaf05325c836aa77b8f48c",
+    "state_sha256": "sha256:45abe6dab7e0998da06862d54f66e7738c0aff893833e356ea54ba8c03db3f77"
+  }
+}
