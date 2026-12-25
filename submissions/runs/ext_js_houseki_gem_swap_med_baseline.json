@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "gem_swap_med",
+  "rng_seed": 101,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "swap",
+      "from": 2,
+      "to": 3
+    },
+    {
+      "kind": "swap",
+      "from": 9,
+      "to": 10
+    },
+    {
+      "kind": "swap",
+      "from": 2,
+      "to": 8
+    },
+    {
+      "kind": "swap",
+      "from": 3,
+      "to": 4
+    },
+    {
+      "kind": "swap",
+      "from": 0,
+      "to": 1
+    },
+    {
+      "kind": "swap",
+      "from": 0,
+      "to": 6
+    }
+  ],
+  "final_score": 240,
+  "frames_or_moves": 6,
+  "metric_label": "Score (Gem Swap challenge, higher better; clear bonus)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c6046fda624250990f731e5d6a02ffc3d3029a50426da92451b876b58be9b68d",
+  "agent_id": "houseki_baseline_first_legal",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream gemSwap campaign level swap-f253d83ec28c; baseline agent (14ms).",
+  "extra": {
+    "engine": "gemSwap",
+    "solved": false,
+    "phase": "finished",
+    "outcome": "lost",
+    "moves": 6,
+    "remaining_moves": 0,
+    "best_chain": 2,
+    "total_ticks": 378,
+    "goals_complete": 2,
+    "goals_total": 3,
+    "upstream_id": "swap-f253d83ec28c",
+    "actions_sha256": "sha256:eb3db3fb7f114e4ee54447e78f37e62d60382a8836cb6f7cf48d1dfc2309783e",
+    "state_sha256": "sha256:969c41ebe55f4999f6cdc7bee4d2fa2f016e1865f9c9aa44047c789ae4dc545e",
+    "solve_ms": 14
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ludus",
+  "commit_sha": "7097dc68872b40615c3dd97f43f1e7cf77b6d3b2",
+  "level_id": "sokoban_level2",
+  "rng_seed": 2,
+  "tick_rate_hz": 0,
+  "actions": [
+    "up",
+    "up",
+    "up",
+    "right",
+    "up",
+    "left",
+    "down",
+    "left",
+    "down",
+    "left",
+    "down",
+    "right"
+  ],
+  "final_score": 12,
+  "frames_or_moves": 12,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:e8642a055c94ab061d34f0b617de9c842a73df29e20972e43d0707c17115ba30",
+  "agent_id": "tas_bfs_exact",
+  "verified_at": "2026-12-25T22:48:44.194Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "Exact upstream solveSokobanBFS (BFS + deadlock pruning, provably shortest path).",
+  "extra": {
+    "upstream_repo": "https://github.com/zxj0302/Ludus",
+    "license": "MIT",
+    "game": "sokoban",
+    "solved": true,
+    "nodes_explored": 720,
+    "solve_ms": 5,
+    "actions_sha256": "sha256:33591b504c1a9de6ec5b64976929de5b240cdbc9bbb6c876150e5aa2b5d0f85b",
+    "state_sha256": "sha256:cd11de401b3ef9f8374294066f160778ae56248dac5cc8fade9ab349fe8ea8a2",
+    "double_run_match": true
+  }
+}

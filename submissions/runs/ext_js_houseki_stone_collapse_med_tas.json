@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "stone_collapse_med",
+  "rng_seed": 201,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 2
+    },
+    {
+      "kind": "select",
+      "stoneId": 2
+    },
+    {
+      "kind": "select",
+      "stoneId": 23
+    },
+    {
+      "kind": "select",
+      "stoneId": 23
+    },
+    {
+      "kind": "select",
+      "stoneId": 11
+    },
+    {
+      "kind": "select",
+      "stoneId": 11
+    },
+    {
+      "kind": "select",
+      "stoneId": 26
+    },
+    {
+      "kind": "select",
+      "stoneId": 26
+    },
+    {
+      "kind": "select",
+      "stoneId": 25
+    },
+    {
+      "kind": "select",
+      "stoneId": 25
+    },
+    {
+      "kind": "select",
+      "stoneId": 10
+    },
+    {
+      "kind": "select",
+      "stoneId": 10
+    },
+    {
+      "kind": "select",
+      "stoneId": 19
+    },
+    {
+      "kind": "select",
+      "stoneId": 19
+    },
+    {
+      "kind": "select",
+      "stoneId": 7
+    },
+    {
+      "kind": "select",
+      "stoneId": 7
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    },
+    {
+      "kind": "select",
+      "stoneId": 1
+    },
+    {
+      "kind": "select",
+      "stoneId": 1
+    }
+  ],
+  "final_score": 1500,
+  "frames_or_moves": 11,
+  "metric_label": "Score (Stone Collapse clear-all, higher better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cc1c210c78373335e581b888902f671c3412ec4139d1ffbdfc18c35256623351",
+  "agent_id": "houseki_tas_beam_search",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream stoneCollapse campaign level stone-f647ceba5a9e; tas agent (188ms).",
+  "extra": {
+    "engine": "stoneCollapse",
+    "solved": true,
+    "phase": "won",
+    "moves": 11,
+    "removed": 36,
+    "remaining": 0,
+    "total_ticks": 242,
+    "upstream_id": "stone-f647ceba5a9e",
+    "actions_sha256": "sha256:5a725e5b70593e079e3a995e380232319554c767e44148d7747b41467d2ccbed",
+    "state_sha256": "sha256:db0a3ae93071d1f61c633ff95da7a5cd25ad24a5d7b80aa4e0cab4a41d1cfb29",
+    "solve_ms": 188
+  }
+}

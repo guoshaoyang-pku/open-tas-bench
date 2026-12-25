@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "stone_collapse_hard",
+  "rng_seed": 202,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "select",
+      "stoneId": 33
+    },
+    {
+      "kind": "select",
+      "stoneId": 33
+    },
+    {
+      "kind": "select",
+      "stoneId": 20
+    },
+    {
+      "kind": "select",
+      "stoneId": 20
+    },
+    {
+      "kind": "select",
+      "stoneId": 27
+    },
+    {
+      "kind": "select",
+      "stoneId": 27
+    },
+    {
+      "kind": "select",
+      "stoneId": 3
+    },
+    {
+      "kind": "select",
+      "stoneId": 3
+    },
+    {
+      "kind": "select",
+      "stoneId": 25
+    },
+    {
+      "kind": "select",
+      "stoneId": 25
+    },
+    {
+      "kind": "select",
+      "stoneId": 2
+    },
+    {
+      "kind": "select",
+      "stoneId": 2
+    },
+    {
+      "kind": "select",
+      "stoneId": 32
+    },
+    {
+      "kind": "select",
+      "stoneId": 32
+    },
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 5
+    },
+    {
+      "kind": "select",
+      "stoneId": 5
+    },
+    {
+      "kind": "select",
+      "stoneId": 19
+    },
+    {
+      "kind": "select",
+      "stoneId": 19
+    },
+    {
+      "kind": "select",
+      "stoneId": 1
+    },
+    {
+      "kind": "select",
+      "stoneId": 1
+    },
+    {
+      "kind": "select",
+      "stoneId": 12
+    },
+    {
+      "kind": "select",
+      "stoneId": 12
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    }
+  ],
+  "final_score": 1400,
+  "frames_or_moves": 13,
+  "metric_label": "Score (Stone Collapse clear-all, higher better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:65cb1e7d471de64777f6c570a2daa8f9c4d86365c574875c16788bfd5aab5a95",
+  "agent_id": "houseki_tas_beam_search",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream stoneCollapse campaign level stone-270d1d5a4287; tas agent (244ms).",
+  "extra": {
+    "engine": "stoneCollapse",
+    "solved": true,
+    "phase": "won",
+    "moves": 13,
+    "removed": 36,
+    "remaining": 0,
+    "total_ticks": 286,
+    "upstream_id": "stone-270d1d5a4287",
+    "actions_sha256": "sha256:c2375f4c6a0917cfa797d63914e85f8428e44696bcf4e7ed72342e68991f7272",
+    "state_sha256": "sha256:b31eee9bd7cb9ec6cf03618971e006b5a3e3671b4c1b0edfcf046780b25dd484",
+    "solve_ms": 244
+  }
+}

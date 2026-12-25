@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "stone_collapse_med",
+  "rng_seed": 201,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "select",
+      "stoneId": 1
+    },
+    {
+      "kind": "select",
+      "stoneId": 1
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    },
+    {
+      "kind": "select",
+      "stoneId": 6
+    },
+    {
+      "kind": "select",
+      "stoneId": 10
+    },
+    {
+      "kind": "select",
+      "stoneId": 10
+    },
+    {
+      "kind": "select",
+      "stoneId": 9
+    },
+    {
+      "kind": "select",
+      "stoneId": 9
+    },
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 14
+    },
+    {
+      "kind": "select",
+      "stoneId": 23
+    },
+    {
+      "kind": "select",
+      "stoneId": 23
+    },
+    {
+      "kind": "select",
+      "stoneId": 16
+    },
+    {
+      "kind": "select",
+      "stoneId": 16
+    },
+    {
+      "kind": "select",
+      "stoneId": 22
+    },
+    {
+      "kind": "select",
+      "stoneId": 22
+    },
+    {
+      "kind": "select",
+      "stoneId": 24
+    },
+    {
+      "kind": "select",
+      "stoneId": 24
+    }
+  ],
+  "final_score": 230,
+  "frames_or_moves": 9,
+  "metric_label": "Score (Stone Collapse clear-all, higher better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a97cac3dbeb8cff8977ee501e2ecccce43fab5ef49bff9d9233b0313c91ece01",
+  "agent_id": "houseki_baseline_first_legal",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream stoneCollapse campaign level stone-f647ceba5a9e; baseline agent (4ms).",
+  "extra": {
+    "engine": "stoneCollapse",
+    "solved": false,
+    "phase": "lost",
+    "moves": 9,
+    "removed": 24,
+    "remaining": 12,
+    "total_ticks": 198,
+    "upstream_id": "stone-f647ceba5a9e",
+    "actions_sha256": "sha256:ac3a55159f5590e70311d3a39da6c84b1ca4e9f6a8b5380e8b61b285bcb82fb1",
+    "state_sha256": "sha256:bb767c0b1301b5db2472cda1577361bdff899507ddccc625a0c6363d26c8c079",
+    "solve_ms": 4
+  }
+}

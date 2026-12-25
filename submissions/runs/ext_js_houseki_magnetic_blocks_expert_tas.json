@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "magnetic_blocks_expert",
+  "rng_seed": 302,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "rotate-clockwise"
+    },
+    {
+      "kind": "left"
+    },
+    {
+      "kind": "left"
+    },
+    {
+      "kind": "left"
+    },
+    {
+      "kind": "hard-drop"
+    },
+    {
+      "kind": "set-floor-override",
+      "floor": "magnetic"
+    },
+    {
+      "kind": "left"
+    },
+    {
+      "kind": "hard-drop"
+    },
+    {
+      "kind": "rotate-clockwise"
+    },
+    {
+      "kind": "rotate-clockwise"
+    },
+    {
+      "kind": "left"
+    },
+    {
+      "kind": "hard-drop"
+    }
+  ],
+  "final_score": 170,
+  "frames_or_moves": 3,
+  "metric_label": "Score (Magnetic Blocks clear-targets, higher better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:41b62dea6aa09ff6b73eb1c194bb92f1d9fbd8c4be331498873d004c2c21f2e5",
+  "agent_id": "houseki_tas_beam_search",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream magneticBlocks campaign level magnetic-1bb64dba930b760c; tas agent (315ms).",
+  "extra": {
+    "engine": "magneticBlocks",
+    "solved": true,
+    "phase": "won",
+    "placements": 3,
+    "max_chain": 2,
+    "targets_left": 0,
+    "floor": "calm",
+    "total_ticks": 93,
+    "raw_actions": 12,
+    "upstream_id": "magnetic-1bb64dba930b760c",
+    "actions_sha256": "sha256:f08656fee61f3ada4d71c86c5deddf6edd34e1a603b3628a3b64b885f28341e6",
+    "state_sha256": "sha256:a516de9940e38b57c539443285af1e574ef0666651a06a2fdaf0a73b5afd758e",
+    "solve_ms": 315
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ludus",
+  "commit_sha": "7097dc68872b40615c3dd97f43f1e7cf77b6d3b2",
+  "level_id": "lights_out_5x5_hard",
+  "rng_seed": 2026,
+  "tick_rate_hz": 0,
+  "actions": [
+    "r1c1",
+    "r4c3"
+  ],
+  "final_score": 2,
+  "frames_or_moves": 2,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:84d533bf419598d2d8d4972e220ca1dc134a3a501f8a3135b3d65cc2a3c25388",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-25T22:48:44.194Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "Deterministic greedy single-click lit-count reduction without backtracking (cap 25).",
+  "extra": {
+    "upstream_repo": "https://github.com/zxj0302/Ludus",
+    "license": "MIT",
+    "game": "lights_out",
+    "solved": false,
+    "nodes_explored": 2,
+    "solve_ms": 1,
+    "actions_sha256": "sha256:982d345ba712ef2c7aee318b9d33928e6c6e58c6ef0141e59a69eb6723cf65b7",
+    "state_sha256": "sha256:963d38be824ce6451da6ff769b9dc8421f385399321aaa7498e8e23ee68ec399",
+    "double_run_match": true
+  }
+}

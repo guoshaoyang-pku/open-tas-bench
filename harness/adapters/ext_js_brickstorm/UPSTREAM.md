@@ -1,0 +1,24 @@
+# Upstream Source Metadata: `ext_js_brickstorm`
+
+- **Repository:** `https://github.com/manuel-palacio/brickstorm`
+- **Commit:** `90673e1447` (`feat: gameplay, graphics & playability pass — 18 fixes from code review`)
+- **License:** MIT
+- **Language / Engine:** TypeScript (Phaser 3 frontend, pure Phaser-free core physics/rules/RNG modules tested with Vitest)
+- **Batch 47 Smoke Status:** `PASS_CORE` (149 tests passed)
+- **Adapter:** `harness/adapters/ext_js_brickstorm/adapter.mjs` (self-contained headless ES module, 60 Hz fixed timestep with continuous substepping at `substepMinPixels = 5`)
+- **Determinism:** All paddle bounce jitter, power-up drops/picks, and bomb targets use the upstream `mulberry32` PRNG seeded by `rng_seed`. Verified 100% double-run identical (`determinism_hash`, `actions_sha256`, `state_sha256`).
+- **Metric:** `brickstorm_score (higher_is_better)`
+- **Policies Benchmarked:**
+  - `baseline_center_tracker`: reactive center-paddle tracker aimed at the lowest descending ball's current `x`.
+  - `tas_intercept_spin_search`: deterministic wall-bounce intercept predictor + brick-priority spin/angle targeting + optional positive capsule capture / negative capsule avoidance, tuned over a fixed parameter grid `(serveBias, angleBias, capWeight, dodgeNeg)`.
+- **Upstream Files Ported:**
+  - `src/game/config/tuning.ts`
+  - `src/game/data/brickTypes.ts`
+  - `src/game/data/powerUps.ts`
+  - `src/game/data/gameRules.ts`
+  - `src/game/systems/CollisionSystem.ts`
+  - `src/game/systems/LevelSystem.ts` (`fieldOffsetYForRows`)
+  - `src/game/systems/AntiStuckSystem.ts`
+  - `src/game/systems/EndgameAssist.ts`
+  - `src/game/utils/rng.ts` (`mulberry32`, `weightedPick`)
+  - `src/game/levels/level01.ts`, `level02.ts`, `level03.ts`, `level05.ts`

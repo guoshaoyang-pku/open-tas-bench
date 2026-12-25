@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_houseki",
+  "commit_sha": "d87297ad920b0a4297a54c9b2ca3cede141d7c43",
+  "level_id": "magnetic_blocks_expert",
+  "rng_seed": 302,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "kind": "hard-drop"
+    },
+    {
+      "kind": "hard-drop"
+    },
+    {
+      "kind": "hard-drop"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 3,
+  "metric_label": "Score (Magnetic Blocks clear-targets, higher better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:eb3d61f440f15c4b81e86405ed5364afba674e833b6b0bb7822c43c6c711b1ab",
+  "agent_id": "houseki_baseline_first_legal",
+  "verified_at": "2026-12-25T22:49:32.365Z",
+  "verified_double_run": true,
+  "notes": "Upstream magneticBlocks campaign level magnetic-1bb64dba930b760c; baseline agent (2ms).",
+  "extra": {
+    "engine": "magneticBlocks",
+    "solved": false,
+    "phase": "lost",
+    "placements": 3,
+    "max_chain": 0,
+    "targets_left": 0,
+    "floor": "calm",
+    "total_ticks": 27,
+    "raw_actions": 3,
+    "upstream_id": "magnetic-1bb64dba930b760c",
+    "actions_sha256": "sha256:0b18163fe12db82d2389d7119c5393a3e85cd41a14e9681358f33334dd4e7098",
+    "state_sha256": "sha256:25c0808734fd3eb098328e3cfbddc0cd6baf2f7d8a2cb7b26339bcd9fe274f32",
+    "solve_ms": 2
+  }
+}

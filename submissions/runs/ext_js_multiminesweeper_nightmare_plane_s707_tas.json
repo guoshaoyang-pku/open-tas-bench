@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_multiminesweeper",
+  "commit_sha": "2fcc0134855f819a0632bc2f833cf96050dc4537",
+  "level_id": "nightmare_plane_s707_tas",
+  "rng_seed": 707,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      10,
+      17
+    ],
+    [
+      "open",
+      11,
+      15
+    ],
+    [
+      "flag",
+      8,
+      15,
+      1
+    ],
+    [
+      "open",
+      11,
+      19
+    ]
+  ],
+  "final_score": 13,
+  "frames_or_moves": 4,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:369d4861c9aa22ca5ab0db7bbfe9a8c9274a8955feebdf0fa374ee8c3552c9b4",
+  "agent_id": "tas_exact_csp_solver",
+  "verified_at": "2026-12-25T22:48:56.354Z",
+  "verified_double_run": true,
+  "notes": "Napero/multiminesweeper nightmare (20x35, mines=450, max=6, topo=plane, shape=square, seed=707) policy=tas_exact_csp_solver: lost 13/478 (2.72%), actions=4, guesses=2. Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "Napero/multiminesweeper",
+    "license": "MIT (per README; no standalone LICENSE file)",
+    "preset": "nightmare",
+    "board_id": "nightmare_plane_s707",
+    "policy": "tas_exact_csp_solver",
+    "config": {
+      "rows": 20,
+      "cols": 35,
+      "minesTotal": 450,
+      "maxMinesPerCell": 6,
+      "density": 0.45,
+      "topology": "plane",
+      "gridShape": "square",
+      "negativeMines": false,
+      "safeFirstClick": true,
+      "includeVertexNeighbors": true,
+      "seed": 707
+    },
+    "solved": false,
+    "status": "lost",
+    "safe_cells_opened": 13,
+    "safe_cell_total": 478,
+    "clear_pct": 2.72,
+    "mine_cells_total": 222,
+    "mines_flagged_exact": 1,
+    "actions_sha256": "sha256:b31b8540934ea0cd5fda39bec16f311510693498e074d789a4490a400c6217cc",
+    "state_sha256": "sha256:2601a36c19fbbba8b2fe577053f3d2ec5bb9ab560f28f1d4282cac49e199719a",
+    "stats": {
+      "deduced_safe_moves": 0,
+      "deduced_flags": 1,
+      "subset_deductions": 1,
+      "global_deductions": 0,
+      "csp_moves": 0,
+      "csp_flags": 0,
+      "csp_components_solved": 2,
+      "csp_components_capped": 1,
+      "guesses": 2
+    },
+    "final_state": {
+      "status": "lost",
+      "solved": false,
+      "safe_cells_opened": 13,
+      "safe_cell_total": 478,
+      "clear_pct": 2.72,
+      "mine_cells_total": 222,
+      "mines_flagged_exact": 1,
+      "mines_flagged_any": 1,
+      "exploded_pos": {
+        "row": 11,
+        "col": 19
+      },
+      "board_digest_sha256": "sha256:ad558a9681c6716b6c9f8e8eb5e3c2b3fd1e004de2785e69aaac183ad56eec1f"
+    },
+    "elapsed_ms": 3
+  }
+}

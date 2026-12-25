@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_multiminesweeper",
+  "commit_sha": "2fcc0134855f819a0632bc2f833cf96050dc4537",
+  "level_id": "nightmare_plane_s707_baseline",
+  "rng_seed": 707,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      10,
+      17
+    ],
+    [
+      "open",
+      11,
+      19
+    ]
+  ],
+  "final_score": 12,
+  "frames_or_moves": 2,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:63e747e106488228a86477de38384a934f1d9eca32e0012a4cc0000a704d64ac",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-25T22:48:56.354Z",
+  "verified_double_run": true,
+  "notes": "Napero/multiminesweeper nightmare (20x35, mines=450, max=6, topo=plane, shape=square, seed=707) policy=baseline_single_cell: lost 12/478 (2.51%), actions=2, guesses=1. Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "Napero/multiminesweeper",
+    "license": "MIT (per README; no standalone LICENSE file)",
+    "preset": "nightmare",
+    "board_id": "nightmare_plane_s707",
+    "policy": "baseline_single_cell",
+    "config": {
+      "rows": 20,
+      "cols": 35,
+      "minesTotal": 450,
+      "maxMinesPerCell": 6,
+      "density": 0.45,
+      "topology": "plane",
+      "gridShape": "square",
+      "negativeMines": false,
+      "safeFirstClick": true,
+      "includeVertexNeighbors": true,
+      "seed": 707
+    },
+    "solved": false,
+    "status": "lost",
+    "safe_cells_opened": 12,
+    "safe_cell_total": 478,
+    "clear_pct": 2.51,
+    "mine_cells_total": 222,
+    "mines_flagged_exact": 0,
+    "actions_sha256": "sha256:0987b467035cc22804d41eea506434d5e7ff28e0c8f481ef06728961deae9711",
+    "state_sha256": "sha256:534083db88fd61f3fcc775154b4935f5e920167047f95acae3d7c8a5fb559804",
+    "stats": {
+      "deduced_safe_moves": 0,
+      "deduced_flags": 0,
+      "guesses": 1,
+      "csp_moves": 0,
+      "subset_deductions": 0
+    },
+    "final_state": {
+      "status": "lost",
+      "solved": false,
+      "safe_cells_opened": 12,
+      "safe_cell_total": 478,
+      "clear_pct": 2.51,
+      "mine_cells_total": 222,
+      "mines_flagged_exact": 0,
+      "mines_flagged_any": 0,
+      "exploded_pos": {
+        "row": 11,
+        "col": 19
+      },
+      "board_digest_sha256": "sha256:36ba14a231ce84ed64e716887d53da325d86f1ab23a508f5460510645a7669aa"
+    },
+    "elapsed_ms": 2
+  }
+}

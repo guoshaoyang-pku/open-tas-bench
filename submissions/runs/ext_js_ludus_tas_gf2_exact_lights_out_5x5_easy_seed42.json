@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ludus",
+  "commit_sha": "7097dc68872b40615c3dd97f43f1e7cf77b6d3b2",
+  "level_id": "lights_out_5x5_easy",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    "r2c1",
+    "r3c1",
+    "r4c1"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:b7b42109c8087160333f95309f7a31d334c67bc2f5c9aa3b8db9863fa6665238",
+  "agent_id": "tas_gf2_exact",
+  "verified_at": "2026-12-25T22:48:44.194Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "Exact upstream solveLightsOut (GF(2) Gaussian elimination + minimum Hamming weight coset search).",
+  "extra": {
+    "upstream_repo": "https://github.com/zxj0302/Ludus",
+    "license": "MIT",
+    "game": "lights_out",
+    "solved": true,
+    "nodes_explored": 1,
+    "solve_ms": 1,
+    "actions_sha256": "sha256:0ceb4398f1c650b90d168edb3ce0487c0ea9d84d6d69096eea5485e5f4677f21",
+    "state_sha256": "sha256:eda8eff8ce167b255e73e6fdd0554a24e446523f9c2fb94d0a3c073bc9a26b82",
+    "double_run_match": true
+  }
+}

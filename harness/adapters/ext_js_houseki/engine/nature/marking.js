@@ -1,0 +1,51 @@
+import { nextNatureUnit } from "./random.js";
+import { freezeNatureState } from "./state.js";
+import { validateMarkingOptions, validateState } from "./validation.js";
+/** Deterministically assign magnetic markings to settled stones without changing their IDs or colours.
+ *
+ * @param state - The immutable native state to read or transition; the input is retained.
+ * @param options - Validated native creation, authored challenge, or environment options described by this signature.
+ * @returns Deterministically assign magnetic markings to settled stones without changing their IDs or colours.
+ * @example
+ * ```ts
+ * import { createNatureState, markMagneticStones } from "@johnmorrisdotca/houseki/nature";
+ *
+ * const state=createNatureState({width:4,height:4,seed:"docs"});
+ * console.log(markMagneticStones(state,{probability:0.25,maximum:2}).accepted);
+ * ```
+ */
+export function markMagneticStones(state, options) {
+    validateState(state);
+    validateMarkingOptions(options);
+    if (!state.rules.magneticEnabled || options.maximum === 0 || options.probability === 0)
+        return { state, accepted: true, events: [] };
+    const maximum = options.maximum ?? state.cells.length;
+    const anchoredProbability = options.anchoredProbability ?? 0;
+    let randomState = state.randomState;
+    let marked = 0;
+    const ids = [];
+    const cells = state.cells.map((entity) => {
+        if (entity?.kind !== "stone" || entity.magnetic || marked >= maximum)
+            return entity;
+        let sample;
+        [randomState, sample] = nextNatureUnit(randomState);
+        if (sample >= options.probability)
+            return entity;
+        let anchored = false;
+        if (anchoredProbability > 0) {
+            let anchorSample;
+            [randomState, anchorSample] = nextNatureUnit(randomState);
+            anchored = anchorSample < anchoredProbability;
+        }
+        marked++;
+        ids.push(entity.id);
+        return { ...entity, magnetic: true, ...(anchored ? { anchored: true } : {}) };
+    });
+    if (ids.length === 0) {
+        const unchanged = randomState === state.randomState ? state : freezeNatureState({ ...state, randomState });
+        return { state: unchanged, accepted: true, events: [] };
+    }
+    const next = freezeNatureState({ ...state, cells, randomState });
+    const event = Object.freeze({ type: "magnetic-stones-marked", ids: Object.freeze(ids), randomState });
+    return { state: next, accepted: true, events: [event] };
+}

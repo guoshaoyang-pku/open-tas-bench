@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_multiminesweeper",
+  "commit_sha": "2fcc0134855f819a0632bc2f833cf96050dc4537",
+  "level_id": "intermediate_plane_s101_tas",
+  "rng_seed": 101,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      8,
+      8
+    ],
+    [
+      "flag",
+      1,
+      0,
+      4
+    ],
+    [
+      "flag",
+      1,
+      13,
+      4
+    ],
+    [
+      "flag",
+      2,
+      2,
+      5
+    ],
+    [
+      "flag",
+      4,
+      2,
+      5
+    ],
+    [
+      "flag",
+      6,
+      7,
+      1
+    ],
+    [
+      "flag",
+      6,
+      10,
+      3
+    ],
+    [
+      "flag",
+      6,
+      14,
+      1
+    ],
+    [
+      "flag",
+      8,
+      0,
+      2
+    ],
+    [
+      "flag",
+      8,
+      3,
+      2
+    ],
+    [
+      "flag",
+      8,
+      14,
+      2
+    ],
+    [
+      "flag",
+      9,
+      10,
+      3
+    ],
+    [
+      "flag",
+      10,
+      3,
+      1
+    ],
+    [
+      "flag",
+      10,
+      10,
+      3
+    ],
+    [
+      "flag",
+      12,
+      5,
+      5
+    ],
+    [
+      "flag",
+      12,
+      10,
+      1
+    ],
+    [
+      "flag",
+      12,
+      12,
+      5
+    ],
+    [
+      "flag",
+      14,
+      8,
+      5
+    ],
+    [
+      "flag",
+      14,
+      11,
+      2
+    ],
+    [
+      "open",
+      0,
+      0
+    ],
+    [
+      "open",
+      0,
+      13
+    ],
+    [
+      "open",
+      3,
+      2
+    ],
+    [
+      "open",
+      6,
+      8
+    ],
+    [
+      "open",
+      6,
+      9
+    ],
+    [
+      "open",
+      6,
+      15
+    ],
+    [
+      "open",
+      7,
+      10
+    ],
+    [
+      "open",
+      7,
+      14
+    ],
+    [
+      "open",
+      7,
+      15
+    ],
+    [
+      "open",
+      8,
+      1
+    ],
+    [
+      "open",
+      8,
+      2
+    ],
+    [
+      "open",
+      8,
+      10
+    ],
+    [
+      "open",
+      8,
+      15
+    ],
+    [
+      "open",
+      9,
+      0
+    ],
+    [
+      "open",
+      9,
+      1
+    ],
+    [
+      "open",
+      9,
+      2
+    ],
+    [
+      "flag",
+      10,
+      0,
+      1
+    ],
+    [
+      "open",
+      9,
+      3
+    ],
+    [
+      "open",
+      10,
+      1
+    ],
+    [
+      "open",
+      10,
+      2
+    ],
+    [
+      "open",
+      11,
+      0
+    ],
+    [
+      "open",
+      11,
+      1
+    ],
+    [
+      "open",
+      11,
+      2
+    ],
+    [
+      "open",
+      11,
+      3
+    ],
+    [
+      "open",
+      11,
+      10
+    ],
+    [
+      "open",
+      12,
+      0
+    ],
+    [
+      "flag",
+      15,
+      8,
+      3
+    ],
+    [
+      "open",
+      12,
+      11
+    ],
+    [
+      "open",
+      13,
+      10
+    ],
+    [
+      "open",
+      13,
+      11
+    ],
+    [
+      "open",
+      14,
+      9
+    ],
+    [
+      "open",
+      14,
+      10
+    ],
+    [
+      "open",
+      15,
+      11
+    ],
+    [
+      "flag",
+      15,
+      9,
+      2
+    ],
+    [
+      "open",
+      15,
+      10
+    ]
+  ],
+  "final_score": 235,
+  "frames_or_moves": 54,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:28e17e345fde2ecb8bab773768a44dbc9b20308531a3827d5ce696af873f976f",
+  "agent_id": "tas_exact_csp_solver",
+  "verified_at": "2026-12-25T22:48:56.354Z",
+  "verified_double_run": true,
+  "notes": "Napero/multiminesweeper intermediate (16x16, mines=60, max=5, topo=plane, shape=square, seed=101) policy=tas_exact_csp_solver: won 235/235 (100%), actions=54, guesses=0. Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "Napero/multiminesweeper",
+    "license": "MIT (per README; no standalone LICENSE file)",
+    "preset": "intermediate",
+    "board_id": "intermediate_plane_s101",
+    "policy": "tas_exact_csp_solver",
+    "config": {
+      "rows": 16,
+      "cols": 16,
+      "minesTotal": 60,
+      "maxMinesPerCell": 5,
+      "density": 0.6,
+      "topology": "plane",
+      "gridShape": "square",
+      "negativeMines": false,
+      "safeFirstClick": true,
+      "includeVertexNeighbors": true,
+      "seed": 101
+    },
+    "solved": true,
+    "status": "won",
+    "safe_cells_opened": 235,
+    "safe_cell_total": 235,
+    "clear_pct": 100,
+    "mine_cells_total": 21,
+    "mines_flagged_exact": 21,
+    "actions_sha256": "sha256:47f8b922c3b33a89c90650580c988f186753cc42dbcd71c557918bab96f7b64c",
+    "state_sha256": "sha256:f83d782e504456f318672e6c5b516989d9ee68f82dd87e4fd0f5ca46d52a2b70",
+    "stats": {
+      "deduced_safe_moves": 32,
+      "deduced_flags": 21,
+      "subset_deductions": 13,
+      "global_deductions": 0,
+      "csp_moves": 0,
+      "csp_flags": 0,
+      "csp_components_solved": 0,
+      "csp_components_capped": 0,
+      "guesses": 0
+    },
+    "final_state": {
+      "status": "won",
+      "solved": true,
+      "safe_cells_opened": 235,
+      "safe_cell_total": 235,
+      "clear_pct": 100,
+      "mine_cells_total": 21,
+      "mines_flagged_exact": 21,
+      "mines_flagged_any": 21,
+      "exploded_pos": null,
+      "board_digest_sha256": "sha256:1a1dfdbfada85987de1280301e442f1d3f9b3643cc5c58de56553cb5cdda787a"
+    },
+    "elapsed_ms": 5
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ludus",
+  "commit_sha": "7097dc68872b40615c3dd97f43f1e7cf77b6d3b2",
+  "level_id": "sokoban_level3",
+  "rng_seed": 3,
+  "tick_rate_hz": 0,
+  "actions": [
+    "up",
+    "up",
+    "down",
+    "left",
+    "up",
+    "down",
+    "down",
+    "left",
+    "up",
+    "up",
+    "up"
+  ],
+  "final_score": 11,
+  "frames_or_moves": 11,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:4139aca19f53df191db9ce328ee0f87d76572a6d0626b38d0fb05412c2cb2d27",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-25T22:48:44.194Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "Deterministic greedy heuristic (box-to-goal + player-to-box Manhattan, deadlock/cycle avoidance, cap 120).",
+  "extra": {
+    "upstream_repo": "https://github.com/zxj0302/Ludus",
+    "license": "MIT",
+    "game": "sokoban",
+    "solved": false,
+    "nodes_explored": 11,
+    "solve_ms": 0,
+    "actions_sha256": "sha256:7e89f17da1d91141080b45cb0dec6bdd2ed7e3a0da121aea4a5ed969ec536a8c",
+    "state_sha256": "sha256:323a08884fec8c26f907e8099f81e96ddd3711af31a9eaaa052c7bb58cdd97c7",
+    "double_run_match": true
+  }
+}
