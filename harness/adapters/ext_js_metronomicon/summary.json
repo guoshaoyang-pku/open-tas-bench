@@ -1,0 +1,92 @@
+{
+  "game_id": "ext_js_metronomicon",
+  "repo": "MarcoZorn/Metronomicon",
+  "commit_sha": "ae95130a5608338929931b72e5b5dc60ad054705",
+  "license": "MIT",
+  "level_id": "the_ticking_crypt",
+  "bpm": 120,
+  "exit_beat": 224,
+  "verified_at": "2026-12-25T16:42:37.579Z",
+  "baseline": {
+    "file": "ext_js_metronomicon_the_ticking_crypt_baseline_offset75ms.json",
+    "agent_id": "baseline_offset75ms_naive",
+    "determinism_hash": "sha256:46b7afa329de6e18c1cda25f89b36c4db8c428641c1fedbd70f0332804a26a4a",
+    "double_run_match": true,
+    "metrics": {
+      "won": false,
+      "over": true,
+      "endReason": "You were slain",
+      "clearBeat": null,
+      "beatsElapsed": 59,
+      "score": 8350,
+      "hp": 0,
+      "damageTaken": 5,
+      "kills": 0,
+      "combo": 0,
+      "maxCombo": 51,
+      "skippedBeats": 0,
+      "counts": {
+        "Perfect": 0,
+        "Good": 59,
+        "Miss": 0
+      },
+      "totalJudged": 59,
+      "totalExpectedBeats": 256,
+      "perfectAccuracyPct": 0,
+      "hitAccuracyPct": 23.0469,
+      "meanAbsDeltaMs": 75,
+      "maxAbsDeltaMs": 75,
+      "player": {
+        "x": 16,
+        "y": 9
+      },
+      "exit": {
+        "x": 16,
+        "y": 10
+      },
+      "enemiesAlive": 5
+    }
+  },
+  "tas_speedrun": {
+    "file": "ext_js_metronomicon_the_ticking_crypt_tas_perfect_speedrun.json",
+    "agent_id": "tas_perfect_speedrun_beam48",
+    "determinism_hash": "sha256:a792f5c3249973851ec6cdf0cbeb6bef6da8c3d6436a4e571db0c409a4770dc2",
+    "double_run_match": true,
+    "states_evaluated": 41888,
+    "beam_width": 48,
+    "metrics": {
+      "won": true,
+      "over": true,
+      "endReason": "You escaped the crypt!",
+      "clearBeat": 224,
+      "beatsElapsed": 225,
+      "score": 103100,
+      "hp": 5,
+      "damageTaken": 0,
+      "kills": 19,
+      "combo": 225,
+      "maxCombo": 225,
+      "skippedBeats": 0,
+      "counts": {
+        "Perfect": 225,
+        "Good": 0,
+        "Miss": 0
+      },
+      "totalJudged": 225,
+      "totalExpectedBeats": 225,
+      "perfectAccuracyPct": 100,
+      "hitAccuracyPct": 100,
+      "meanAbsDeltaMs": 0,
+      "maxAbsDeltaMs": 0,
+      "player": {
+        "x": 16,
+        "y": 10
+      },
+      "exit": {
+        "x": 16,
+        "y": 10
+      },
+      "enemiesAlive": 5
+    }
+  }
+}

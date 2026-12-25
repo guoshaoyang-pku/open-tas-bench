@@ -1,0 +1,223 @@
+{
+  "game_id": "ext_js_apollo_docking",
+  "upstream_repo": "https://github.com/gcgarriga/apollo-docking-game",
+  "commit_sha": "c356dbf9397c27a2df1fac8e21357f75f788316d",
+  "upstream_license": "MIT",
+  "verified_at": "2026-12-25T16:40:03.492Z",
+  "runs": {
+    "baseline_noop_seed42": {
+      "seed": 42,
+      "tick_rate_hz": 60,
+      "outcome": "timeout",
+      "docked": false,
+      "damage": 0,
+      "ticks": 180,
+      "time_elapsed_ms": 3000,
+      "initial_csm_x": 480.883002,
+      "initial_lm": {
+        "x": 400,
+        "y": 520,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_lm": {
+        "x": 400,
+        "y": 535,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_csm_x": 606.883002,
+      "remaining_fuel": 100,
+      "fuel_used": 0,
+      "rel_vx": 0.7,
+      "rel_vy": 0,
+      "impact_velocity": 0.7,
+      "score": 0,
+      "rng_calls": 1,
+      "csm_close_approaches": 0,
+      "determinism_hash": "sha256:60b7d75570af186aa31b96bc5c062525286f6470f8c90f1f3ac93416a598544b",
+      "actions_sha256": "sha256:54d89e662df80e2a9ebce90de99913fff2f6515d4f97ae5d63ed9caabf27df6f",
+      "elapsed_sec": 0.001778
+    },
+    "baseline_pd_seed42": {
+      "seed": 42,
+      "tick_rate_hz": 60,
+      "outcome": "docking_success",
+      "docked": true,
+      "damage": 0,
+      "ticks": 250,
+      "time_elapsed_ms": 4167,
+      "initial_csm_x": 480.883002,
+      "initial_lm": {
+        "x": 400,
+        "y": 520,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_lm": {
+        "x": 669.68,
+        "y": 60.33,
+        "vx": 0.24,
+        "vy": 1.1,
+        "fuel": 77.5
+      },
+      "final_csm_x": 655.883002,
+      "remaining_fuel": 77.5,
+      "fuel_used": 22.5,
+      "rel_vx": 0.46,
+      "rel_vy": 1.1,
+      "impact_velocity": 1.192309,
+      "score": 1344,
+      "rng_calls": 1,
+      "csm_close_approaches": 46,
+      "determinism_hash": "sha256:24a2ad72af76ce6db57c06b1cbde41bc1de0855a89027e81ff3944b554954ba8",
+      "actions_sha256": "sha256:c5c9065c3c160b258e565bce4ea7457a143be6c4b2b2aaf491ebd72c77fdb96a",
+      "elapsed_sec": 0.000704
+    },
+    "tas_fuel_opt_seed42": {
+      "seed": 42,
+      "tick_rate_hz": 60,
+      "outcome": "docking_success",
+      "docked": true,
+      "damage": 0,
+      "ticks": 168,
+      "time_elapsed_ms": 2800,
+      "initial_csm_x": 480.883002,
+      "initial_lm": {
+        "x": 400,
+        "y": 520,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_lm": {
+        "x": 568.56,
+        "y": 66.55,
+        "vx": 0.8,
+        "vy": 0.15,
+        "fuel": 88.1
+      },
+      "final_csm_x": 598.483002,
+      "remaining_fuel": 88.1,
+      "fuel_used": 11.9,
+      "rel_vx": 0.1,
+      "rel_vy": 0.15,
+      "impact_velocity": 0.180278,
+      "score": 1789,
+      "rng_calls": 1,
+      "csm_close_approaches": 65,
+      "determinism_hash": "sha256:f0ee62e03848cbbc046c4e08c135acd268fa7d30736c4394841cdd41113891ce",
+      "actions_sha256": "sha256:0a89c4d2101d0c44797afc2ded7147d9414c8c63d9f7531c5448b25ad3b52abd",
+      "elapsed_sec": 0.000493
+    },
+    "tas_unrestricted_maxfuel_ref_seed42": {
+      "outcome": "docking_success",
+      "ticks": 169,
+      "remaining_fuel": 88.35,
+      "rel_vx": 0.34,
+      "rel_vy": 0.2,
+      "impact_velocity": 0.394462,
+      "search_evals": 238618,
+      "burn_spec": {
+        "nU": 55,
+        "dir": "R",
+        "t1": 0,
+        "n1": 13,
+        "t2": 169,
+        "n2": 13
+      }
+    },
+    "baseline_pd_seed99": {
+      "seed": 99,
+      "tick_rate_hz": 60,
+      "outcome": "docking_success",
+      "docked": true,
+      "damage": 0,
+      "ticks": 250,
+      "time_elapsed_ms": 4167,
+      "initial_csm_x": 208.37265,
+      "initial_lm": {
+        "x": 400,
+        "y": 520,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_lm": {
+        "x": 397.12,
+        "y": 60.33,
+        "vx": 0.24,
+        "vy": 1.1,
+        "fuel": 77.5
+      },
+      "final_csm_x": 383.37265,
+      "remaining_fuel": 77.5,
+      "fuel_used": 22.5,
+      "rel_vx": 0.46,
+      "rel_vy": 1.1,
+      "impact_velocity": 1.192309,
+      "score": 1344,
+      "rng_calls": 1,
+      "csm_close_approaches": 45,
+      "determinism_hash": "sha256:e54f073cde94a3a7a60502b7930babc885086229aecc45b269cdbef459d49b22",
+      "actions_sha256": "sha256:7ff0e938b4d9ff4d56160f944ed0c282681c3d59c32f31e233fe6f015d6555b8",
+      "elapsed_sec": 0.000617
+    },
+    "tas_fuel_opt_seed99": {
+      "seed": 99,
+      "tick_rate_hz": 60,
+      "outcome": "docking_success",
+      "docked": true,
+      "damage": 0,
+      "ticks": 165,
+      "time_elapsed_ms": 2750,
+      "initial_csm_x": 208.37265,
+      "initial_lm": {
+        "x": 400,
+        "y": 520,
+        "vx": 0,
+        "vy": 0,
+        "fuel": 100
+      },
+      "final_lm": {
+        "x": 353.84,
+        "y": 66.25,
+        "vx": 0.56,
+        "vy": 0,
+        "fuel": 88.15
+      },
+      "final_csm_x": 323.87265,
+      "remaining_fuel": 88.15,
+      "fuel_used": 11.85,
+      "rel_vx": 0.14,
+      "rel_vy": 0,
+      "impact_velocity": 0.14,
+      "score": 1818,
+      "rng_calls": 1,
+      "csm_close_approaches": 33,
+      "determinism_hash": "sha256:4e60daa9808529b92aec4160b703b57ca33893a55e327b2a4133efd3e80f11c6",
+      "actions_sha256": "sha256:bfb6079fd00e2f4a013a5dca38bec1a6fa3e2cc8b669415ddd1eb20bb40680b9",
+      "elapsed_sec": 0.000391
+    },
+    "tas_unrestricted_maxfuel_ref_seed99": {
+      "outcome": "docking_success",
+      "ticks": 173,
+      "remaining_fuel": 88.85,
+      "rel_vx": 0.94,
+      "rel_vy": 0.4,
+      "impact_velocity": 1.021567,
+      "search_evals": 238608,
+      "burn_spec": {
+        "nU": 55,
+        "dir": "L",
+        "t1": 0,
+        "n1": 3,
+        "t2": 175,
+        "n2": 3
+      }
+    }
+  }
+}

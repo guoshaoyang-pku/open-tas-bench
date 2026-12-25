@@ -96,8 +96,29 @@ def is_cleared(entry: dict[str, Any]) -> bool:
         "cleared_40",
         "survived_cap",
         "tour_complete",
+        "complete",
+        "all_perfect",
+        "full_combo",
+        "docking_success",
+        "docked",
     ):
         if extra.get(k) is True:
+            return True
+
+    if str(extra.get("outcome") or "").lower() == "docking_success":
+        return True
+
+    # Full-campaign numeric clear counters (honest: require cleared >= total when total is known)
+    cleared_count = extra.get("cleared_count")
+    total_stages = extra.get("total_stages") or extra.get("total_levels") or extra.get("total")
+    if isinstance(cleared_count, (int, float)) and isinstance(total_stages, (int, float)) and total_stages > 0:
+        if cleared_count >= total_stages:
+            return True
+
+    levels_cleared = extra.get("levels_cleared")
+    levels_total = extra.get("levels_total") or extra.get("total_levels") or extra.get("total")
+    if isinstance(levels_cleared, (int, float)) and isinstance(levels_total, (int, float)) and levels_total > 0:
+        if levels_cleared >= levels_total:
             return True
 
     # Tatham native C solver runs and verified binary solved metrics
