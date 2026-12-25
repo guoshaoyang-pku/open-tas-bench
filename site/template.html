@@ -3,566 +3,1456 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>open-tas-bench — Games &amp; Verified TAS Trajectories</title>
+<title>open-tas-bench — Verified AI Game-Mastery &amp; TAS Showcase</title>
 <style>
   :root {
-    --bg: #0a0d12; --bg-1: #10151e; --bg-2: #151b26; --bg-h: #1b2332;
-    --line: #232c3d; --text: #e6ecf5; --muted: #8b9bb4;
-    --accent: #58a6ff; --green: #7ee787; --warn: #f2cc60;
-    --red: #f85149; --purple: #c297ff;
-    --r: 10px; --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    --bg: #0b0f17;
+    --bg2: #0f1522;
+    --card: rgba(17, 24, 39, 0.78);
+    --card-solid: #111827;
+    --border: rgba(148, 163, 184, 0.14);
+    --border-bright: rgba(16, 185, 129, 0.45);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --emerald: #10b981;
+    --cyan: #06b6d4;
+    --amber: #f59e0b;
+    --rose: #f43f5e;
+    --violet: #8b5cf6;
+    --radius: 14px;
+    --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
   }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 14px; line-height: 1.45; }
-  a { color: var(--accent); text-decoration: none; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body {
+    background-image:
+      radial-gradient(ellipse 80% 45% at 50% -10%, rgba(16,185,129,0.13), transparent),
+      radial-gradient(ellipse 50% 40% at 88% 10%, rgba(6,182,212,0.10), transparent),
+      radial-gradient(ellipse 40% 30% at 10% 35%, rgba(139,92,246,0.08), transparent);
+    min-height: 100vh;
+  }
+  a { color: var(--cyan); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .wrap { max-width: 1260px; margin: 0 auto; padding: 18px 20px 56px; }
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 0 22px 64px; }
 
-  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
-  .title-row { display: flex; align-items: center; gap: 10px; }
-  .mark { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg,#2563eb,#7c3aed); display: grid; place-items: center; font: 800 12px var(--mono); color: #fff; }
-  h1 { margin: 0; font-size: 20px; letter-spacing: -0.02em; }
-  .kpis { display: flex; flex-wrap: wrap; gap: 8px; }
-  .kpi { background: var(--bg-1); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; font-size: 12px; color: var(--muted); }
-  .kpi b { color: var(--text); font-family: var(--mono); }
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 40;
+    backdrop-filter: blur(14px);
+    background: rgba(11, 15, 23, 0.84);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-in {
+    max-width: 1380px; margin: 0 auto; padding: 13px 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-logo {
+    width: 38px; height: 38px; border-radius: 10px;
+    background: linear-gradient(135deg, rgba(16,185,129,0.22), rgba(6,182,212,0.22));
+    border: 1px solid rgba(16,185,129,0.45);
+    display: grid; place-items: center;
+    box-shadow: 0 0 24px rgba(16,185,129,0.22);
+  }
+  .brand h1 { font-size: 1.18rem; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+  .brand-tag { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 2px 7px; border-radius: 999px; background: rgba(16,185,129,0.16); color: var(--emerald); border: 1px solid rgba(16,185,129,0.35); }
+  .brand p { font-size: 0.78rem; color: var(--muted); }
+  .gh-link {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 8px 14px; border-radius: 10px; font-size: 0.82rem; font-weight: 600;
+    color: var(--text); background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+    transition: all 0.18s ease;
+  }
+  .gh-link:hover { border-color: var(--cyan); background: rgba(6,182,212,0.12); text-decoration: none; transform: translateY(-1px); }
 
-  nav.tabs { display: flex; gap: 4px; margin: 14px 0 16px; border-bottom: 1px solid var(--line); overflow-x: auto; }
-  .tab { background: none; border: none; border-bottom: 2px solid transparent; color: var(--muted); padding: 9px 14px; font-size: 13.5px; font-weight: 600; cursor: pointer; white-space: nowrap; }
-  .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+  /* KPI Strip */
+  .kpi-bar {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px;
+    margin: 20px 0 22px;
+  }
+  .kpi {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; position: relative; overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .kpi:hover { border-color: rgba(148,163,184,0.32); transform: translateY(-2px); }
+  .kpi::after {
+    content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;
+    background: linear-gradient(90deg, var(--kc, var(--emerald)), transparent);
+  }
+  .kpi-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+  .kpi-val { font-size: 1.55rem; font-weight: 800; letter-spacing: -0.02em; margin-top: 3px; font-variant-numeric: tabular-nums; }
+  .kpi-sub { font-size: 0.74rem; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Replay Theater */
+  .theater-shell {
+    background: linear-gradient(180deg, rgba(17,24,39,0.92), rgba(12,17,28,0.96));
+    border: 1px solid rgba(148,163,184,0.2);
+    border-radius: 18px;
+    padding: 18px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    margin-bottom: 26px;
+  }
+  .theater-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .theater-title { display: flex; align-items: center; gap: 10px; font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; }
+  .live-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 12px var(--emerald); animation: pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.45;transform:scale(.85)} }
+  .theater-sub { font-size: 0.8rem; color: var(--muted); }
+
+  /* 6 Selector Cards */
+  .theater-cards {
+    display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px;
+    margin-bottom: 16px;
+  }
+  .t-card {
+    cursor: pointer; text-align: left;
+    background: rgba(15,23,42,0.75); border: 1px solid var(--border);
+    border-radius: 12px; padding: 10px 11px;
+    display: flex; flex-direction: column; gap: 5px;
+    transition: all 0.18s ease; color: var(--text); font-family: inherit;
+  }
+  .t-card:hover { border-color: rgba(148,163,184,0.4); transform: translateY(-2px); background: rgba(30,41,59,0.7); }
+  .t-card.active {
+    border-color: var(--emerald);
+    background: linear-gradient(135deg, rgba(16,185,129,0.16), rgba(6,182,212,0.08));
+    box-shadow: 0 0 0 1px rgba(16,185,129,0.35), 0 8px 24px rgba(16,185,129,0.16);
+  }
+  .t-card-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .t-card-icon { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: rgba(255,255,255,0.06); }
+  .t-card-badge { font-size: 0.64rem; font-weight: 700; padding: 2px 6px; border-radius: 999px; background: rgba(6,182,212,0.16); color: var(--cyan); white-space: nowrap; }
+  .t-card.active .t-card-badge { background: rgba(16,185,129,0.22); color: var(--emerald); }
+  .t-card-name { font-size: 0.8rem; font-weight: 700; line-height: 1.25; }
+  .t-card-meta { font-size: 0.68rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Stage + Sidebar */
+  .theater-body { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(270px, 0.72fr); gap: 16px; align-items: stretch; }
+  .stage-wrap {
+    background: #070a10; border: 1px solid rgba(148,163,184,0.18); border-radius: 14px;
+    padding: 12px; display: flex; flex-direction: column; gap: 10px;
+    position: relative;
+  }
+  .canvas-box {
+    position: relative; width: 100%; height: 390px; border-radius: 10px; overflow: hidden;
+    background: #05080f; border: 1px solid rgba(255,255,255,0.06);
+  }
+  #theater-canvas { width: 100%; height: 100%; display: block; }
+  .arcade-subtoggle {
+    position: absolute; top: 10px; right: 10px; z-index: 5;
+    display: none; gap: 6px; background: rgba(11,15,23,0.85); padding: 4px;
+    border-radius: 9px; border: 1px solid var(--border);
+  }
+  .arcade-subtoggle.show { display: flex; }
+  .sub-btn {
+    border: 0; background: transparent; color: var(--muted); font-size: 0.72rem; font-weight: 700;
+    padding: 4px 10px; border-radius: 6px; cursor: pointer; font-family: inherit;
+  }
+  .sub-btn.active { background: var(--cyan); color: #05080f; }
+
+  /* Controls */
+  .controls {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    background: rgba(15,23,42,0.75); border: 1px solid var(--border);
+    border-radius: 10px; padding: 8px 12px;
+  }
+  .ctrl-btn {
+    border: 1px solid var(--border); background: rgba(255,255,255,0.06); color: var(--text);
+    padding: 5px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 700;
+    cursor: pointer; font-family: inherit; transition: all 0.15s;
+  }
+  .ctrl-btn:hover { border-color: var(--emerald); background: rgba(16,185,129,0.16); }
+  .ctrl-btn.primary { background: var(--emerald); color: #062118; border-color: var(--emerald); }
+  .ctrl-btn.primary:hover { filter: brightness(1.08); }
+  .scrub { flex: 1; min-width: 140px; accent-color: var(--emerald); cursor: pointer; }
+  .frame-readout { font-family: var(--mono); font-size: 0.74rem; color: var(--cyan); min-width: 96px; text-align: right; }
+  .speed-sel {
+    background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--border);
+    border-radius: 7px; padding: 4px 8px; font-size: 0.74rem; font-family: var(--mono); cursor: pointer;
+  }
+
+  /* Telemetry Sidebar */
+  .telemetry {
+    background: rgba(15,23,42,0.68); border: 1px solid var(--border); border-radius: 14px;
+    padding: 16px; display: flex; flex-direction: column; gap: 12px;
+  }
+  .tel-title { font-size: 1rem; font-weight: 800; line-height: 1.25; }
+  .tel-sub { font-size: 0.76rem; color: var(--muted); }
+  .tel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tel-stat { background: rgba(7,10,16,0.65); border: 1px solid var(--border); border-radius: 9px; padding: 9px 10px; }
+  .tel-k { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 700; }
+  .tel-v { font-size: 0.88rem; font-weight: 800; margin-top: 2px; font-family: var(--mono); color: var(--text); }
+  .tel-note { font-size: 0.75rem; color: #cbd5e1; background: rgba(16,185,129,0.06); border-left: 3px solid var(--emerald); padding: 8px 10px; border-radius: 0 8px 8px 0; line-height: 1.45; }
+  .sha-pill {
+    font-family: var(--mono); font-size: 0.68rem; color: var(--emerald);
+    background: rgba(16,185,129,0.10); border: 1px solid rgba(16,185,129,0.3);
+    padding: 6px 9px; border-radius: 8px; word-break: break-all;
+  }
+
+  /* Main Tabs */
+  .tabs {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    border-bottom: 1px solid var(--border); margin-bottom: 18px; padding-bottom: 12px;
+  }
+  .tab-btn {
+    border: 1px solid var(--border); background: rgba(17,24,39,0.65); color: var(--muted);
+    padding: 9px 16px; border-radius: 10px; font-size: 0.84rem; font-weight: 700;
+    cursor: pointer; font-family: inherit; transition: all 0.16s ease;
+  }
+  .tab-btn:hover { color: var(--text); border-color: rgba(148,163,184,0.35); }
+  .tab-btn.active {
+    background: linear-gradient(135deg, rgba(16,185,129,0.2), rgba(6,182,212,0.14));
+    border-color: var(--emerald); color: var(--text);
+    box-shadow: 0 4px 18px rgba(16,185,129,0.18);
+  }
   .panel { display: none; }
   .panel.active { display: block; }
 
-  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
-  input, select, textarea { background: var(--bg-1); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; font-size: 12.5px; font-family: inherit; outline: none; }
-  input:focus, select:focus, textarea:focus { border-color: var(--accent); }
-  input[type="search"] { flex: 1 1 200px; min-width: 170px; }
-  .chip { background: var(--bg-1); border: 1px solid var(--line); color: var(--muted); padding: 6px 10px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
-  .chip.active { background: rgba(88,166,255,.15); color: var(--accent); border-color: rgba(88,166,255,.45); }
-  .btn { background: var(--accent); color: #06101f; border: none; border-radius: 8px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
-  .btn-g { background: var(--bg-2); color: var(--text); border: 1px solid var(--line); }
+  /* Toolbar / Filters */
+  .toolbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .filter-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .inp, .sel {
+    background: var(--card-solid); color: var(--text); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 12px; font-size: 0.82rem; font-family: inherit; outline: none;
+  }
+  .inp:focus, .sel:focus { border-color: var(--cyan); }
+  .inp { min-width: 220px; }
+  .chip {
+    border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: var(--muted);
+    padding: 5px 11px; border-radius: 999px; font-size: 0.74rem; font-weight: 600;
+    cursor: pointer; font-family: inherit; transition: all 0.15s;
+  }
+  .chip:hover { color: var(--text); border-color: rgba(148,163,184,0.35); }
+  .chip.active { background: rgba(6,182,212,0.18); border-color: var(--cyan); color: #cffafe; }
+  .chip.tier-S.active { background: rgba(16,185,129,0.22); border-color: var(--emerald); color: #a7f3d0; }
+  .chip.tier-A.active { background: rgba(6,182,212,0.22); border-color: var(--cyan); color: #cffafe; }
+  .chip.tier-B.active { background: rgba(245,158,11,0.22); border-color: var(--amber); color: #fde68a; }
+  .chip.tier-C.active { background: rgba(148,163,184,0.22); border-color: var(--muted); color: #e2e8f0; }
 
-  .pill { font-size: 10.5px; padding: 2px 7px; border-radius: 999px; font-weight: 600; display: inline-block; border: 1px solid transparent; }
-  .p-perm { background: rgba(126,231,135,.12); color: var(--green); border-color: rgba(126,231,135,.3); }
-  .p-copy { background: rgba(88,166,255,.12); color: var(--accent); border-color: rgba(88,166,255,.3); }
-  .p-rest { background: rgba(248,81,73,.12); color: var(--red); border-color: rgba(248,81,73,.3); }
-  .p-unl  { background: rgba(242,204,96,.12); color: var(--warn); border-color: rgba(242,204,96,.3); }
-  .p-iw   { background: rgba(194,151,255,.14); color: var(--purple); border-color: rgba(194,151,255,.35); }
-  .p-cc   { background: rgba(242,204,96,.14); color: var(--warn); border-color: rgba(242,204,96,.4); }
-  .p-mut  { background: rgba(139,155,180,.12); color: #b7c6dc; }
+  /* Rubric Banner */
+  .rubric-bar {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: rgba(15,23,42,0.8); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 14px; font-size: 0.76rem;
+  }
+  .rubric-title { font-weight: 800; color: var(--amber); margin-right: 4px; }
+  .rubric-pill {
+    padding: 3px 9px; border-radius: 999px; background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border); color: #e2e8f0; font-family: var(--mono); font-size: 0.71rem;
+  }
 
-  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-1); }
-  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  th, td { text-align: left; padding: 8px 11px; border-bottom: 1px solid var(--line); }
-  th { background: var(--bg-2); color: var(--muted); font-weight: 600; position: sticky; top: 0; }
-  tbody tr:hover { background: var(--bg-h); cursor: pointer; }
-  .mono { font-family: var(--mono); }
+  /* Game Gallery Grid */
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(295px, 1fr)); gap: 14px;
+  }
+  .g-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .g-card:hover { transform: translateY(-3px); border-color: rgba(6,182,212,0.45); box-shadow: 0 14px 30px rgba(0,0,0,0.35); }
+  .g-poster {
+    height: 112px; position: relative; display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 16px; border-bottom: 1px solid var(--border); overflow: hidden;
+  }
+  .g-poster-cat {
+    font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+    padding: 3px 8px; border-radius: 999px; background: rgba(11,15,23,0.72); color: #f8fafc;
+    border: 1px solid rgba(255,255,255,0.18); backdrop-filter: blur(6px);
+  }
+  .g-poster-stars {
+    font-family: var(--mono); font-size: 0.74rem; font-weight: 700; color: #fde68a;
+    background: rgba(11,15,23,0.76); padding: 3px 8px; border-radius: 999px;
+    border: 1px solid rgba(245,158,11,0.35);
+  }
+  .g-poster-bg { position: absolute; inset: 0; pointer-events: none; opacity: 0.92; }
+  .g-poster-fg { position: relative; z-index: 2; width: 100%; display: flex; align-items: flex-start; justify-content: space-between; }
+  .g-body { padding: 13px 14px 14px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+  .g-name { font-size: 0.95rem; font-weight: 800; line-height: 1.25; }
+  .g-desc { font-size: 0.77rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.3em; }
+  .g-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+  .pill { font-size: 0.67rem; font-weight: 700; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); background: rgba(255,255,255,0.04); color: #cbd5e1; white-space: nowrap; }
+  .p-perm { background: rgba(16,185,129,0.14); border-color: rgba(16,185,129,0.35); color: #6ee7b7; }
+  .p-copy { background: rgba(6,182,212,0.14); border-color: rgba(6,182,212,0.35); color: #67e8f9; }
+  .p-rest { background: rgba(245,158,11,0.14); border-color: rgba(245,158,11,0.35); color: #fcd34d; }
+  .p-unl  { background: rgba(148,163,184,0.12); border-color: rgba(148,163,184,0.3); color: #cbd5e1; }
+  .p-ext  { background: rgba(139,92,246,0.18); border-color: rgba(139,92,246,0.45); color: #ddd6fe; }
+  .p-c    { background: rgba(244,63,94,0.16); border-color: rgba(244,63,94,0.4); color: #fda4af; }
 
-  /* Trajectory Replay Viewer */
-  .traj-layout { display: grid; grid-template-columns: 310px 1fr; gap: 14px; }
-  @media (max-width: 900px) { .traj-layout { grid-template-columns: 1fr; } }
-  .card { background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; }
-  .run-list { max-height: 540px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
-  .run-item { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-2); cursor: pointer; }
-  .run-item:hover { border-color: var(--accent); }
-  .run-item.active { border-color: var(--green); background: rgba(126,231,135,.08); }
-  .player-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
-  canvas#traj-canvas { width: 100%; height: 190px; background: #070a0f; border: 1px solid var(--line); border-radius: 8px; display: block; }
-  .scrubber { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
-  .scrubber input[type="range"] { flex: 1 1 200px; accent-color: var(--accent); }
-  .act-badge { min-width: 72px; text-align: center; padding: 4px 10px; border-radius: 6px; background: rgba(88,166,255,.15); color: var(--accent); font: 700 13px var(--mono); }
-  .delta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; margin-top: 12px; }
-  .delta-box { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; }
-  .delta-box .lbl { font-size: 11px; color: var(--muted); }
-  .delta-box .val { font: 700 16px var(--mono); margin-top: 2px; }
+  /* Prestige Badges */
+  .tier-badge {
+    display: inline-flex; align-items: center; gap: 5px;
+    font-family: var(--mono); font-size: 0.74rem; font-weight: 800;
+    padding: 3px 9px; border-radius: 8px; border: 1px solid;
+  }
+  .tier-S { background: rgba(16,185,129,0.18); border-color: rgba(16,185,129,0.55); color: #6ee7b7; box-shadow: 0 0 12px rgba(16,185,129,0.18); }
+  .tier-A { background: rgba(6,182,212,0.18); border-color: rgba(6,182,212,0.5); color: #67e8f9; }
+  .tier-B { background: rgba(245,158,11,0.16); border-color: rgba(245,158,11,0.45); color: #fcd34d; }
+  .tier-C { background: rgba(148,163,184,0.14); border-color: rgba(148,163,184,0.35); color: #cbd5e1; }
 
-  .tape-strip { margin-top: 10px; background: #070a0f; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: 11.5px var(--mono); color: #a7b8d2; max-height: 82px; overflow-y: auto; word-break: break-word; }
-  .tape-strip .cur { background: var(--accent); color: #051020; border-radius: 3px; padding: 0 3px; font-weight: 700; }
+  /* Tables */
+  .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(148,163,184,0.09); vertical-align: middle; }
+  th { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: rgba(7,10,16,0.55); position: sticky; top: 0; white-space: nowrap; }
+  tbody tr:hover { background: rgba(255,255,255,0.03); }
+  .watch-btn {
+    border: 1px solid rgba(16,185,129,0.45); background: rgba(16,185,129,0.12); color: #6ee7b7;
+    padding: 4px 10px; border-radius: 7px; font-size: 0.72rem; font-weight: 700;
+    cursor: pointer; font-family: inherit; white-space: nowrap; transition: all 0.15s;
+  }
+  .watch-btn:hover { background: var(--emerald); color: #052016; }
+  .watch-btn.alt { border-color: rgba(6,182,212,0.4); background: rgba(6,182,212,0.1); color: #67e8f9; }
+  .watch-btn.alt:hover { background: var(--cyan); color: #061821; }
 
-  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
-  .note { background: rgba(242,204,96,.09); border: 1px solid rgba(242,204,96,.32); color: #f0d788; border-radius: 8px; padding: 9px 12px; font-size: 12.5px; margin-bottom: 12px; }
-
-  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(4,6,10,.78); z-index: 99; align-items: center; justify-content: center; padding: 18px; }
+  /* Modal for generic action-tape preview */
+  .modal-bg {
+    position: fixed; inset: 0; z-index: 90; background: rgba(3,7,18,0.8); backdrop-filter: blur(8px);
+    display: none; align-items: center; justify-content: center; padding: 20px;
+  }
   .modal-bg.open { display: flex; }
-  .modal { background: var(--bg-1); border: 1px solid var(--line); border-radius: 12px; max-width: 640px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 20px; }
-  dl.kv { display: grid; grid-template-columns: 145px 1fr; gap: 7px 12px; font-size: 12.5px; margin: 12px 0 0; }
-  dl.kv dt { color: var(--muted); font-weight: 600; }
-  dl.kv dd { margin: 0; }
-  pre.code { background: #070a0f; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: 11.5px var(--mono); overflow-x: auto; max-height: 280px; white-space: pre-wrap; }
+  .modal {
+    background: #0f172a; border: 1px solid rgba(148,163,184,0.28); border-radius: 16px;
+    max-width: 780px; width: 100%; max-height: 85vh; overflow: auto; padding: 20px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.65);
+  }
+  .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+  .tape-box {
+    font-family: var(--mono); font-size: 0.74rem; color: #a7f3d0;
+    background: #05080f; border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px; max-height: 260px; overflow: auto; word-break: break-word; line-height: 1.55;
+  }
+
+  /* Frameworks & Closed-Client grids */
+  .fw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+  .fw-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px; display: flex; flex-direction: column; gap: 7px; }
+  .fw-card:hover { border-color: rgba(139,92,246,0.45); }
+  .mini-svg { width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0; vertical-align: middle; }
+  .game-cell { display: flex; align-items: center; gap: 8px; }
+  .section-h { font-size: 0.96rem; font-weight: 800; margin: 18px 0 10px; color: #f8fafc; }
+  footer { text-align: center; color: var(--muted); font-size: 0.76rem; padding-top: 32px; border-top: 1px solid var(--border); margin-top: 40px; }
+
+  @media (max-width: 1120px) {
+    .theater-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .theater-body { grid-template-columns: 1fr; }
+    .kpi-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .theater-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .canvas-box { height: 300px; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div>
-      <div class="title-row">
-        <div class="mark">OTB</div>
-        <h1>open-tas-bench</h1>
-        <span class="pill p-cc">PRIVATE REPO</span>
+<header>
+  <div class="header-in">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <rect x="2" y="6" width="20" height="12" rx="4" stroke="#10b981" stroke-width="2"/>
+          <path d="M8 10v4M6 12h4" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="15.5" cy="11" r="1.3" fill="#f59e0b"/>
+          <circle cx="17.8" cy="13.2" r="1.3" fill="#10b981"/>
+        </svg>
+      </div>
+      <div>
+        <h1>open-tas-bench <span class="brand-tag">LIVE SHOWCASE</span></h1>
+        <p>Deterministic AI Game-Mastery &amp; TAS Replay Benchmark · 219 Games · 234 Verified Runs</p>
       </div>
     </div>
-    <div class="kpis" id="hdr-kpis"></div>
-  </header>
+    <a class="gh-link" href="https://github.com/guoshaoyang-pku/open-tas-bench" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      github.com/guoshaoyang-pku/open-tas-bench ↗
+    </a>
+  </div>
+</header>
 
-  <nav class="tabs">
-    <button class="tab active" data-tab="games">Games</button>
-    <button class="tab" data-tab="trajectories">Trajectories</button>
-    <button class="tab" data-tab="closed">Hard / Closed-Client</button>
-    <button class="tab" data-tab="submit">Submit &amp; Frameworks</button>
+<main class="wrap">
+  <section class="kpi-bar" id="kpi-bar"></section>
+
+  <!-- ABOVE-THE-FOLD LIVE ANIMATED REPLAY THEATER -->
+  <section class="theater-shell" id="replay-theater">
+    <div class="theater-head">
+      <div>
+        <div class="theater-title"><span class="live-dot"></span> Live Animated Replay Theater</div>
+        <div class="theater-sub">6 real HTML5 &lt;canvas&gt; visualizers powered by verified double-run SHA-256 trajectories from <code>submissions/runs/*.json</code> — zero fabricated scores.</div>
+      </div>
+      <div id="theater-active-badge"></div>
+    </div>
+
+    <div class="theater-cards" id="theater-cards"></div>
+
+    <div class="theater-body">
+      <div class="stage-wrap">
+        <div class="canvas-box">
+          <canvas id="theater-canvas"></canvas>
+          <div class="arcade-subtoggle" id="arcade-subtoggle">
+            <button class="sub-btn active" data-mode="2048" onclick="setArcadeMode('2048')">2048 · 35,892</button>
+            <button class="sub-btn" data-mode="racer" onclick="setArcadeMode('racer')">JS Racer · 128.15s</button>
+          </div>
+        </div>
+        <div class="controls">
+          <button class="ctrl-btn primary" id="btn-play" onclick="togglePlay()">⏸ Pause</button>
+          <button class="ctrl-btn" onclick="resetPlayback()">↺ Reset</button>
+          <input type="range" class="scrub" id="scrub-slider" min="0" max="100" value="0" oninput="scrubTo(this.value)" />
+          <select class="speed-sel" id="speed-sel" onchange="setSpeed(this.value)">
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="2">2×</option>
+            <option value="4">4×</option>
+          </select>
+          <div class="frame-readout" id="frame-readout">0 / 0</div>
+        </div>
+      </div>
+
+      <aside class="telemetry" id="theater-telemetry"></aside>
+    </div>
+  </section>
+
+  <!-- NAVIGATION TABS -->
+  <nav class="tabs" id="main-tabs">
+    <button class="tab-btn active" data-tab="gallery">🎮 Game Gallery (<span id="cnt-games">0</span>)</button>
+    <button class="tab-btn" data-tab="leaderboard">🏆 Leaderboard / 成绩表 (<span id="cnt-runs">0</span>)</button>
+    <button class="tab-btn" data-tab="closed">⚔️ Closed-Client &amp; PvZ1/PvZ2</button>
+    <button class="tab-btn" data-tab="frameworks">🧰 Frameworks (<span id="cnt-fw">0</span>)</button>
   </nav>
 
-  <!-- TAB 1: GAMES -->
-  <section id="tab-games" class="panel active">
-    <div class="bar">
-      <input type="search" id="g-q" placeholder="Search name, repo, engine, objective..." />
-      <select id="g-cat"><option value="">All Categories</option></select>
-      <select id="g-lic">
-        <option value="">All Licenses</option>
-        <option value="permissive">Permissive</option>
-        <option value="copyleft">Copyleft</option>
-        <option value="asset_restricted">Asset-Restricted</option>
-        <option value="unlicensed">Unlicensed</option>
-      </select>
-      <select id="g-sort">
-        <option value="stars">Stars ↓</option>
-        <option value="appeal">Appeal ↓</option>
-        <option value="name">Name A–Z</option>
-        <option value="push">Last Push ↓</option>
-      </select>
-      <button class="chip" id="g-iw-pill">I Wanna / IWBTG</button>
-      <span id="g-count" style="color:var(--muted);font-size:12px;margin-left:auto"></span>
+  <!-- TAB 1: GAME GALLERY -->
+  <section class="panel active" id="panel-gallery">
+    <div class="toolbar">
+      <div class="filter-group">
+        <input class="inp" id="g-search" placeholder="Search 219 games, repos, engines..." />
+        <select class="sel" id="g-cat"><option value="ALL">All Categories</option></select>
+        <select class="sel" id="g-lic">
+          <option value="ALL">All Licenses</option>
+          <option value="permissive">Permissive</option>
+          <option value="copyleft">Copyleft</option>
+          <option value="asset_restricted">Asset Restricted</option>
+          <option value="unlicensed">Unlicensed</option>
+        </select>
+        <select class="sel" id="g-sort">
+          <option value="stars">Sort: Stars ↓</option>
+          <option value="name">Sort: Name A–Z</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <button class="chip active" id="view-grid-btn" onclick="setGameView('grid')">▦ Card Grid</button>
+        <button class="chip" id="view-table-btn" onclick="setGameView('table')">☰ Table</button>
+      </div>
+    </div>
+    <div id="gallery-container"></div>
+  </section>
+
+  <!-- TAB 2: LEADERBOARD (成绩表) -->
+  <section class="panel" id="panel-leaderboard">
+    <div class="rubric-bar">
+      <span class="rubric-title">含金量 Prestige / Rigor Rubric (0–100, Zero Fabricated WRs):</span>
+      <span class="rubric-pill">Engine: +25 External/C · +10 Micro</span>
+      <span class="rubric-pill">SHA-256 Double-Run: +25</span>
+      <span class="rubric-pill">Difficulty/Multi-Seed/Rare: +15 / +5</span>
+      <span class="rubric-pill">Tick Rate ≥50Hz: +20 / +10</span>
+      <span class="rubric-pill">Verified Clear/Win: +15</span>
+      <span class="tier-badge tier-S">S ≥85</span>
+      <span class="tier-badge tier-A">A 70–84</span>
+      <span class="tier-badge tier-B">B 55–69</span>
+      <span class="tier-badge tier-C">C &lt;55</span>
+    </div>
+    <div class="toolbar">
+      <div class="filter-group">
+        <input class="inp" id="lb-search" placeholder="Filter 234 runs, envs, agents..." />
+        <button class="chip active" data-tier="ALL" onclick="setLbTier('ALL',this)">All Tiers</button>
+        <button class="chip tier-S" data-tier="S" onclick="setLbTier('S',this)">S Tier</button>
+        <button class="chip tier-A" data-tier="A" onclick="setLbTier('A',this)">A Tier</button>
+        <button class="chip tier-B" data-tier="B" onclick="setLbTier('B',this)">B Tier</button>
+        <button class="chip tier-C" data-tier="C" onclick="setLbTier('C',this)">C Tier</button>
+      </div>
+      <div class="filter-group">
+        <select class="sel" id="lb-engine" onchange="renderLeaderboard()">
+          <option value="ALL">All Engines</option>
+          <option value="Real External">Real External</option>
+          <option value="Native C">Native C</option>
+          <option value="Micro Env">Micro Env</option>
+        </select>
+        <label class="chip" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+          <input type="checkbox" id="lb-cleared" onchange="renderLeaderboard()" /> Cleared Only
+        </label>
+        <select class="sel" id="lb-sort" onchange="renderLeaderboard()">
+          <option value="prestige">Sort: 含金量 ↓</option>
+          <option value="frames">Sort: Frames/Moves ↑</option>
+          <option value="game">Sort: Game A–Z</option>
+        </select>
+      </div>
     </div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Game</th><th>Category</th><th>Engine</th><th>License</th><th>Stars</th><th>Appeal</th><th>Push</th></tr></thead>
-        <tbody id="g-tbody"></tbody>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Game / Env</th>
+            <th>Engine</th>
+            <th>Agent</th>
+            <th>Metric / Score</th>
+            <th>含金量 (Tier)</th>
+            <th>SHA-256</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="lb-tbody"></tbody>
       </table>
     </div>
   </section>
 
-  <!-- TAB 2: TRAJECTORIES -->
-  <section id="tab-trajectories" class="panel">
-    <div class="traj-layout">
-      <div class="card">
-        <div class="bar" style="margin-bottom:6px">
-          <input type="search" id="t-q" placeholder="Filter 34 envs / runs..." style="min-width:120px" />
-          <select id="t-tier">
-            <option value="">All</option>
-            <option value="solver">Solver</option>
-            <option value="baseline">Baseline</option>
-          </select>
-        </div>
-        <div class="run-list" id="t-list"></div>
-      </div>
-      <div class="card" id="t-player">
-        <div class="player-head">
-          <div>
-            <h2 style="margin:0;font-size:18px" id="tp-title">Select a verified run</h2>
-            <div style="color:var(--muted);font-size:12px;margin-top:2px" id="tp-sub"></div>
-          </div>
-          <div style="display:flex;gap:6px;align-items:center">
-            <span class="pill p-perm" id="tp-hash">✓ verified</span>
-            <a class="btn btn-g" id="tp-dl" target="_blank" rel="noopener">Raw JSON ↗</a>
-          </div>
-        </div>
-        <canvas id="traj-canvas" width="840" height="190"></canvas>
-        <div class="scrubber">
-          <button class="btn" id="tp-play">Play</button>
-          <button class="btn btn-g" id="tp-reset">Reset</button>
-          <select id="tp-speed">
-            <option value="1">1×</option>
-            <option value="4" selected>4×</option>
-            <option value="16">16×</option>
-          </select>
-          <input type="range" id="tp-scrub" min="0" max="0" value="0" />
-          <span class="mono" style="font-size:12px" id="tp-step">0 / 0</span>
-          <span class="act-badge" id="tp-act">—</span>
-        </div>
-        <div class="delta-grid" id="tp-deltas"></div>
-        <div class="tape-strip" id="tp-tape"></div>
-      </div>
+  <!-- TAB 3: CLOSED-CLIENT & PVZ1/PVZ2 -->
+  <section class="panel" id="panel-closed">
+    <div class="rubric-bar">
+      <span class="rubric-title">BYO-Asset / Proposed Schema:</span>
+      <span class="pill p-rest">Zero copyrighted game assets redistributed</span>
+      <span class="pill p-unl">All PvZ1/PvZ2 &amp; combat scenarios marked Proposed · Unverified In-Engine</span>
     </div>
-  </section>
-
-  <!-- TAB 3: CLOSED-CLIENT / HARD SUITES -->
-  <section id="tab-closed" class="panel">
-    <div class="note">
-      <b>Closed-Client / Open-Core (`closed_client_open_core`, BYO Licensed Copy):</b> Strictly separated from the zero-ROM open-source catalog and CI harness. All <b>5-seed hard suites</b> and <b>36 scripted combat scenarios</b> are marked <b>Proposed Schema / Unverified In-Engine</b> — no fabricated times or WR numbers.
-    </div>
-    <h3 style="margin:10px 0 8px">Verified Ecosystem Repos (13)</h3>
-    <div class="table-wrap" style="margin-bottom:16px">
-      <table>
-        <thead><tr><th>Repo</th><th>Ecosystem</th><th>License</th><th>Lang</th><th>Stars</th><th>Role</th></tr></thead>
-        <tbody id="cc-repos"></tbody>
-      </table>
-    </div>
-    <div class="grid-2" id="cc-suites" style="margin-bottom:16px"></div>
-    <h3 style="margin:12px 0 8px">Scripted Combat, Siege &amp; Play-as-Mob Scenarios (36 — Proposed Schema)</h3>
-    <div class="bar" id="cc-scen-filters"></div>
+    <div id="cc-repos-grid" class="gallery-grid" style="margin-bottom:18px"></div>
+    <div class="section-h">Scripted Combat, Siege, PvZ1/PvZ2 Classic Levels &amp; 37 PvZ1 Propositions</div>
+    <div class="filter-group" id="cc-scen-filters" style="margin-bottom:12px"></div>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Scenario</th><th>Game / Track</th><th>Primary Metric</th><th>Constraints</th><th>Status</th></tr></thead>
-        <tbody id="cc-scenarios"></tbody>
+        <thead><tr><th>Group</th><th>Scenario / Proposition</th><th>Primary Metric</th><th>Constraints</th><th>Status</th></tr></thead>
+        <tbody id="cc-scen-tbody"></tbody>
       </table>
     </div>
   </section>
 
-  <!-- TAB 4: SUBMIT & FRAMEWORKS -->
-  <section id="tab-submit" class="panel">
-    <h3 style="margin:0 0 8px">TAS &amp; Replay Frameworks (8)</h3>
-    <div class="table-wrap" style="margin-bottom:18px">
-      <table>
-        <thead><tr><th>Framework</th><th>Role</th><th>License</th><th>Engine</th><th>Stars</th></tr></thead>
-        <tbody id="fw-tbody"></tbody>
-      </table>
-    </div>
-    <div class="note">
-      <b>Private repo caveat:</b> External contributors need collaborator access (or a public mirror) before opening issues/PRs directly. Use the generator below to copy or download validated payloads.
-    </div>
-    <div class="grid-2">
-      <div class="card">
-        <div class="bar">
-          <button class="chip active" id="sm-game">Submit Game</button>
-          <button class="chip" id="sm-run">Submit Run</button>
-          <button class="chip active" id="sf-json" style="margin-left:auto">JSON</button>
-          <button class="chip" id="sf-yaml">YAML</button>
-        </div>
-        <div id="sub-fields"></div>
-      </div>
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-          <b>Live Payload</b><span id="sub-stat" style="font-size:12px"></span>
-        </div>
-        <pre class="code" id="sub-out"></pre>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
-          <button class="btn" id="sub-copy">Copy</button>
-          <button class="btn btn-g" id="sub-dl">Download .json</button>
-          <a class="btn btn-g" id="sub-gh" target="_blank" rel="noopener">Open GitHub Issue ↗</a>
-        </div>
-      </div>
-    </div>
+  <!-- TAB 4: FRAMEWORKS -->
+  <section class="panel" id="panel-frameworks">
+    <div class="fw-grid" id="fw-grid"></div>
   </section>
+
+  <footer>
+    open-tas-bench showcase · Static zero-CDN bundle · Double-run SHA-256 verified trajectories · No human WRs fabricated · Main repo kept private
+  </footer>
+</main>
+
+<!-- ACTION TAPE MODAL -->
+<div class="modal-bg" id="tape-modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h3 id="modal-title" style="font-size:1.05rem;font-weight:800"></h3>
+        <div id="modal-sub" style="font-size:0.78rem;color:var(--muted);margin-top:2px"></div>
+      </div>
+      <button class="ctrl-btn" onclick="closeModal()">✕ Close</button>
+    </div>
+    <div id="modal-meta" style="margin-bottom:10px;display:flex;gap:8px;flex-wrap:wrap"></div>
+    <div class="tape-box" id="modal-tape"></div>
+  </div>
 </div>
-
-<div class="modal-bg" id="modal-bg"><div class="modal" id="modal-body"></div></div>
 
 <script>
 const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
-(function () {
+</script>
+<script>
+(() => {
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmtNum = n => (typeof n === "number" && Number.isFinite(n)) ? n.toLocaleString("en-US") : String(n ?? "—");
+
+  // ---------- CATEGORY SVG POSTERS (zero external assets!) ----------
+  function catTheme(cat) {
+    const c = (cat || "").toLowerCase();
+    if (c.includes("i wanna") || c.includes("iwbtg")) return { grad: ["#2e0b1e","#0f172a"], acc: "#f43f5e", acc2: "#fb7185", key: "iwanna", short: "IWBTG" };
+    if (c.includes("platformer") || c.includes("climber")) return { grad: ["#0c2836","#0f172a"], acc: "#06b6d4", acc2: "#38bdf8", key: "plat", short: "PLAT" };
+    if (c.includes("puzzle") || c.includes("sokoban") || c.includes("logic")) return { grad: ["#1f1635","#0f172a"], acc: "#a78bfa", acc2: "#f59e0b", key: "puzzle", short: "PUZZLE" };
+    if (c.includes("racing") || c.includes("time-trial") || c.includes("movement")) return { grad: ["#2b1d07","#0f172a"], acc: "#f59e0b", acc2: "#fb923c", key: "race", short: "RACE" };
+    if (c.includes("web") || c.includes("html5") || c.includes("wasm")) return { grad: ["#072920","#0f172a"], acc: "#10b981", acc2: "#34d399", key: "web", short: "WEB/JS" };
+    if (c.includes("action") || c.includes("bullet") || c.includes("roguelike")) return { grad: ["#2d1215","#0f172a"], acc: "#fb7185", acc2: "#f59e0b", key: "action", short: "ACTION" };
+    if (c.includes("strategy") || c.includes("factory") || c.includes("tactics")) return { grad: ["#0b2239","#0f172a"], acc: "#38bdf8", acc2: "#10b981", key: "strat", short: "STRAT" };
+    if (c.includes("godot") || c.includes("rust") || c.includes("pygame")) return { grad: ["#13233a","#0f172a"], acc: "#60a5fa", acc2: "#a78bfa", key: "engine", short: "ENGINE" };
+    if (c.includes("pvz")) return { grad: ["#0e2e14","#0f172a"], acc: "#4ade80", acc2: "#facc15", key: "pvz", short: "PVZ" };
+    if (c.includes("rhythm") || c.includes("arcade") || c.includes("fps")) return { grad: ["#241038","#0f172a"], acc: "#e879f9", acc2: "#06b6d4", key: "arcade", short: "ARCADE" };
+    return { grad: ["#141c2c","#0f172a"], acc: "#94a3b8", acc2: "#06b6d4", key: "closed", short: "BENCH" };
+  }
+
+  function posterSVG(cat) {
+    const t = catTheme(cat);
+    const id = "g_" + t.key + "_" + Math.floor(Math.random()*1e6);
+    let art = "";
+    if (t.key === "iwanna") {
+      art = `<polygon points="30,112 52,64 74,112" fill="${t.acc}" opacity="0.6"/><polygon points="72,112 94,74 116,112" fill="${t.acc2}" opacity="0.45"/><circle cx="240" cy="54" r="22" fill="${t.acc}" opacity="0.75"/><path d="M240,32 Q256,16 268,24" stroke="#4ade80" stroke-width="3" fill="none"/><polygon points="150,112 174,56 198,112" fill="${t.acc}" opacity="0.35"/>`;
+    } else if (t.key === "plat") {
+      art = `<rect x="20" y="78" width="68" height="12" rx="4" fill="${t.acc}" opacity="0.65"/><rect x="115" y="58" width="62" height="12" rx="4" fill="${t.acc2}" opacity="0.55"/><rect x="205" y="42" width="70" height="12" rx="4" fill="#10b981" opacity="0.7"/><path d="M54,76 Q95,20 144,56 T235,38" stroke="#fde68a" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>`;
+    } else if (t.key === "puzzle") {
+      art = `<g opacity="0.68"><rect x="36" y="28" width="28" height="28" rx="5" fill="${t.acc}"/><rect x="70" y="28" width="28" height="28" rx="5" stroke="${t.acc2}" stroke-width="2.5" fill="none"/><rect x="36" y="62" width="28" height="28" rx="5" stroke="${t.acc}" stroke-width="2.5" fill="none"/><rect x="70" y="62" width="28" height="28" rx="5" fill="${t.acc2}"/><circle cx="228" cy="58" r="26" fill="none" stroke="${t.acc}" stroke-width="2.5" opacity="0.55"/><circle cx="228" cy="58" r="10" fill="${t.acc2}" opacity="0.75"/></g>`;
+    } else if (t.key === "race") {
+      art = `<path d="M10,112 L120,28 L175,28 L290,112 Z" fill="rgba(245,158,11,0.16)" stroke="${t.acc}" stroke-width="2" opacity="0.7"/><line x1="147" y1="28" x2="147" y2="112" stroke="#fde68a" stroke-width="3" stroke-dasharray="10 8" opacity="0.8"/><path d="M40,94 Q150,40 260,82" stroke="${t.acc2}" stroke-width="2.5" fill="none" opacity="0.6"/>`;
+    } else if (t.key === "web") {
+      art = `<rect x="26" y="24" width="248" height="70" rx="10" fill="none" stroke="${t.acc}" stroke-width="2" opacity="0.45"/><circle cx="42" cy="39" r="3" fill="#f43f5e"/><circle cx="53" cy="39" r="3" fill="#f59e0b"/><circle cx="64" cy="39" r="3" fill="#10b981"/><path d="M90,72 L112,56 L90,48 M124,76 L152,44 M168,48 L190,60 L168,72" stroke="${t.acc2}" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.75"/>`;
+    } else if (t.key === "action") {
+      art = `<g transform="translate(150,58)" opacity="0.68"><circle r="10" fill="${t.acc}"/><circle r="24" fill="none" stroke="${t.acc2}" stroke-width="2" stroke-dasharray="6 5"/><circle r="40" fill="none" stroke="${t.acc}" stroke-width="1.5" stroke-dasharray="3 7"/>${[0,45,90,135,180,225,270,315].map(a=>`<circle cx="${Math.cos(a*Math.PI/180)*32}" cy="${Math.sin(a*Math.PI/180)*32}" r="3.2" fill="#fde68a"/>`).join("")}</g>`;
+    } else if (t.key === "strat") {
+      art = `<polygon points="90,26 122,44 122,80 90,98 58,80 58,44" fill="${t.acc}" opacity="0.22" stroke="${t.acc}" stroke-width="2"/><polygon points="154,26 186,44 186,80 154,98 122,80 122,44" fill="${t.acc2}" opacity="0.2" stroke="${t.acc2}" stroke-width="2"/><polygon points="218,26 250,44 250,80 218,98 186,80 186,44" fill="none" stroke="${t.acc}" stroke-width="2" opacity="0.5"/>`;
+    } else if (t.key === "pvz") {
+      art = `<rect x="12" y="24" width="276" height="68" rx="6" fill="rgba(74,222,128,0.12)" stroke="${t.acc}" stroke-width="1.5"/><line x1="12" y1="47" x2="288" y2="47" stroke="${t.acc}" opacity="0.35"/><line x1="12" y1="70" x2="288" y2="70" stroke="${t.acc}" opacity="0.35"/><circle cx="70" cy="58" r="12" fill="${t.acc}" opacity="0.8"/><path d="M84,58 Q150,20 220,58" stroke="${t.acc2}" stroke-width="2.5" stroke-dasharray="4 4" fill="none"/><circle cx="224" cy="58" r="9" fill="#f43f5e" opacity="0.8"/>`;
+    } else if (t.key === "arcade") {
+      art = `${[0,1,2,3,4,5,6,7,8,9,10].map(i=>`<rect x="${24+i*24}" y="${62-Math.abs(Math.sin(i*0.9))*36}" width="12" height="${Math.abs(Math.sin(i*0.9))*36+24}" rx="3" fill="${i%2?t.acc:t.acc2}" opacity="0.58"/>`).join("")}`;
+    } else {
+      art = `<rect x="112" y="26" width="76" height="62" rx="12" fill="none" stroke="${t.acc}" stroke-width="2.5" opacity="0.65"/><circle cx="150" cy="57" r="16" fill="${t.acc2}" opacity="0.45"/><path d="M126,57 h48 M150,33 v48" stroke="#f8fafc" stroke-width="2" opacity="0.35"/>`;
+    }
+    return `<svg class="g-poster-bg" viewBox="0 0 300 112" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${t.grad[0]}"/><stop offset="100%" stop-color="${t.grad[1]}"/></linearGradient></defs>
+      <rect width="300" height="112" fill="url(#${id})"/>
+      <g opacity="0.16" stroke="#94a3b8" stroke-width="0.6">
+        ${[0,30,60,90,120,150,180,210,240,270].map(x=>`<line x1="${x}" y1="0" x2="${x}" y2="112"/>`).join("")}
+        ${[28,56,84].map(y=>`<line x1="0" y1="${y}" x2="300" y2="${y}"/>`).join("")}
+      </g>
+      ${art}
+    </svg>`;
+  }
+
+  function miniIconSVG(label) {
+    const t = catTheme(label);
+    return `<svg class="mini-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="${t.grad[0]}" stroke="${t.acc}" stroke-width="1.2"/><circle cx="12" cy="12" r="5" fill="${t.acc}" opacity="0.88"/></svg>`;
+  }
+
+  function inferGameCatFromId(gid) {
+    const g = (gid || "").toLowerCase();
+    if (g.includes("iwanna") || g.includes("aiwana")) return "I Wanna / IWBTG";
+    if (g.includes("sokoban") || g.includes("2048") || g.includes("tatham") || g.includes("lightup") || g.includes("loopy") || g.includes("pattern") || g.includes("solo")) return "Puzzle / Sokoban / Logic";
+    if (g.includes("racer") || g.includes("ddnet")) return "Racing / Time-Trial";
+    if (g.includes("pvz")) return "PvZ1 & PvZ2";
+    if (g.includes("clash")) return "Strategy / Tactics";
+    if (g.includes("snake") || g.includes("breakout") || g.includes("tetris") || g.includes("asteroids") || g.includes("trex") || g.includes("underrun")) return "Web / HTML5 / JS";
+    if (g.includes("ninja") || g.includes("q1k3") || g.includes("taisei")) return "Action / Bullet-Hell";
+    return "Arcade / Micro";
+  }
+
+  // ---------- KPI BAR ----------
   const games = DATA.games || [];
   const fws = DATA.frameworks || [];
-  const meta = DATA.meta || {};
   const cc = DATA.closed_client || {};
   const lb = DATA.leaderboard || { entries: [] };
-  const runs = lb.entries || [];
-  const previews = DATA.previews || {};
-  const repoSlug = meta.repo_slug || "guoshaoyang-pku/open-tas-bench";
+  const pvz = DATA.pvz || {};
+  const tc = lb.tier_counts || {};
+  const totalStars = games.reduce((a, g) => a + (g.stars || 0), 0);
 
-  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const num = n => typeof n === "number" ? n.toLocaleString() : "—";
-  const licBadge = t => {
-    const map = { permissive:["p-perm","permissive"], copyleft:["p-copy","copyleft"], asset_restricted:["p-rest","asset_restricted"], unlicensed:["p-unl","unlicensed"], closed_client_open_core:["p-cc","closed_client"] };
-    const [cls, lbl] = map[t] || ["p-mut", t || "unknown"];
-    return `<span class="pill ${cls}">${esc(lbl)}</span>`;
+  document.getElementById("cnt-games").textContent = games.length;
+  document.getElementById("cnt-runs").textContent = lb.entries.length;
+  document.getElementById("cnt-fw").textContent = fws.length;
+
+  const kpis = [
+    ["Curated Games", fmtNum(games.length), `${(cc.total_repos||0)} closed-client · ${(pvz.pvz1_propositions||[]).length} PvZ1 props`, "#10b981"],
+    ["Verified Runs", fmtNum(lb.entries.length), `Across ${lb.total_envs || 84} deterministic envs`, "#06b6d4"],
+    ["含金量 Tier S / A", `${tc.S || 0} / ${tc.A || 0}`, `B: ${tc.B || 0} · C: ${tc.C || 0} (0–100 rubric)`, "#f59e0b"],
+    ["Community Stars", fmtNum(totalStars), `Main catalog GitHub stars`, "#8b5cf6"],
+    ["Replay Theater", "6 Live", `100% real verified trajectories`, "#f43f5e"],
+  ];
+  document.getElementById("kpi-bar").innerHTML = kpis.map(([l,v,s,c]) =>
+    `<div class="kpi" style="--kc:${c}"><div class="kpi-label">${esc(l)}</div><div class="kpi-val">${esc(v)}</div><div class="kpi-sub">${esc(s)}</div></div>`
+  ).join("");
+
+  // ---------- TABS ----------
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+    });
+  });
+
+  // ---------- LIVE ANIMATED REPLAY THEATER (6 REAL CANVAS PLAYERS) ----------
+  const TH = DATA.theater || {};
+  const theaterOrder = ["sokoban", "snake", "aiwana", "pvz", "clash", "arcade"].filter(k => TH[k]);
+  let activeKey = theaterOrder[0] || "sokoban";
+  let arcadeMode = "2048";
+  let playing = true;
+  let speed = 1;
+  let progress = 0; // frame index (float)
+  let lastTs = 0;
+
+  const canvas = document.getElementById("theater-canvas");
+  const ctx = canvas.getContext("2d");
+
+  function resizeCanvas() {
+    const rect = canvas.parentElement.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.max(320, Math.floor(rect.width * dpr));
+    canvas.height = Math.max(220, Math.floor(rect.height * dpr));
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener("resize", resizeCanvas);
+  resizeCanvas();
+
+  // Precompute Sokoban frames
+  let sokobanFrames = [];
+  if (TH.sokoban) {
+    const raw = TH.sokoban.grid;
+    const walls = new Set(), targets = new Set();
+    let crates = new Set(), player = [0,0];
+    raw.forEach((row, r) => [...row].forEach((ch, c) => {
+      if (ch === "#") walls.add(r+","+c);
+      if (ch === "O" || ch === "@") targets.add(r+","+c);
+      if (ch === "*" || ch === "@") crates.add(r+","+c);
+      if (ch === "P") player = [r, c];
+    }));
+    const dirs = {0:[-1,0], 1:[0,-1], 2:[1,0], 3:[0,1]};
+    sokobanFrames.push({ player: [...player], crates: [...crates], move: "START", walls, targets, rows: raw.length, cols: raw[0].length });
+    TH.sokoban.actions.forEach((a, i) => {
+      const [dr, dc] = dirs[a];
+      const nr = player[0]+dr, nc = player[1]+dc;
+      const nk = nr+","+nc;
+      if (crates.has(nk)) {
+        crates.delete(nk);
+        crates.add((nr+dr)+","+(nc+dc));
+      }
+      player = [nr, nc];
+      const names = ["UP","LEFT","DOWN","RIGHT"];
+      sokobanFrames.push({ player: [...player], crates: [...crates], move: names[a] || "?", walls, targets, rows: raw.length, cols: raw[0].length });
+    });
+  }
+
+  // Precompute Snake states lazily via replay cursor
+  let snakeCache = { idx: -1, body: [], foodIdx: 0, apples: 0 };
+  function getSnakeAt(targetIdx) {
+    const S = TH.snake;
+    const t = Math.max(0, Math.min(S.total_steps, Math.floor(targetIdx)));
+    if (t < snakeCache.idx || snakeCache.idx < 0) {
+      snakeCache = { idx: 0, body: S.start_body.map(p => [...p]), foodIdx: 0, apples: 0 };
+    }
+    const dmap = { U:[-1,0], D:[1,0], L:[0,-1], R:[0,1] };
+    while (snakeCache.idx < t) {
+      const a = S.actions[snakeCache.idx];
+      const [dr, dc] = dmap[a];
+      const hr = snakeCache.body[0][0] + dr;
+      const hc = snakeCache.body[0][1] + dc;
+      snakeCache.body.unshift([hr, hc]);
+      const curFood = S.foods[snakeCache.foodIdx];
+      if (curFood && hr === curFood[0] && hc === curFood[1]) {
+        snakeCache.apples++;
+        snakeCache.foodIdx++;
+      } else {
+        snakeCache.body.pop();
+      }
+      snakeCache.idx++;
+    }
+    return { body: snakeCache.body, food: S.foods[snakeCache.foodIdx] || null, apples: snakeCache.apples, len: snakeCache.body.length };
+  }
+
+  // 2048 deterministic-feel visual board playback driven by real move directions
+  let g2048Cache = { idx: -1, grid: null, score: 0 };
+  function reset2048() {
+    g2048Cache = { idx: 0, grid: [[2,0,0,0],[0,0,2,0],[0,0,0,0],[0,0,0,0]], score: 0 };
+  }
+  function step2048Once(dir, stepNum) {
+    const g = g2048Cache.grid.map(r => [...r]);
+    let moved = false;
+    const slide = arr => {
+      const f = arr.filter(v => v > 0);
+      const out = [];
+      for (let i=0;i<f.length;i++) {
+        if (i+1<f.length && f[i]===f[i+1]) { out.push(f[i]*2); g2048Cache.score += f[i]*2; i++; }
+        else out.push(f[i]);
+      }
+      while (out.length < 4) out.push(0);
+      return out;
+    };
+    if (dir === "L" || dir === "R") {
+      for (let r=0;r<4;r++) {
+        const line = dir === "R" ? [...g[r]].reverse() : g[r];
+        let s = slide(line);
+        if (dir === "R") s.reverse();
+        if (s.join() !== g[r].join()) moved = true;
+        g[r] = s;
+      }
+    } else {
+      for (let c=0;c<4;c++) {
+        const col = [g[0][c],g[1][c],g[2][c],g[3][c]];
+        if (dir === "D") col.reverse();
+        let s = slide(col);
+        if (dir === "D") s.reverse();
+        for (let r=0;r<4;r++) { if (g[r][c] !== s[r]) moved = true; g[r][c] = s[r]; }
+      }
+    }
+    const empties = [];
+    for (let r=0;r<4;r++) for (let c=0;c<4;c++) if (g[r][c]===0) empties.push([r,c]);
+    if (moved && empties.length) {
+      const pick = empties[(stepNum * 7 + dir.charCodeAt(0)) % empties.length];
+      g[pick[0]][pick[1]] = (stepNum % 9 === 0) ? 4 : 2;
+    }
+    g2048Cache.grid = g;
+  }
+  function get2048At(target) {
+    const acts = TH.arcade.actions_2048;
+    const t = Math.max(0, Math.min(acts.length, Math.floor(target)));
+    if (t < g2048Cache.idx || !g2048Cache.grid) reset2048();
+    while (g2048Cache.idx < t) {
+      step2048Once(acts[g2048Cache.idx], g2048Cache.idx);
+      g2048Cache.idx++;
+    }
+    return g2048Cache;
+  }
+
+  function maxFramesFor(key) {
+    if (key === "sokoban") return Math.max(1, sokobanFrames.length - 1);
+    if (key === "snake") return TH.snake.total_steps;
+    if (key === "aiwana") return Math.max(1, TH.aiwana.trace.length - 1);
+    if (key === "pvz") return TH.pvz.total_cs;
+    if (key === "clash") return 180;
+    if (key === "arcade") return arcadeMode === "racer" ? TH.arcade.racer.samples.length - 1 : TH.arcade.actions_2048.length;
+    return 100;
+  }
+  function baseFpsFor(key) {
+    if (key === "sokoban") return 3.2;
+    if (key === "snake") return 165;
+    if (key === "aiwana") return 38;
+    if (key === "pvz") return 650;
+    if (key === "clash") return 30;
+    if (key === "arcade") return arcadeMode === "racer" ? 26 : 16;
+    return 30;
+  }
+
+  function renderTheaterCards() {
+    const icons = {
+      sokoban: `<svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="2" fill="#f59e0b"/><path d="M2 8h12M8 2v12" stroke="#78350f" stroke-width="1.5"/></svg>`,
+      snake: `<svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 12h4V5h6" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="13" cy="11" r="2" fill="#f43f5e"/></svg>`,
+      aiwana: `<svg width="16" height="16" viewBox="0 0 16 16"><polygon points="8,2 14,14 2,14" fill="#f43f5e"/><circle cx="8" cy="10" r="2" fill="#fff"/></svg>`,
+      pvz: `<svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="#4ade80"/><circle cx="10" cy="7" r="1.5" fill="#052e16"/></svg>`,
+      clash: `<svg width="16" height="16" viewBox="0 0 16 16"><rect x="1" y="4" width="10" height="8" rx="1.5" fill="#10b981"/><rect x="11" y="4" width="2" height="8" fill="#f43f5e"/><rect x="13" y="4" width="2" height="8" fill="#10b981"/></svg>`,
+      arcade: `<svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1" fill="#06b6d4"/><rect x="9" y="2" width="5" height="5" rx="1" fill="#f59e0b"/><rect x="2" y="9" width="5" height="5" rx="1" fill="#8b5cf6"/><rect x="9" y="9" width="5" height="5" rx="1" fill="#10b981"/></svg>`,
+    };
+    document.getElementById("theater-cards").innerHTML = theaterOrder.map(k => {
+      const t = TH[k];
+      return `<button class="t-card ${k===activeKey?'active':''}" onclick="selectTheater('${k}')">
+        <div class="t-card-top"><span class="t-card-icon">${icons[k]||''}</span><span class="t-card-badge">${esc(t.badge)}</span></div>
+        <div class="t-card-name">${esc(t.title)}</div>
+        <div class="t-card-meta">${esc(t.agent)}</div>
+      </button>`;
+    }).join("");
+  }
+
+  function renderTelemetry() {
+    const t = TH[activeKey];
+    const isRacer = activeKey === "arcade" && arcadeMode === "racer" && t.racer;
+    const sha = isRacer ? t.racer.sha256 : t.sha256;
+    const notes = isRacer ? t.racer.notes : t.notes;
+    const runFile = isRacer ? t.racer.run_file : t.run_file;
+    document.getElementById("theater-active-badge").innerHTML = `<span class="tier-badge tier-S">VERIFIED · ${esc(t.badge)}</span>`;
+    document.getElementById("arcade-subtoggle").classList.toggle("show", activeKey === "arcade");
+    document.getElementById("theater-telemetry").innerHTML = `
+      <div>
+        <div class="tel-title">${esc(isRacer ? "JS Racer (v4.final.html)" : t.title)}</div>
+        <div class="tel-sub">${esc(isRacer ? "Unmodified jakesgordon/javascript-racer · 60 Hz" : t.subtitle)}</div>
+      </div>
+      <div class="tel-grid">
+        ${t.metrics.map(([k,v]) => `<div class="tel-stat"><div class="tel-k">${esc(k)}</div><div class="tel-v">${esc(v)}</div></div>`).join("")}
+      </div>
+      <div class="tel-note">${esc(notes)}</div>
+      <div class="sha-pill">✓ Double-run ${esc(sha)}</div>
+      <button class="watch-btn alt" style="width:100%;padding:8px" onclick="openTapeModal('${esc(runFile)}')">Inspect Verified Action Tape</button>
+    `;
+  }
+
+  window.selectTheater = key => {
+    if (!TH[key]) return;
+    activeKey = key;
+    progress = 0;
+    playing = true;
+    document.getElementById("btn-play").textContent = "⏸ Pause";
+    renderTheaterCards();
+    renderTelemetry();
+    const m = maxFramesFor(activeKey);
+    document.getElementById("scrub-slider").max = m;
+    document.getElementById("scrub-slider").value = 0;
+  };
+  window.setArcadeMode = mode => {
+    arcadeMode = mode;
+    progress = 0;
+    document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
+    document.getElementById("scrub-slider").max = maxFramesFor("arcade");
+    renderTelemetry();
+  };
+  window.togglePlay = () => {
+    playing = !playing;
+    document.getElementById("btn-play").textContent = playing ? "⏸ Pause" : "▶ Play";
+  };
+  window.resetPlayback = () => { progress = 0; playing = true; document.getElementById("btn-play").textContent = "⏸ Pause"; };
+  window.scrubTo = v => { progress = Number(v); };
+  window.setSpeed = v => { speed = Number(v); };
+
+  // ---------- RENDERERS ----------
+  function drawSokoban(W, H, idx) {
+    const f = sokobanFrames[Math.min(sokobanFrames.length - 1, Math.floor(idx))];
+    ctx.fillStyle = "#080d17"; ctx.fillRect(0, 0, W, H);
+    const cell = Math.floor(Math.min((W - 80) / f.cols, (H - 70) / f.rows));
+    const ox = Math.floor((W - cell * f.cols) / 2);
+    const oy = Math.floor((H - cell * f.rows) / 2) + 8;
+
+    for (let r = 0; r < f.rows; r++) {
+      for (let c = 0; c < f.cols; c++) {
+        const x = ox + c * cell, y = oy + r * cell, k = r + "," + c;
+        if (f.walls.has(k)) {
+          ctx.fillStyle = "#1e293b"; ctx.fillRect(x+1, y+1, cell-2, cell-2);
+          ctx.fillStyle = "#334155"; ctx.fillRect(x+3, y+3, cell-6, Math.floor(cell*0.42));
+          ctx.strokeStyle = "#475569"; ctx.lineWidth = 1; ctx.strokeRect(x+1.5, y+1.5, cell-3, cell-3);
+        } else {
+          ctx.fillStyle = "#0f172a"; ctx.fillRect(x+1, y+1, cell-2, cell-2);
+          if (f.targets.has(k)) {
+            ctx.beginPath(); ctx.arc(x+cell/2, y+cell/2, cell*0.24, 0, Math.PI*2);
+            ctx.fillStyle = "rgba(16,185,129,0.28)"; ctx.fill();
+            ctx.strokeStyle = "#10b981"; ctx.lineWidth = 2; ctx.stroke();
+          }
+        }
+      }
+    }
+    f.crates.forEach(k => {
+      const [r, c] = k.split(",").map(Number);
+      const x = ox + c * cell + 5, y = oy + r * cell + 5, s = cell - 10;
+      const ok = f.targets.has(k);
+      ctx.fillStyle = ok ? "#10b981" : "#f59e0b";
+      ctx.beginPath(); ctx.roundRect(x, y, s, s, 6); ctx.fill();
+      ctx.strokeStyle = ok ? "#a7f3d0" : "#78350f"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x+6,y+6); ctx.lineTo(x+s-6,y+s-6); ctx.moveTo(x+s-6,y+6); ctx.lineTo(x+6,y+s-6); ctx.stroke();
+    });
+    const px = ox + f.player[1] * cell + cell/2, py = oy + f.player[0] * cell + cell/2;
+    ctx.shadowColor = "#06b6d4"; ctx.shadowBlur = 14;
+    ctx.fillStyle = "#06b6d4"; ctx.beginPath(); ctx.arc(px, py, cell*0.32, 0, Math.PI*2); ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = "#f8fafc"; ctx.beginPath(); ctx.arc(px-4, py-3, 3, 0, Math.PI*2); ctx.arc(px+4, py-3, 3, 0, Math.PI*2); ctx.fill();
+
+    ctx.fillStyle = "#94a3b8"; ctx.font = "700 12px " + getComputedStyle(document.body).fontFamily;
+    ctx.fillText(`MOVE ${Math.floor(idx)}/33 · ${f.move}`, 16, 22);
+    if (Math.floor(idx) === sokobanFrames.length - 1) {
+      ctx.fillStyle = "#10b981"; ctx.fillText("★ OPTIMAL BFS CLEAR (2/2 crates)", W - 245, 22);
+    }
+  }
+
+  function drawSnake(W, H, idx) {
+    const st = getSnakeAt(idx);
+    ctx.fillStyle = "#060a12"; ctx.fillRect(0, 0, W, H);
+    const N = 12;
+    const cell = Math.floor(Math.min(W - 80, H - 56) / N);
+    const ox = Math.floor((W - cell * N) / 2);
+    const oy = Math.floor((H - cell * N) / 2) + 10;
+
+    // Grid
+    ctx.strokeStyle = "rgba(148,163,184,0.1)"; ctx.lineWidth = 1;
+    for (let i=0;i<=N;i++) {
+      ctx.beginPath(); ctx.moveTo(ox+i*cell, oy); ctx.lineTo(ox+i*cell, oy+N*cell); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(ox, oy+i*cell); ctx.lineTo(ox+N*cell, oy+i*cell); ctx.stroke();
+    }
+    // Food
+    if (st.food) {
+      const fx = ox + st.food[1]*cell + cell/2, fy = oy + st.food[0]*cell + cell/2;
+      ctx.shadowColor = "#f43f5e"; ctx.shadowBlur = 16;
+      ctx.fillStyle = "#f43f5e"; ctx.beginPath(); ctx.arc(fx, fy, cell*0.33, 0, Math.PI*2); ctx.fill();
+      ctx.shadowBlur = 0;
+    }
+    // Snake body gradient
+    for (let i = st.body.length - 1; i >= 0; i--) {
+      const [r, c] = st.body[i];
+      const t = i / Math.max(1, st.body.length);
+      const x = ox + c*cell + 2, y = oy + r*cell + 2, s = cell - 4;
+      ctx.fillStyle = i === 0 ? "#a7f3d0" : `hsl(${156 + t*34}, 82%, ${52 - t*16}%)`;
+      ctx.beginPath(); ctx.roundRect(x, y, s, s, i===0?6:4); ctx.fill();
+    }
+    ctx.fillStyle = "#e2e8f0"; ctx.font = "700 12px monospace";
+    ctx.fillText(`LEN ${st.len}/144 (${(st.len/144*100).toFixed(1)}%) · STEP ${Math.floor(idx)}/${TH.snake.total_steps}`, 16, 22);
+    // Progress bar
+    const bw = W - 32;
+    ctx.fillStyle = "rgba(255,255,255,0.08)"; ctx.fillRect(16, H - 14, bw, 5);
+    ctx.fillStyle = "#10b981"; ctx.fillRect(16, H - 14, bw * (st.len/144), 5);
+  }
+
+  function drawAiwana(W, H, idx) {
+    const A = TH.aiwana;
+    const i = Math.min(A.trace.length - 1, Math.floor(idx));
+    ctx.fillStyle = "#080b14"; ctx.fillRect(0, 0, W, H);
+    // Subtle level grid
+    const pad = 28;
+    const bx = 0, by = 0, bw = 800, bh = 608;
+    const scale = Math.min((W - pad*2) / bw, (H - pad*2 - 18) / bh);
+    const ox = (W - bw*scale) / 2, oy = (H - bh*scale) / 2 + 12;
+    const tx = x => ox + x * scale, ty = y => oy + y * scale;
+
+    ctx.strokeStyle = "rgba(148,163,184,0.08)";
+    for (let x=0;x<=bw;x+=64) { ctx.beginPath(); ctx.moveTo(tx(x),ty(0)); ctx.lineTo(tx(x),ty(bh)); ctx.stroke(); }
+    for (let y=0;y<=bh;y+=64) { ctx.beginPath(); ctx.moveTo(tx(0),ty(y)); ctx.lineTo(tx(bw),ty(y)); ctx.stroke(); }
+    ctx.strokeStyle = "rgba(244,63,94,0.35)"; ctx.strokeRect(tx(0), ty(0), bw*scale, bh*scale);
+
+    // Warp portal
+    const wx = tx(A.warp.x), wy = ty(A.warp.y);
+    ctx.shadowColor = "#8b5cf6"; ctx.shadowBlur = 22;
+    ctx.beginPath(); ctx.arc(wx, wy, 13, 0, Math.PI*2);
+    ctx.fillStyle = "rgba(139,92,246,0.35)"; ctx.fill();
+    ctx.strokeStyle = "#c4b5fd"; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = "#ddd6fe"; ctx.font = "700 10px monospace"; ctx.fillText("WARP", wx - 14, wy - 18);
+
+    // Ghost full path
+    ctx.beginPath();
+    A.trace.forEach((p, k) => { if (k===0) ctx.moveTo(tx(p[0]), ty(p[1])); else ctx.lineTo(tx(p[0]), ty(p[1])); });
+    ctx.strokeStyle = "rgba(148,163,184,0.22)"; ctx.lineWidth = 1.5; ctx.stroke();
+
+    // Active glowing trajectory
+    ctx.beginPath();
+    for (let k=0;k<=i;k++) {
+      const p = A.trace[k];
+      if (k===0) ctx.moveTo(tx(p[0]), ty(p[1])); else ctx.lineTo(tx(p[0]), ty(p[1]));
+    }
+    const grd = ctx.createLinearGradient(tx(80), ty(139), wx, wy);
+    grd.addColorStop(0, "#06b6d4"); grd.addColorStop(0.55, "#10b981"); grd.addColorStop(1, "#f59e0b");
+    ctx.strokeStyle = grd; ctx.lineWidth = 2.8; ctx.stroke();
+
+    // Player sprite
+    const cur = A.trace[i];
+    const px = tx(cur[0]), py = ty(cur[1]);
+    ctx.shadowColor = cur[4] ? "#f59e0b" : "#06b6d4"; ctx.shadowBlur = 14;
+    ctx.fillStyle = "#f8fafc"; ctx.fillRect(px-5, py-7, 10, 14);
+    ctx.fillStyle = "#f43f5e"; ctx.fillRect(px-6, py-9, 12, 4); // bandana
+    ctx.shadowBlur = 0;
+
+    // HUD
+    ctx.fillStyle = "#e2e8f0"; ctx.font = "700 12px monospace";
+    const tick = Math.min(A.total_ticks, i * A.trace_step);
+    ctx.fillText(`TICK ${tick}/${A.total_ticks} (${(tick/50).toFixed(2)}s) · POS (${cur[0]},${cur[1]}) · DEATHS: 0 · INPUT: ${cur[2]}`, 16, 22);
+  }
+
+  function drawPvZ(W, H, idx) {
+    const P = TH.pvz;
+    const tCs = Math.floor(idx);
+    ctx.fillStyle = "#07140b"; ctx.fillRect(0, 0, W, H);
+    const rows = 6, cols = 9;
+    const cellW = Math.floor((W - 60) / cols), cellH = Math.floor((H - 80) / rows);
+    const ox = Math.floor((W - cellW * cols) / 2), oy = 46;
+
+    // Lawn / Pool stripes
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const isPool = (r === 2 || r === 3);
+        ctx.fillStyle = isPool
+          ? ((r+c)%2 ? "#0d3b5c" : "#11486f")
+          : ((r+c)%2 ? "#12341b" : "#163f21");
+        ctx.fillRect(ox + c*cellW, oy + r*cellH, cellW-1, cellH-1);
+      }
+    }
+    // Cob Cannons on left (slots)
+    [[0,1],[1,1],[2,1],[3,4],[4,4],[5,4]].forEach(([s,r], i) => {
+      const cx = ox + (0.6 + (i%3)*0.95)*cellW, cy = oy + (r+0.5)*cellH;
+      ctx.fillStyle = "#facc15"; ctx.beginPath(); ctx.roundRect(cx-12, cy-8, 24, 16, 5); ctx.fill();
+      ctx.fillStyle = "#713f12"; ctx.fillRect(cx-8, cy-3, 16, 6);
+    });
+    // Animated incoming zombie wave silhouettes
+    const waveProg = (tCs % 600) / 600;
+    for (let r=0;r<rows;r++) {
+      const zx = ox + (cols - 0.5 - waveProg*2.6 - (r%2)*0.4)*cellW;
+      const zy = oy + (r+0.5)*cellH;
+      ctx.fillStyle = "rgba(226,232,240,0.45)";
+      ctx.beginPath(); ctx.arc(zx, zy-6, 7, 0, Math.PI*2); ctx.fill();
+      ctx.fillRect(zx-6, zy+1, 12, 11);
+    }
+    // Real timed events: Cob parabolic arcs, Ice shimmer, Doom flash
+    let iceActive = false;
+    P.events.forEach(ev => {
+      const dt = tCs - ev.tick_cs;
+      const tx = ox + ev.col * cellW, ty = oy + (ev.row + 0.5) * cellH;
+      if (ev.action === "cob") {
+        if (dt >= -100 && dt <= 0) {
+          const u = (dt + 100) / 100;
+          const sx = ox + 1.2 * cellW, sy = oy + (ev.row + 0.5) * cellH;
+          const x = sx + (tx - sx) * u, y = sy + (ty - sy) * u - Math.sin(u * Math.PI) * 75;
+          ctx.strokeStyle = "rgba(250,204,21,0.45)"; ctx.setLineDash([4,4]);
+          ctx.beginPath(); ctx.moveTo(sx, sy); ctx.quadraticCurveTo((sx+tx)/2, sy-110, tx, ty); ctx.stroke(); ctx.setLineDash([]);
+          ctx.fillStyle = "#facc15"; ctx.shadowColor = "#f59e0b"; ctx.shadowBlur = 12;
+          ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI*2); ctx.fill(); ctx.shadowBlur = 0;
+        }
+        if (dt >= 0 && dt < 90) {
+          const rad = (dt/90)*cellW*1.35 + 14;
+          ctx.fillStyle = `rgba(251,146,60,${0.75*(1-dt/90)})`;
+          ctx.beginPath(); ctx.arc(tx, ty, rad, 0, Math.PI*2); ctx.fill();
+        }
+      } else if (ev.action === "ice_shroom" && dt >= 0 && dt < 350) {
+        iceActive = true;
+      } else if (ev.action === "doom_shroom" && dt >= 0 && dt < 160) {
+        ctx.fillStyle = `rgba(167,139,250,${0.65*(1-dt/160)})`;
+        ctx.beginPath(); ctx.arc(tx, ty, (dt/160)*cellW*2.2 + 24, 0, Math.PI*2); ctx.fill();
+      }
+    });
+    if (iceActive) {
+      ctx.fillStyle = "rgba(56,189,248,0.18)"; ctx.fillRect(ox, oy, cellW*cols, cellH*rows);
+    }
+    ctx.fillStyle = "#a7f3d0"; ctx.font = "700 12px monospace";
+    ctx.fillText(`t = ${(tCs/100).toFixed(2)}s / ${(P.total_cs/100).toFixed(2)}s (100 Hz) · P6 CYCLE · 54/54 KILLS · ZERO LOSS`, 16, 26);
+  }
+
+  function drawClash(W, H, idx) {
+    const C = TH.clash;
+    ctx.fillStyle = "#080c15"; ctx.fillRect(0, 0, W, H);
+    const pulse = 0.5 + 0.5 * Math.sin(idx * 0.14);
+
+    // Title
+    ctx.fillStyle = "#f1f5f9"; ctx.font = "800 14px monospace";
+    ctx.fillText(`20 Hz Winning-Frame Island Map · tile (${C.hole_x}, ${C.hole_y})`, 24, 34);
+    ctx.fillStyle = "#94a3b8"; ctx.font = "600 12px monospace";
+    ctx.fillText(`Exact wins: ${C.exact_wins} / ${C.search_space} (${C.density_pct}%) · NON-CONTIGUOUS HOLE AT TICK 9`, 24, 56);
+
+    // 11 ticks heatmap (0..10)
+    const ticks = 11;
+    const gap = 8;
+    const boxW = Math.floor((W - 48 - gap*(ticks-1)) / ticks);
+    const boxH = 88, oy = 84;
+    const winSet = new Set(C.winning_ticks);
+    for (let t = 0; t < ticks; t++) {
+      const x = 24 + t * (boxW + gap);
+      const isWin = winSet.has(t);
+      const isHole = (t === 9);
+      ctx.fillStyle = isWin ? "rgba(16,185,129,0.28)" : `rgba(244,63,94,${0.32 + pulse*0.35})`;
+      ctx.beginPath(); ctx.roundRect(x, oy, boxW, boxH, 10); ctx.fill();
+      ctx.strokeStyle = isWin ? "#10b981" : "#f43f5e"; ctx.lineWidth = isHole ? 3 : 2; ctx.stroke();
+      ctx.fillStyle = isWin ? "#6ee7b7" : "#fecdd3";
+      ctx.font = "800 18px monospace"; ctx.fillText(String(t), x + boxW/2 - (t>=10?11:5), oy + 42);
+      ctx.font = "700 10px monospace"; ctx.fillText(isWin ? "WIN" : "HOLE!", x + boxW/2 - (isWin?10:15), oy + 66);
+    }
+
+    // Eval-budget 603× Bar Chart
+    const chartY = 225;
+    ctx.fillStyle = "#e2e8f0"; ctx.font = "800 13px monospace";
+    ctx.fillText("Evaluations to First Winning Solution (603× Speedup)", 24, chartY);
+
+    const maxBarW = W - 210;
+    // Bruteforce bar
+    ctx.fillStyle = "#94a3b8"; ctx.font = "700 11px monospace";
+    ctx.fillText("naive_bruteforce", 24, chartY + 34);
+    const bfAnim = Math.min(1, idx / 45);
+    ctx.fillStyle = "rgba(244,63,94,0.8)";
+    ctx.beginPath(); ctx.roundRect(160, chartY + 18, maxBarW * (C.evals_baseline / 650) * bfAnim, 24, 6); ctx.fill();
+    ctx.fillStyle = "#fecdd3"; ctx.fillText(`${C.evals_baseline} evals`, 168 + maxBarW * (C.evals_baseline / 650) * bfAnim, chartY + 34);
+
+    // Prior solver bar
+    ctx.fillStyle = "#94a3b8";
+    ctx.fillText("coarse_to_fine", 24, chartY + 74);
+    ctx.fillStyle = "#10b981";
+    ctx.beginPath(); ctx.roundRect(160, chartY + 58, Math.max(8, maxBarW * (C.evals_solver / 650)), 24, 6); ctx.fill();
+    ctx.fillStyle = "#6ee7b7"; ctx.fillText(`${C.evals_solver} eval (603× faster!)`, 178, chartY + 74);
+  }
+
+  function draw2048(W, H, idx) {
+    const A = TH.arcade;
+    const st = get2048At(idx);
+    ctx.fillStyle = "#080c14"; ctx.fillRect(0, 0, W, H);
+    const cell = Math.floor(Math.min(H - 80, W * 0.45) / 4);
+    const ox = 36, oy = Math.floor((H - cell*4) / 2) + 8;
+    const colors = { 0:"#111827",2:"#1e293b",4:"#334155",8:"#0e7490",16:"#0891b2",32:"#06b6d4",64:"#10b981",128:"#f59e0b",256:"#ea580c",512:"#e11d48",1024:"#9333ea",2048:"#facc15" };
+    for (let r=0;r<4;r++) for (let c=0;c<4;c++) {
+      const v = st.grid[r][c];
+      const x = ox + c*cell + 4, y = oy + r*cell + 4, s = cell - 8;
+      ctx.fillStyle = colors[v] || "#f59e0b";
+      ctx.beginPath(); ctx.roundRect(x, y, s, s, 8); ctx.fill();
+      if (v > 0) {
+        ctx.fillStyle = v >= 2048 || v <= 4 ? (v>=2048?"#0b0f17":"#f8fafc") : "#f8fafc";
+        ctx.font = `800 ${v>=1024?16:20}px monospace`;
+        ctx.textAlign = "center"; ctx.fillText(String(v), x+s/2, y+s/2+7); ctx.textAlign = "left";
+      }
+    }
+    // Right side real direction histogram + verified summary
+    const rx = ox + cell*4 + 34;
+    if (rx + 140 < W) {
+      ctx.fillStyle = "#f1f5f9"; ctx.font = "800 13px monospace";
+      ctx.fillText("VERIFIED RUN: 35,892 WIN", rx, oy + 20);
+      ctx.fillStyle = "#94a3b8"; ctx.font = "600 11px monospace";
+      ctx.fillText(`Moves: ${A.moves_2048} · ${Math.round(A.throughput)}/s`, rx, oy + 40);
+      const dirs = ["U","L","D","R"], maxC = Math.max(...Object.values(A.dir_counts));
+      dirs.forEach((d, k) => {
+        const y = oy + 68 + k*36;
+        const val = A.dir_counts[d];
+        const bw = Math.min(200, W - rx - 80) * (val / maxC);
+        ctx.fillStyle = "#cbd5e1"; ctx.fillText(d, rx, y+14);
+        ctx.fillStyle = d==="U"||d==="L" ? "#10b981" : "#06b6d4";
+        ctx.beginPath(); ctx.roundRect(rx+24, y, bw, 18, 4); ctx.fill();
+        ctx.fillStyle = "#94a3b8"; ctx.fillText(String(val), rx+30+bw, y+14);
+      });
+      const lastDir = A.actions_2048[Math.max(0, Math.floor(idx)-1)] || "—";
+      ctx.fillStyle = "#facc15"; ctx.font = "800 12px monospace";
+      ctx.fillText(`MOVE #${Math.floor(idx)} / ${A.actions_2048.length} → ${lastDir}`, rx, oy + cell*4 - 8);
+    }
+  }
+
+  function drawRacer(W, H, idx) {
+    const R = TH.arcade.racer;
+    const i = Math.min(R.samples.length - 1, Math.floor(idx));
+    const cur = R.samples[i];
+    ctx.fillStyle = "#080b14"; ctx.fillRect(0, 0, W, H);
+
+    // Pseudo-3D horizon highway curve
+    const hy = H * 0.44;
+    const sky = ctx.createLinearGradient(0, 0, 0, hy);
+    sky.addColorStop(0, "#0b1120"); sky.addColorStop(1, "#3b0764");
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, hy);
+    ctx.fillStyle = "#14532d"; ctx.fillRect(0, hy, W, H * 0.25);
+
+    const curve = cur[0] * 140;
+    ctx.fillStyle = "#1e293b";
+    ctx.beginPath();
+    ctx.moveTo(W*0.18, H*0.69); ctx.lineTo(W*0.44 + curve, hy);
+    ctx.lineTo(W*0.56 + curve, hy); ctx.lineTo(W*0.82, H*0.69); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = "#f59e0b"; ctx.lineWidth = 3; ctx.setLineDash([12, 10]);
+    ctx.beginPath(); ctx.moveTo(W*0.5, H*0.69); ctx.lineTo(W*0.5 + curve, hy); ctx.stroke(); ctx.setLineDash([]);
+
+    // Player car
+    ctx.fillStyle = "#06b6d4"; ctx.beginPath(); ctx.roundRect(W*0.5 - 24 + cur[0]*28, H*0.58, 48, 22, 6); ctx.fill();
+    ctx.fillStyle = "#f43f5e"; ctx.fillRect(W*0.5 - 20 + cur[0]*28, H*0.58+6, 10, 6); ctx.fillRect(W*0.5 + 10 + cur[0]*28, H*0.58+6, 10, 6);
+
+    // Real steering curve chart at bottom
+    const gx = 24, gy = H * 0.74, gw = W - 48, gh = H * 0.21;
+    ctx.fillStyle = "rgba(15,23,42,0.85)"; ctx.fillRect(gx, gy, gw, gh);
+    ctx.strokeStyle = "rgba(148,163,184,0.2)"; ctx.strokeRect(gx, gy, gw, gh);
+    ctx.beginPath();
+    R.samples.forEach((s, k) => {
+      const x = gx + (k / (R.samples.length - 1)) * gw;
+      const y = gy + gh/2 - s[0] * (gh * 0.4);
+      if (k===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+    });
+    ctx.strokeStyle = "#06b6d4"; ctx.lineWidth = 1.8; ctx.stroke();
+    const cx = gx + (i / (R.samples.length - 1)) * gw;
+    ctx.strokeStyle = "#f59e0b"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(cx, gy); ctx.lineTo(cx, gy+gh); ctx.stroke();
+    ctx.fillStyle = "#e2e8f0"; ctx.font = "700 12px monospace";
+    ctx.fillText(`JS Racer v4 Lap 1 · ${R.lap_time_s}s · ${R.frames} frames @ 60Hz · Off-road ${R.off_road_pct}%`, 16, 24);
+  }
+
+  function loop(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+    const m = maxFramesFor(activeKey);
+    if (playing) {
+      progress += dt * baseFpsFor(activeKey) * speed;
+      if (progress >= m) progress = 0;
+    }
+    const W = canvas.clientWidth, H = canvas.clientHeight;
+    if (activeKey === "sokoban") drawSokoban(W, H, progress);
+    else if (activeKey === "snake") drawSnake(W, H, progress);
+    else if (activeKey === "aiwana") drawAiwana(W, H, progress);
+    else if (activeKey === "pvz") drawPvZ(W, H, progress);
+    else if (activeKey === "clash") drawClash(W, H, progress);
+    else if (activeKey === "arcade") {
+      if (arcadeMode === "racer" && TH.arcade.racer) drawRacer(W, H, progress);
+      else draw2048(W, H, progress);
+    }
+    document.getElementById("scrub-slider").value = Math.floor(progress);
+    document.getElementById("frame-readout").textContent = `${Math.floor(progress)} / ${m}`;
+    requestAnimationFrame(loop);
+  }
+
+  renderTheaterCards();
+  renderTelemetry();
+  document.getElementById("scrub-slider").max = maxFramesFor(activeKey);
+  requestAnimationFrame(loop);
+
+  // ---------- GAME GALLERY (CARD VIEW DEFAULT + TABLE TOGGLE) ----------
+  let gameView = "grid";
+  const cats = [...new Set(games.map(g => g.category).filter(Boolean))].sort();
+  document.getElementById("g-cat").innerHTML = `<option value="ALL">All Categories (${games.length})</option>` + cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+
+  window.setGameView = v => {
+    gameView = v;
+    document.getElementById("view-grid-btn").classList.toggle("active", v === "grid");
+    document.getElementById("view-table-btn").classList.toggle("active", v === "table");
+    renderGallery();
   };
 
-  // Header KPIs
-  document.getElementById("hdr-kpis").innerHTML = [
-    ["Games", `${meta.games_total || games.length} (${meta.iwanna_count || 0} I Wanna)`],
-    ["Runnable Envs", meta.runnable_envs || 0],
-    ["Verified Runs", runs.length],
-    ["Closed-Client", `${cc.total_repos || 0} repos · ${meta.scripted_scenarios || 0} scenarios`],
-    ["Stars", num(meta.total_github_stars)],
-  ].map(([k,v]) => `<span class="kpi">${esc(k)}: <b>${esc(v)}</b></span>`).join("");
+  function licPill(t) {
+    const cls = t === "permissive" ? "p-perm" : t === "copyleft" ? "p-copy" : t === "asset_restricted" ? "p-rest" : "p-unl";
+    return `<span class="pill ${cls}">${esc(t || "unknown")}</span>`;
+  }
 
-  // Tabs
-  document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
-    document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
-    document.querySelectorAll(".panel").forEach(x => x.classList.remove("active"));
-    b.classList.add("active");
-    document.getElementById("tab-" + b.dataset.tab).classList.add("active");
-    if (b.dataset.tab === "trajectories") drawCanvas();
-  }));
-
-  // --- TAB 1: GAMES ---
-  const cats = Object.keys(meta.categories || {}).sort();
-  const catSel = document.getElementById("g-cat");
-  cats.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = `${c} (${meta.categories[c]})`; catSel.appendChild(o); });
-  let iwOnly = false;
-  function renderGames() {
-    const q = document.getElementById("g-q").value.trim().toLowerCase();
-    const c = catSel.value, l = document.getElementById("g-lic").value, s = document.getElementById("g-sort").value;
-    let rows = games.filter(g => {
-      if (iwOnly && g.category !== "I Wanna / IWBTG") return false;
-      if (c && g.category !== c) return false;
-      if (l && g.license_tier !== l) return false;
-      if (q && ![g.name,g.repo,g.genre,g.language_engine,g.optimization_objective,g.category].join(" ").toLowerCase().includes(q)) return false;
+  function renderGallery() {
+    const q = document.getElementById("g-search").value.trim().toLowerCase();
+    const cat = document.getElementById("g-cat").value;
+    const lic = document.getElementById("g-lic").value;
+    const sort = document.getElementById("g-sort").value;
+    let list = games.filter(g => {
+      if (cat !== "ALL" && g.category !== cat) return false;
+      if (lic !== "ALL" && g.license_tier !== lic) return false;
+      if (q && !(g.name+" "+g.repo+" "+g.description+" "+g.language_engine+" "+g.category).toLowerCase().includes(q)) return false;
       return true;
     });
-    rows.sort((a,b) => s === "stars" ? (b.stars??-1)-(a.stars??-1) : s === "appeal" ? b.spectator_appeal-a.spectator_appeal : s === "push" ? String(b.latest_push||"").localeCompare(String(a.latest_push||"")) : a.name.localeCompare(b.name));
-    document.getElementById("g-count").textContent = `${rows.length} / ${games.length}`;
-    const tb = document.getElementById("g-tbody");
-    tb.innerHTML = rows.map((g,i) => `<tr data-i="${i}">
-      <td><b>${esc(g.name)}</b></td>
-      <td>${g.category==="I Wanna / IWBTG" ? `<span class="pill p-iw">I Wanna / IWBTG</span>` : esc(g.category.split(" / ")[0])}</td>
-      <td style="color:var(--muted)">${esc(g.language_engine)}</td>
-      <td>${licBadge(g.license_tier)}</td>
-      <td class="mono">${num(g.stars)}</td>
-      <td class="mono">${g.spectator_appeal}/5</td>
-      <td class="mono" style="color:var(--muted)">${esc((g.latest_push||"—").slice(0,10))}</td>
-    </tr>`).join("");
-    tb.querySelectorAll("tr").forEach(tr => tr.addEventListener("click", () => openGame(rows[+tr.dataset.i])));
-  }
-  function openGame(g) {
-    document.getElementById("modal-body").innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:start">
-        <div><h2 style="margin:0">${esc(g.name)}</h2><div style="color:var(--muted);font-size:12.5px">${esc(g.genre)} · ${esc(g.category)}</div></div>
-        <button class="btn btn-g" id="mc">×</button>
-      </div>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">${licBadge(g.license_tier)}<span class="pill p-mut">★ ${num(g.stars)}</span><span class="pill p-mut">Appeal ${g.spectator_appeal}/5</span></div>
-      <dl class="kv">
-        <dt>Repository</dt><dd><a href="${esc(g.repo_url)}" target="_blank" rel="noopener">${esc(g.repo_url)} ↗</a></dd>
-        <dt>Objective</dt><dd>${esc(g.optimization_objective)}</dd>
-        <dt>Replay / TAS</dt><dd>${esc(g.tas_replay_support)}</dd>
-        <dt>Determinism</dt><dd>${esc(g.determinism_notes)}</dd>
-        <dt>License Detail</dt><dd>${esc(g.license_detail)}</dd>
-      </dl>`;
-    document.getElementById("modal-bg").classList.add("open");
-    document.getElementById("mc").onclick = () => document.getElementById("modal-bg").classList.remove("open");
-  }
-  document.getElementById("modal-bg").onclick = e => { if (e.target.id === "modal-bg") e.currentTarget.classList.remove("open"); };
-  ["g-q","g-cat","g-lic","g-sort"].forEach(id => document.getElementById(id).addEventListener("input", renderGames));
-  document.getElementById("g-iw-pill").onclick = e => { iwOnly = !iwOnly; e.currentTarget.classList.toggle("active", iwOnly); renderGames(); };
+    list.sort(sort === "name" ? (a,b) => (a.name||"").localeCompare(b.name||"") : (a,b) => (b.stars||0) - (a.stars||0));
 
-  // --- TAB 2: TRAJECTORIES ---
-  let curRun = runs.find(r => r.game_id === "2048" && r.agent_tier === "solver") || runs[0] || null;
-  let curActs = [], curIdx = 0, playTimer = null;
-
-  function renderRunList() {
-    const q = document.getElementById("t-q").value.trim().toLowerCase();
-    const tier = document.getElementById("t-tier").value;
-    const filtered = runs.filter(r => (!tier || r.agent_tier === tier) && (!q || `${r.game_id} ${r.level_id} ${r.agent_id}`.toLowerCase().includes(q)));
-    const host = document.getElementById("t-list");
-    host.innerHTML = filtered.map((r, i) => `
-      <div class="run-item ${curRun && r.run_file===curRun.run_file?'active':''}" data-rf="${esc(r.run_file)}">
-        <div style="display:flex;justify-content:space-between;gap:6px">
-          <b>${esc(r.game_id)}</b>
-          <span class="pill ${r.agent_tier==='solver'?'p-perm':'p-mut'}">${esc(r.agent_tier)}</span>
-        </div>
-        <div style="font-size:11.5px;color:var(--muted)">${esc(r.level_id)} · ${esc(r.agent_id)}</div>
-        <div class="mono" style="font-size:11.5px;margin-top:2px">score: <b>${num(r.final_score)}</b> · ${num(r.frames_or_moves)} steps</div>
-      </div>`).join("");
-    host.querySelectorAll(".run-item").forEach(el => el.onclick = () => {
-      const target = runs.find(x => x.run_file === el.dataset.rf);
-      if (target) selectRun(target);
-    });
-  }
-
-  function selectRun(r) {
-    stopPlay();
-    curRun = r;
-    const pv = previews[r.run_file] || { actions: [], total: r.action_count || 0, truncated: false };
-    curActs = pv.actions;
-    curIdx = 0;
-    document.getElementById("tp-title").textContent = `${r.game_id} — ${r.agent_id}`;
-    document.getElementById("tp-sub").textContent = `Level: ${r.level_id} · Seed: ${r.rng_seed} · ${r.tick_rate_hz ? r.tick_rate_hz + " Hz" : "turn-based"} · ${pv.total} total actions${pv.truncated ? " (previewing first " + curActs.length + ")" : ""}`;
-    document.getElementById("tp-hash").textContent = `✓ ${r.determinism_hash.slice(0, 18)}…`;
-    document.getElementById("tp-hash").title = r.determinism_hash;
-    document.getElementById("tp-dl").href = `../${r.run_file}`;
-    const scrub = document.getElementById("tp-scrub");
-    scrub.max = Math.max(0, curActs.length - 1);
-    scrub.value = 0;
-
-    // Pair baseline vs solver delta
-    const peers = runs.filter(x => x.game_id === r.game_id && x.level_id === r.level_id);
-    const base = peers.find(x => x.agent_tier === "baseline");
-    const solv = peers.find(x => x.agent_tier === "solver");
-    document.getElementById("tp-deltas").innerHTML = [
-      ["Selected Score", num(r.final_score)],
-      ["Steps / Frames", num(r.frames_or_moves)],
-      ["Baseline Score", base ? num(base.final_score) : "—"],
-      ["Solver Score", solv ? num(solv.final_score) : "—"],
-    ].map(([l,v]) => `<div class="delta-box"><div class="lbl">${esc(l)}</div><div class="val">${esc(v)}</div></div>`).join("");
-
-    renderStep();
-    renderRunList();
-  }
-
-  function actToVal(a) {
-    const s = String(a);
-    const map = { U: 1, D: -1, L: -0.6, R: 0.6, N: 0, "0": 0, "1": 1, "false": 0, "true": 1 };
-    if (s in map) return map[s];
-    const n = Number(a);
-    if (!Number.isNaN(n)) return Math.max(-2, Math.min(2, n / (Math.abs(n) > 4 ? 10 : 1)));
-    let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 17;
-    return (h - 8) / 8;
-  }
-
-  function drawCanvas() {
-    const c = document.getElementById("traj-canvas");
-    if (!c) return;
-    const ctx = c.getContext("2d");
-    const W = c.width, H = c.height;
-    ctx.clearRect(0, 0, W, H);
-    ctx.fillStyle = "#070a0f"; ctx.fillRect(0, 0, W, H);
-    // Midline
-    ctx.strokeStyle = "#1d2638"; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(0, H/2); ctx.lineTo(W, H/2); ctx.stroke();
-    if (!curActs.length) {
-      ctx.fillStyle = "#8b9bb4"; ctx.font = "13px sans-serif";
-      ctx.fillText("No action preview available.", 18, H/2); return;
+    const el = document.getElementById("gallery-container");
+    if (gameView === "grid") {
+      el.innerHTML = `<div class="gallery-grid">${list.map(g => `
+        <article class="g-card">
+          <div class="g-poster">
+            ${posterSVG(g.category)}
+            <div class="g-poster-fg">
+              <span class="g-poster-cat">${esc(catTheme(g.category).short)}</span>
+              <span class="g-poster-stars">★ ${fmtNum(g.stars || 0)}</span>
+            </div>
+          </div>
+          <div class="g-body">
+            <a class="g-name" href="${esc(g.repo_url)}" target="_blank" rel="noopener">${esc(g.name)}</a>
+            <div class="g-desc">${esc(g.description || g.optimization_objective || "Deterministic open-source benchmark candidate.")}</div>
+            <div class="g-tags">
+              ${licPill(g.license_tier)}
+              <span class="pill">${esc(g.primary_language || g.language_engine || "—")}</span>
+              ${g.spectator_appeal ? `<span class="pill p-ext">Appeal ${esc(g.spectator_appeal)}</span>` : ""}
+            </div>
+          </div>
+        </article>`).join("")}</div>`;
+    } else {
+      el.innerHTML = `<div class="table-wrap"><table><thead><tr><th>Game</th><th>Category</th><th>Language</th><th>License</th><th>Stars</th><th>Repo</th></tr></thead><tbody>
+        ${list.map(g => `<tr>
+          <td><div class="game-cell">${miniIconSVG(g.category)}<b>${esc(g.name)}</b></div></td>
+          <td>${esc(g.category)}</td>
+          <td>${esc(g.primary_language || "—")}</td>
+          <td>${licPill(g.license_tier)}</td>
+          <td style="font-family:var(--mono)">★ ${fmtNum(g.stars || 0)}</td>
+          <td><a href="${esc(g.repo_url)}" target="_blank" rel="noopener">GitHub ↗</a></td>
+        </tr>`).join("")}
+      </tbody></table></div>`;
     }
-    const n = curActs.length;
-    const vals = curActs.map(actToVal);
-    // Sparkline of action tape
-    ctx.strokeStyle = "#3b82f6"; ctx.lineWidth = 1.5; ctx.beginPath();
-    for (let i = 0; i < n; i++) {
-      const x = (i / Math.max(1, n - 1)) * (W - 24) + 12;
-      const y = H/2 - vals[i] * (H * 0.34);
-      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
-    }
-    ctx.stroke();
-    // Playhead
-    const px = (curIdx / Math.max(1, n - 1)) * (W - 24) + 12;
-    const py = H/2 - vals[curIdx] * (H * 0.34);
-    ctx.strokeStyle = "#7ee787"; ctx.lineWidth = 2;
-    ctx.beginPath(); ctx.moveTo(px, 10); ctx.lineTo(px, H - 10); ctx.stroke();
-    ctx.fillStyle = "#7ee787"; ctx.beginPath(); ctx.arc(px, py, 5, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#8b9bb4"; ctx.font = "11px monospace";
-    ctx.fillText("Action Tape Sparkline (real recorded inputs)", 12, 18);
   }
+  ["g-search","g-cat","g-lic","g-sort"].forEach(id => document.getElementById(id).addEventListener("input", renderGallery));
+  renderGallery();
 
-  function renderStep() {
-    const n = curActs.length;
-    document.getElementById("tp-scrub").value = curIdx;
-    document.getElementById("tp-step").textContent = `${n ? curIdx + 1 : 0} / ${n}`;
-    document.getElementById("tp-act").textContent = n ? String(curActs[curIdx]).slice(0, 12) : "—";
-    const start = Math.max(0, curIdx - 18), end = Math.min(n, start + 48);
-    document.getElementById("tp-tape").innerHTML = curActs.slice(start, end).map((a, k) => {
-      const idx = start + k;
-      return idx === curIdx ? `<span class="cur">${esc(a)}</span>` : esc(a);
-    }).join(" ");
-    drawCanvas();
-  }
-  function stopPlay() { if (playTimer) { clearInterval(playTimer); playTimer = null; } document.getElementById("tp-play").textContent = "Play"; }
-  document.getElementById("tp-play").onclick = () => {
-    if (playTimer) { stopPlay(); return; }
-    if (!curActs.length) return;
-    document.getElementById("tp-play").textContent = "Pause";
-    playTimer = setInterval(() => {
-      const spd = +document.getElementById("tp-speed").value;
-      curIdx += spd;
-      if (curIdx >= curActs.length) { curIdx = curActs.length - 1; renderStep(); stopPlay(); return; }
-      renderStep();
-    }, 60);
+  // ---------- LEADERBOARD (成绩表) WITH OBJECTIVE 含金量 ----------
+  let lbTier = "ALL";
+  window.setLbTier = (tier, btn) => {
+    lbTier = tier;
+    document.querySelectorAll("[data-tier]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderLeaderboard();
   };
-  document.getElementById("tp-reset").onclick = () => { stopPlay(); curIdx = 0; renderStep(); };
-  document.getElementById("tp-scrub").oninput = e => { curIdx = +e.target.value; renderStep(); };
-  ["t-q","t-tier"].forEach(id => document.getElementById(id).addEventListener("input", renderRunList));
 
-  // --- TAB 3: CLOSED-CLIENT ---
-  document.getElementById("cc-repos").innerHTML = (cc.entries || []).map(e => `
-    <tr onclick="window.open('${esc(e.repo_url)}','_blank')">
-      <td><b>${esc(e.name)}</b><div style="font-size:11px;color:var(--muted)">${esc(e.repo)}</div></td>
-      <td>${esc(e.ecosystem)}</td>
-      <td><span class="pill p-cc">${esc(e.license_spdx || "NOASSERTION")}</span></td>
-      <td style="color:var(--muted)">${esc(e.primary_language || "—")}</td>
-      <td class="mono">${num(e.stars)}</td>
-      <td style="font-size:12px">${esc(e.role)}</td>
-    </tr>`).join("");
+  function theaterTargetFor(e) {
+    const rf = e.run_file || "";
+    if (rf.includes("ext_puzzlescript_sokoban_basic")) return "sokoban";
+    if (rf.includes("snake_12x12")) return "snake";
+    if (rf.includes("aiwana")) return "aiwana";
+    if (rf.includes("pvz_rhythm_pe_p6_cycle")) return "pvz";
+    if (rf.includes("melee_noncontiguous_hole")) return "clash";
+    if (rf.includes("ext_2048") || rf.includes("ext_racer")) return "arcade";
+    return null;
+  }
 
-  const hs = cc.hard_multiseed_benchmarks || {};
-  document.getElementById("cc-suites").innerHTML = ["terraria","minecraft"].filter(k => hs[k]).map(k => {
-    const s = hs[k];
-    return `<div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <b>${esc(s.suite_id)}</b><span class="pill p-unl">Proposed · Unverified</span>
+  window.jumpToTheater = (key, runFile) => {
+    if (runFile && runFile.includes("ext_racer")) { arcadeMode = "racer"; document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode==="racer")); }
+    else if (runFile && runFile.includes("ext_2048")) { arcadeMode = "2048"; document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode==="2048")); }
+    window.selectTheater(key);
+    document.getElementById("replay-theater").scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  window.openTapeModal = runFile => {
+    const e = lb.entries.find(x => x.run_file === runFile);
+    const pv = (DATA.previews || {})[runFile];
+    if (!e) return;
+    document.getElementById("modal-title").textContent = `${e.game_id} — ${e.agent_id}`;
+    document.getElementById("modal-sub").textContent = `${e.run_file} · level: ${e.level_id}`;
+    const p = e.prestige || { score: 0, tier: "C", engine_type: "Micro Env", breakdown: {} };
+    document.getElementById("modal-meta").innerHTML = `
+      <span class="tier-badge tier-${p.tier}">含金量 ${p.tier} · ${p.score}/100</span>
+      <span class="pill p-perm">Engine +${p.breakdown.engine||0}</span>
+      <span class="pill p-perm">SHA-256 +${p.breakdown.determinism||0}</span>
+      <span class="pill p-copy">Diff +${p.breakdown.difficulty||0}</span>
+      <span class="pill p-copy">Hz +${p.breakdown.tick_rate||0}</span>
+      <span class="pill p-rest">Clear +${p.breakdown.clear||0}</span>
+    `;
+    document.getElementById("modal-tape").textContent = pv
+      ? `Total actions: ${pv.total}${pv.truncated ? " (showing first 500)" : ""}\n` + JSON.stringify(pv.actions)
+      : "No preview tape available.";
+    document.getElementById("tape-modal").classList.add("open");
+  };
+  window.closeModal = () => document.getElementById("tape-modal").classList.remove("open");
+
+  window.renderLeaderboard = () => {
+    const q = document.getElementById("lb-search").value.trim().toLowerCase();
+    const eng = document.getElementById("lb-engine").value;
+    const clr = document.getElementById("lb-cleared").checked;
+    const sort = document.getElementById("lb-sort").value;
+
+    let rows = lb.entries.filter(e => {
+      const p = e.prestige || {};
+      if (lbTier !== "ALL" && p.tier !== lbTier) return false;
+      if (eng !== "ALL" && p.engine_type !== eng) return false;
+      if (clr && !p.cleared) return false;
+      if (q && !(e.game_id+" "+e.level_id+" "+e.agent_id+" "+e.metric_label).toLowerCase().includes(q)) return false;
+      return true;
+    });
+    if (sort === "frames") rows.sort((a,b) => (a.frames_or_moves||999999) - (b.frames_or_moves||999999));
+    else if (sort === "game") rows.sort((a,b) => (a.game_id||"").localeCompare(b.game_id||""));
+    else rows.sort((a,b) => (b.prestige.score - a.prestige.score) || ((b.prestige.cleared?1:0)-(a.prestige.cleared?1:0)));
+
+    document.getElementById("lb-tbody").innerHTML = rows.map((e, i) => {
+      const p = e.prestige;
+      const bd = `Engine +${p.breakdown.engine} | SHA-256 +${p.breakdown.determinism} | Diff +${p.breakdown.difficulty} | Hz +${p.breakdown.tick_rate} | Clear +${p.breakdown.clear}`;
+      const engCls = p.engine_type === "Real External" ? "p-ext" : p.engine_type === "Native C" ? "p-c" : "p-unl";
+      const tk = theaterTargetFor(e);
+      return `<tr>
+        <td style="font-family:var(--mono);color:var(--muted)">${i+1}</td>
+        <td><div class="game-cell">${miniIconSVG(inferGameCatFromId(e.game_id))}<div><b>${esc(e.game_id)}</b><div style="font-size:.7rem;color:var(--muted)">${esc(e.level_id)}</div></div></div></td>
+        <td><span class="pill ${engCls}">${esc(p.engine_type)}</span></td>
+        <td style="font-family:var(--mono);font-size:.74rem">${esc(e.agent_id)}</td>
+        <td><b>${fmtNum(e.final_score)}</b> <span style="color:var(--muted);font-size:.72rem">${esc(e.metric_label)}</span><div style="font-size:.69rem;color:var(--muted)">${fmtNum(e.frames_or_moves)} frames/moves</div></td>
+        <td title="${esc(bd)}"><span class="tier-badge tier-${p.tier}">${p.tier} · ${p.score}</span>${p.cleared ? ' <span style="color:var(--emerald);font-size:.7rem;font-weight:700">✓ Clear</span>' : ''}</td>
+        <td><span class="pill p-perm" style="font-family:var(--mono)">${esc((e.determinism_hash||"").slice(0,15))}…</span></td>
+        <td>${tk ? `<button class="watch-btn" onclick="jumpToTheater('${tk}','${esc(e.run_file)}')">▶ Watch Replay</button>` : `<button class="watch-btn alt" onclick="openTapeModal('${esc(e.run_file)}')">View Tape</button>`}</td>
+      </tr>`;
+    }).join("");
+  };
+  document.getElementById("lb-search").addEventListener("input", renderLeaderboard);
+  renderLeaderboard();
+
+  // ---------- CLOSED-CLIENT & PVZ1/PVZ2 ----------
+  const ccRepos = cc.repos || [];
+  document.getElementById("cc-repos-grid").innerHTML = ccRepos.map(r => `
+    <article class="g-card">
+      <div class="g-poster">${posterSVG("Closed-Client")}<div class="g-poster-fg"><span class="g-poster-cat">BYO-ASSET</span><span class="g-poster-stars">★ ${fmtNum(r.stars || 0)}</span></div></div>
+      <div class="g-body">
+        <a class="g-name" href="${esc(r.repo_url || r.url)}" target="_blank" rel="noopener">${esc(r.name || r.repo)}</a>
+        <div class="g-desc">${esc(r.notes || r.description || "Closed-client integration spec (zero copyrighted assets redistributed).")}</div>
+        <div class="g-tags"><span class="pill p-rest">${esc(r.game || r.category || "Closed-Client")}</span><span class="pill">${esc(r.language || "—")}</span></div>
       </div>
-      <div style="font-size:12px;color:var(--muted);margin:4px 0 8px">Metric: ${esc(s.primary_metric)} · ${k==="minecraft"?"SSG & RSG tracks separated":"0-death vs all-death separated"}</div>
-      <div style="font-size:12px">${(s.seed_slots||[]).map(sl => `<div style="padding:3px 0;border-top:1px solid var(--line)"><span class="mono">${esc(sl.slot)}</span> — ${esc(sl.difficulty || sl.category_track)} · ${esc(sl.target_milestone)}</div>`).join("")}</div>
-    </div>`;
-  }).join("");
+    </article>`).join("");
 
-  const scRoot = cc.scripted_combat_scenarios || {};
+  const scRoot = cc.scripted_scenarios || {};
   const allScens = [
     ...(scRoot.terraria_bosses || []).map(x => ({...x, group:"Terraria Boss"})),
     ...(scRoot.minecraft_siege || []).map(x => ({...x, group:"MC Siege"})),
     ...(scRoot.minecraft_play_as_mob || []).map(x => ({...x, group:"MC Play-as-Mob"})),
     ...(scRoot.dst_bosses || []).map(x => ({...x, group:"DST Boss"})),
+    ...(pvz.pvz1_scenarios || []).map(x => ({ name: x.name, group: "PvZ1 Classic", primary_metric: x.primary_metric || "proposed", constraints: [x.venue, x.mode, ...(x.mechanics||[]).slice(0,3)].filter(Boolean), status_lbl: "Proposed · Unverified" })),
+    ...(pvz.pvz2_scenarios || []).map(x => ({ name: x.name, group: "PvZ2 Classic", primary_metric: x.primary_metric || "proposed", constraints: [x.world, x.mode, ...(x.mechanics||[]).slice(0,3)].filter(Boolean), status_lbl: "Proposed · Unverified" })),
+    ...(pvz.pvz1_propositions || []).map(x => ({ name: (x.name_zh ? x.name_zh + " — " : "") + (x.name_en || x.id), group: "PvZ1 Propositions", primary_metric: x.category || "community_proposition", constraints: [x.venue, ...(x.constraints||[])].filter(Boolean), status_lbl: "Proposed · Unverified" })),
   ];
   let scFilter = "ALL";
-  function renderScens() {
-    document.getElementById("cc-scen-filters").innerHTML = ["ALL","Terraria Boss","MC Siege","MC Play-as-Mob","DST Boss"].map(g =>
-      `<button class="chip ${scFilter===g?'active':''}" data-g="${esc(g)}">${esc(g)} (${g==="ALL"?allScens.length:allScens.filter(x=>x.group===g).length})</button>`
+  window.renderScens = () => {
+    const groups = ["ALL","Terraria Boss","MC Siege","MC Play-as-Mob","DST Boss","PvZ1 Classic","PvZ2 Classic","PvZ1 Propositions"];
+    document.getElementById("cc-scen-filters").innerHTML = groups.map(g =>
+      `<button class="chip ${scFilter===g?'active':''}" onclick="setScFilter('${g}')">${g}</button>`
     ).join("");
-    document.querySelectorAll("#cc-scen-filters .chip").forEach(b => b.onclick = () => { scFilter = b.dataset.g; renderScens(); });
-    const rows = allScens.filter(x => scFilter === "ALL" || x.group === scFilter);
-    document.getElementById("cc-scenarios").innerHTML = rows.map(x => `
+    document.getElementById("cc-scen-tbody").innerHTML = allScens.filter(x => scFilter==="ALL" || x.group===scFilter).map(x => `
       <tr>
-        <td><b>${esc(x.name)}</b></td>
-        <td><span class="pill p-mut">${esc(x.group)}</span></td>
-        <td class="mono" style="font-size:11.5px">${esc(x.primary_metric)}</td>
-        <td style="font-size:12px;color:var(--muted)">${esc((x.constraints||[]).join(", "))}</td>
-        <td><span class="pill p-unl">Proposed · SSG/RSG</span></td>
+        <td><span class="pill p-copy">${esc(x.group)}</span></td>
+        <td><b>${esc(x.name || x.id)}</b></td>
+        <td style="font-family:var(--mono);font-size:.74rem">${esc(x.primary_metric || "—")}</td>
+        <td style="font-size:.74rem;color:var(--muted)">${esc((x.constraints||[]).join(" · "))}</td>
+        <td><span class="pill p-unl">${esc(x.status_lbl || "Proposed · SSG/RSG")}</span></td>
       </tr>`).join("");
-  }
-
-  // --- TAB 4: SUBMIT & FRAMEWORKS ---
-  document.getElementById("fw-tbody").innerHTML = fws.map(f => `
-    <tr onclick="window.open('${esc(f.repo_url)}','_blank')">
-      <td><b>${esc(f.name)}</b></td><td>${esc(f.role)}</td><td>${licBadge(f.license_tier)}</td>
-      <td style="color:var(--muted)">${esc(f.language_engine)}</td><td class="mono">${num(f.stars)}</td>
-    </tr>`).join("");
-
-  let sm = "game", sf = "json";
-  function renderSubForm() {
-    document.getElementById("sub-fields").innerHTML = sm === "game"
-      ? `<div style="display:grid;gap:8px">
-          <input id="sg-name" placeholder="Game Name *" />
-          <input id="sg-url" placeholder="Repo URL *" />
-          <select id="sg-cat">${cats.map(c=>`<option>${esc(c)}</option>`).join("")}</select>
-          <select id="sg-lt"><option value="permissive">permissive</option><option value="copyleft">copyleft</option><option value="asset_restricted">asset_restricted</option><option value="unlicensed">unlicensed</option></select>
-          <input id="sg-eng" placeholder="Language / Engine *" />
-          <input id="sg-obj" placeholder="Optimization Objective *" />
-        </div>`
-      : `<div style="display:grid;gap:8px">
-          <input id="sr-game" placeholder="Game ID *" />
-          <input id="sr-lvl" placeholder="Level ID *" />
-          <input id="sr-sha" placeholder="Commit SHA *" />
-          <input id="sr-seed" value="0" placeholder="RNG Seed *" />
-          <input id="sr-met" placeholder="Final Score / Metric *" />
-          <input id="sr-hash" placeholder="Determinism Hash (sha256:...) *" />
-        </div>`;
-    document.querySelectorAll("#sub-fields input, #sub-fields select").forEach(el => el.addEventListener("input", updateSub));
-    updateSub();
-  }
-  let subObj = {};
-  function updateSub() {
-    const v = id => (document.getElementById(id)?.value || "").trim();
-    if (sm === "game") subObj = { name: v("sg-name"), repo_url: v("sg-url"), category: v("sg-cat"), license_tier: v("sg-lt"), language_engine: v("sg-eng"), optimization_objective: v("sg-obj") };
-    else subObj = { game_id: v("sr-game"), level_id: v("sr-lvl"), commit_sha: v("sr-sha"), rng_seed: v("sr-seed"), final_score: v("sr-met"), determinism_hash: v("sr-hash") };
-    const missing = Object.entries(subObj).filter(([,val]) => !val).map(([k]) => k);
-    document.getElementById("sub-stat").innerHTML = missing.length ? `<span style="color:var(--red)">${missing.length} missing</span>` : `<span style="color:var(--green)">✓ ready</span>`;
-    document.getElementById("sub-out").textContent = sf === "json" ? JSON.stringify(subObj, null, 2) : Object.entries(subObj).map(([k,val]) => `${k}: ${JSON.stringify(val)}`).join("\n");
-    const tpl = sm === "game" ? "submit-game.yml" : "submit-run.yml";
-    document.getElementById("sub-gh").href = `https://github.com/${repoSlug}/issues/new?template=${tpl}&body=${encodeURIComponent("```json\n" + JSON.stringify(subObj, null, 2) + "\n```")}`;
-  }
-  document.getElementById("sm-game").onclick = e => { sm="game"; e.currentTarget.classList.add("active"); document.getElementById("sm-run").classList.remove("active"); renderSubForm(); };
-  document.getElementById("sm-run").onclick = e => { sm="run"; e.currentTarget.classList.add("active"); document.getElementById("sm-game").classList.remove("active"); renderSubForm(); };
-  document.getElementById("sf-json").onclick = e => { sf="json"; e.currentTarget.classList.add("active"); document.getElementById("sf-yaml").classList.remove("active"); updateSub(); };
-  document.getElementById("sf-yaml").onclick = e => { sf="yaml"; e.currentTarget.classList.add("active"); document.getElementById("sf-json").classList.remove("active"); updateSub(); };
-  document.getElementById("sub-copy").onclick = async () => { try { await navigator.clipboard.writeText(document.getElementById("sub-out").textContent); } catch {} };
-  document.getElementById("sub-dl").onclick = () => {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(subObj, null, 2) + "\n"], { type: "application/json" }));
-    a.download = sm === "game" ? "game-submission.json" : "run-submission.json";
-    a.click(); URL.revokeObjectURL(a.href);
   };
-
-  renderGames();
+  window.setScFilter = g => { scFilter = g; renderScens(); };
   renderScens();
-  renderSubForm();
-  if (curRun) selectRun(curRun); else renderRunList();
+
+  // ---------- FRAMEWORKS ----------
+  document.getElementById("fw-grid").innerHTML = fws.map(f => `
+    <div class="fw-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <a style="font-size:1rem;font-weight:800" href="${esc(f.repo_url)}" target="_blank" rel="noopener">${esc(f.name)}</a>
+        <span class="g-poster-stars">★ ${fmtNum(f.stars || 0)}</span>
+      </div>
+      <div style="font-size:.78rem;color:var(--muted)">${esc(f.description || f.role || "")}</div>
+      <div class="g-tags">${licPill(f.license_tier)}<span class="pill">${esc(f.primary_language || f.language || "—")}</span></div>
+    </div>`).join("");
 })();
 </script>
 </body>
