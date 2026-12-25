@@ -73,6 +73,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
     if (
         extra.get("solved") is False
         or extra.get("cleared") is False
+        or extra.get("cleared_target") is False
         or extra.get("won") is False
         or extra.get("win") is False
         or extra.get("goalMet") is False
@@ -83,6 +84,7 @@ def is_cleared(entry: dict[str, Any]) -> bool:
     for k in (
         "solved",
         "cleared",
+        "cleared_target",
         "won",
         "win",
         "goalMet",
@@ -127,9 +129,9 @@ def is_cleared(entry: dict[str, Any]) -> bool:
     if str(extra.get("over") or "").lower() == "done":
         return True
     metrics = extra.get("metrics") if isinstance(extra.get("metrics"), dict) else {}
-    if metrics.get("cleared") is False or metrics.get("solved") is False:
+    if metrics.get("cleared") is False or metrics.get("solved") is False or metrics.get("won") is False:
         return False
-    if metrics.get("cleared") is True or metrics.get("solved") is True:
+    if metrics.get("cleared") is True or metrics.get("solved") is True or metrics.get("won") is True:
         return True
     if (
         isinstance(extra.get("lap_times_sec"), list)
