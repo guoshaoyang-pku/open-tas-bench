@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build self-contained flagship site/index.html with:
 - 219 curated games, 8 frameworks, 13 closed-client repos, PvZ1/PvZ2 specs & 37 propositions
-- 234 verified trajectories with objective 0-100 Prestige/Rigor (含金量) scoring & S/A/B/C tiers
+- Two completely separate scoring axes across Leaderboard, Game Gallery, and rubric bar:
+  1) 含金量 (S/A/B/C, 0-100): game-intrinsic spectacle (35%) + difficulty (35%) + non-trivialness (30%)
+  2) 完成进度 / 工程状态: independent badge/column (烟雾通过 / 已适配 / 双跑校验 / 入榜 / 剧场上线)
 - 6 genuine animated HTML5 <canvas> Replay Theater payloads extracted from real run JSONs
 - Zero fabricated scores or human WRs; zero external broken image URLs
 """
@@ -20,54 +22,49 @@ PVZ_DIR = ROOT / "harness" / "adapters" / "pvz_specs"
 MAX_PREVIEW_ACTIONS = 500
 SHA256_RE = re.compile(r"^sha256:[0-9a-f]{64}$")
 
+THEATER_RUN_FILES = {
+    "submissions/runs/ext_puzzlescript_sokoban_basic_bfs_optimal.json",
+    "submissions/runs/batchm_snake_12x12_hamiltonian_shortcut_solver.json",
+    "submissions/runs/ext_iwanna_aiwana_level1_clear.json",
+    "submissions/runs/pvz_rhythm_pe_p6_cycle__timing_search_seed42.json",
+    "submissions/runs/bonus_clash_perfect_melee_noncontiguous_hole_coarse_to_fine_prior_solver.json",
+    "submissions/runs/ext_2048_expectimax_snake_d2_seed42.json",
+    "submissions/runs/ext_racer_v4_lap1_apex_steer_solver_seed42.json",
+}
+
 sys.path.insert(0, str(ROOT))
 
 
-def classify_engine(entry: dict[str, Any]) -> tuple[str, int]:
-    """Return (engine_type_label, engine_points)."""
+def classify_engine(entry: dict[str, Any]) -> str:
+    """Return engine source label (used strictly in Engineering Status, NOT 含金量)."""
     gid = (entry.get("game_id") or "").lower()
     rf = (entry.get("run_file") or "").lower()
     extra = entry.get("extra") or {}
     notes = (entry.get("notes") or "").lower()
 
-    # Native C external engines
-    if any(k in gid for k in ("tatham", "ninja", "n_v2")) or any(k in rf for k in ("ext_tatham", "ext_ninja")):
-        if "tatham" in gid or "tatham" in rf:
-            return "Native C", 25
+    if "tatham" in gid or "tatham" in rf:
+        return "Native C"
+    if any(k in gid for k in ("ninja", "n_v2")) or "ext_ninja" in rf:
         if "native" in notes or "c " in notes or "gcc" in notes:
-            return "Native C", 25
+            return "Native C"
 
-    # Real unmodified external engines (Node VM / headless upstream)
     has_upstream = bool(extra.get("upstream_repo") or extra.get("repo_url") or extra.get("upstream_url"))
     is_ext = (
-        gid.startswith("ext_")
-        or gid.startswith("ext-")
+        gid.startswith(("ext_", "ext-"))
         or gid in ("javascript-racer", "q1k3", "underrun")
         or rf.startswith("submissions/runs/ext_")
         or has_upstream
     )
     if is_ext:
-        return "Real External", 25
-
-    return "Micro Env", 10
+        return "Real External"
+    return "Micro Env"
 
 
 def is_cleared(entry: dict[str, Any]) -> bool:
     extra = entry.get("extra") or {}
-    if extra.get("solved") is True:
-        return True
-    if extra.get("cleared") is True:
-        return True
-    if extra.get("won") is True:
-        return True
-    if extra.get("won_2048") is True:
-        return True
-    if extra.get("full_clear") is True:
-        return True
-    if extra.get("zero_loss") is True:
-        return True
-    if extra.get("completed_lap") is True:
-        return True
+    for k in ("solved", "cleared", "won", "won_2048", "full_clear", "zero_loss", "completed_lap"):
+        if extra.get(k) is True:
+            return True
     if extra.get("deaths") == 0 and extra.get("cleared") is not False and (entry.get("final_score") or 0) > 0:
         if "clear" in (entry.get("agent_id") or "").lower() or "clear" in (entry.get("run_file") or "").lower():
             return True
@@ -79,51 +76,611 @@ def is_cleared(entry: dict[str, Any]) -> bool:
     return False
 
 
-def compute_prestige(entry: dict[str, Any]) -> dict[str, Any]:
-    """Objective 0-100 Prestige/Rigor (含金量) score computed strictly from run metadata."""
-    engine_type, pts_engine = classify_engine(entry)
-    h = entry.get("determinism_hash") or ""
-    dbl = bool(entry.get("verified_double_run")) and bool(SHA256_RE.match(h))
-    pts_det = 25 if dbl else 0
+def is_baseline_agent(entry: dict[str, Any]) -> bool:
+    aid = (entry.get("agent_id") or "").lower()
+    rf = (entry.get("run_file") or "").lower()
+    tier = (entry.get("agent_tier") or "").lower()
+    if tier == "baseline":
+        return True
+    if any(
+        k in aid
+        for k in (
+            "baseline",
+            "random",
+            "noop",
+            "naive",
+            "static",
+            "straight",
+            "plain_run",
+            "hold_u",
+            "periodic_jump",
+            "walk_jump",
+            "cruise_no_drift",
+        )
+    ):
+        return True
+    return "_baseline" in rf
 
+
+def tier_from_score(total: int) -> str:
+    if total >= 82:
+        return "S"
+    if total >= 65:
+        return "A"
+    if total >= 48:
+        return "B"
+    return "C"
+
+
+def compute_prestige(entry: dict[str, Any]) -> dict[str, Any]:
+    """Game-intrinsic 含金量 (0-100):
+    - 观赏性 / 精彩程度 (35%): 0-35
+    - 操作与规划难度 (35%): 0-35
+    - 非平凡性 / 技巧深度 (30%): 0-30
+    Strictly excludes engineering completeness (engine source, SHA-256, theater status).
+    """
     gid = (entry.get("game_id") or "").lower()
     rf = (entry.get("run_file") or "").lower()
-    if ("multi_seed" in gid) or ("multi_seed" in rf) or gid in ("clash_perfect_micro", "pvz_rhythm_micro"):
-        pts_diff = 15
-    else:
-        pts_diff = 5
-
+    aid = (entry.get("agent_id") or "").lower()
+    lvl = (entry.get("level_id") or "").lower()
     hz = float(entry.get("tick_rate_hz") or 0.0)
-    if hz >= 50.0:
-        pts_hz = 20
-    else:
-        pts_hz = 10
-
     cleared = is_cleared(entry)
-    pts_clear = 15 if cleared else 0
+    baseline = is_baseline_agent(entry)
 
-    total = pts_engine + pts_det + pts_diff + pts_hz + pts_clear
-    if total >= 85:
-        tier = "S"
-    elif total >= 70:
-        tier = "A"
-    elif total >= 55:
-        tier = "B"
+    # 1. 观赏性 / 精彩程度 (0-35)
+    if any(
+        k in gid
+        for k in (
+            "q1k3",
+            "underrun",
+            "touhou",
+            "pvz_rhythm",
+            "iwanna",
+            "aiwana",
+            "celeste",
+            "ninja",
+            "radius_raid",
+            "ext_rhythm_game",
+            "rhythm_4k",
+            "javascript-racer",
+        )
+    ):
+        spectacle = 35 if any(k in gid for k in ("q1k3", "touhou", "pvz_rhythm", "aiwana", "iwanna", "celeste", "ext_rhythm_game")) else 33
+    elif any(
+        k in gid
+        for k in (
+            "ddnet_hook",
+            "bhop_1d",
+            "drift_race_2d",
+            "ext_crisp_c_thunder",
+            "ext_crisp_c_survivor",
+            "ext_crisp_c_pakupaku",
+            "ext_crisp_c_balltour",
+            "ext_crisp_c_pinclimb",
+            "ext_crisp_c_rwheel",
+            "ext-tiny-platformer",
+            "ext_xx142_b2exe",
+            "galaga",
+            "asteroids",
+            "space_invaders",
+            "clash_perfect",
+            "pvz_micro",
+            "snake_12x12",
+        )
+    ):
+        spectacle = 29
+        if cleared and "snake_12x12" in gid:
+            spectacle = 33
+        elif "clash_perfect" in gid and ("hole" in lvl or "hole" in rf):
+            spectacle = 31
+    elif any(
+        k in gid
+        for k in (
+            "tetris",
+            "breakout",
+            "pacman",
+            "frogger",
+            "centipede",
+            "bomberman",
+            "billiards",
+            "minigolf",
+            "lunar_lander",
+            "flappy",
+            "trex",
+            "canvas_bird",
+            "tower_stack",
+            "panel_attack",
+            "pong",
+            "pendulum",
+            "falling_sand",
+            "game_of_life",
+            "life_opt",
+        )
+    ):
+        spectacle = 26 if any(k in gid for k in ("tetris", "bomberman", "billiards", "lunar_lander", "pacman", "panel_attack")) else 23
+    elif any(
+        k in gid
+        for k in (
+            "2048",
+            "sokoban",
+            "klotski",
+            "ricochet",
+            "ice_maze",
+            "shapez",
+            "tower_defense",
+            "roguelike",
+            "match3",
+            "minesweeper",
+            "npuzzle",
+            "tsp_grid",
+            "snake-8x8",
+            "js_snake",
+        )
+    ):
+        spectacle = 21 if any(k in gid for k in ("2048", "sokoban", "ricochet", "shapez", "tower_defense", "roguelike", "match3")) else 18
+    elif gid.startswith("tatham-") or any(
+        k in gid
+        for k in (
+            "nonogram",
+            "picross",
+            "slitherlink",
+            "hashi",
+            "kakuro",
+            "sudoku",
+            "checkers",
+            "othello",
+            "connect4",
+            "hex_",
+            "mancala",
+            "mastermind",
+            "wordle",
+            "nim_graph",
+            "lights_out",
+            "net_pipes",
+            "water_jug",
+            "tower_of_hanoi",
+        )
+    ):
+        spectacle = 16 if any(k in gid for k in ("picross", "nonogram", "slitherlink", "loopy", "galaxies", "bridges", "tracks", "towers", "othello", "hex_")) else 13
     else:
-        tier = "C"
+        spectacle = 16
 
+    if cleared and not baseline:
+        spectacle = min(35, spectacle + 2)
+    elif baseline and any(k in aid for k in ("noop", "random", "static")):
+        spectacle = max(6, spectacle - 5)
+
+    # 2. 操作与规划难度 (0-35)
+    if any(
+        k in gid
+        for k in (
+            "q1k3",
+            "underrun",
+            "touhou",
+            "pvz_rhythm",
+            "iwanna",
+            "aiwana",
+            "celeste",
+            "ninja",
+            "ddnet_hook",
+            "bhop_1d",
+            "ext_rhythm_game",
+            "rhythm_4k",
+            "javascript-racer",
+            "drift_race_2d",
+        )
+    ):
+        difficulty = 34 if any(k in gid for k in ("touhou", "pvz_rhythm", "iwanna-micro-120hz", "ext_iwanna_aiwana", "q1k3", "celeste_micro")) else 32
+    elif any(
+        k in gid
+        for k in (
+            "clash_perfect",
+            "radius_raid",
+            "pvz_micro",
+            "ext_crisp_c_",
+            "ext-tiny-platformer",
+            "ext_xx142_b2exe",
+            "tetris",
+            "billiards",
+            "lunar_lander",
+            "minigolf",
+            "pendulum",
+            "galaga",
+            "asteroids",
+            "space_invaders",
+            "bomberman",
+            "pacman",
+            "panel_attack",
+            "flappy",
+            "snake_12x12",
+        )
+    ):
+        difficulty = 29 if ("multi_seed" in gid or "clash_perfect" in gid or "pvz_micro" in gid) else 26
+    elif any(
+        k in gid
+        for k in (
+            "sokoban",
+            "klotski",
+            "ricochet",
+            "ice_maze",
+            "npuzzle",
+            "tsp_grid",
+            "shapez",
+            "tower_defense",
+            "roguelike",
+            "minesweeper",
+            "2048",
+            "breakout",
+            "frogger",
+            "centipede",
+            "trex",
+            "canvas_bird",
+            "tower_stack",
+            "falling_sand",
+            "life_opt",
+            "game_of_life",
+            "match3",
+            "tatham-",
+        )
+    ):
+        difficulty = (
+            24
+            if any(
+                k in gid
+                for k in (
+                    "ricochet",
+                    "klotski",
+                    "sokoban",
+                    "tsp_grid",
+                    "shapez",
+                    "minesweeper_multi_seed",
+                    "tatham-galaxies",
+                    "tatham-loopy",
+                    "tatham-keen",
+                    "tatham-bridges",
+                    "tatham-undead",
+                    "tatham-towers",
+                    "tatham-tracks",
+                    "tatham-filling",
+                )
+            )
+            else 21
+        )
+    elif any(
+        k in gid
+        for k in (
+            "picross",
+            "nonogram",
+            "slitherlink",
+            "hashi",
+            "kakuro",
+            "sudoku",
+            "othello",
+            "hex_",
+            "checkers",
+            "connect4",
+            "mancala",
+            "mastermind",
+            "wordle",
+            "lights_out",
+            "net_pipes",
+            "pong",
+            "snake-8x8",
+            "js_snake",
+        )
+    ):
+        difficulty = 19 if any(k in gid for k in ("picross", "slitherlink", "kakuro", "othello", "hex_")) else 16
+    else:
+        difficulty = 12
+
+    if hz >= 100:
+        difficulty = min(35, difficulty + 1)
+    if "multi_seed" in gid or "multi_seed" in rf:
+        difficulty = min(35, difficulty + 2)
+
+    # 3. 非平凡性 / 技巧深度 (0-30)
+    if any(
+        k in gid
+        for k in (
+            "clash_perfect",
+            "pvz_rhythm",
+            "q1k3",
+            "touhou",
+            "iwanna",
+            "aiwana",
+            "snake_12x12",
+            "celeste",
+            "ninja",
+            "ddnet_hook",
+            "bhop_1d",
+            "ricochet",
+            "sokoban",
+            "shapez",
+            "tsp_grid",
+            "life_opt",
+            "game_of_life_gun",
+        )
+    ):
+        depth = 26 if ("hole" in lvl or "noncontiguous" in rf or "pvz_rhythm" in gid or "snake_12x12" in gid) else 23
+    elif any(
+        k in gid
+        for k in (
+            "tatham-",
+            "klotski",
+            "npuzzle",
+            "ice_maze",
+            "minesweeper",
+            "2048",
+            "tetris",
+            "underrun",
+            "javascript-racer",
+            "drift_race_2d",
+            "ext_rhythm_game",
+            "rhythm_4k",
+            "radius_raid",
+            "pvz_micro",
+            "ext_xx142_b2exe",
+            "ext-tiny-platformer",
+            "ext_crisp_c_",
+            "bomberman",
+            "pacman",
+            "roguelike",
+            "tower_defense",
+            "billiards",
+            "lunar_lander",
+            "panel_attack",
+            "picross",
+            "nonogram",
+            "slitherlink",
+            "hashi",
+            "kakuro",
+            "sudoku",
+            "othello",
+            "hex_",
+        )
+    ):
+        depth = (
+            21
+            if any(
+                k in gid
+                for k in (
+                    "tatham-loopy",
+                    "tatham-galaxies",
+                    "tatham-keen",
+                    "tatham-undead",
+                    "tatham-bridges",
+                    "tatham-tracks",
+                    "minesweeper_multi_seed",
+                    "tetris_multi_seed",
+                )
+            )
+            else 18
+        )
+    elif any(
+        k in gid
+        for k in (
+            "asteroids",
+            "galaga",
+            "space_invaders",
+            "breakout",
+            "frogger",
+            "centipede",
+            "flappy",
+            "trex",
+            "canvas_bird",
+            "tower_stack",
+            "minigolf",
+            "pendulum",
+            "falling_sand",
+            "match3",
+            "checkers",
+            "connect4",
+            "mancala",
+            "mastermind",
+            "wordle",
+            "lights_out",
+            "net_pipes",
+            "snake-8x8",
+            "js_snake",
+        )
+    ):
+        depth = 13
+    else:
+        depth = 9
+
+    if not baseline:
+        depth += 3
+    if any(
+        k in aid
+        for k in (
+            "optimal",
+            "bfs",
+            "astar",
+            "hamiltonian",
+            "coarse_to_fine",
+            "expectimax",
+            "timing_search",
+            "beam",
+            "mcts",
+            "dp",
+            "sat",
+            "solver",
+            "apex",
+            "knuth",
+            "minimax",
+            "z3",
+        )
+    ):
+        depth += 2
+    if cleared and not baseline:
+        depth += 2
+    elif baseline:
+        depth = max(4, depth - 5)
+    depth = max(0, min(30, depth))
+
+    total = spectacle + difficulty + depth
     return {
         "score": total,
-        "tier": tier,
-        "engine_type": engine_type,
+        "tier": tier_from_score(total),
         "cleared": cleared,
+        "is_baseline": baseline,
         "breakdown": {
-            "engine": pts_engine,
-            "determinism": pts_det,
-            "difficulty": pts_diff,
-            "tick_rate": pts_hz,
-            "clear": pts_clear,
+            "spectacle": spectacle,
+            "difficulty": difficulty,
+            "depth": depth,
         },
+    }
+
+
+def compute_engineering(entry: dict[str, Any]) -> dict[str, Any]:
+    """Independent engineering status (完成进度 / 工程状态), NOT mixed into 含金量."""
+    engine_type = classify_engine(entry)
+    h = entry.get("determinism_hash") or ""
+    sha_valid = bool(SHA256_RE.match(h))
+    dbl = bool(entry.get("verified_double_run")) and sha_valid
+    rf = entry.get("run_file") or ""
+    has_theater = rf in THEATER_RUN_FILES
+
+    if has_theater and dbl:
+        stage, label, level = "theater", "剧场上线", 5
+    elif dbl and engine_type in ("Real External", "Native C"):
+        stage, label, level = "leaderboard_ext", "入榜", 4
+    elif dbl:
+        stage, label, level = "double_run", "双跑校验", 3
+    elif rf:
+        stage, label, level = "adapted", "已适配", 2
+    else:
+        stage, label, level = "smoke", "烟雾通过", 1
+
+    return {
+        "stage": stage,
+        "label": label,
+        "level": level,
+        "engine_type": engine_type,
+        "verified_double_run": dbl,
+        "sha256_valid": sha_valid,
+        "has_theater": has_theater,
+        "detail": f"{label} · {engine_type} · {'SHA-256 双跑一致' if dbl else '待双跑校验'}{' · Live 剧场' if has_theater else ''}",
+    }
+
+
+def compute_game_prestige(game: dict[str, Any]) -> dict[str, Any]:
+    """Game-intrinsic 含金量 for Gallery catalog entries (0-100): 观赏性 35% + 难度 35% + 深度 30%."""
+    appeal = int(game.get("spectator_appeal") or 3)
+    cat = (game.get("category") or "").lower()
+    text = " ".join(
+        str(game.get(k) or "") for k in ("name", "genre", "description", "optimization_objective")
+    ).lower()
+
+    # 1. 观赏性 / 精彩程度 (0-35)
+    base_spec = {5: 33, 4: 26, 3: 20, 2: 14, 1: 9}.get(appeal, 20)
+    if any(k in cat for k in ("i wanna", "iwbtg", "action", "bullet", "racing", "rhythm")):
+        base_spec += 2
+    if any(k in text for k in ("3d", "webgl", "fps", "bullet", "danmaku", "boss", "speedrun", "kaizo", "rhythm")):
+        base_spec += 2
+    spectacle = max(6, min(35, base_spec))
+
+    # 2. 操作与规划难度 (0-35)
+    if any(k in cat for k in ("i wanna", "iwbtg")):
+        difficulty = 33
+    elif any(k in cat for k in ("action", "bullet", "platformer", "racing", "rhythm")):
+        difficulty = 29
+    elif any(k in cat for k in ("strategy", "factory", "tactics")):
+        difficulty = 27
+    elif any(k in cat for k in ("puzzle", "sokoban", "logic")):
+        difficulty = 23
+    else:
+        difficulty = 21
+    if any(k in text for k in ("frame-perfect", "pixel", "kaizo", "lunatic", "boss", "120", "60hz", "precision", "optimal", "hard", "extreme")):
+        difficulty += 2
+    if any(k in text for k in ("casual", "simple", "minimal", "basic", "pong", "tictactoe")):
+        difficulty -= 3
+    difficulty = max(8, min(35, difficulty))
+
+    # 3. 非平凡性 / 技巧深度 (0-30)
+    if any(k in cat for k in ("strategy", "factory", "tactics")):
+        depth = 25
+    elif any(k in cat for k in ("i wanna", "iwbtg", "puzzle", "sokoban", "logic")):
+        depth = 23
+    elif any(k in cat for k in ("action", "bullet", "platformer", "racing")):
+        depth = 21
+    else:
+        depth = 17
+    if any(k in text for k in ("solver", "optimal", "search", "routing", "combo", "automation", "factorio", "physics", "path", "hamiltonian", "procedural", "roguelike", "boss", "multi")):
+        depth += 3
+    if any(k in text for k in ("simple", "minimal", "clone", "tiny")):
+        depth -= 2
+    depth = max(6, min(30, depth))
+
+    total = spectacle + difficulty + depth
+    return {
+        "score": total,
+        "tier": tier_from_score(total),
+        "breakdown": {
+            "spectacle": spectacle,
+            "difficulty": difficulty,
+            "depth": depth,
+        },
+    }
+
+
+def match_game_engineering(game: dict[str, Any], lb_entries: list[dict[str, Any]]) -> dict[str, Any]:
+    """Match a catalog game to the highest-level engineering status found in leaderboard entries."""
+    repo = (game.get("repo") or "").lower()
+    name = (game.get("name") or "").lower()
+    repo_slug = repo.split("/")[-1] if "/" in repo else repo
+
+    exact_tokens = [
+        ("aiwana", "ext_iwanna_aiwana"),
+        ("puzzlescript", "ext-puzzlescript-"),
+        ("javascript-racer", "javascript-racer"),
+        ("gabrielecirulli/2048", "ext_2048"),
+        ("q1k3", "ext_q1k3"),
+        ("underrun", "ext_underrun"),
+        ("radius-raid", "ext_radius_raid"),
+        ("xx142-b2exe", "ext_xx142_b2exe"),
+        ("ricochet-robot", "ext_ricochet_robot"),
+        ("tania", "ext_tania_sokoban"),
+        ("crisp-game-lib", "ext_crisp_c_"),
+        ("tiny-platformer", "ext-tiny-platformer"),
+        ("rhythm-game", "ext_rhythm_game"),
+        ("ninja", "ninja-game"),
+        ("simon-tatham", "tatham-"),
+        ("puzzles", "tatham-"),
+    ]
+    matched: list[dict[str, Any]] = []
+    for k, prefix in exact_tokens:
+        if k in repo or k in name:
+            for e in lb_entries:
+                if (e.get("game_id") or "").lower().startswith(prefix):
+                    matched.append(e)
+
+    if not matched and len(repo_slug) >= 4:
+        clean_slug = repo_slug.replace("-", "_").replace(".", "_")
+        for e in lb_entries:
+            gid = (e.get("game_id") or "").lower().replace("-", "_")
+            if gid == clean_slug or gid == f"ext_{clean_slug}":
+                matched.append(e)
+
+    if not matched:
+        return {
+            "stage": "catalog",
+            "label": "烟雾通过",
+            "level": 1,
+            "engine_type": "Catalog",
+            "run_count": 0,
+            "detail": "目录收录 / 待接入适配器",
+        }
+
+    best = max(matched, key=lambda e: e["engineering"]["level"])
+    eng = best["engineering"]
+    return {
+        "stage": eng["stage"],
+        "label": eng["label"],
+        "level": eng["level"],
+        "engine_type": eng["engine_type"],
+        "run_count": len(matched),
+        "detail": f"{eng['label']} · {len(matched)} 条已校验轨迹 · {eng['engine_type']}",
     }
 
 
@@ -291,7 +848,6 @@ def build_theater_data() -> dict[str, Any]:
         r_data = None
         if racer_path.exists():
             rd = json.loads(racer_path.read_text(encoding="utf-8"))
-            # Compress steering actions into 240 segments for crisp lap curve visualization
             acts = rd["actions"]
             step = max(1, len(acts) // 240)
             steer_samples = []
@@ -347,7 +903,6 @@ def main() -> None:
     closed_client = json.loads((DATA / "closed_client_tier.json").read_text(encoding="utf-8"))
     leaderboard = json.loads((DATA / "leaderboard.json").read_text(encoding="utf-8"))
 
-    # Load isolated PvZ1/PvZ2 specs
     pvz_repos_doc = json.loads((PVZ_DIR / "pvz_repos.json").read_text(encoding="utf-8")) if (PVZ_DIR / "pvz_repos.json").exists() else {}
     pvz1_scen_doc = json.loads((PVZ_DIR / "pvz1_scenarios.json").read_text(encoding="utf-8")) if (PVZ_DIR / "pvz1_scenarios.json").exists() else {}
     pvz2_scen_doc = json.loads((PVZ_DIR / "pvz2_scenarios.json").read_text(encoding="utf-8")) if (PVZ_DIR / "pvz2_scenarios.json").exists() else {}
@@ -360,15 +915,19 @@ def main() -> None:
         "pvz1_propositions": pvz1_prop_doc.get("propositions", []),
     }
 
-    # Enrich every leaderboard entry with objective Prestige/Rigor (含金量) score
     tier_counts = {"S": 0, "A": 0, "B": 0, "C": 0}
+    eng_status_counts: dict[str, int] = {}
     engine_counts: dict[str, int] = {}
     previews: dict[str, Any] = {}
+
     for e in leaderboard.get("entries", []):
         p = compute_prestige(e)
+        eng = compute_engineering(e)
         e["prestige"] = p
+        e["engineering"] = eng
         tier_counts[p["tier"]] = tier_counts.get(p["tier"], 0) + 1
-        engine_counts[p["engine_type"]] = engine_counts.get(p["engine_type"], 0) + 1
+        eng_status_counts[eng["label"]] = eng_status_counts.get(eng["label"], 0) + 1
+        engine_counts[eng["engine_type"]] = engine_counts.get(eng["engine_type"], 0) + 1
 
         rf = ROOT / e["run_file"]
         if not rf.exists():
@@ -382,12 +941,23 @@ def main() -> None:
             "truncated": len(acts) > MAX_PREVIEW_ACTIONS,
         }
 
-    # Sort leaderboard by prestige score desc, then double-run, then game_id
+    # Enrich Game Gallery entries with separate game-intrinsic 含金量 and engineering status
+    game_tier_counts = {"S": 0, "A": 0, "B": 0, "C": 0}
+    for g in games:
+        gp = compute_game_prestige(g)
+        ge = match_game_engineering(g, leaderboard.get("entries", []))
+        g["prestige"] = gp
+        g["engineering"] = ge
+        game_tier_counts[gp["tier"]] = game_tier_counts.get(gp["tier"], 0) + 1
+
+    # Sort leaderboard by game-intrinsic 含金量 score desc, then cleared, then game_id
     leaderboard["entries"].sort(
         key=lambda e: (-e["prestige"]["score"], -int(bool(e["prestige"]["cleared"])), e.get("game_id", ""), e.get("agent_id", ""))
     )
     leaderboard["tier_counts"] = tier_counts
+    leaderboard["eng_status_counts"] = eng_status_counts
     leaderboard["engine_counts"] = engine_counts
+    leaderboard["game_tier_counts"] = game_tier_counts
 
     theater = build_theater_data()
 
@@ -418,7 +988,8 @@ def main() -> None:
         f"{len(games)} games | {len(frameworks)} frameworks | "
         f"{closed_client.get('total_repos', 0)} closed-client repos | "
         f"{len(leaderboard.get('entries', []))} runs across {leaderboard.get('total_envs', 0)} envs | "
-        f"Tiers={tier_counts} | Engines={engine_counts} | Theater={list(theater.keys())}"
+        f"LB Tiers={tier_counts} | EngStatus={eng_status_counts} | "
+        f"GameTiers={game_tier_counts} | Theater={list(theater.keys())}"
     )
 
 

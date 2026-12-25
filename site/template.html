@@ -295,6 +295,24 @@
   .tier-B { background: rgba(245,158,11,0.16); border-color: rgba(245,158,11,0.45); color: #fcd34d; }
   .tier-C { background: rgba(148,163,184,0.14); border-color: rgba(148,163,184,0.35); color: #cbd5e1; }
 
+  /* Independent Engineering Status Badges (完成进度 / 工程状态) */
+  .eng-badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 0.7rem; font-weight: 700; padding: 3px 8px;
+    border-radius: 999px; border: 1px solid; white-space: nowrap;
+  }
+  .eng-theater { background: rgba(16,185,129,0.16); border-color: rgba(16,185,129,0.5); color: #6ee7b7; }
+  .eng-leaderboard_ext { background: rgba(6,182,212,0.16); border-color: rgba(6,182,212,0.48); color: #67e8f9; }
+  .eng-double_run { background: rgba(59,130,246,0.16); border-color: rgba(59,130,246,0.45); color: #93c5fd; }
+  .eng-adapted { background: rgba(245,158,11,0.15); border-color: rgba(245,158,11,0.42); color: #fcd34d; }
+  .eng-smoke, .eng-catalog { background: rgba(148,163,184,0.12); border-color: rgba(148,163,184,0.3); color: #cbd5e1; }
+  .rubric-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .rubric-card { background: rgba(15,23,42,0.8); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: 0.75rem; }
+  .rubric-card.eng-card { border-color: rgba(6,182,212,0.28); }
+  .axis-mini { display: flex; gap: 5px; margin-top: 4px; font-family: var(--mono); font-size: 0.65rem; color: var(--muted); white-space: nowrap; }
+  .g-axes { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; padding-top: 4px; border-top: 1px solid rgba(148,163,184,0.09); margin-top: 4px; }
+  @media (max-width: 960px) { .rubric-split { grid-template-columns: 1fr; } }
+
   /* Tables */
   .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
   table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
@@ -363,7 +381,7 @@
       </div>
       <div>
         <h1>open-tas-bench <span class="brand-tag">LIVE SHOWCASE</span></h1>
-        <p>Deterministic AI Game-Mastery &amp; TAS Replay Benchmark · 219 Games · 234 Verified Runs</p>
+        <p id="header-sub">Deterministic AI Game-Mastery &amp; TAS Replay Benchmark · 219 Games · 290 Verified Runs</p>
       </div>
     </div>
     <a class="gh-link" href="https://github.com/guoshaoyang-pku/open-tas-bench" target="_blank" rel="noopener">
@@ -425,6 +443,26 @@
 
   <!-- TAB 1: GAME GALLERY -->
   <section class="panel active" id="panel-gallery">
+    <div class="rubric-split">
+      <div class="rubric-card">
+        <span class="rubric-title">含金量（游戏与解法本身 · 0–100）:</span>
+        <span class="rubric-pill">观赏性 / 精彩程度 35%</span>
+        <span class="rubric-pill">操作与规划难度 35%</span>
+        <span class="rubric-pill">非平凡性 / 技巧深度 30%</span>
+        <span class="tier-badge tier-S">S ≥82</span>
+        <span class="tier-badge tier-A">A 65–81</span>
+        <span class="tier-badge tier-B">B 48–64</span>
+        <span class="tier-badge tier-C">C &lt;48</span>
+      </div>
+      <div class="rubric-card eng-card">
+        <span class="rubric-title" style="color:var(--cyan)">完成进度 / 工程状态（独立列 · 不计入含金量）:</span>
+        <span class="eng-badge eng-smoke">烟雾通过</span>
+        <span class="eng-badge eng-adapted">已适配</span>
+        <span class="eng-badge eng-double_run">双跑校验</span>
+        <span class="eng-badge eng-leaderboard_ext">入榜</span>
+        <span class="eng-badge eng-theater">剧场上线</span>
+      </div>
+    </div>
     <div class="toolbar">
       <div class="filter-group">
         <input class="inp" id="g-search" placeholder="Search 219 games, repos, engines..." />
@@ -437,6 +475,7 @@
           <option value="unlicensed">Unlicensed</option>
         </select>
         <select class="sel" id="g-sort">
+          <option value="prestige">Sort: 含金量 ↓</option>
           <option value="stars">Sort: Stars ↓</option>
           <option value="name">Sort: Name A–Z</option>
         </select>
@@ -451,21 +490,30 @@
 
   <!-- TAB 2: LEADERBOARD (成绩表) -->
   <section class="panel" id="panel-leaderboard">
-    <div class="rubric-bar">
-      <span class="rubric-title">含金量 Prestige / Rigor Rubric (0–100, Zero Fabricated WRs):</span>
-      <span class="rubric-pill">Engine: +25 External/C · +10 Micro</span>
-      <span class="rubric-pill">SHA-256 Double-Run: +25</span>
-      <span class="rubric-pill">Difficulty/Multi-Seed/Rare: +15 / +5</span>
-      <span class="rubric-pill">Tick Rate ≥50Hz: +20 / +10</span>
-      <span class="rubric-pill">Verified Clear/Win: +15</span>
-      <span class="tier-badge tier-S">S ≥85</span>
-      <span class="tier-badge tier-A">A 70–84</span>
-      <span class="tier-badge tier-B">B 55–69</span>
-      <span class="tier-badge tier-C">C &lt;55</span>
+    <div class="rubric-split">
+      <div class="rubric-card">
+        <span class="rubric-title">含金量（游戏与解法本身 · 0–100，不含工程加分）:</span>
+        <span class="rubric-pill">观赏性 / 精彩程度 35% (0–35)</span>
+        <span class="rubric-pill">操作与规划难度 35% (0–35)</span>
+        <span class="rubric-pill">非平凡性 / 技巧深度 30% (0–30)</span>
+        <span class="tier-badge tier-S">S ≥82</span>
+        <span class="tier-badge tier-A">A 65–81</span>
+        <span class="tier-badge tier-B">B 48–64</span>
+        <span class="tier-badge tier-C">C &lt;48</span>
+      </div>
+      <div class="rubric-card eng-card">
+        <span class="rubric-title" style="color:var(--cyan)">完成进度 / 工程状态（独立列 · 追踪验证与上线）:</span>
+        <span class="eng-badge eng-smoke">烟雾通过</span>
+        <span class="eng-badge eng-adapted">已适配</span>
+        <span class="eng-badge eng-double_run">双跑校验</span>
+        <span class="eng-badge eng-leaderboard_ext">入榜</span>
+        <span class="eng-badge eng-theater">剧场上线</span>
+        <span style="color:var(--muted);font-size:.7rem">双跑 SHA-256 · 引擎来源 · 剧场状态</span>
+      </div>
     </div>
     <div class="toolbar">
       <div class="filter-group">
-        <input class="inp" id="lb-search" placeholder="Filter 234 runs, envs, agents..." />
+        <input class="inp" id="lb-search" placeholder="Filter 290 runs, envs, agents..." />
         <button class="chip active" data-tier="ALL" onclick="setLbTier('ALL',this)">All Tiers</button>
         <button class="chip tier-S" data-tier="S" onclick="setLbTier('S',this)">S Tier</button>
         <button class="chip tier-A" data-tier="A" onclick="setLbTier('A',this)">A Tier</button>
@@ -473,6 +521,14 @@
         <button class="chip tier-C" data-tier="C" onclick="setLbTier('C',this)">C Tier</button>
       </div>
       <div class="filter-group">
+        <select class="sel" id="lb-eng-status" onchange="renderLeaderboard()">
+          <option value="ALL">All Status</option>
+          <option value="剧场上线">剧场上线</option>
+          <option value="入榜">入榜</option>
+          <option value="双跑校验">双跑校验</option>
+          <option value="已适配">已适配</option>
+          <option value="烟雾通过">烟雾通过</option>
+        </select>
         <select class="sel" id="lb-engine" onchange="renderLeaderboard()">
           <option value="ALL">All Engines</option>
           <option value="Real External">Real External</option>
@@ -484,6 +540,7 @@
         </label>
         <select class="sel" id="lb-sort" onchange="renderLeaderboard()">
           <option value="prestige">Sort: 含金量 ↓</option>
+          <option value="eng">Sort: 完成进度 ↓</option>
           <option value="frames">Sort: Frames/Moves ↑</option>
           <option value="game">Sort: Game A–Z</option>
         </select>
@@ -495,11 +552,10 @@
           <tr>
             <th>#</th>
             <th>Game / Env</th>
-            <th>Engine</th>
             <th>Agent</th>
             <th>Metric / Score</th>
-            <th>含金量 (Tier)</th>
-            <th>SHA-256</th>
+            <th>含金量 (S/A/B/C)</th>
+            <th>完成进度 / 工程状态</th>
             <th>Action</th>
           </tr>
         </thead>
@@ -635,18 +691,21 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
   const lb = DATA.leaderboard || { entries: [] };
   const pvz = DATA.pvz || {};
   const tc = lb.tier_counts || {};
+  const esc_cnt = lb.eng_status_counts || {};
   const totalStars = games.reduce((a, g) => a + (g.stars || 0), 0);
 
   document.getElementById("cnt-games").textContent = games.length;
   document.getElementById("cnt-runs").textContent = lb.entries.length;
   document.getElementById("cnt-fw").textContent = fws.length;
+  const hsub = document.getElementById("header-sub");
+  if (hsub) hsub.textContent = `Deterministic AI Game-Mastery & TAS Replay Benchmark · ${games.length} Games · ${lb.entries.length} Verified Runs`;
 
   const kpis = [
     ["Curated Games", fmtNum(games.length), `${(cc.total_repos||0)} closed-client · ${(pvz.pvz1_propositions||[]).length} PvZ1 props`, "#10b981"],
-    ["Verified Runs", fmtNum(lb.entries.length), `Across ${lb.total_envs || 84} deterministic envs`, "#06b6d4"],
-    ["含金量 Tier S / A", `${tc.S || 0} / ${tc.A || 0}`, `B: ${tc.B || 0} · C: ${tc.C || 0} (0–100 rubric)`, "#f59e0b"],
-    ["Community Stars", fmtNum(totalStars), `Main catalog GitHub stars`, "#8b5cf6"],
-    ["Replay Theater", "6 Live", `100% real verified trajectories`, "#f43f5e"],
+    ["Verified Runs", fmtNum(lb.entries.length), `Across ${lb.total_envs || 121} deterministic envs`, "#06b6d4"],
+    ["含金量 S / A", `${tc.S || 0} / ${tc.A || 0}`, `B: ${tc.B || 0} · C: ${tc.C || 0} (游戏与解法本身)`, "#f59e0b"],
+    ["完成进度 · 双跑", `${(esc_cnt["剧场上线"]||0) + (esc_cnt["入榜"]||0) + (esc_cnt["双跑校验"]||0)} / ${lb.entries.length}`, `入榜 ${esc_cnt["入榜"]||0} · 剧场上线 ${esc_cnt["剧场上线"]||0}`, "#8b5cf6"],
+    ["Replay Theater", "6 Live", `★ ${fmtNum(totalStars)} community stars`, "#f43f5e"],
   ];
   document.getElementById("kpi-bar").innerHTML = kpis.map(([l,v,s,c]) =>
     `<div class="kpi" style="--kc:${c}"><div class="kpi-label">${esc(l)}</div><div class="kpi-val">${esc(v)}</div><div class="kpi-sub">${esc(s)}</div></div>`
@@ -1266,6 +1325,11 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     return `<span class="pill ${cls}">${esc(t || "unknown")}</span>`;
   }
 
+  function engBadge(eng) {
+    const e = eng || { stage: "smoke", label: "烟雾通过", detail: "" };
+    return `<span class="eng-badge eng-${esc(e.stage || 'smoke')}" title="${esc(e.detail || e.label || '')}">${esc(e.label || "烟雾通过")}</span>`;
+  }
+
   function renderGallery() {
     const q = document.getElementById("g-search").value.trim().toLowerCase();
     const cat = document.getElementById("g-cat").value;
@@ -1277,11 +1341,17 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
       if (q && !(g.name+" "+g.repo+" "+g.description+" "+g.language_engine+" "+g.category).toLowerCase().includes(q)) return false;
       return true;
     });
-    list.sort(sort === "name" ? (a,b) => (a.name||"").localeCompare(b.name||"") : (a,b) => (b.stars||0) - (a.stars||0));
+    if (sort === "name") list.sort((a,b) => (a.name||"").localeCompare(b.name||""));
+    else if (sort === "stars") list.sort((a,b) => (b.stars||0) - (a.stars||0));
+    else list.sort((a,b) => ((b.prestige?.score||0) - (a.prestige?.score||0)) || ((b.stars||0) - (a.stars||0)));
 
     const el = document.getElementById("gallery-container");
     if (gameView === "grid") {
-      el.innerHTML = `<div class="gallery-grid">${list.map(g => `
+      el.innerHTML = `<div class="gallery-grid">${list.map(g => {
+        const gp = g.prestige || { score: 0, tier: "C", breakdown: {} };
+        const ge = g.engineering || { stage: "catalog", label: "烟雾通过", detail: "目录收录" };
+        const gbd = `观赏 ${gp.breakdown.spectacle||0}/35 · 难度 ${gp.breakdown.difficulty||0}/35 · 深度 ${gp.breakdown.depth||0}/30`;
+        return `
         <article class="g-card">
           <div class="g-poster">
             ${posterSVG(g.category)}
@@ -1293,23 +1363,33 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
           <div class="g-body">
             <a class="g-name" href="${esc(g.repo_url)}" target="_blank" rel="noopener">${esc(g.name)}</a>
             <div class="g-desc">${esc(g.description || g.optimization_objective || "Deterministic open-source benchmark candidate.")}</div>
+            <div class="g-axes">
+              <span class="tier-badge tier-${gp.tier}" title="${esc(gbd)}">含金量 ${gp.tier} · ${gp.score}</span>
+              ${engBadge(ge)}
+            </div>
             <div class="g-tags">
               ${licPill(g.license_tier)}
               <span class="pill">${esc(g.primary_language || g.language_engine || "—")}</span>
-              ${g.spectator_appeal ? `<span class="pill p-ext">Appeal ${esc(g.spectator_appeal)}</span>` : ""}
             </div>
           </div>
-        </article>`).join("")}</div>`;
+        </article>`;
+      }).join("")}</div>`;
     } else {
-      el.innerHTML = `<div class="table-wrap"><table><thead><tr><th>Game</th><th>Category</th><th>Language</th><th>License</th><th>Stars</th><th>Repo</th></tr></thead><tbody>
-        ${list.map(g => `<tr>
+      el.innerHTML = `<div class="table-wrap"><table><thead><tr><th>Game</th><th>Category</th><th>含金量 (S/A/B/C)</th><th>完成进度 / 工程状态</th><th>License</th><th>Stars</th><th>Repo</th></tr></thead><tbody>
+        ${list.map(g => {
+          const gp = g.prestige || { score: 0, tier: "C", breakdown: {} };
+          const ge = g.engineering || { stage: "catalog", label: "烟雾通过", detail: "目录收录" };
+          const gbd = `观赏 ${gp.breakdown.spectacle||0}/35 · 难度 ${gp.breakdown.difficulty||0}/35 · 深度 ${gp.breakdown.depth||0}/30`;
+          return `<tr>
           <td><div class="game-cell">${miniIconSVG(g.category)}<b>${esc(g.name)}</b></div></td>
           <td>${esc(g.category)}</td>
-          <td>${esc(g.primary_language || "—")}</td>
+          <td title="${esc(gbd)}"><span class="tier-badge tier-${gp.tier}">${gp.tier} · ${gp.score}</span><div class="axis-mini">观${gp.breakdown.spectacle||0} 难${gp.breakdown.difficulty||0} 深${gp.breakdown.depth||0}</div></td>
+          <td>${engBadge(ge)}</td>
           <td>${licPill(g.license_tier)}</td>
           <td style="font-family:var(--mono)">★ ${fmtNum(g.stars || 0)}</td>
           <td><a href="${esc(g.repo_url)}" target="_blank" rel="noopener">GitHub ↗</a></td>
-        </tr>`).join("")}
+        </tr>`;
+        }).join("")}
       </tbody></table></div>`;
     }
   }
@@ -1349,14 +1429,15 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     if (!e) return;
     document.getElementById("modal-title").textContent = `${e.game_id} — ${e.agent_id}`;
     document.getElementById("modal-sub").textContent = `${e.run_file} · level: ${e.level_id}`;
-    const p = e.prestige || { score: 0, tier: "C", engine_type: "Micro Env", breakdown: {} };
+    const p = e.prestige || { score: 0, tier: "C", breakdown: {} };
+    const eng = e.engineering || { stage: "smoke", label: "烟雾通过", engine_type: "Micro Env", verified_double_run: false };
     document.getElementById("modal-meta").innerHTML = `
       <span class="tier-badge tier-${p.tier}">含金量 ${p.tier} · ${p.score}/100</span>
-      <span class="pill p-perm">Engine +${p.breakdown.engine||0}</span>
-      <span class="pill p-perm">SHA-256 +${p.breakdown.determinism||0}</span>
-      <span class="pill p-copy">Diff +${p.breakdown.difficulty||0}</span>
-      <span class="pill p-copy">Hz +${p.breakdown.tick_rate||0}</span>
-      <span class="pill p-rest">Clear +${p.breakdown.clear||0}</span>
+      <span class="pill p-ext">观赏性 ${p.breakdown.spectacle||0}/35</span>
+      <span class="pill p-copy">操作/规划难度 ${p.breakdown.difficulty||0}/35</span>
+      <span class="pill p-rest">非平凡/技巧深度 ${p.breakdown.depth||0}/30</span>
+      ${engBadge(eng)}
+      <span class="pill p-perm">${esc(eng.engine_type || "Micro Env")} · ${eng.verified_double_run ? "SHA-256 双跑校验" : "待双跑"}</span>
     `;
     document.getElementById("modal-tape").textContent = pv
       ? `Total actions: ${pv.total}${pv.truncated ? " (showing first 500)" : ""}\n` + JSON.stringify(pv.actions)
@@ -1367,35 +1448,45 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
 
   window.renderLeaderboard = () => {
     const q = document.getElementById("lb-search").value.trim().toLowerCase();
+    const engStatus = document.getElementById("lb-eng-status").value;
     const eng = document.getElementById("lb-engine").value;
     const clr = document.getElementById("lb-cleared").checked;
     const sort = document.getElementById("lb-sort").value;
 
     let rows = lb.entries.filter(e => {
       const p = e.prestige || {};
+      const en = e.engineering || {};
       if (lbTier !== "ALL" && p.tier !== lbTier) return false;
-      if (eng !== "ALL" && p.engine_type !== eng) return false;
+      if (engStatus !== "ALL" && en.label !== engStatus) return false;
+      if (eng !== "ALL" && en.engine_type !== eng) return false;
       if (clr && !p.cleared) return false;
-      if (q && !(e.game_id+" "+e.level_id+" "+e.agent_id+" "+e.metric_label).toLowerCase().includes(q)) return false;
+      if (q && !(e.game_id+" "+e.level_id+" "+e.agent_id+" "+e.metric_label+" "+(en.label||"")).toLowerCase().includes(q)) return false;
       return true;
     });
-    if (sort === "frames") rows.sort((a,b) => (a.frames_or_moves||999999) - (b.frames_or_moves||999999));
+    if (sort === "eng") rows.sort((a,b) => ((b.engineering?.level||0) - (a.engineering?.level||0)) || (b.prestige.score - a.prestige.score));
+    else if (sort === "frames") rows.sort((a,b) => (a.frames_or_moves||999999) - (b.frames_or_moves||999999));
     else if (sort === "game") rows.sort((a,b) => (a.game_id||"").localeCompare(b.game_id||""));
     else rows.sort((a,b) => (b.prestige.score - a.prestige.score) || ((b.prestige.cleared?1:0)-(a.prestige.cleared?1:0)));
 
     document.getElementById("lb-tbody").innerHTML = rows.map((e, i) => {
       const p = e.prestige;
-      const bd = `Engine +${p.breakdown.engine} | SHA-256 +${p.breakdown.determinism} | Diff +${p.breakdown.difficulty} | Hz +${p.breakdown.tick_rate} | Clear +${p.breakdown.clear}`;
-      const engCls = p.engine_type === "Real External" ? "p-ext" : p.engine_type === "Native C" ? "p-c" : "p-unl";
+      const en = e.engineering || { stage: "smoke", label: "烟雾通过", engine_type: "Micro Env", verified_double_run: false, detail: "" };
+      const bd = `观赏性 ${p.breakdown.spectacle}/35 · 操作与规划难度 ${p.breakdown.difficulty}/35 · 非平凡性/技巧深度 ${p.breakdown.depth}/30（不含工程加分）`;
+      const engCls = en.engine_type === "Real External" ? "p-ext" : en.engine_type === "Native C" ? "p-c" : "p-unl";
       const tk = theaterTargetFor(e);
       return `<tr>
         <td style="font-family:var(--mono);color:var(--muted)">${i+1}</td>
         <td><div class="game-cell">${miniIconSVG(inferGameCatFromId(e.game_id))}<div><b>${esc(e.game_id)}</b><div style="font-size:.7rem;color:var(--muted)">${esc(e.level_id)}</div></div></div></td>
-        <td><span class="pill ${engCls}">${esc(p.engine_type)}</span></td>
         <td style="font-family:var(--mono);font-size:.74rem">${esc(e.agent_id)}</td>
         <td><b>${fmtNum(e.final_score)}</b> <span style="color:var(--muted);font-size:.72rem">${esc(e.metric_label)}</span><div style="font-size:.69rem;color:var(--muted)">${fmtNum(e.frames_or_moves)} frames/moves</div></td>
-        <td title="${esc(bd)}"><span class="tier-badge tier-${p.tier}">${p.tier} · ${p.score}</span>${p.cleared ? ' <span style="color:var(--emerald);font-size:.7rem;font-weight:700">✓ Clear</span>' : ''}</td>
-        <td><span class="pill p-perm" style="font-family:var(--mono)">${esc((e.determinism_hash||"").slice(0,15))}…</span></td>
+        <td title="${esc(bd)}">
+          <span class="tier-badge tier-${p.tier}">${p.tier} · ${p.score}</span>${p.cleared ? ' <span style="color:var(--emerald);font-size:.7rem;font-weight:700">✓ Clear</span>' : ''}
+          <div class="axis-mini">观${p.breakdown.spectacle}/35 · 难${p.breakdown.difficulty}/35 · 深${p.breakdown.depth}/30</div>
+        </td>
+        <td title="${esc(en.detail || '')}">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">${engBadge(en)}<span class="pill ${engCls}">${esc(en.engine_type)}</span></div>
+          <div class="axis-mini">${en.verified_double_run ? "✓ SHA-256 " : "○ 待校验 "}${esc((e.determinism_hash||"").slice(0,15))}…</div>
+        </td>
         <td>${tk ? `<button class="watch-btn" onclick="jumpToTheater('${tk}','${esc(e.run_file)}')">▶ Watch Replay</button>` : `<button class="watch-btn alt" onclick="openTapeModal('${esc(e.run_file)}')">View Tape</button>`}</td>
       </tr>`;
     }).join("");
