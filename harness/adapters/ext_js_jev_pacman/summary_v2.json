@@ -1,0 +1,82 @@
+{
+  "game_id": "ext_js_jev_pacman",
+  "upstream_repo": "tetsuya-dev-jp/jev-pacman",
+  "commit_sha": "e364d2ee",
+  "version": "v2",
+  "seeds": {
+    "42": {
+      "v1": {
+        "ticks": 3496,
+        "score": 3400,
+        "deaths": 0,
+        "ghosts_eaten": 3
+      },
+      "v2": {
+        "won": true,
+        "ticks": 2949,
+        "score": 3200,
+        "deaths": 0,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 2,
+        "optimizer": "elite_tour_t3_L299+midtile_rev",
+        "best_config": "ep_t3_w0_31",
+        "optimizer_evals": 23040,
+        "raw_best_ticks": 2955,
+        "midtile_reversals_shaved": 1,
+        "determinism_hash": "sha256:72bdd56f95379662a7bc60b68f4b8d502c7ae1647d564d85330a1b314224f3b2",
+        "actions_sha256": "sha256:ead24f3336461195745645a40ca62e396f4e046c9863e5447a6302014a0468b6",
+        "verified_double_run": true
+      },
+      "delta_vs_v1": {
+        "frames_saved": 547,
+        "speedup_pct": 15.65,
+        "score_delta": -200,
+        "deaths_delta": 0
+      },
+      "delta_vs_baseline": {
+        "frames_saved": 590,
+        "speedup_pct": 16.67,
+        "score_delta": -800,
+        "deaths_delta": -2
+      }
+    },
+    "99": {
+      "v1": {
+        "ticks": 3363,
+        "score": 2600,
+        "deaths": 0,
+        "ghosts_eaten": 0
+      },
+      "v2": {
+        "won": true,
+        "ticks": 2935,
+        "score": 2800,
+        "deaths": 0,
+        "pellets_eaten": 240,
+        "power_pellets_eaten": 4,
+        "ghosts_eaten": 1,
+        "optimizer": "elite_tour_t0_L291",
+        "best_config": "ep_t0_w11_33",
+        "optimizer_evals": 23040,
+        "raw_best_ticks": 2935,
+        "midtile_reversals_shaved": 0,
+        "determinism_hash": "sha256:af3fc3bfb19d72beee575e42651255e3af93552237903c7496f671c587666975",
+        "actions_sha256": "sha256:3d0bd1b74e933c6c74c05f9426b9d6c30d5d4c00d03ef300aad8f161f5bcd52d",
+        "verified_double_run": true
+      },
+      "delta_vs_v1": {
+        "frames_saved": 428,
+        "speedup_pct": 12.73,
+        "score_delta": 200,
+        "deaths_delta": 0
+      },
+      "delta_vs_baseline": {
+        "frames_saved": 1200,
+        "speedup_pct": 29.02,
+        "score_delta": 0,
+        "deaths_delta": -1
+      }
+    }
+  }
+}

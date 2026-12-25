@@ -1,0 +1,195 @@
+{
+  "game_id": "ext_js_lettermancer",
+  "version": "v2",
+  "total_runs": 4,
+  "all_verified": true,
+  "runs": [
+    {
+      "file": "ext_js_lettermancer_tas_speed_v2_seed42.json",
+      "agent_id": "tas_speed_v2",
+      "seed": 42,
+      "solved": true,
+      "score": 6252,
+      "active_ms": 13585,
+      "words": 56,
+      "correct": 283,
+      "errors": 0,
+      "accuracy": 100,
+      "max_combo": 83,
+      "peak_wpm": 250.38,
+      "fights": 11,
+      "perfect_fights": 7,
+      "actions_count": 522,
+      "relics": [
+        "steady-hands",
+        "mirror-shard",
+        "first-strike",
+        "whetstone",
+        "night-lantern",
+        "hourglass",
+        "thorns",
+        "twin-fangs",
+        "no-e"
+      ],
+      "blessings": [
+        "windfall",
+        "chorus",
+        "crescendo",
+        "permafrost",
+        "cold-snap",
+        "tithe"
+      ],
+      "verified_double_run": true,
+      "upstream_verify_ok": true,
+      "determinism_hash": "sha256:af3481dd409f0db009efd3de9fdcde801db8371f712b3ee153f71ea3090eb3c8",
+      "actions_sha256": "sha256:85b1d87adb281716eb3501b5f2fdf3fbfb87e51785df37ab9026156700e76a7c",
+      "search": {
+        "method": "v2_grid_plus_tape_evo_speed",
+        "candidates_evaluated": 4131,
+        "elapsed_sec": 6.318,
+        "best_params": {
+          "target_wpm": 250.4,
+          "target_mode": "threat",
+          "install_strategy": "speed_stack",
+          "offer_mode": "damage",
+          "door_profile": "min_fights_shop_event",
+          "shop_mode": "aggressive",
+          "event_mode": "greedy",
+          "reroll_mode": "weak",
+          "jitter": 0
+        }
+      }
+    },
+    {
+      "file": "ext_js_lettermancer_tas_speed_v2_seed99.json",
+      "agent_id": "tas_speed_v2",
+      "seed": 99,
+      "solved": true,
+      "score": 6357,
+      "active_ms": 13920,
+      "words": 51,
+      "correct": 289,
+      "errors": 0,
+      "accuracy": 100,
+      "max_combo": 113,
+      "peak_wpm": 250.36,
+      "fights": 12,
+      "perfect_fights": 3,
+      "actions_count": 453,
+      "relics": [
+        "first-strike",
+        "mirror-shard",
+        "night-lantern"
+      ],
+      "blessings": [
+        "static",
+        "chorus",
+        "arc"
+      ],
+      "verified_double_run": true,
+      "upstream_verify_ok": true,
+      "determinism_hash": "sha256:7cc65eb8d2b3cdbca3802cde59564d59b1f64db99b98ba90586e505c2df7b4b6",
+      "actions_sha256": "sha256:d6542e059b627841758a964427b46f42869e7a8c9d21bdbf53042e4b70b2a544",
+      "search": {
+        "method": "v2_grid_plus_tape_evo_speed",
+        "candidates_evaluated": 8344,
+        "elapsed_sec": 10.847,
+        "best_params": {
+          "target_wpm": 250.4,
+          "target_mode": "threat",
+          "install_strategy": "dmg_only_freq",
+          "offer_mode": "damage",
+          "door_profile": "min_fights_shop_event",
+          "shop_mode": "aggressive",
+          "event_mode": "greedy",
+          "reroll_mode": "weak",
+          "jitter": 0
+        }
+      }
+    },
+    {
+      "file": "ext_js_lettermancer_tas_max_score_v2_seed42.json",
+      "agent_id": "tas_max_score_v2",
+      "seed": 42,
+      "solved": true,
+      "score": 9806,
+      "active_ms": 73285,
+      "words": 258,
+      "correct": 1528,
+      "errors": 0,
+      "accuracy": 100,
+      "max_combo": 820,
+      "peak_wpm": 250.36,
+      "fights": 23,
+      "perfect_fights": 23,
+      "actions_count": 1588,
+      "relics": [
+        "mirror-shard",
+        "night-lantern"
+      ],
+      "blessings": [],
+      "verified_double_run": true,
+      "upstream_verify_ok": true,
+      "determinism_hash": "sha256:38295c6abb5a9d5fe51c9835edfbd65456e33bef77e36a974a28ce1bf3575040",
+      "actions_sha256": "sha256:3dc0ea229ffcc87199a6d740c0c566c6194243dddf6be95f2b40bab1dc1f53cf",
+      "search": {
+        "method": "v2_grid_plus_tape_evo_score",
+        "candidates_evaluated": 9231,
+        "elapsed_sec": 39.254,
+        "best_params": {
+          "target_wpm": 250.4,
+          "target_mode": "save_summoner",
+          "install_strategy": "def_only_freq",
+          "offer_mode": "balanced",
+          "door_profile": "fight_farm",
+          "shop_mode": "no_power",
+          "event_mode": "greedy",
+          "reroll_mode": "weak",
+          "jitter": 0
+        }
+      }
+    },
+    {
+      "file": "ext_js_lettermancer_tas_max_score_v2_seed99.json",
+      "agent_id": "tas_max_score_v2",
+      "seed": 99,
+      "solved": true,
+      "score": 9799,
+      "active_ms": 73805,
+      "words": 269,
+      "correct": 1539,
+      "errors": 0,
+      "accuracy": 100,
+      "max_combo": 810,
+      "peak_wpm": 250.38,
+      "fights": 23,
+      "perfect_fights": 23,
+      "actions_count": 1613,
+      "relics": [
+        "mirror-shard",
+        "night-lantern"
+      ],
+      "blessings": [],
+      "verified_double_run": true,
+      "upstream_verify_ok": true,
+      "determinism_hash": "sha256:0efe926333d15fefbf727f7b1df770cd25e3ef727a53327a347931b778e81a22",
+      "actions_sha256": "sha256:f1a50000a84e6c7ca1a78f0b4080384e91ef52732af138276d9313ef5a6f2270",
+      "search": {
+        "method": "v2_grid_plus_tape_evo_score",
+        "candidates_evaluated": 9175,
+        "elapsed_sec": 35.427,
+        "best_params": {
+          "target_wpm": 250.4,
+          "target_mode": "highest_hp",
+          "install_strategy": "def_only_freq",
+          "offer_mode": "balanced",
+          "door_profile": "fight_farm",
+          "shop_mode": "no_power",
+          "event_mode": "greedy",
+          "reroll_mode": "weak",
+          "jitter": 0
+        }
+      }
+    }
+  ]
+}
