@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_open_pinball_recall",
+  "commit_sha": "67ce554ae9e9a9d51968c745e09611b112d7a38f",
+  "level_id": "d4_5_seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 1,
+  "actions": [
+    {
+      "round": 0,
+      "guess_x": 2,
+      "guess_y": 0
+    },
+    {
+      "round": 1,
+      "guess_x": 5,
+      "guess_y": 4
+    },
+    {
+      "round": 2,
+      "guess_x": 5,
+      "guess_y": 3
+    },
+    {
+      "round": 3,
+      "guess_x": 2,
+      "guess_y": 6
+    },
+    {
+      "round": 4,
+      "guess_x": 0,
+      "guess_y": 2
+    },
+    {
+      "round": 5,
+      "guess_x": 0,
+      "guess_y": 5
+    },
+    {
+      "round": 6,
+      "guess_x": 0,
+      "guess_y": 2
+    }
+  ],
+  "final_score": 2540,
+  "frames_or_moves": 7,
+  "metric_label": "open_pinball_recall_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7667a5940ec7211223827713c7619303e4ccbff8bee99debff833bba4d04e77f",
+  "agent_id": "tas_exact_raytrace",
+  "verified_at": "2026-12-25T22:38:32.024Z",
+  "verified_double_run": true,
+  "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=42 policy=tas_exact_raytrace (score=2540, wins=7/7, final_grid=5x5, final_bumpers=10). Double-run verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "mathieucaroff/open-pinball-recall",
+    "license": "ISC",
+    "difficulty": "4:5",
+    "policy": "tas_exact_raytrace",
+    "seed": 42,
+    "rounds": 7,
+    "wins": 7,
+    "losses": 0,
+    "solved": true,
+    "total_trail_steps": 44,
+    "actions_sha256": "sha256:4c6ada7dd7a75d6e329387df511b3f3ab6f6759baabb054e3df46ac674e9f2d7",
+    "state_sha256": "sha256:191efbfefc2502167eccbf046d55bd0271e90c0c30cee12662c4c509dc35b541",
+    "final_state": {
+      "rounds_played": 7,
+      "wins": 7,
+      "losses": 0,
+      "final_score": 2540,
+      "final_size": 5,
+      "final_bumper_count": 10,
+      "remaining": 0,
+      "total_trail_steps": 44,
+      "rounds": [
+        {
+          "round": 0,
+          "size": 4,
+          "bumper_count": 5,
+          "start": {
+            "direction": "up",
+            "x": 1,
+            "y": 5
+          },
+          "target": {
+            "x": 2,
+            "y": 0
+          },
+          "guess": {
+            "x": 2,
+            "y": 0
+          },
+          "victory": true,
+          "trail_len": 6,
+          "score_after": 240
+        },
+        {
+          "round": 1,
+          "size": 4,
+          "bumper_count": 6,
+          "start": {
+            "direction": "left",
+            "x": 5,
+            "y": 3
+          },
+          "target": {
+            "x": 5,
+            "y": 4
+          },
+          "guess": {
+            "x": 5,
+            "y": 4
+          },
+          "victory": true,
+          "trail_len": 11,
+          "score_after": 520
+        },
+        {
+          "round": 2,
+          "size": 4,
+          "bumper_count": 7,
+          "start": {
+            "direction": "left",
+            "x": 5,
+            "y": 4
+          },
+          "target": {
+            "x": 5,
+            "y": 3
+          },
+          "guess": {
+            "x": 5,
+            "y": 3
+          },
+          "victory": true,
+          "trail_len": 3,
+          "score_after": 840
+        },
+        {
+          "round": 3,
+          "size": 5,
+          "bumper_count": 6,
+          "start": {
+            "direction": "right",
+            "x": 0,
+            "y": 1
+          },
+          "target": {
+            "x": 2,
+            "y": 6
+          },
+          "guess": {
+            "x": 2,
+            "y": 6
+          },
+          "victory": true,
+          "trail_len": 7,
+          "score_after": 1190
+        },
+        {
+          "round": 4,
+          "size": 5,
+          "bumper_count": 7,
+          "start": {
+            "direction": "right",
+            "x": 0,
+            "y": 3
+          },
+          "target": {
+            "x": 0,
+            "y": 2
+          },
+          "guess": {
+            "x": 0,
+            "y": 2
+          },
+          "victory": true,
+          "trail_len": 7,
+          "score_after": 1590
+        },
+        {
+          "round": 5,
+          "size": 5,
+          "bumper_count": 8,
+          "start": {
+            "direction": "right",
+            "x": 0,
+            "y": 3
+          },
+          "target": {
+            "x": 0,
+            "y": 5
+          },
+          "guess": {
+            "x": 0,
+            "y": 5
+          },
+          "victory": true,
+          "trail_len": 6,
+          "score_after": 2040
+        },
+        {
+          "round": 6,
+          "size": 5,
+          "bumper_count": 9,
+          "start": {
+            "direction": "right",
+            "x": 0,
+            "y": 4
+          },
+          "target": {
+            "x": 0,
+            "y": 2
+          },
+          "guess": {
+            "x": 0,
+            "y": 2
+          },
+          "victory": true,
+          "trail_len": 4,
+          "score_after": 2540
+        }
+      ]
+    },
+    "elapsed_ms": 1
+  }
+}

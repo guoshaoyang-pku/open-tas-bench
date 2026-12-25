@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T22:37:55+00:00",
-  "total_runs": 2152,
-  "total_envs": 458,
+  "generated_at": "2026-12-25T22:48:11+00:00",
+  "total_runs": 2214,
+  "total_envs": 462,
   "skipped_runs": 2,
   "entries": [
     {
@@ -59716,6 +59716,706 @@
       "action_count": 110
     },
     {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_01_upstream_1_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_01_upstream_1",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9963,
+      "frames_or_moves": 37,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:11a28395c990b9bbc636c51173ca215dae471a635f6740146d4497fbf3ac2f21",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.698Z",
+      "notes": "level=level_01_upstream_1 (6x6, 2 boxes), solved=true, moves=37 (pushes=9, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=5, expanded=12, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "upstream:src/backend/level.ts#1",
+        "level_name": "upstream_level_1",
+        "grid_size": "6x6",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 37,
+        "effective_moves": 37,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:2af8b9b5bf1ed79c7770472acc41f9c8dacb72429653687c65058788bb7a9c0c",
+        "state_sha256": "sha256:668d115d709e733ded4c240f3cc291cf8b8caa874d7aa420a39e4f98a043a95f",
+        "determinism_hash": "sha256:11a28395c990b9bbc636c51173ca215dae471a635f6740146d4497fbf3ac2f21",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 5,
+        "expanded_states": 12,
+        "solve_elapsed_sec": 0.0015,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 37
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_01_upstream_1_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_01_upstream_1",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9971,
+      "frames_or_moves": 29,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:003e62f73e05230c19dda696296bb58c11681c119232f43320236bfe2fc5b4f0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.698Z",
+      "notes": "level=level_01_upstream_1 (6x6, 2 boxes), solved=true, moves=29 (pushes=9, blocked=0, saved_vs_base=8), optimal_proven=true, lb0=5, expanded=38, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "upstream:src/backend/level.ts#1",
+        "level_name": "upstream_level_1",
+        "grid_size": "6x6",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 29,
+        "effective_moves": 29,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:aac6ac80521d062b7bb2ed3c14b1d669ea23a2292a343f94f582825775f77135",
+        "state_sha256": "sha256:b1f4c702fffefa45dbff8d14dd79a13f7ea7eafa1a39a65dd077a489ca0e3f13",
+        "determinism_hash": "sha256:003e62f73e05230c19dda696296bb58c11681c119232f43320236bfe2fc5b4f0",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 5,
+        "expanded_states": 38,
+        "solve_elapsed_sec": 0.0003,
+        "moves_saved_vs_baseline": 8,
+        "failure_reason": null
+      },
+      "action_count": 29
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_02_upstream_2_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_02_upstream_2",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9998,
+      "frames_or_moves": 2,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:dcce02648ae46b65f4e7145a094cc3f5820ba755ab472abc53c763fa84de6513",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.699Z",
+      "notes": "level=level_02_upstream_2 (3x6, 1 boxes), solved=true, moves=2 (pushes=2, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=2, expanded=3, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "upstream:src/backend/level.ts#2",
+        "level_name": "upstream_level_2",
+        "grid_size": "3x6",
+        "num_boxes": 1,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 2,
+        "effective_moves": 2,
+        "pushes": 2,
+        "blocked_moves": 0,
+        "boxes_on_goal": 1,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:1498a73ae36fdcf97394c84cc52dd6077dd7b4d05a0ed5630e7a0abb00aca529",
+        "state_sha256": "sha256:4a1fe38b849c97f21c4d637b2628ae2a926fcdca238ee90ede75a5c9bac5813a",
+        "determinism_hash": "sha256:dcce02648ae46b65f4e7145a094cc3f5820ba755ab472abc53c763fa84de6513",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 2,
+        "expanded_states": 3,
+        "solve_elapsed_sec": 0.0001,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_02_upstream_2_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_02_upstream_2",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9998,
+      "frames_or_moves": 2,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:dcce02648ae46b65f4e7145a094cc3f5820ba755ab472abc53c763fa84de6513",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.699Z",
+      "notes": "level=level_02_upstream_2 (3x6, 1 boxes), solved=true, moves=2 (pushes=2, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=2, expanded=3, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "upstream:src/backend/level.ts#2",
+        "level_name": "upstream_level_2",
+        "grid_size": "3x6",
+        "num_boxes": 1,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 2,
+        "effective_moves": 2,
+        "pushes": 2,
+        "blocked_moves": 0,
+        "boxes_on_goal": 1,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:1498a73ae36fdcf97394c84cc52dd6077dd7b4d05a0ed5630e7a0abb00aca529",
+        "state_sha256": "sha256:4a1fe38b849c97f21c4d637b2628ae2a926fcdca238ee90ede75a5c9bac5813a",
+        "determinism_hash": "sha256:dcce02648ae46b65f4e7145a094cc3f5820ba755ab472abc53c763fa84de6513",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 2,
+        "expanded_states": 3,
+        "solve_elapsed_sec": 0,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_03_l_corridor_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_03_l_corridor",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9981,
+      "frames_or_moves": 19,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a6797a1dbf012a8a58493182d810af75b3c2423c66575d6b5ff193e1513ca327",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.700Z",
+      "notes": "level=level_03_l_corridor (6x7, 2 boxes), solved=true, moves=19 (pushes=5, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=5, expanded=11, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_corridor",
+        "level_name": "l_corridor",
+        "grid_size": "6x7",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 19,
+        "effective_moves": 19,
+        "pushes": 5,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:3f555a18c9291af12d443ceeb692d065d99224ceb415469afea33002cf657fdc",
+        "state_sha256": "sha256:77008a333b8376bbb64c9c6a9afde7d077924a581ee55a9ddf714e9406662efd",
+        "determinism_hash": "sha256:a6797a1dbf012a8a58493182d810af75b3c2423c66575d6b5ff193e1513ca327",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 5,
+        "expanded_states": 11,
+        "solve_elapsed_sec": 0.0002,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 19
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_03_l_corridor_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_03_l_corridor",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9992,
+      "frames_or_moves": 8,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:cb29def652710898409a2fcff98b5e7cd7cbfe7e32f9b26739e5e1020e5b87cc",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.700Z",
+      "notes": "level=level_03_l_corridor (6x7, 2 boxes), solved=true, moves=8 (pushes=5, blocked=0, saved_vs_base=11), optimal_proven=true, lb0=5, expanded=9, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_corridor",
+        "level_name": "l_corridor",
+        "grid_size": "6x7",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 8,
+        "effective_moves": 8,
+        "pushes": 5,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:abe0e5afac7ecb3c3ba212120d6658667c0c03c876e90766963695cb03652d30",
+        "state_sha256": "sha256:e4b2446b2876a94eb3a966a378e57e110f9a8c3741b6b6dea1944c7f50ddc5bb",
+        "determinism_hash": "sha256:cb29def652710898409a2fcff98b5e7cd7cbfe7e32f9b26739e5e1020e5b87cc",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 5,
+        "expanded_states": 9,
+        "solve_elapsed_sec": 0.0001,
+        "moves_saved_vs_baseline": 11,
+        "failure_reason": null
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_04_two_box_detour_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_04_two_box_detour",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9986,
+      "frames_or_moves": 14,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:44a99be1ca40d916f6e308441581ae17f586c3a9331e8c873052baca6aa0e917",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.701Z",
+      "notes": "level=level_04_two_box_detour (6x8, 2 boxes), solved=true, moves=14 (pushes=6, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=6, expanded=7, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_detour",
+        "level_name": "two_box_detour",
+        "grid_size": "6x8",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 14,
+        "effective_moves": 14,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:ac9c531e8fc8b5e2a9d533dbf4b174db038671268bf10140f5add2075bd0cf00",
+        "state_sha256": "sha256:e16974ac00cafd821f8d5ed4dbe1f7b62d28c26afba88940bebe215870f57403",
+        "determinism_hash": "sha256:44a99be1ca40d916f6e308441581ae17f586c3a9331e8c873052baca6aa0e917",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 6,
+        "expanded_states": 7,
+        "solve_elapsed_sec": 0.0001,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 14
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_04_two_box_detour_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_04_two_box_detour",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9986,
+      "frames_or_moves": 14,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:44a99be1ca40d916f6e308441581ae17f586c3a9331e8c873052baca6aa0e917",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.701Z",
+      "notes": "level=level_04_two_box_detour (6x8, 2 boxes), solved=true, moves=14 (pushes=6, blocked=0, saved_vs_base=0), optimal_proven=true, lb0=6, expanded=29, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_detour",
+        "level_name": "two_box_detour",
+        "grid_size": "6x8",
+        "num_boxes": 2,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 14,
+        "effective_moves": 14,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 2,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:ac9c531e8fc8b5e2a9d533dbf4b174db038671268bf10140f5add2075bd0cf00",
+        "state_sha256": "sha256:e16974ac00cafd821f8d5ed4dbe1f7b62d28c26afba88940bebe215870f57403",
+        "determinism_hash": "sha256:44a99be1ca40d916f6e308441581ae17f586c3a9331e8c873052baca6aa0e917",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 6,
+        "expanded_states": 29,
+        "solve_elapsed_sec": 0.0007,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 14
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_05_three_box_chamber_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_05_three_box_chamber",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9978,
+      "frames_or_moves": 22,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ad27476dca377ffeabb2c9eca6159dbca6a677c7467346dba2c0d63381e356ba",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.704Z",
+      "notes": "level=level_05_three_box_chamber (7x7, 3 boxes), solved=true, moves=22 (pushes=6, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=6, expanded=7, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_chamber",
+        "level_name": "three_box_chamber",
+        "grid_size": "7x7",
+        "num_boxes": 3,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 22,
+        "effective_moves": 22,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:9f592b1b6161819796d21570555a12e072828af6ddcfbfa3b040cd2e44045623",
+        "state_sha256": "sha256:942baf9163e2b1ea68b98a32f1f4a6c2c41f5284a2750e8240a2a3f1258a2e66",
+        "determinism_hash": "sha256:ad27476dca377ffeabb2c9eca6159dbca6a677c7467346dba2c0d63381e356ba",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 6,
+        "expanded_states": 7,
+        "solve_elapsed_sec": 0.0003,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 22
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_05_three_box_chamber_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_05_three_box_chamber",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9987,
+      "frames_or_moves": 13,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7a6d2db9ef2eec174e534269eca55f60571c076c190b6e8c8957576727ac814a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.704Z",
+      "notes": "level=level_05_three_box_chamber (7x7, 3 boxes), solved=true, moves=13 (pushes=6, blocked=0, saved_vs_base=9), optimal_proven=true, lb0=6, expanded=94, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_chamber",
+        "level_name": "three_box_chamber",
+        "grid_size": "7x7",
+        "num_boxes": 3,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 13,
+        "effective_moves": 13,
+        "pushes": 6,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:fe2ff7265dff7469a6609bfa5acf592649b510b33e1de949fe70a63ceb1ee98a",
+        "state_sha256": "sha256:2b7ccee0b192876aa0e884037899a56440864dd592a15f15c524157ffc5557bf",
+        "determinism_hash": "sha256:7a6d2db9ef2eec174e534269eca55f60571c076c190b6e8c8957576727ac814a",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 6,
+        "expanded_states": 94,
+        "solve_elapsed_sec": 0.0021,
+        "moves_saved_vs_baseline": 9,
+        "failure_reason": null
+      },
+      "action_count": 13
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_06_three_box_switchback_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_06_three_box_switchback",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9973,
+      "frames_or_moves": 27,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:643cb852920a17dff3fa4079fbe50e110b0700eb3e761e428951fedba03d50b9",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.722Z",
+      "notes": "level=level_06_three_box_switchback (7x8, 3 boxes), solved=true, moves=27 (pushes=9, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=9, expanded=10, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_switchback",
+        "level_name": "three_box_switchback",
+        "grid_size": "7x8",
+        "num_boxes": 3,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 27,
+        "effective_moves": 27,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:f5d14fd9ec32052037cf0ae94a21bbd5687fcac05f0cd4027d6bbe8e0a598ca1",
+        "state_sha256": "sha256:5d400570de1f6044e45d36dd5a3b009cb3d5502f1d1a8775c6debce10e7326e4",
+        "determinism_hash": "sha256:643cb852920a17dff3fa4079fbe50e110b0700eb3e761e428951fedba03d50b9",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 9,
+        "expanded_states": 10,
+        "solve_elapsed_sec": 0.0004,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 27
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_06_three_box_switchback_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_06_three_box_switchback",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9977,
+      "frames_or_moves": 23,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:828ca4260126bf9d72e545f27f358db770671efce7f6e937bcec79733f980d52",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.722Z",
+      "notes": "level=level_06_three_box_switchback (7x8, 3 boxes), solved=true, moves=23 (pushes=9, blocked=0, saved_vs_base=4), optimal_proven=true, lb0=9, expanded=1503, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_switchback",
+        "level_name": "three_box_switchback",
+        "grid_size": "7x8",
+        "num_boxes": 3,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 23,
+        "effective_moves": 23,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 3,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:90d2e1f4f19af1273e74523a1df865a7067383f6b072158d92d2abd9b20de00e",
+        "state_sha256": "sha256:c30e7c0d77e52b79c06fbb027a40a5437cace5cde95286caafdac5b9047b3963",
+        "determinism_hash": "sha256:828ca4260126bf9d72e545f27f358db770671efce7f6e937bcec79733f980d52",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 9,
+        "expanded_states": 1503,
+        "solve_elapsed_sec": 0.0174,
+        "moves_saved_vs_baseline": 4,
+        "failure_reason": null
+      },
+      "action_count": 23
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_07_four_box_cross_baseline_push_macro_w3.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_07_four_box_cross",
+      "agent_id": "baseline_push_macro_w3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9962,
+      "frames_or_moves": 38,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7dd4bba760938317db21d13fa6ef4a084cd3937861830c34885cedfc04476d31",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.734Z",
+      "notes": "level=level_07_four_box_cross (8x8, 4 boxes), solved=true, moves=38 (pushes=9, blocked=0, saved_vs_base=0), optimal_proven=false, lb0=9, expanded=11, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_cross",
+        "level_name": "four_box_cross",
+        "grid_size": "8x8",
+        "num_boxes": 4,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 38,
+        "effective_moves": 38,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 4,
+        "agent_tier": "baseline",
+        "actions_sha256": "sha256:79b91b053b582d9f3c23a485f3dde12859d8a9e46c0ddbf97a983bcf98eed3f5",
+        "state_sha256": "sha256:4c7a259bf9d3777cb69f540ae71dfef819eae6b17f93bafb0c19b23946897083",
+        "determinism_hash": "sha256:7dd4bba760938317db21d13fa6ef4a084cd3937861830c34885cedfc04476d31",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w3_pushes",
+        "weight": 3,
+        "mode": "pushes",
+        "optimal_proven": false,
+        "lower_bound_root": 9,
+        "expanded_states": 11,
+        "solve_elapsed_sec": 0.0005,
+        "moves_saved_vs_baseline": 0,
+        "failure_reason": null
+      },
+      "action_count": 38
+    },
+    {
+      "run_file": "submissions/runs/ext_js_ch3cocooh_sokoban_level_07_four_box_cross_tas_astar_move_optimal.json",
+      "game_id": "ext_js_ch3cocooh_sokoban",
+      "level_id": "level_07_four_box_cross",
+      "agent_id": "tas_astar_move_optimal",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 9982,
+      "frames_or_moves": 18,
+      "metric_label": "Move-optimal score (10000 - total_moves when solved; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:6b43ca7a8e76cf11646a4eed5e12fde64d63d9b8116fa0037876b353454dc9d5",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:26.734Z",
+      "notes": "level=level_07_four_box_cross (8x8, 4 boxes), solved=true, moves=18 (pushes=9, blocked=0, saved_vs_base=20), optimal_proven=true, lb0=9, expanded=539, rng_used=false",
+      "extra": {
+        "upstream_repo": "CH3COCOOH/sokoban",
+        "upstream_commit": "5e2cee8b",
+        "upstream_commit_full": "5e2cee8bf91dbb24558ab7fc2a3739c878053251",
+        "upstream_license": "MIT",
+        "upstream_shim": "Minimal lodash cloneDeep shim (lodash_shim.mjs)",
+        "level_source": "curated_cross",
+        "level_name": "four_box_cross",
+        "grid_size": "8x8",
+        "num_boxes": 4,
+        "solved": true,
+        "rng_used": false,
+        "total_moves": 18,
+        "effective_moves": 18,
+        "pushes": 9,
+        "blocked_moves": 0,
+        "boxes_on_goal": 4,
+        "agent_tier": "tas",
+        "actions_sha256": "sha256:e022566779fea78aa4cfe1221b606fde5b005a1bf65b5192ca1b5d751a9cbdc7",
+        "state_sha256": "sha256:55e5c3392898a8b883d7c0b537da59d0c0e131bcd9416e3b2b82098fb73c15f6",
+        "determinism_hash": "sha256:6b43ca7a8e76cf11646a4eed5e12fde64d63d9b8116fa0037876b353454dc9d5",
+        "double_run_match": true,
+        "solver": "push_macro_astar_w1_moves",
+        "weight": 1,
+        "mode": "moves",
+        "optimal_proven": true,
+        "lower_bound_root": 9,
+        "expanded_states": 539,
+        "solve_elapsed_sec": 0.0102,
+        "moves_saved_vs_baseline": 20,
+        "failure_reason": null
+      },
+      "action_count": 18
+    },
+    {
       "run_file": "submissions/runs/ext_js_chartbuster_ode_to_joy_expert_baseline_offset75ms.json",
       "game_id": "ext_js_chartbuster",
       "level_id": "ode-to-joy_expert",
@@ -87289,6 +87989,3462 @@
       "action_count": 5991
     },
     {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d7af90ac83bbaf6d5ffb9c5476e9c159af34bf050f54fa192cc7e6a7ac9067d9",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.018Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "baseline_random_guess",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 42,
+        "actions_sha256": "sha256:f36f2230d9d18c512c4d59c568fe11c57c2d4e5815d2778d1386d985dabbf496",
+        "state_sha256": "sha256:4f1b2079bf99c2d68c6a5ee7b9592dd9e06c5bc82c8514cbd4bb2bdf0e16217a",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 42,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 5
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 5
+              },
+              "target": {
+                "x": 1,
+                "y": 5
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 4
+              },
+              "guess": {
+                "x": 4,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 3
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 4,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 3
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 3
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:dc9b7ed072add08c02744074b25e630dfecf367d9af7d6ff801d56dbd79d3c67",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.020Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "heuristic_straight_line",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 42,
+        "actions_sha256": "sha256:72003b1f25fb9a1871a7e0d7a4729359c18e12dc4a155eff6844a5c2b54c9b5d",
+        "state_sha256": "sha256:00224e4218c9f5406c8c401d3a3bf818e012a34e6a48435e32b9ed0786cc479c",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 42,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 5
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 5
+              },
+              "target": {
+                "x": 1,
+                "y": 5
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 4
+              },
+              "guess": {
+                "x": 3,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 3
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 1,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 3
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 2
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 2540,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:35146dab0547f71bb892a73b4349a81ae4f7edad3f1eb7a78fa4f102b0b2e4e7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.021Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1 policy=tas_exact_raytrace (score=2540, wins=7/7, final_grid=5x5, final_bumpers=10). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "tas_exact_raytrace",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 49,
+        "actions_sha256": "sha256:e7f618e78fb1c5542b9eda941f028afca12dc1aee5e4ee1c2d5598dc406ff288",
+        "state_sha256": "sha256:bbda064da4add41a9f612904c4283ac0c56fae4eb6681ca7d75c11fa146f0205",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 2540,
+          "final_size": 5,
+          "final_bumper_count": 10,
+          "remaining": 0,
+          "total_trail_steps": 49,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 5
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 6,
+              "score_after": 240
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 5
+              },
+              "target": {
+                "x": 0,
+                "y": 4
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 520
+            },
+            {
+              "round": 2,
+              "size": 4,
+              "bumper_count": 7,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 5,
+              "score_after": 840
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 6,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 6
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 1190
+            },
+            {
+              "round": 4,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "left",
+                "x": 6,
+                "y": 4
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 1590
+            },
+            {
+              "round": 5,
+              "size": 5,
+              "bumper_count": 8,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 6
+              },
+              "guess": {
+                "x": 2,
+                "y": 6
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 2040
+            },
+            {
+              "round": 6,
+              "size": 5,
+              "bumper_count": 9,
+              "start": {
+                "direction": "left",
+                "x": 6,
+                "y": 1
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 2540
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1337_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1337",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c4d29eda68ea5ba7e69789780f7fb60fe39e8800fed9d81b870cf014cf8efe9d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.026Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1337 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "baseline_random_guess",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 42,
+        "actions_sha256": "sha256:f8e9c9540f911e0bb70d66895670fa0eae3e00a3571d7a2854b761fdba131e61",
+        "state_sha256": "sha256:f6338ecf5ada645a2c2e5db97abae2f24fec9f14bdf44aebec1ccebf91ad1542",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 42,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 5,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 11,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 5,
+                "y": 2
+              },
+              "guess": {
+                "x": 4,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 4,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 2,
+                "y": 4
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 3,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 1
+              },
+              "target": {
+                "x": 4,
+                "y": 3
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 0
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1337_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1337",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:35c31a4a60585721828e6d77d416f99efd37d4cd49eae5fb82acf705b907131a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.027Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1337 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "heuristic_straight_line",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 42,
+        "actions_sha256": "sha256:1da4eb98c2fe13be216196037fd6e8894e40fcdcc280579b42094caf17c88395",
+        "state_sha256": "sha256:f920df9b5cba728444b08bdfacd429eb8bfe7388703867cf67129b4ad53d408d",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 42,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 1,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 11,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 5,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 4,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 2,
+                "y": 4
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 3,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 3,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 4,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 1
+              },
+              "target": {
+                "x": 4,
+                "y": 3
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed1337_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed1337",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 2540,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1feeb40f9d05bf89c9f77bd88af363c8b03e4a925fc4c59619bb1f77d02081d7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.027Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=1337 policy=tas_exact_raytrace (score=2540, wins=7/7, final_grid=5x5, final_bumpers=10). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "tas_exact_raytrace",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 56,
+        "actions_sha256": "sha256:b9ccd164f1d945aa140e14c11f5e94c5edbc97d9e5d8f29c6c38117c72254c6a",
+        "state_sha256": "sha256:9d5e7c5944ed2d290cd2952b7cbbc1175e5cc85fadda8a52096ef0359c4d03d7",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 2540,
+          "final_size": 5,
+          "final_bumper_count": 10,
+          "remaining": 0,
+          "total_trail_steps": 56,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 11,
+              "score_after": 240
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 6,
+              "score_after": 520
+            },
+            {
+              "round": 2,
+              "size": 4,
+              "bumper_count": 7,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 5,
+                "y": 1
+              },
+              "guess": {
+                "x": 5,
+                "y": 1
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 840
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 6,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 5,
+                "y": 0
+              },
+              "guess": {
+                "x": 5,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 5,
+              "score_after": 1190
+            },
+            {
+              "round": 4,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "left",
+                "x": 6,
+                "y": 1
+              },
+              "target": {
+                "x": 5,
+                "y": 0
+              },
+              "guess": {
+                "x": 5,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 14,
+              "score_after": 1590
+            },
+            {
+              "round": 5,
+              "size": 5,
+              "bumper_count": 8,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 5,
+              "score_after": 2040
+            },
+            {
+              "round": 6,
+              "size": 5,
+              "bumper_count": 9,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 6
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 2540
+            }
+          ]
+        },
+        "elapsed_ms": 0
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed42_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed42",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a03e33d71a9d4735934260a66120ca09a72cf21c4694cabf9fdb8b8bf969c32e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.022Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=42 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "baseline_random_guess",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 39,
+        "actions_sha256": "sha256:e5cab84a787a2508a26ce17839febf2c23d6107e8c9101aa2aaefd63257c20c3",
+        "state_sha256": "sha256:a7b4e62d72d1d4d34c5647d270560c954e16dd49c1192f30b67fa6878cb5bc0c",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 39,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 5,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 5,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 0,
+                "y": 1
+              },
+              "guess": {
+                "x": 2,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 4
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed42_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed42",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f5fc8a181e23f06b512fc8b464e7cad53154586b2961b7b9a249d1a14d94de43",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.023Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=42 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "heuristic_straight_line",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 39,
+        "actions_sha256": "sha256:85c90def404d36e6f0d24a36e174a89d635b9593abc9089017babf48c93f5b37",
+        "state_sha256": "sha256:1d6ed548f22b6b2e4abd2ff80697c1d9592c70976a158c7d023d395f71a1beec",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 39,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 1,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 5,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 0,
+                "y": 1
+              },
+              "guess": {
+                "x": 4,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 1,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "left",
+                "x": 4,
+                "y": 2
+              },
+              "target": {
+                "x": 4,
+                "y": 1
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 4
+              },
+              "guess": {
+                "x": 3,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d4_5_seed42_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d4_5_seed42",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 2540,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7667a5940ec7211223827713c7619303e4ccbff8bee99debff833bba4d04e77f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.024Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=4:5 seed=42 policy=tas_exact_raytrace (score=2540, wins=7/7, final_grid=5x5, final_bumpers=10). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "4:5",
+        "policy": "tas_exact_raytrace",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 44,
+        "actions_sha256": "sha256:4c6ada7dd7a75d6e329387df511b3f3ab6f6759baabb054e3df46ac674e9f2d7",
+        "state_sha256": "sha256:191efbfefc2502167eccbf046d55bd0271e90c0c30cee12662c4c509dc35b541",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 2540,
+          "final_size": 5,
+          "final_bumper_count": 10,
+          "remaining": 0,
+          "total_trail_steps": 44,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 4,
+              "bumper_count": 5,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 2,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 6,
+              "score_after": 240
+            },
+            {
+              "round": 1,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 3
+              },
+              "target": {
+                "x": 5,
+                "y": 4
+              },
+              "guess": {
+                "x": 5,
+                "y": 4
+              },
+              "victory": true,
+              "trail_len": 11,
+              "score_after": 520
+            },
+            {
+              "round": 2,
+              "size": 4,
+              "bumper_count": 7,
+              "start": {
+                "direction": "left",
+                "x": 5,
+                "y": 4
+              },
+              "target": {
+                "x": 5,
+                "y": 3
+              },
+              "guess": {
+                "x": 5,
+                "y": 3
+              },
+              "victory": true,
+              "trail_len": 3,
+              "score_after": 840
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 6,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 1
+              },
+              "target": {
+                "x": 2,
+                "y": 6
+              },
+              "guess": {
+                "x": 2,
+                "y": 6
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 1190
+            },
+            {
+              "round": 4,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 3
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 1590
+            },
+            {
+              "round": 5,
+              "size": 5,
+              "bumper_count": 8,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 3
+              },
+              "target": {
+                "x": 0,
+                "y": 5
+              },
+              "guess": {
+                "x": 0,
+                "y": 5
+              },
+              "victory": true,
+              "trail_len": 6,
+              "score_after": 2040
+            },
+            {
+              "round": 6,
+              "size": 5,
+              "bumper_count": 9,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 4,
+              "score_after": 2540
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:62efee4136fe971cdf63add65ad3855c52c2e356e00fc35a633886ac24ddd3ca",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.028Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "baseline_random_guess",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 62,
+        "actions_sha256": "sha256:8ee2da11390fdff88683d6534c26712954d89beec1585a3ae708468abcd407a1",
+        "state_sha256": "sha256:02d8f0cc70fd381dcc21d8f90e3267e4b5dfbb08853d64c69eb7dbc02cf68a90",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 62,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 7
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 11,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "left",
+                "x": 7,
+                "y": 6
+              },
+              "target": {
+                "x": 3,
+                "y": 7
+              },
+              "guess": {
+                "x": 6,
+                "y": 7
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 7
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 6
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "left",
+                "x": 6,
+                "y": 1
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 16,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 5
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 5,
+                "y": 3
+              },
+              "guess": {
+                "x": 3,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 2,
+                "y": 4
+              },
+              "target": {
+                "x": 3,
+                "y": 4
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1ca32fb92e1d6471780c1b75f9c8799a50ee501912244626907480290b58868e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.029Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "heuristic_straight_line",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 62,
+        "actions_sha256": "sha256:37e48d3e6cff890d4851c3b572cf4a016d0848ec826b58f6f80670aa8578ae1e",
+        "state_sha256": "sha256:3ae7a6c500f558fafe54a22ff00d1e241abd537bb333f7e57b182962e86fa2b6",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 62,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 7
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 7
+              },
+              "victory": false,
+              "trail_len": 11,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "left",
+                "x": 7,
+                "y": 6
+              },
+              "target": {
+                "x": 3,
+                "y": 7
+              },
+              "guess": {
+                "x": 0,
+                "y": 6
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 7
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "left",
+                "x": 6,
+                "y": 1
+              },
+              "target": {
+                "x": 3,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 16,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 5
+              },
+              "guess": {
+                "x": 4,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 8,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "down",
+                "x": 1,
+                "y": 0
+              },
+              "target": {
+                "x": 5,
+                "y": 3
+              },
+              "guess": {
+                "x": 1,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 2,
+                "y": 4
+              },
+              "target": {
+                "x": 3,
+                "y": 4
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 1,
+      "final_score": 7890,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:962761ae75235dd2de3f2a50aba0758593ff9c896dbd6f1af23dcbd1721c5101",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.029Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1 policy=tas_exact_raytrace (score=7890, wins=7/7, final_grid=8x8, final_bumpers=17). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "tas_exact_raytrace",
+        "seed": 1,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 63,
+        "actions_sha256": "sha256:5c950faaab77dca3f681a57c3a636df9c4f58840eeba980b8823a21ffea896e4",
+        "state_sha256": "sha256:a1c38734c9f76e54ffdc7e0f8bbc425210d557138a4f18b3743390bb8fed703f",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 7890,
+          "final_size": 8,
+          "final_bumper_count": 17,
+          "remaining": 0,
+          "total_trail_steps": 63,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 7
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 11,
+              "score_after": 910
+            },
+            {
+              "round": 1,
+              "size": 7,
+              "bumper_count": 13,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 7
+              },
+              "target": {
+                "x": 0,
+                "y": 6
+              },
+              "guess": {
+                "x": 0,
+                "y": 6
+              },
+              "victory": true,
+              "trail_len": 9,
+              "score_after": 1890
+            },
+            {
+              "round": 2,
+              "size": 7,
+              "bumper_count": 14,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 0,
+                "y": 5
+              },
+              "guess": {
+                "x": 0,
+                "y": 5
+              },
+              "victory": true,
+              "trail_len": 9,
+              "score_after": 2940
+            },
+            {
+              "round": 3,
+              "size": 7,
+              "bumper_count": 15,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 8
+              },
+              "target": {
+                "x": 4,
+                "y": 8
+              },
+              "guess": {
+                "x": 4,
+                "y": 8
+              },
+              "victory": true,
+              "trail_len": 3,
+              "score_after": 4060
+            },
+            {
+              "round": 4,
+              "size": 7,
+              "bumper_count": 16,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 8
+              },
+              "target": {
+                "x": 2,
+                "y": 8
+              },
+              "guess": {
+                "x": 2,
+                "y": 8
+              },
+              "victory": true,
+              "trail_len": 9,
+              "score_after": 5250
+            },
+            {
+              "round": 5,
+              "size": 8,
+              "bumper_count": 15,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": true,
+              "trail_len": 14,
+              "score_after": 6530
+            },
+            {
+              "round": 6,
+              "size": 8,
+              "bumper_count": 16,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 9
+              },
+              "target": {
+                "x": 9,
+                "y": 6
+              },
+              "guess": {
+                "x": 9,
+                "y": 6
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 7890
+            }
+          ]
+        },
+        "elapsed_ms": 0
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1337_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1337",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:8a914c488e030b3e98ce0f2780bb329d6b685a3a31db6673719c59a553edaec0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.032Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1337 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "baseline_random_guess",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 51,
+        "actions_sha256": "sha256:cf158711b54b927aac8d64edae84210ddd2047e0da2107c5d202d26a76caab25",
+        "state_sha256": "sha256:7d2e8e7b1310452f79c2a6881a0e5404bb71633097e215f2d15a70b260f1243b",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 51,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 8
+              },
+              "target": {
+                "x": 6,
+                "y": 8
+              },
+              "guess": {
+                "x": 8,
+                "y": 7
+              },
+              "victory": false,
+              "trail_len": 13,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "left",
+                "x": 7,
+                "y": 2
+              },
+              "target": {
+                "x": 5,
+                "y": 7
+              },
+              "guess": {
+                "x": 6,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 0,
+                "y": 3
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 9,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "down",
+                "x": 5,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 0
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 0
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 5,
+                "y": 3
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 1
+              },
+              "target": {
+                "x": 4,
+                "y": 2
+              },
+              "guess": {
+                "x": 2,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 0
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1337_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1337",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f7a55bcfe8145a4f7cb34a91ec215d52123cd76d5b6c58ff5eba1d0fce6eb349",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.032Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1337 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "heuristic_straight_line",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 51,
+        "actions_sha256": "sha256:40504d464f5216094de9fef0d5a6974572c754bdcb009960bf9857c6789a54fd",
+        "state_sha256": "sha256:8df42ed377afdda3e651c93a391cfbd511879febcfaaf49f7efe7514210b892d",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 51,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 8
+              },
+              "target": {
+                "x": 6,
+                "y": 8
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 13,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "left",
+                "x": 7,
+                "y": 2
+              },
+              "target": {
+                "x": 5,
+                "y": 7
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "down",
+                "x": 2,
+                "y": 0
+              },
+              "target": {
+                "x": 0,
+                "y": 3
+              },
+              "guess": {
+                "x": 2,
+                "y": 7
+              },
+              "victory": false,
+              "trail_len": 9,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "down",
+                "x": 5,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 0
+              },
+              "guess": {
+                "x": 5,
+                "y": 6
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 1,
+                "y": 0
+              },
+              "guess": {
+                "x": 4,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 5,
+                "y": 3
+              },
+              "guess": {
+                "x": 5,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 1
+              },
+              "target": {
+                "x": 4,
+                "y": 2
+              },
+              "guess": {
+                "x": 4,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 5,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 0
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed1337_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed1337",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 1337,
+      "tick_rate_hz": 1,
+      "final_score": 7890,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:83f060ae7ec9cffa11bd07ee65cd48ae86dc67ef4670ff5033af7ccc37c066fd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.033Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=1337 policy=tas_exact_raytrace (score=7890, wins=7/7, final_grid=8x8, final_bumpers=17). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "tas_exact_raytrace",
+        "seed": 1337,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 59,
+        "actions_sha256": "sha256:a83c534dbc1837883ff7641f41232c63e3d81a372f8bcd1d0873b876747149e6",
+        "state_sha256": "sha256:aa9fdcf5a7cd8749f629c861a8473fa4db1ab8b156d35782cf1cf4db28c01a84",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 7890,
+          "final_size": 8,
+          "final_bumper_count": 17,
+          "remaining": 0,
+          "total_trail_steps": 59,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "up",
+                "x": 3,
+                "y": 8
+              },
+              "target": {
+                "x": 6,
+                "y": 8
+              },
+              "guess": {
+                "x": 6,
+                "y": 8
+              },
+              "victory": true,
+              "trail_len": 13,
+              "score_after": 910
+            },
+            {
+              "round": 1,
+              "size": 7,
+              "bumper_count": 13,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 3
+              },
+              "target": {
+                "x": 8,
+                "y": 2
+              },
+              "guess": {
+                "x": 8,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 5,
+              "score_after": 1890
+            },
+            {
+              "round": 2,
+              "size": 7,
+              "bumper_count": 14,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 2
+              },
+              "target": {
+                "x": 8,
+                "y": 3
+              },
+              "guess": {
+                "x": 8,
+                "y": 3
+              },
+              "victory": true,
+              "trail_len": 5,
+              "score_after": 2940
+            },
+            {
+              "round": 3,
+              "size": 7,
+              "bumper_count": 15,
+              "start": {
+                "direction": "down",
+                "x": 3,
+                "y": 0
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 0,
+                "y": 2
+              },
+              "victory": true,
+              "trail_len": 7,
+              "score_after": 4060
+            },
+            {
+              "round": 4,
+              "size": 7,
+              "bumper_count": 16,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 2
+              },
+              "target": {
+                "x": 0,
+                "y": 7
+              },
+              "guess": {
+                "x": 0,
+                "y": 7
+              },
+              "victory": true,
+              "trail_len": 13,
+              "score_after": 5250
+            },
+            {
+              "round": 5,
+              "size": 8,
+              "bumper_count": 15,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 9
+              },
+              "target": {
+                "x": 3,
+                "y": 9
+              },
+              "guess": {
+                "x": 3,
+                "y": 9
+              },
+              "victory": true,
+              "trail_len": 4,
+              "score_after": 6530
+            },
+            {
+              "round": 6,
+              "size": 8,
+              "bumper_count": 16,
+              "start": {
+                "direction": "up",
+                "x": 5,
+                "y": 9
+              },
+              "target": {
+                "x": 0,
+                "y": 4
+              },
+              "guess": {
+                "x": 0,
+                "y": 4
+              },
+              "victory": true,
+              "trail_len": 12,
+              "score_after": 7890
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed42_baseline.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed42",
+      "agent_id": "baseline_random_guess",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ad83f74cc2ebbb9c482917c332010080afb5a7ef8828c524d97de5d787910dfa",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.030Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=42 policy=baseline_random_guess (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "baseline_random_guess",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 65,
+        "actions_sha256": "sha256:2238cab8bc17240e4c6bbdfaedd2595419b2b4807e5f9d1e688e3cc0ba31fa66",
+        "state_sha256": "sha256:ef29dc8751cdc4eee4d2901d8e0faa58cf042124b648f59fcfdc1609e7e2af01",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 65,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 3
+              },
+              "target": {
+                "x": 8,
+                "y": 7
+              },
+              "guess": {
+                "x": 4,
+                "y": 8
+              },
+              "victory": false,
+              "trail_len": 18,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 7,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 10,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 1
+              },
+              "target": {
+                "x": 7,
+                "y": 6
+              },
+              "guess": {
+                "x": 7,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 12,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 6,
+                "y": 4
+              },
+              "guess": {
+                "x": 6,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 5
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 3,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 2,
+                "y": 5
+              },
+              "guess": {
+                "x": 4,
+                "y": 5
+              },
+              "victory": false,
+              "trail_len": 9,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 0,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 3,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed42_heuristic.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed42",
+      "agent_id": "heuristic_straight_line",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 0,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:39fea149bfe48cfa5ce933e6a5a6b81afa5ffc19c5240b070c119101b61a0ee3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.031Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=42 policy=heuristic_straight_line (score=0, wins=0/7, final_grid=3x3, final_bumpers=2). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "heuristic_straight_line",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 0,
+        "losses": 7,
+        "solved": false,
+        "total_trail_steps": 65,
+        "actions_sha256": "sha256:0daa2904fc64a15f1443ecc48d60c1551c6b48bfd5325eb6165e21ba96e7ff13",
+        "state_sha256": "sha256:27f5df991fe353ae1cef32bec8dfb3f7539f1bd939d2a1664c113ad1015922a8",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 0,
+          "losses": 7,
+          "final_score": 0,
+          "final_size": 3,
+          "final_bumper_count": 2,
+          "remaining": 0,
+          "total_trail_steps": 65,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 3
+              },
+              "target": {
+                "x": 8,
+                "y": 7
+              },
+              "guess": {
+                "x": 8,
+                "y": 3
+              },
+              "victory": false,
+              "trail_len": 18,
+              "score_after": 0
+            },
+            {
+              "round": 1,
+              "size": 6,
+              "bumper_count": 11,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 4,
+                "y": 0
+              },
+              "guess": {
+                "x": 7,
+                "y": 4
+              },
+              "victory": false,
+              "trail_len": 10,
+              "score_after": 0
+            },
+            {
+              "round": 2,
+              "size": 6,
+              "bumper_count": 8,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 1
+              },
+              "target": {
+                "x": 7,
+                "y": 6
+              },
+              "guess": {
+                "x": 7,
+                "y": 1
+              },
+              "victory": false,
+              "trail_len": 12,
+              "score_after": 0
+            },
+            {
+              "round": 3,
+              "size": 5,
+              "bumper_count": 7,
+              "start": {
+                "direction": "down",
+                "x": 4,
+                "y": 0
+              },
+              "target": {
+                "x": 6,
+                "y": 4
+              },
+              "guess": {
+                "x": 4,
+                "y": 6
+              },
+              "victory": false,
+              "trail_len": 6,
+              "score_after": 0
+            },
+            {
+              "round": 4,
+              "size": 4,
+              "bumper_count": 6,
+              "start": {
+                "direction": "up",
+                "x": 4,
+                "y": 5
+              },
+              "target": {
+                "x": 0,
+                "y": 2
+              },
+              "guess": {
+                "x": 4,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 7,
+              "score_after": 0
+            },
+            {
+              "round": 5,
+              "size": 4,
+              "bumper_count": 3,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 5
+              },
+              "target": {
+                "x": 2,
+                "y": 5
+              },
+              "guess": {
+                "x": 1,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 9,
+              "score_after": 0
+            },
+            {
+              "round": 6,
+              "size": 3,
+              "bumper_count": 2,
+              "start": {
+                "direction": "up",
+                "x": 1,
+                "y": 4
+              },
+              "target": {
+                "x": 2,
+                "y": 4
+              },
+              "guess": {
+                "x": 1,
+                "y": 0
+              },
+              "victory": false,
+              "trail_len": 3,
+              "score_after": 0
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_open_pinball_recall_d7_12_seed42_tas.json",
+      "game_id": "ext_js_open_pinball_recall",
+      "level_id": "d7_12_seed42",
+      "agent_id": "tas_exact_raytrace",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 1,
+      "final_score": 7890,
+      "frames_or_moves": 7,
+      "metric_label": "open_pinball_recall_score (higher_is_better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e8cad92803356e6900e96b76a27dc59cdc48175c3c0774fc8df740397b4eb0e1",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:38:32.032Z",
+      "notes": "mathieucaroff/open-pinball-recall headless TS difficulty=7:12 seed=42 policy=tas_exact_raytrace (score=7890, wins=7/7, final_grid=8x8, final_bumpers=17). Double-run verified on pro5kvrdma2.",
+      "extra": {
+        "upstream_repo": "mathieucaroff/open-pinball-recall",
+        "license": "ISC",
+        "difficulty": "7:12",
+        "policy": "tas_exact_raytrace",
+        "seed": 42,
+        "rounds": 7,
+        "wins": 7,
+        "losses": 0,
+        "solved": true,
+        "total_trail_steps": 87,
+        "actions_sha256": "sha256:0e6849ef3dcd3f0107a9c8f3de10804c680c85cd7ad4cd7a329b27b9819b9ea7",
+        "state_sha256": "sha256:043c11d1f6e40b119961e4a33f5a20a09141f72b437526d28cfce719ea3aa806",
+        "final_state": {
+          "rounds_played": 7,
+          "wins": 7,
+          "losses": 0,
+          "final_score": 7890,
+          "final_size": 8,
+          "final_bumper_count": 17,
+          "remaining": 0,
+          "total_trail_steps": 87,
+          "rounds": [
+            {
+              "round": 0,
+              "size": 7,
+              "bumper_count": 12,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 3
+              },
+              "target": {
+                "x": 8,
+                "y": 7
+              },
+              "guess": {
+                "x": 8,
+                "y": 7
+              },
+              "victory": true,
+              "trail_len": 18,
+              "score_after": 910
+            },
+            {
+              "round": 1,
+              "size": 7,
+              "bumper_count": 13,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 4
+              },
+              "target": {
+                "x": 0,
+                "y": 7
+              },
+              "guess": {
+                "x": 0,
+                "y": 7
+              },
+              "victory": true,
+              "trail_len": 13,
+              "score_after": 1890
+            },
+            {
+              "round": 2,
+              "size": 7,
+              "bumper_count": 14,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 5
+              },
+              "target": {
+                "x": 0,
+                "y": 3
+              },
+              "guess": {
+                "x": 0,
+                "y": 3
+              },
+              "victory": true,
+              "trail_len": 14,
+              "score_after": 2940
+            },
+            {
+              "round": 3,
+              "size": 7,
+              "bumper_count": 15,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 6
+              },
+              "target": {
+                "x": 0,
+                "y": 5
+              },
+              "guess": {
+                "x": 0,
+                "y": 5
+              },
+              "victory": true,
+              "trail_len": 9,
+              "score_after": 4060
+            },
+            {
+              "round": 4,
+              "size": 7,
+              "bumper_count": 16,
+              "start": {
+                "direction": "left",
+                "x": 8,
+                "y": 1
+              },
+              "target": {
+                "x": 8,
+                "y": 5
+              },
+              "guess": {
+                "x": 8,
+                "y": 5
+              },
+              "victory": true,
+              "trail_len": 8,
+              "score_after": 5250
+            },
+            {
+              "round": 5,
+              "size": 8,
+              "bumper_count": 15,
+              "start": {
+                "direction": "up",
+                "x": 2,
+                "y": 9
+              },
+              "target": {
+                "x": 6,
+                "y": 9
+              },
+              "guess": {
+                "x": 6,
+                "y": 9
+              },
+              "victory": true,
+              "trail_len": 12,
+              "score_after": 6530
+            },
+            {
+              "round": 6,
+              "size": 8,
+              "bumper_count": 16,
+              "start": {
+                "direction": "right",
+                "x": 0,
+                "y": 7
+              },
+              "target": {
+                "x": 9,
+                "y": 3
+              },
+              "guess": {
+                "x": 9,
+                "y": 3
+              },
+              "victory": true,
+              "trail_len": 13,
+              "score_after": 7890
+            }
+          ]
+        },
+        "elapsed_ms": 1
+      },
+      "action_count": 7
+    },
+    {
       "run_file": "submissions/runs/ext_js_opus5_rhythm_first_steps_beginner_4k_baseline_s42.json",
       "game_id": "ext_js_opus5_rhythm",
       "level_id": "first_steps_beginner_4k",
@@ -98108,6 +102264,27 @@
       "action_count": 4500
     },
     {
+      "run_file": "submissions/runs/ext_js_retro_replicas_breakout_stage1_s1_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "breakout_stage1_s1",
+      "agent_id": "retro_replicas_breakout_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 60,
+      "final_score": 8825,
+      "frames_or_moves": 4500,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e9cd385848b694667d766665e8f0d114cf7fddfbd3756692de5aec098323e165",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:43:51.874Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 4500
+    },
+    {
       "run_file": "submissions/runs/ext_js_retro_replicas_breakout_stage4_s2_baseline.json",
       "game_id": "ext_js_retro_replicas",
       "level_id": "breakout_stage4_s2",
@@ -98143,6 +102320,27 @@
       "verified_at": "2026-12-25T22:20:00Z",
       "notes": "",
       "extra": {},
+      "action_count": 4500
+    },
+    {
+      "run_file": "submissions/runs/ext_js_retro_replicas_breakout_stage4_s2_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "breakout_stage4_s2",
+      "agent_id": "retro_replicas_breakout_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 2,
+      "tick_rate_hz": 60,
+      "final_score": 5650,
+      "frames_or_moves": 4500,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c1f0a37454387adce46958186c64d29c5a975499d2d9527d6cb39dabaa36dfd3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:43:51.908Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
       "action_count": 4500
     },
     {
@@ -98184,6 +102382,27 @@
       "action_count": 203
     },
     {
+      "run_file": "submissions/runs/ext_js_retro_replicas_frogger_expert_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "frogger_expert",
+      "agent_id": "retro_replicas_frogger_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 60,
+      "final_score": 500,
+      "frames_or_moves": 96,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0b74738ecc5247a8e2e75f24a3f0de6c5b991ab3c5314fd741c0c011be9025c2",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:43:55.166Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 96
+    },
+    {
       "run_file": "submissions/runs/ext_js_retro_replicas_frogger_hard_baseline.json",
       "game_id": "ext_js_retro_replicas",
       "level_id": "frogger_hard",
@@ -98220,6 +102439,27 @@
       "notes": "",
       "extra": {},
       "action_count": 256
+    },
+    {
+      "run_file": "submissions/runs/ext_js_retro_replicas_frogger_hard_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "frogger_hard",
+      "agent_id": "retro_replicas_frogger_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 60,
+      "final_score": 500,
+      "frames_or_moves": 110,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e6a7e85a9b5f9b391ed1ce1c0adf38bef3e80dfbc1786e71013d8adf2720b88b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:43:54.226Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 110
     },
     {
       "run_file": "submissions/runs/ext_js_retro_replicas_frogger_normal_baseline.json",
@@ -98260,6 +102500,27 @@
       "action_count": 343
     },
     {
+      "run_file": "submissions/runs/ext_js_retro_replicas_frogger_normal_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "frogger_normal",
+      "agent_id": "retro_replicas_frogger_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 60,
+      "final_score": 500,
+      "frames_or_moves": 110,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c1fb5eeab84b0e0be9ed48123988b88afef02b18a20e893c674da6012e97faec",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:43:53.004Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 110
+    },
+    {
       "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s1_baseline.json",
       "game_id": "ext_js_retro_replicas",
       "level_id": "tetris_s1",
@@ -98296,6 +102557,27 @@
       "notes": "",
       "extra": {},
       "action_count": 361
+    },
+    {
+      "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s1_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "tetris_s1",
+      "agent_id": "retro_replicas_tetris_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 1,
+      "tick_rate_hz": 60,
+      "final_score": 5900,
+      "frames_or_moves": 340,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0e3bdbfae655d974230b0362573d95ab9ac5f7c9a870dc5931ca0fc852fbf3b4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:44:10.450Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 340
     },
     {
       "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s2_baseline.json",
@@ -98336,6 +102618,27 @@
       "action_count": 355
     },
     {
+      "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s2_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "tetris_s2",
+      "agent_id": "retro_replicas_tetris_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 2,
+      "tick_rate_hz": 60,
+      "final_score": 5300,
+      "frames_or_moves": 338,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:2177d01ae8b9396519ab6f1d1bbfecbd74de371b2e2741a8293b65523c13027d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:44:24.593Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 338
+    },
+    {
       "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s3_baseline.json",
       "game_id": "ext_js_retro_replicas",
       "level_id": "tetris_s3",
@@ -98372,6 +102675,27 @@
       "notes": "",
       "extra": {},
       "action_count": 349
+    },
+    {
+      "run_file": "submissions/runs/ext_js_retro_replicas_tetris_s3_tas_v2.json",
+      "game_id": "ext_js_retro_replicas",
+      "level_id": "tetris_s3",
+      "agent_id": "retro_replicas_tetris_tas_v2",
+      "agent_tier": "solver",
+      "rng_seed": 3,
+      "tick_rate_hz": 60,
+      "final_score": 5600,
+      "frames_or_moves": 328,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ddc00f6558babacafe87f9cb83b1017375e43f4cf6869cb6d9d6a2684394241b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:44:38.943Z",
+      "notes": "",
+      "extra": {
+        "solved": true
+      },
+      "action_count": 328
     },
     {
       "run_file": "submissions/runs/ext_js_reverse_minesweeper_preset_arrow_baseline.json",
@@ -102170,6 +106494,966 @@
         "backtracks": 0
       },
       "action_count": 3600
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_a_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "easy_5x5_a",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 101,
+      "tick_rate_hz": 1,
+      "final_score": 9993,
+      "frames_or_moves": 7,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e0b3b17c8ea280143c1eb1efab1298bd253daa1852e820c0972c0eb9dfd06c72",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=easy_5x5_a (5x5 easy, filled=13, seed=otb-b46-easy-5a), solved=true, mistakes=0, strokes=7 (H=7, V=0, saved_vs_row_base=0, saved_vs_clicks=6), optimal_proven=false, unique=true, score=4",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Easy 5x5 A",
+        "grid_size": "5x5",
+        "difficulty": "easy",
+        "target_matched": true,
+        "difficulty_score": 4,
+        "puzzle_seed": "otb-b46-easy-5a",
+        "puzzle_id": "easy-5x5-otb-b46-easy-5a",
+        "unique_solution": true,
+        "filled_cells": 13,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 7,
+        "chosen_h": 7,
+        "chosen_v": 0,
+        "h_runs_total": 7,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 13,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 6,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:9b5becb916fac4379d60da0afb9ee76c4ea8b60ae87f671e8ecb6781bbf9a876",
+        "state_sha256": "sha256:94948cf8466d7278ed2c1e4ccb527f5e2115ebf89de7bac359436754f6fbd990",
+        "determinism_hash": "sha256:e0b3b17c8ea280143c1eb1efab1298bd253daa1852e820c0972c0eb9dfd06c72",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_a_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "easy_5x5_a",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 101,
+      "tick_rate_hz": 1,
+      "final_score": 9993,
+      "frames_or_moves": 7,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:e0b3b17c8ea280143c1eb1efab1298bd253daa1852e820c0972c0eb9dfd06c72",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=easy_5x5_a (5x5 easy, filled=13, seed=otb-b46-easy-5a), solved=true, mistakes=0, strokes=7 (H=7, V=0, saved_vs_row_base=0, saved_vs_clicks=6), optimal_proven=true, unique=true, score=4",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Easy 5x5 A",
+        "grid_size": "5x5",
+        "difficulty": "easy",
+        "target_matched": true,
+        "difficulty_score": 4,
+        "puzzle_seed": "otb-b46-easy-5a",
+        "puzzle_id": "easy-5x5-otb-b46-easy-5a",
+        "unique_solution": true,
+        "filled_cells": 13,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 7,
+        "chosen_h": 7,
+        "chosen_v": 0,
+        "h_runs_total": 7,
+        "v_runs_total": 7,
+        "matching_size": 7,
+        "cells_painted": 13,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 6,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:9b5becb916fac4379d60da0afb9ee76c4ea8b60ae87f671e8ecb6781bbf9a876",
+        "state_sha256": "sha256:94948cf8466d7278ed2c1e4ccb527f5e2115ebf89de7bac359436754f6fbd990",
+        "determinism_hash": "sha256:e0b3b17c8ea280143c1eb1efab1298bd253daa1852e820c0972c0eb9dfd06c72",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_b_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "easy_5x5_b",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 102,
+      "tick_rate_hz": 1,
+      "final_score": 9992,
+      "frames_or_moves": 8,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c7c7213b61d138b5d4fdf21cb6200c2481821aedcaff338944f9de78be33302d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=easy_5x5_b (5x5 easy, filled=14, seed=otb-b46-easy-5b), solved=true, mistakes=0, strokes=8 (H=8, V=0, saved_vs_row_base=0, saved_vs_clicks=6), optimal_proven=false, unique=true, score=4",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Easy 5x5 B",
+        "grid_size": "5x5",
+        "difficulty": "easy",
+        "target_matched": true,
+        "difficulty_score": 4,
+        "puzzle_seed": "otb-b46-easy-5b",
+        "puzzle_id": "easy-5x5-otb-b46-easy-5b",
+        "unique_solution": true,
+        "filled_cells": 14,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 8,
+        "chosen_h": 8,
+        "chosen_v": 0,
+        "h_runs_total": 8,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 14,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 6,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:20addb5d92d0a1d6f394393dd51498f41899dd09ae86fb1d4de9079aca10133e",
+        "state_sha256": "sha256:243a218a2902fc15d2fbf2c21f19a6e3461755d573e516a0d9b67309de57a6bf",
+        "determinism_hash": "sha256:c7c7213b61d138b5d4fdf21cb6200c2481821aedcaff338944f9de78be33302d",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_b_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "easy_5x5_b",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 102,
+      "tick_rate_hz": 1,
+      "final_score": 9993,
+      "frames_or_moves": 7,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f5616ed9bb917b050c1c711226f1ba2f7446afb443d5359ae7ea8279b73dfc95",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=easy_5x5_b (5x5 easy, filled=14, seed=otb-b46-easy-5b), solved=true, mistakes=0, strokes=7 (H=6, V=1, saved_vs_row_base=1, saved_vs_clicks=7), optimal_proven=true, unique=true, score=4",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Easy 5x5 B",
+        "grid_size": "5x5",
+        "difficulty": "easy",
+        "target_matched": true,
+        "difficulty_score": 4,
+        "puzzle_seed": "otb-b46-easy-5b",
+        "puzzle_id": "easy-5x5-otb-b46-easy-5b",
+        "unique_solution": true,
+        "filled_cells": 14,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 7,
+        "chosen_h": 6,
+        "chosen_v": 1,
+        "h_runs_total": 8,
+        "v_runs_total": 8,
+        "matching_size": 7,
+        "cells_painted": 15,
+        "overlap_paints": 1,
+        "saved_vs_row_base": 1,
+        "saved_vs_clicks": 7,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:2e584b602944fa76b8d4bee092d2bc92fdf31e8f6de36f2d3ddeb17e06dcdde2",
+        "state_sha256": "sha256:899eb2adbf211364277d94a03a63424d0b559b3163e88c8d05d7be8895a689fc",
+        "determinism_hash": "sha256:f5616ed9bb917b050c1c711226f1ba2f7446afb443d5359ae7ea8279b73dfc95",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 7
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_a_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "exp_20x20_a",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 401,
+      "tick_rate_hz": 1,
+      "final_score": 9948,
+      "frames_or_moves": 52,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:09824c69f122ccc1f0b60406583c882099ecd95c8ef3ecc3bfcdd723d316e687",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=exp_20x20_a (20x20 expert, filled=274, seed=otb-b46-exp-20a), solved=true, mistakes=0, strokes=52 (H=52, V=0, saved_vs_row_base=0, saved_vs_clicks=222), optimal_proven=false, unique=true, score=23",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Expert 20x20 A",
+        "grid_size": "20x20",
+        "difficulty": "expert",
+        "target_matched": true,
+        "difficulty_score": 23,
+        "puzzle_seed": "otb-b46-exp-20a",
+        "puzzle_id": "expert-20x20-otb-b46-exp-20a",
+        "unique_solution": true,
+        "filled_cells": 274,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 52,
+        "chosen_h": 52,
+        "chosen_v": 0,
+        "h_runs_total": 52,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 274,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 222,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:e451609eee4f28d22120e50485f75e24f0f658a1e43c9314a8844ae75ad7dbaf",
+        "state_sha256": "sha256:06c910b9d576282a1f7ff586ab5b300a3f9eea14c970a2c7e9a650e59273822a",
+        "determinism_hash": "sha256:09824c69f122ccc1f0b60406583c882099ecd95c8ef3ecc3bfcdd723d316e687",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 52
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_a_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "exp_20x20_a",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 401,
+      "tick_rate_hz": 1,
+      "final_score": 9952,
+      "frames_or_moves": 48,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:fad8ae612f89050753ff82a8b40ac1f53c39a8eb660ebe53be10da45f1dde232",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=exp_20x20_a (20x20 expert, filled=274, seed=otb-b46-exp-20a), solved=true, mistakes=0, strokes=48 (H=42, V=6, saved_vs_row_base=4, saved_vs_clicks=226), optimal_proven=true, unique=true, score=23",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Expert 20x20 A",
+        "grid_size": "20x20",
+        "difficulty": "expert",
+        "target_matched": true,
+        "difficulty_score": 23,
+        "puzzle_seed": "otb-b46-exp-20a",
+        "puzzle_id": "expert-20x20-otb-b46-exp-20a",
+        "unique_solution": true,
+        "filled_cells": 274,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 48,
+        "chosen_h": 42,
+        "chosen_v": 6,
+        "h_runs_total": 52,
+        "v_runs_total": 53,
+        "matching_size": 48,
+        "cells_painted": 294,
+        "overlap_paints": 20,
+        "saved_vs_row_base": 4,
+        "saved_vs_clicks": 226,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 3,
+        "actions_sha256": "sha256:9aa5e34c4c8a9e21209e8b88412d7245f137de8641483e74fdc53e118105b854",
+        "state_sha256": "sha256:65e36577c48b036882223f1c50c07c3fd32815245ddd9c94125df727c0d21f6a",
+        "determinism_hash": "sha256:fad8ae612f89050753ff82a8b40ac1f53c39a8eb660ebe53be10da45f1dde232",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 48
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_b_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "exp_20x20_b",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 402,
+      "tick_rate_hz": 1,
+      "final_score": 9929,
+      "frames_or_moves": 71,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:6bb792cdc683de01ded2251547afaa99f29d10252f99292de5073658333ccc05",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=exp_20x20_b (20x20 expert, filled=282, seed=otb-b46-exp-20b), solved=true, mistakes=0, strokes=71 (H=71, V=0, saved_vs_row_base=0, saved_vs_clicks=211), optimal_proven=false, unique=true, score=23",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Expert 20x20 B",
+        "grid_size": "20x20",
+        "difficulty": "expert",
+        "target_matched": true,
+        "difficulty_score": 23,
+        "puzzle_seed": "otb-b46-exp-20b",
+        "puzzle_id": "expert-20x20-otb-b46-exp-20b",
+        "unique_solution": true,
+        "filled_cells": 282,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 71,
+        "chosen_h": 71,
+        "chosen_v": 0,
+        "h_runs_total": 71,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 282,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 211,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 4,
+        "actions_sha256": "sha256:de24a69cf508b84b9f26dbaa52492fffe0179c3dbeb50154d583bebb950f7659",
+        "state_sha256": "sha256:4985673eef0a98ad0c144301092cf20f6e69a3ec51561260c6798a9f57d98132",
+        "determinism_hash": "sha256:6bb792cdc683de01ded2251547afaa99f29d10252f99292de5073658333ccc05",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 71
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_b_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "exp_20x20_b",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 402,
+      "tick_rate_hz": 1,
+      "final_score": 9937,
+      "frames_or_moves": 63,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:fa30f51ffcb946e2dce77dfaaf047cfca74f0c1151c8571c1d0341fd9ee43571",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=exp_20x20_b (20x20 expert, filled=282, seed=otb-b46-exp-20b), solved=true, mistakes=0, strokes=63 (H=44, V=19, saved_vs_row_base=8, saved_vs_clicks=219), optimal_proven=true, unique=true, score=23",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Expert 20x20 B",
+        "grid_size": "20x20",
+        "difficulty": "expert",
+        "target_matched": true,
+        "difficulty_score": 23,
+        "puzzle_seed": "otb-b46-exp-20b",
+        "puzzle_id": "expert-20x20-otb-b46-exp-20b",
+        "unique_solution": true,
+        "filled_cells": 282,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 63,
+        "chosen_h": 44,
+        "chosen_v": 19,
+        "h_runs_total": 71,
+        "v_runs_total": 73,
+        "matching_size": 63,
+        "cells_painted": 331,
+        "overlap_paints": 49,
+        "saved_vs_row_base": 8,
+        "saved_vs_clicks": 219,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 1,
+        "solver_guesses": 0,
+        "solver_propagation_rounds": 4,
+        "actions_sha256": "sha256:a4a1945befa59b13f081820b97e551e5bf6dc59e84b5cfb5756c7f3f88b72310",
+        "state_sha256": "sha256:be7392d7d2ec9bceb21b9bc70e7b28336a4fc65f35530f2e89ca98cf419a604f",
+        "determinism_hash": "sha256:fa30f51ffcb946e2dce77dfaaf047cfca74f0c1151c8571c1d0341fd9ee43571",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 63
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_a_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "hard_15x15_a",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 301,
+      "tick_rate_hz": 1,
+      "final_score": 9944,
+      "frames_or_moves": 56,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:69c5a196f5ab7fab7cee06ffad864ca3fa81762e91f11103b7e5b949cfb67768",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=hard_15x15_a (15x15 hard, filled=118, seed=otb-b46-hard-15a), solved=true, mistakes=0, strokes=56 (H=56, V=0, saved_vs_row_base=0, saved_vs_clicks=62), optimal_proven=false, unique=true, score=27",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Hard 15x15 A",
+        "grid_size": "15x15",
+        "difficulty": "hard",
+        "target_matched": true,
+        "difficulty_score": 27,
+        "puzzle_seed": "otb-b46-hard-15a",
+        "puzzle_id": "hard-15x15-otb-b46-hard-15a",
+        "unique_solution": true,
+        "filled_cells": 118,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 56,
+        "chosen_h": 56,
+        "chosen_v": 0,
+        "h_runs_total": 56,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 118,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 62,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 4,
+        "solver_guesses": 3,
+        "solver_propagation_rounds": 22,
+        "actions_sha256": "sha256:486cc80f50c581a1d854ad273658845868574e75e93e99abd9b6ab6795d623e1",
+        "state_sha256": "sha256:7db1c30d00bb94bd46585839a4a8fa90a6754fb82d38d6c9246fd09adef1b573",
+        "determinism_hash": "sha256:69c5a196f5ab7fab7cee06ffad864ca3fa81762e91f11103b7e5b949cfb67768",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 56
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_a_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "hard_15x15_a",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 301,
+      "tick_rate_hz": 1,
+      "final_score": 9952,
+      "frames_or_moves": 48,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:10c0c8c3d7c7d71e2eb285cb4e5bfc5edce462d40afaa39be4784037239fb6c0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=hard_15x15_a (15x15 hard, filled=118, seed=otb-b46-hard-15a), solved=true, mistakes=0, strokes=48 (H=35, V=13, saved_vs_row_base=8, saved_vs_clicks=70), optimal_proven=true, unique=true, score=27",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Hard 15x15 A",
+        "grid_size": "15x15",
+        "difficulty": "hard",
+        "target_matched": true,
+        "difficulty_score": 27,
+        "puzzle_seed": "otb-b46-hard-15a",
+        "puzzle_id": "hard-15x15-otb-b46-hard-15a",
+        "unique_solution": true,
+        "filled_cells": 118,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 48,
+        "chosen_h": 35,
+        "chosen_v": 13,
+        "h_runs_total": 56,
+        "v_runs_total": 55,
+        "matching_size": 48,
+        "cells_painted": 137,
+        "overlap_paints": 19,
+        "saved_vs_row_base": 8,
+        "saved_vs_clicks": 70,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 4,
+        "solver_guesses": 3,
+        "solver_propagation_rounds": 22,
+        "actions_sha256": "sha256:313451bce8e705ab49153aa68c91a341c870b081ffa20ff27a810a7e6377913b",
+        "state_sha256": "sha256:cfb054625908ae6e37198db8cefa4c4d1a544684857ab191ef3391b63582c30a",
+        "determinism_hash": "sha256:10c0c8c3d7c7d71e2eb285cb4e5bfc5edce462d40afaa39be4784037239fb6c0",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 48
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_b_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "hard_15x15_b",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 302,
+      "tick_rate_hz": 1,
+      "final_score": 9949,
+      "frames_or_moves": 51,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1523208b08961a6c22ede171445b5303d4cebc223f9847e78eacae49a2848094",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=hard_15x15_b (15x15 hard, filled=113, seed=otb-b46-hard-15b), solved=true, mistakes=0, strokes=51 (H=51, V=0, saved_vs_row_base=0, saved_vs_clicks=62), optimal_proven=false, unique=true, score=38",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Hard 15x15 B",
+        "grid_size": "15x15",
+        "difficulty": "hard",
+        "target_matched": true,
+        "difficulty_score": 38,
+        "puzzle_seed": "otb-b46-hard-15b",
+        "puzzle_id": "hard-15x15-otb-b46-hard-15b",
+        "unique_solution": true,
+        "filled_cells": 113,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 51,
+        "chosen_h": 51,
+        "chosen_v": 0,
+        "h_runs_total": 51,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 113,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 62,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 6,
+        "solver_guesses": 5,
+        "solver_propagation_rounds": 41,
+        "actions_sha256": "sha256:2405dac949190edc6690e99d8e9e347cb3544b2be5a6041eb3a4b1a6b214ec10",
+        "state_sha256": "sha256:fc3ad0a2fd18ad019428da75499febdb8a7c46a4b90c5818362ba566e8eb1bc8",
+        "determinism_hash": "sha256:1523208b08961a6c22ede171445b5303d4cebc223f9847e78eacae49a2848094",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 51
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_b_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "hard_15x15_b",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 302,
+      "tick_rate_hz": 1,
+      "final_score": 9954,
+      "frames_or_moves": 46,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1f61ce16e3ffe8cfdbfaf27efec0b3f6157c5435274361c272812e0b7019a5ef",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=hard_15x15_b (15x15 hard, filled=113, seed=otb-b46-hard-15b), solved=true, mistakes=0, strokes=46 (H=39, V=7, saved_vs_row_base=5, saved_vs_clicks=67), optimal_proven=true, unique=true, score=38",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Hard 15x15 B",
+        "grid_size": "15x15",
+        "difficulty": "hard",
+        "target_matched": true,
+        "difficulty_score": 38,
+        "puzzle_seed": "otb-b46-hard-15b",
+        "puzzle_id": "hard-15x15-otb-b46-hard-15b",
+        "unique_solution": true,
+        "filled_cells": 113,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 46,
+        "chosen_h": 39,
+        "chosen_v": 7,
+        "h_runs_total": 51,
+        "v_runs_total": 57,
+        "matching_size": 46,
+        "cells_painted": 126,
+        "overlap_paints": 13,
+        "saved_vs_row_base": 5,
+        "saved_vs_clicks": 67,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 6,
+        "solver_guesses": 5,
+        "solver_propagation_rounds": 41,
+        "actions_sha256": "sha256:a95652f535c5a77af0e2f590b266653f73ab8443730ea608c9283eb65fb85af1",
+        "state_sha256": "sha256:460ee1480d3cadbb5bc5cfbd8c94a3efa685b0e98a20082708a11761834a969d",
+        "determinism_hash": "sha256:1f61ce16e3ffe8cfdbfaf27efec0b3f6157c5435274361c272812e0b7019a5ef",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 46
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_med_10x10_a_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "med_10x10_a",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 201,
+      "tick_rate_hz": 1,
+      "final_score": 9984,
+      "frames_or_moves": 16,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ee53818e1769064e584fd26d90cc902b36c5d0717f8627873f3a6fe57045853c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=med_10x10_a (10x10 medium, filled=50, seed=otb-b46-med-10a), solved=true, mistakes=0, strokes=16 (H=16, V=0, saved_vs_row_base=0, saved_vs_clicks=34), optimal_proven=false, unique=true, score=30",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Medium 10x10 A",
+        "grid_size": "10x10",
+        "difficulty": "medium",
+        "target_matched": true,
+        "difficulty_score": 30,
+        "puzzle_seed": "otb-b46-med-10a",
+        "puzzle_id": "medium-10x10-otb-b46-med-10a",
+        "unique_solution": true,
+        "filled_cells": 50,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 16,
+        "chosen_h": 16,
+        "chosen_v": 0,
+        "h_runs_total": 16,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 50,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 34,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 3,
+        "solver_guesses": 2,
+        "solver_propagation_rounds": 13,
+        "actions_sha256": "sha256:66d0e152c0bb29752403af69c4422b9bb801541698447723e8435f507e11646d",
+        "state_sha256": "sha256:8578c488b28f9efdcc70136c9fba1bf3a9ad32d5c223ec4a2fdb80b12b1400c0",
+        "determinism_hash": "sha256:ee53818e1769064e584fd26d90cc902b36c5d0717f8627873f3a6fe57045853c",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 16
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_med_10x10_a_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "med_10x10_a",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 201,
+      "tick_rate_hz": 1,
+      "final_score": 9984,
+      "frames_or_moves": 16,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ee53818e1769064e584fd26d90cc902b36c5d0717f8627873f3a6fe57045853c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=med_10x10_a (10x10 medium, filled=50, seed=otb-b46-med-10a), solved=true, mistakes=0, strokes=16 (H=16, V=0, saved_vs_row_base=0, saved_vs_clicks=34), optimal_proven=true, unique=true, score=30",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Medium 10x10 A",
+        "grid_size": "10x10",
+        "difficulty": "medium",
+        "target_matched": true,
+        "difficulty_score": 30,
+        "puzzle_seed": "otb-b46-med-10a",
+        "puzzle_id": "medium-10x10-otb-b46-med-10a",
+        "unique_solution": true,
+        "filled_cells": 50,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 16,
+        "chosen_h": 16,
+        "chosen_v": 0,
+        "h_runs_total": 16,
+        "v_runs_total": 18,
+        "matching_size": 16,
+        "cells_painted": 50,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 34,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 3,
+        "solver_guesses": 2,
+        "solver_propagation_rounds": 13,
+        "actions_sha256": "sha256:66d0e152c0bb29752403af69c4422b9bb801541698447723e8435f507e11646d",
+        "state_sha256": "sha256:8578c488b28f9efdcc70136c9fba1bf3a9ad32d5c223ec4a2fdb80b12b1400c0",
+        "determinism_hash": "sha256:ee53818e1769064e584fd26d90cc902b36c5d0717f8627873f3a6fe57045853c",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 16
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_med_10x10_b_baseline_row_runs.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "med_10x10_b",
+      "agent_id": "baseline_row_runs",
+      "agent_tier": "baseline",
+      "rng_seed": 202,
+      "tick_rate_hz": 1,
+      "final_score": 9982,
+      "frames_or_moves": 18,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:2de6002c94507d6f0232c6525e8d7a60901845d79da2ad0e38f05f33b00041b3",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=med_10x10_b (10x10 medium, filled=57, seed=otb-b46-med-10b), solved=true, mistakes=0, strokes=18 (H=18, V=0, saved_vs_row_base=0, saved_vs_clicks=39), optimal_proven=false, unique=true, score=29",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Medium 10x10 B",
+        "grid_size": "10x10",
+        "difficulty": "medium",
+        "target_matched": true,
+        "difficulty_score": 29,
+        "puzzle_seed": "otb-b46-med-10b",
+        "puzzle_id": "medium-10x10-otb-b46-med-10b",
+        "unique_solution": true,
+        "filled_cells": 57,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 18,
+        "chosen_h": 18,
+        "chosen_v": 0,
+        "h_runs_total": 18,
+        "v_runs_total": 0,
+        "matching_size": null,
+        "cells_painted": 57,
+        "overlap_paints": 0,
+        "saved_vs_row_base": 0,
+        "saved_vs_clicks": 39,
+        "optimal_proven": false,
+        "agent_tier": "baseline",
+        "solver_status": "unique",
+        "solver_nodes": 3,
+        "solver_guesses": 2,
+        "solver_propagation_rounds": 9,
+        "actions_sha256": "sha256:51a180eb4b926eaf99de75b03569397b4c5dd484d23ed9271ffc987452e1dba8",
+        "state_sha256": "sha256:1650da6221a413de4583bc6ee9c8de89d53c1bfb1ca9ba97a2cfd977af8f1fcc",
+        "determinism_hash": "sha256:2de6002c94507d6f0232c6525e8d7a60901845d79da2ad0e38f05f33b00041b3",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 18
+    },
+    {
+      "run_file": "submissions/runs/ext_js_rusheng_nonogram_med_10x10_b_tas_konig_min_stroke.json",
+      "game_id": "ext_js_rusheng_nonogram",
+      "level_id": "med_10x10_b",
+      "agent_id": "tas_konig_min_stroke",
+      "agent_tier": "solver",
+      "rng_seed": 202,
+      "tick_rate_hz": 1,
+      "final_score": 9984,
+      "frames_or_moves": 16,
+      "metric_label": "Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:28101590c61db65eb38fbbe48bf3b50c4b785d34b62cc8c947ec66672b82f4dc",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:16.864Z",
+      "notes": "level=med_10x10_b (10x10 medium, filled=57, seed=otb-b46-med-10b), solved=true, mistakes=0, strokes=16 (H=14, V=2, saved_vs_row_base=2, saved_vs_clicks=41), optimal_proven=true, unique=true, score=29",
+      "extra": {
+        "upstream_repo": "rusheng-world/nonogram-online",
+        "upstream_commit": "0404430672",
+        "upstream_commit_full": "04044306721f8e96fc4a8d62674701e6bf923835",
+        "upstream_license": "MIT",
+        "level_name": "Medium 10x10 B",
+        "grid_size": "10x10",
+        "difficulty": "medium",
+        "target_matched": true,
+        "difficulty_score": 29,
+        "puzzle_seed": "otb-b46-med-10b",
+        "puzzle_id": "medium-10x10-otb-b46-med-10b",
+        "unique_solution": true,
+        "filled_cells": 57,
+        "solved": true,
+        "mistakes": 0,
+        "invalid_actions": 0,
+        "clues_match": true,
+        "exact_solution_match": true,
+        "strokes": 16,
+        "chosen_h": 14,
+        "chosen_v": 2,
+        "h_runs_total": 18,
+        "v_runs_total": 17,
+        "matching_size": 16,
+        "cells_painted": 58,
+        "overlap_paints": 1,
+        "saved_vs_row_base": 2,
+        "saved_vs_clicks": 41,
+        "optimal_proven": true,
+        "agent_tier": "tas_optimal",
+        "solver_status": "unique",
+        "solver_nodes": 3,
+        "solver_guesses": 2,
+        "solver_propagation_rounds": 9,
+        "actions_sha256": "sha256:d61eedafa074a182d52e1077294d6eb7d2127dd19203d9d31066d707392550df",
+        "state_sha256": "sha256:7f1e97a7e9414850bf3f55fe0b62bc7e170cb5303ad967bd81a970f9f3ed162d",
+        "determinism_hash": "sha256:28101590c61db65eb38fbbe48bf3b50c4b785d34b62cc8c947ec66672b82f4dc",
+        "double_run_match": true,
+        "rng_used": true,
+        "rng_impl": "mulberry32 (deterministic seeded with UNLIMITED_TIME_BUDGET_MS)"
+      },
+      "action_count": 16
     },
     {
       "run_file": "submissions/runs/ext_js_s1awek_roguelike_abyss-8f_s42_baseline.json",
@@ -131073,6 +136357,252 @@
         "solve_elapsed_sec": 0.676
       },
       "action_count": 6530
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_baseline_autopilot_1ply_seed1337.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "baseline_autopilot_1ply",
+      "agent_tier": "baseline",
+      "rng_seed": 1337,
+      "tick_rate_hz": 60,
+      "final_score": 221392,
+      "frames_or_moves": 2066,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d21e3b2364e5ca064c033555b7f68c4516f7293a5175090dcede859e2f677fe8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=193, level=15, clears={\"1\":156,\"2\":15,\"3\":1,\"4\":1}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "baseline",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:08e25efacb6f3eb76480efdb842b98f8c2b7b178a8ab0109e5a4ace67c738eee",
+        "state_sha256": "sha256:c43a330303961b3e36249e5c07ae2e81c2bcb0124d43183503897e51d5a39d3d",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 193,
+        "line_clear_breakdown": {
+          "1": 156,
+          "2": 15,
+          "3": 1,
+          "4": 1
+        },
+        "elapsed_sec": 0.0574
+      },
+      "action_count": 2066
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_baseline_autopilot_1ply_seed42.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "baseline_autopilot_1ply",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 221228,
+      "frames_or_moves": 2098,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:97a8c7024fa600ca23a16e048119d1c943f5e2ed25e4ff2b5bbda2ed1ae6e2e5",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=191, level=15, clears={\"1\":153,\"2\":16,\"3\":2,\"4\":0}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "baseline",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:03d0e58c0b897f3e73755da45920f0732651ba5179cce6b011a84d58095ef498",
+        "state_sha256": "sha256:298ce1cb674a4938704d87f9fae8a895b80564978b7c342cf6757fea132471e3",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 191,
+        "line_clear_breakdown": {
+          "1": 153,
+          "2": 16,
+          "3": 2,
+          "4": 0
+        },
+        "elapsed_sec": 0.0622
+      },
+      "action_count": 2098
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_baseline_autopilot_1ply_seed99.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "baseline_autopilot_1ply",
+      "agent_tier": "baseline",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 220080,
+      "frames_or_moves": 2092,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:285e69df7a8d0e3e0602800f74f10d9e9f84199ae3b30a5bf557161d6e4351d4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=193, level=15, clears={\"1\":155,\"2\":16,\"3\":2,\"4\":0}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "baseline",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:78b6e099f6a6643e6f7247495086b288306b79db48d94f20e3300c3552deb89d",
+        "state_sha256": "sha256:2e2241352ee925ad83a5c4c68cf40e9ed211f4ef4b22ab711275df3f4732eba2",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 193,
+        "line_clear_breakdown": {
+          "1": 155,
+          "2": 16,
+          "3": 2,
+          "4": 0
+        },
+        "elapsed_sec": 0.062
+      },
+      "action_count": 2092
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_tas_beam_hold_well_v1_seed1337.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "tas_beam_hold_well_v1",
+      "agent_tier": "solver",
+      "rng_seed": 1337,
+      "tick_rate_hz": 60,
+      "final_score": 344532,
+      "frames_or_moves": 2190,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:82059922f3b42c61535ef4bcd26519d31584d1f1e9f34df077e539255d11bf78",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=190, level=15, clears={\"1\":15,\"2\":7,\"3\":3,\"4\":38}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "tas",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:9a354840182a4f2e2e243f2c2d95865710ed9ad13d6ec2853cff1d607f3f2e8a",
+        "state_sha256": "sha256:736d4cfdc507f1511081172e4c61020539e23a0ae6335d262297bf42065f854a",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 190,
+        "line_clear_breakdown": {
+          "1": 15,
+          "2": 7,
+          "3": 3,
+          "4": 38
+        },
+        "elapsed_sec": 1.7283
+      },
+      "action_count": 2190
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_tas_beam_hold_well_v1_seed42.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "tas_beam_hold_well_v1",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 337090,
+      "frames_or_moves": 2193,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ad5631fc371dc8e2389a2bdee5e890742f839b158befbfe187ace3a05d18050e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=191, level=15, clears={\"1\":14,\"2\":11,\"3\":9,\"4\":32}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "tas",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:1750f782b501034736d22092c39cd593ca9064bbc247d53f610e7d829d01fc86",
+        "state_sha256": "sha256:9cd13756f6082b628cc697bcb928c5b6791d3873fdf87ddec1dc3240a120ebee",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 191,
+        "line_clear_breakdown": {
+          "1": 14,
+          "2": 11,
+          "3": 9,
+          "4": 32
+        },
+        "elapsed_sec": 1.7958
+      },
+      "action_count": 2193
+    },
+    {
+      "run_file": "submissions/runs/ext_js_zoliqua_tetris_tas_beam_hold_well_v1_seed99.json",
+      "game_id": "ext_js_zoliqua_tetris",
+      "level_id": "marathon-500p-l1",
+      "agent_id": "tas_beam_hold_well_v1",
+      "agent_tier": "solver",
+      "rng_seed": 99,
+      "tick_rate_hz": 60,
+      "final_score": 348936,
+      "frames_or_moves": 2208,
+      "metric_label": "Score (500 pieces, start L1)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7d379c7fbdc22017ee392c8dc3f4d86d34a5476959bb25a754d12466c69ec072",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T22:39:33.311Z",
+      "notes": "Upstream https://github.com/ZoliQua/Tetris-Game (MIT, v1.3.3, SRS 7-bag, hold + 5-next). end_reason=piece_cap, pieces=500/500, lines=192, level=15, clears={\"1\":10,\"2\":9,\"3\":8,\"4\":35}.",
+      "extra": {
+        "upstream_repo": "https://github.com/ZoliQua/Tetris-Game",
+        "license": "MIT",
+        "agent_tier": "tas",
+        "prng": "mulberry32",
+        "actions_sha256": "sha256:7dc5e9ab2b3befd77bf4ffd538f5b2a424a8ddcf221f2eb62f015016440e0382",
+        "state_sha256": "sha256:69e8034cb79b518b9484ebf7e863732ced55a7df4913f01ade79c9b405c08cc1",
+        "replay_verified": true,
+        "solved": true,
+        "end_reason": "piece_cap",
+        "piece_cap": 500,
+        "pieces_locked": 500,
+        "start_level": 1,
+        "final_level": 15,
+        "lines_cleared": 192,
+        "line_clear_breakdown": {
+          "1": 10,
+          "2": 9,
+          "3": 8,
+          "4": 35
+        },
+        "elapsed_sec": 2.1892
+      },
+      "action_count": 2208
     },
     {
       "run_file": "submissions/runs/ext_jsminesweeper_baseline_expert_seed48.json",
