@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_vercel_arcade",
+  "commit_sha": "1c9ad2958c4148d8e981ea4e21d5665f89eac9e7",
+  "level_id": "poker_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "hand": 0,
+      "seat": 0,
+      "move": "raise 60"
+    },
+    {
+      "i": 1,
+      "hand": 0,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 2,
+      "hand": 0,
+      "seat": 1,
+      "move": "check"
+    },
+    {
+      "i": 3,
+      "hand": 0,
+      "seat": 0,
+      "move": "bet 66"
+    },
+    {
+      "i": 4,
+      "hand": 0,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 5,
+      "hand": 0,
+      "seat": 1,
+      "move": "check"
+    },
+    {
+      "i": 6,
+      "hand": 0,
+      "seat": 0,
+      "move": "bet 197"
+    },
+    {
+      "i": 7,
+      "hand": 0,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 8,
+      "hand": 0,
+      "seat": 1,
+      "move": "check"
+    },
+    {
+      "i": 9,
+      "hand": 0,
+      "seat": 0,
+      "move": "bet 504"
+    },
+    {
+      "i": 10,
+      "hand": 0,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 11,
+      "hand": 1,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 12,
+      "hand": 1,
+      "seat": 0,
+      "move": "check"
+    },
+    {
+      "i": 13,
+      "hand": 1,
+      "seat": 0,
+      "move": "bet 31"
+    },
+    {
+      "i": 14,
+      "hand": 1,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 15,
+      "hand": 1,
+      "seat": 0,
+      "move": "bet 56"
+    },
+    {
+      "i": 16,
+      "hand": 1,
+      "seat": 1,
+      "move": "call"
+    },
+    {
+      "i": 17,
+      "hand": 1,
+      "seat": 0,
+      "move": "bet 118"
+    },
+    {
+      "i": 18,
+      "hand": 1,
+      "seat": 1,
+      "move": "call"
+    }
+  ],
+  "final_score": 1000,
+  "frames_or_moves": 19,
+  "metric_label": "net_chip_delta (20-hand heads-up NL Hold'em, 1000 start, 10/20 blinds)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7c595a7fe327fb496dc53527ac6290a7c5a5010ab91be1c4e270f631f8280f1d",
+  "agent_id": "tas_mc_equity_ev",
+  "verified_at": "2026-12-25T21:01:05.616Z",
+  "verified_double_run": true,
+  "notes": "poker (tas) heads-up 20-hand match vs fixed deterministic tight-passive opponent (seed=99). Headless src/rules/poker/ on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "vercel-labs/arcade",
+    "license": "MIT",
+    "game": "poker",
+    "policy": "tas",
+    "hands_played": 2,
+    "hands_won": 2,
+    "p0_final_stack": 2000,
+    "p1_final_stack": 0,
+    "net_chip_delta": 1000,
+    "solved": true,
+    "actions_sha256": "sha256:75997094436d84fe16fd7d093059d64911488a65be80ac7b1a4a5f483261bd1e",
+    "opponent_policy": "tight_passive_seeded_mulberry32",
+    "double_run_elapsed_ms": 13
+  }
+}

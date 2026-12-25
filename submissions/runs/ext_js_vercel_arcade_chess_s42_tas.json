@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_vercel_arcade",
+  "commit_sha": "1c9ad2958c4148d8e981ea4e21d5665f89eac9e7",
+  "level_id": "chess_s42_tas",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "side": "w",
+      "move": "b1c3"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "d7d5"
+    },
+    {
+      "i": 2,
+      "side": "w",
+      "move": "d2d4"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "g8f6"
+    },
+    {
+      "i": 4,
+      "side": "w",
+      "move": "c1g5"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "e7e5"
+    },
+    {
+      "i": 6,
+      "side": "w",
+      "move": "d4e5"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "b8c6"
+    },
+    {
+      "i": 8,
+      "side": "w",
+      "move": "c3d5"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "f6d5"
+    },
+    {
+      "i": 10,
+      "side": "w",
+      "move": "g5d8"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "c6d8"
+    },
+    {
+      "i": 12,
+      "side": "w",
+      "move": "d1d5"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "d8e6"
+    },
+    {
+      "i": 14,
+      "side": "w",
+      "move": "e1c1"
+    },
+    {
+      "i": 15,
+      "side": "b",
+      "move": "e6f4"
+    },
+    {
+      "i": 16,
+      "side": "w",
+      "move": "d5d8"
+    }
+  ],
+  "final_score": 1770,
+  "frames_or_moves": 17,
+  "metric_label": "win_bonus_plus_material_diff (win=+1000, draw=0, loss=-1000, +material)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:e7e82fbc66105cda8e6cb952236b739cb4a2d1078eb7588d7962944080a786e0",
+  "agent_id": "tas_id_alphabeta_d3",
+  "verified_at": "2026-12-25T21:00:35.690Z",
+  "verified_double_run": true,
+  "notes": "chess (tas) vs fixed deterministic 1-ply greedy opponent (mulberry32 seed=42). Headless src/rules/chess/ on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "vercel-labs/arcade",
+    "license": "MIT",
+    "game": "chess",
+    "policy": "tas",
+    "p1_side": "w",
+    "winner": "w",
+    "solved": true,
+    "termination_reason": "checkmate",
+    "p1_material": 3350,
+    "p2_material": 2580,
+    "material_diff": 770,
+    "p1_moves": 9,
+    "total_plies": 17,
+    "search_depth_cap": 3,
+    "avg_completed_depth": 2.78,
+    "nodes_searched": 12586,
+    "actions_sha256": "sha256:2f6f3a451276ee8550a2205bcbb549ac85dad34647e432ad10dacdf02afae042",
+    "opponent_policy": "greedy_1ply_seeded_mulberry32",
+    "double_run_elapsed_ms": 6345
+  }
+}

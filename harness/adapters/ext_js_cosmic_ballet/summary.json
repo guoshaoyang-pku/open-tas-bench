@@ -1,0 +1,73 @@
+{
+  "game_id": "ext_js_cosmic_ballet",
+  "upstream_repo": "https://github.com/Borealiscodes/Cosmic-Ballet-Traversal",
+  "license": "MIT",
+  "commit_sha": "20aed1828d4b5e0ec647a165d7539198c5026fb6",
+  "level_id": "manifold-9rasa",
+  "tick_rate_hz": 60,
+  "arena": {
+    "width": 640,
+    "height": 460,
+    "start_x": 320,
+    "start_y": 385
+  },
+  "verified_at": "2026-12-25T20:57:47Z",
+  "runs": [
+    {
+      "seed": 42,
+      "baseline": {
+        "file": "ext_js_cosmic_ballet_manifold_9rasa_s42_baseline.json",
+        "ticks": 569,
+        "clear_time_s": 9.4833,
+        "cleared": true,
+        "aligned_count": 9,
+        "chime_count": 6,
+        "determinism_hash": "sha256:cc2f76c8329c0843e48bb3c02f31d179817d3aacd9cbe55893f7ec01c4f3c3b2",
+        "actions_sha256": "sha256:49d6f54dc4048856e6fb04205dd0beb8f8329ca4039c221ee7889054d9b8972a"
+      },
+      "tas": {
+        "file": "ext_js_cosmic_ballet_manifold_9rasa_s42_tas.json",
+        "ticks": 250,
+        "clear_time_s": 4.1667,
+        "cleared": true,
+        "aligned_count": 9,
+        "chime_count": 5,
+        "delta_ticks_vs_baseline": -319,
+        "delta_time_s_vs_baseline": -5.3166,
+        "speedup_x": 2.276,
+        "search_source": "waypoint:nearest:lt0:d168:h2+local_refine",
+        "search_evals": 85139,
+        "determinism_hash": "sha256:95fed088671a09bf24fd8476e845de0ed0d8a7cf08874580fb1b142b28de8511",
+        "actions_sha256": "sha256:74dfb8c20b32602fc950eefab8968046ca73921017f6fa90139e6bf3423d8505"
+      }
+    },
+    {
+      "seed": 99,
+      "baseline": {
+        "file": "ext_js_cosmic_ballet_manifold_9rasa_s99_baseline.json",
+        "ticks": 407,
+        "clear_time_s": 6.7833,
+        "cleared": true,
+        "aligned_count": 9,
+        "chime_count": 4,
+        "determinism_hash": "sha256:c252c9f9fcf1a154dfc58fcfb1ebae838406b01284ebf5c724d54858ff161709",
+        "actions_sha256": "sha256:5410ef06830b4615912d238fc7a3cfd4c3f222e76e796f9e7135f4b8b978537b"
+      },
+      "tas": {
+        "file": "ext_js_cosmic_ballet_manifold_9rasa_s99_tas.json",
+        "ticks": 164,
+        "clear_time_s": 2.7333,
+        "cleared": true,
+        "aligned_count": 9,
+        "chime_count": 5,
+        "delta_ticks_vs_baseline": -243,
+        "delta_time_s_vs_baseline": -4.05,
+        "speedup_x": 2.482,
+        "search_source": "beam:m4:w64+local_refine",
+        "search_evals": 52184,
+        "determinism_hash": "sha256:dcedeb65b90d2ce7a2c764d1c212f81bb863b022d99f099104de30d4d25ffd8e",
+        "actions_sha256": "sha256:2e11c9f8000242b53497d41d72182e571fdbe2e5f6c51755d96eb2f773ded053"
+      }
+    }
+  ]
+}

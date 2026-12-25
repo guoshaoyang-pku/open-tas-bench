@@ -1,0 +1,123 @@
+{
+  "game_id": "ext_js_coffee_under_fire",
+  "upstream_repo": "https://github.com/joaoh82/coffee-under-fire",
+  "commit_sha": "e2b571a275c8",
+  "full_commit_sha": "e2b571a275c8af50dd90e75235b9154c4a73c93f",
+  "level_id": "woodland_normal_mission",
+  "map_id": "woodland.v1",
+  "difficulty": "normal.v1",
+  "mission_mode": "mission",
+  "metric_label": "Mission Score = deliveries*(1000+5*(volume+warmth)) + kills*10 + gems*25 (higher is better; survive 480s & deliver >=5 cups)",
+  "verified_double_run": true,
+  "upstream_replay_verified": true,
+  "results": [
+    {
+      "rng_seed": 42,
+      "baseline": {
+        "file": "ext_js_coffee_under_fire_woodland_normal_mission_baseline_courier_seed42.json",
+        "status": "lost",
+        "solved": false,
+        "score": 6340.499999999928,
+        "deliveries": 3,
+        "kills": 33,
+        "hp_remaining": 0,
+        "ticks": 5369,
+        "time_sec": 89.483,
+        "level": 2,
+        "action_segments": 680,
+        "decisions_recorded": 355,
+        "elapsed_sec": 0.2129,
+        "determinism_hash": "sha256:1bc3a0e05765e4c59400bdbf7f6910d3b1d7f7f16e8325f5493348d2c85dbfaa",
+        "actions_sha256": "sha256:836fa2b52767980c7348f077b86218a7119389cb3b2bcdf712742f42d0a805f9"
+      },
+      "tas": {
+        "file": "ext_js_coffee_under_fire_woodland_normal_mission_tas_search_seed42.json",
+        "winning_candidate": "tas_boots_first_maxdeliv",
+        "status": "won",
+        "solved": true,
+        "score": 59912.99999999953,
+        "deliveries": 26,
+        "kills": 371,
+        "hp_remaining": 100,
+        "ticks": 28800,
+        "time_sec": 480,
+        "level": 15,
+        "ranks": {
+          "boots": 5,
+          "damage": 4,
+          "cadence": 5,
+          "heal": 0,
+          "magazine": 0,
+          "rockets": 0,
+          "grenades": 0
+        },
+        "action_segments": 6554,
+        "decisions_recorded": 3644,
+        "elapsed_sec": 11.7897,
+        "determinism_hash": "sha256:76adcbff8170d2e19eddb7baff75dda5d891dcf62942f5342c5ceb50b0a219cd",
+        "actions_sha256": "sha256:7ebf375885cdfa9a4bfed7560d423f02caffb0aeec730542388ff1c6d7073c71"
+      },
+      "delta_vs_baseline": {
+        "score": 53572.4999999996,
+        "deliveries": 23,
+        "kills": 338,
+        "hp_remaining": 100,
+        "ticks": 23431
+      }
+    },
+    {
+      "rng_seed": 99,
+      "baseline": {
+        "file": "ext_js_coffee_under_fire_woodland_normal_mission_baseline_courier_seed99.json",
+        "status": "lost",
+        "solved": false,
+        "score": 6535.499999999928,
+        "deliveries": 3,
+        "kills": 55,
+        "hp_remaining": 0,
+        "ticks": 7767,
+        "time_sec": 129.45,
+        "level": 2,
+        "action_segments": 1104,
+        "decisions_recorded": 503,
+        "elapsed_sec": 0.2179,
+        "determinism_hash": "sha256:ba1f1457ea0a8bd9ac3c78b258656ec999f3a00211580ec74cc36f4c9e6c067b",
+        "actions_sha256": "sha256:ae8cf2ba3c3d5a266436fbcec5826e34c724292aa05baf5f29eda511d73528da"
+      },
+      "tas": {
+        "file": "ext_js_coffee_under_fire_woodland_normal_mission_tas_search_seed99.json",
+        "winning_candidate": "tas_boots_first_maxdeliv",
+        "status": "won",
+        "solved": true,
+        "score": 59865.66666666618,
+        "deliveries": 26,
+        "kills": 357,
+        "hp_remaining": 100,
+        "ticks": 28800,
+        "time_sec": 480,
+        "level": 15,
+        "ranks": {
+          "boots": 5,
+          "damage": 4,
+          "cadence": 5,
+          "heal": 0,
+          "magazine": 0,
+          "rockets": 0,
+          "grenades": 0
+        },
+        "action_segments": 6398,
+        "decisions_recorded": 3551,
+        "elapsed_sec": 11.216,
+        "determinism_hash": "sha256:8fe813e2d0948a4131b7d7349f8d5f76883c2f68bcd4f4ccda7ba463292b0353",
+        "actions_sha256": "sha256:e79ec05b00cccc740cf20902fc2c405996c8df49691e189d1d5d066ed66a0769"
+      },
+      "delta_vs_baseline": {
+        "score": 53330.16666666625,
+        "deliveries": 23,
+        "kills": 302,
+        "hp_remaining": 100,
+        "ticks": 21033
+      }
+    }
+  ]
+}

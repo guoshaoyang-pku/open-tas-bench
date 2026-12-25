@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_vercel_arcade",
+  "commit_sha": "1c9ad2958c4148d8e981ea4e21d5665f89eac9e7",
+  "level_id": "chess_s99_tas",
+  "rng_seed": 99,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "side": "w",
+      "move": "b1c3"
+    },
+    {
+      "i": 1,
+      "side": "b",
+      "move": "g8f6"
+    },
+    {
+      "i": 2,
+      "side": "w",
+      "move": "g1f3"
+    },
+    {
+      "i": 3,
+      "side": "b",
+      "move": "d7d5"
+    },
+    {
+      "i": 4,
+      "side": "w",
+      "move": "d2d4"
+    },
+    {
+      "i": 5,
+      "side": "b",
+      "move": "b8c6"
+    },
+    {
+      "i": 6,
+      "side": "w",
+      "move": "c1g5"
+    },
+    {
+      "i": 7,
+      "side": "b",
+      "move": "c6d4"
+    },
+    {
+      "i": 8,
+      "side": "w",
+      "move": "d1d4"
+    },
+    {
+      "i": 9,
+      "side": "b",
+      "move": "c8e6"
+    },
+    {
+      "i": 10,
+      "side": "w",
+      "move": "d4e5"
+    },
+    {
+      "i": 11,
+      "side": "b",
+      "move": "f6e4"
+    },
+    {
+      "i": 12,
+      "side": "w",
+      "move": "c3e4"
+    },
+    {
+      "i": 13,
+      "side": "b",
+      "move": "d5e4"
+    },
+    {
+      "i": 14,
+      "side": "w",
+      "move": "a1d1"
+    },
+    {
+      "i": 15,
+      "side": "b",
+      "move": "d8d1"
+    },
+    {
+      "i": 16,
+      "side": "w",
+      "move": "e1d1"
+    },
+    {
+      "i": 17,
+      "side": "b",
+      "move": "e4f3"
+    },
+    {
+      "i": 18,
+      "side": "w",
+      "move": "e2f3"
+    },
+    {
+      "i": 19,
+      "side": "b",
+      "move": "e6a2"
+    },
+    {
+      "i": 20,
+      "side": "w",
+      "move": "f1b5"
+    },
+    {
+      "i": 21,
+      "side": "b",
+      "move": "c7c6"
+    },
+    {
+      "i": 22,
+      "side": "w",
+      "move": "b5d3"
+    },
+    {
+      "i": 23,
+      "side": "b",
+      "move": "a2d5"
+    },
+    {
+      "i": 24,
+      "side": "w",
+      "move": "c2c4"
+    },
+    {
+      "i": 25,
+      "side": "b",
+      "move": "d5f3"
+    },
+    {
+      "i": 26,
+      "side": "w",
+      "move": "g2f3"
+    },
+    {
+      "i": 27,
+      "side": "b",
+      "move": "e8c8"
+    },
+    {
+      "i": 28,
+      "side": "w",
+      "move": "d1c2"
+    },
+    {
+      "i": 29,
+      "side": "b",
+      "move": "d8d3"
+    },
+    {
+      "i": 30,
+      "side": "w",
+      "move": "c2d3"
+    },
+    {
+      "i": 31,
+      "side": "b",
+      "move": "h8g8"
+    },
+    {
+      "i": 32,
+      "side": "w",
+      "move": "h1d1"
+    },
+    {
+      "i": 33,
+      "side": "b",
+      "move": "c6c5"
+    },
+    {
+      "i": 34,
+      "side": "w",
+      "move": "e5c5"
+    },
+    {
+      "i": 35,
+      "side": "b",
+      "move": "c8b8"
+    },
+    {
+      "i": 36,
+      "side": "w",
+      "move": "g5f4"
+    },
+    {
+      "i": 37,
+      "side": "b",
+      "move": "e7e5"
+    },
+    {
+      "i": 38,
+      "side": "w",
+      "move": "f4e5"
+    },
+    {
+      "i": 39,
+      "side": "b",
+      "move": "f8d6"
+    },
+    {
+      "i": 40,
+      "side": "w",
+      "move": "c5d6"
+    },
+    {
+      "i": 41,
+      "side": "b",
+      "move": "b8c8"
+    },
+    {
+      "i": 42,
+      "side": "w",
+      "move": "d6c7"
+    }
+  ],
+  "final_score": 2230,
+  "frames_or_moves": 43,
+  "metric_label": "win_bonus_plus_material_diff (win=+1000, draw=0, loss=-1000, +material)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f002ec737733ef9fc752a743c3b2a0f941e2c4d631d91fb9742f56f56d21a6f9",
+  "agent_id": "tas_id_alphabeta_d3",
+  "verified_at": "2026-12-25T21:00:52.153Z",
+  "verified_double_run": true,
+  "notes": "chess (tas) vs fixed deterministic 1-ply greedy opponent (mulberry32 seed=99). Headless src/rules/chess/ on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "vercel-labs/arcade",
+    "license": "MIT",
+    "game": "chess",
+    "policy": "tas",
+    "p1_side": "w",
+    "winner": "w",
+    "solved": true,
+    "termination_reason": "checkmate",
+    "p1_material": 2230,
+    "p2_material": 1000,
+    "material_diff": 1230,
+    "p1_moves": 22,
+    "total_plies": 43,
+    "search_depth_cap": 3,
+    "avg_completed_depth": 2.82,
+    "nodes_searched": 43899,
+    "actions_sha256": "sha256:f94f39a0589110d57d15407b1264d256c53ae63dda3d32bdb5fd4678cd42745a",
+    "opponent_policy": "greedy_1ply_seeded_mulberry32",
+    "double_run_elapsed_ms": 25710
+  }
+}

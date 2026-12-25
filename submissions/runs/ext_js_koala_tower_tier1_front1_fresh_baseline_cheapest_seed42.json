@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_koala_tower",
+  "commit_sha": "08d85d2793e939370e3f2fa036f16a4a833adf4d",
+  "level_id": "tier1_front1_fresh",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "damage"
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "fireRate"
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critChance"
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "maxHp"
+      }
+    },
+    {
+      "t": 1,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critMultiplier"
+      }
+    },
+    {
+      "t": 1,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "regen"
+      }
+    },
+    {
+      "t": 1,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "damage"
+      }
+    },
+    {
+      "t": 1,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "fireRate"
+      }
+    },
+    {
+      "t": 2,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critChance"
+      }
+    },
+    {
+      "t": 2,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "maxHp"
+      }
+    },
+    {
+      "t": 2,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critMultiplier"
+      }
+    },
+    {
+      "t": 2,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "regen"
+      }
+    },
+    {
+      "t": 3,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "damage"
+      }
+    },
+    {
+      "t": 3,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "fireRate"
+      }
+    },
+    {
+      "t": 1235,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critChance"
+      }
+    },
+    {
+      "t": 2585,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "maxHp"
+      }
+    },
+    {
+      "t": 3403,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "damage"
+      }
+    },
+    {
+      "t": 4745,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critMultiplier"
+      }
+    },
+    {
+      "t": 5787,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "regen"
+      }
+    },
+    {
+      "t": 7450,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "maxHp"
+      }
+    },
+    {
+      "t": 8757,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "fireRate"
+      }
+    },
+    {
+      "t": 10041,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critChance"
+      }
+    },
+    {
+      "t": 11095,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "damage"
+      }
+    },
+    {
+      "t": 12427,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "fireRate"
+      }
+    },
+    {
+      "t": 14145,
+      "cmd": {
+        "type": "buyBattleUpgrade",
+        "id": "critChance"
+      }
+    }
+  ],
+  "final_score": 60183,
+  "frames_or_moves": 15001,
+  "metric_label": "wave_score (waves_cleared*10000 + kills)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cc785de80f39205d73a3b93e270c5017ed4edd49fa566a1ecc4f698e660b9137",
+  "agent_id": "baseline_cheapest",
+  "verified_at": "2026-12-25T20:58:54.197Z",
+  "verified_double_run": true,
+  "notes": "Fresh Tier 1 Front 1 run; greedy cheapest starter upgrade policy at fixed 60 Hz.",
+  "extra": {
+    "solver": "baseline_cheapest",
+    "actions_sha256": "sha256:8c50964b78f8c239ad3ff2f9d56a9c939c84ab27f3db1f7dc67ebc7e1641ec5c",
+    "action_count": 25,
+    "ticks": 15001,
+    "sim_seconds": 250.016667,
+    "wave_reached": 7,
+    "waves_cleared": 6,
+    "kills": 183,
+    "bosses_defeated": 0,
+    "coins": 28,
+    "cash": 15,
+    "hp_remaining": 0,
+    "max_hp": 506,
+    "tower_damage_taken": 937.1842,
+    "first_tower_damage_wave": 2,
+    "total_damage_dealt": 40794,
+    "energy_spent": 278,
+    "crits_dealt": 8,
+    "game_over": true,
+    "rng_calls": 2783,
+    "rng_final_state": 3416444565,
+    "final_levels": {
+      "damage": 5,
+      "fireRate": 5,
+      "critChance": 5,
+      "critMultiplier": 3,
+      "maxHp": 4,
+      "regen": 3
+    },
+    "rejected_commands": 0,
+    "final_score": 60183,
+    "search_evals": 1,
+    "search_ms": 0
+  }
+}
