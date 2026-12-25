@@ -1,22 +1,28 @@
 #!/usr/bin/env python3
-"""Validate open-tas-bench catalog JSON files and run submissions.
+"""Validate open-tas-bench catalog JSON files, canonical replays, and leaderboard.
 
 Checks:
 - Required fields & types on data/games.json and data/frameworks.json
 - Valid license_tier values ('permissive' | 'copyleft' | 'asset_restricted')
 - Valid spectator_appeal integers (1..5)
 - Zero duplicate repo URLs or slugs
-- Valid JSON schema on any submission files in submissions/runs/*.json
+- Canonical replay schema checks on submissions/runs/*.json (matching harness/schema/replay.schema.json)
+- data/leaderboard.json consistency and run_file existence
 """
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 RUNS_DIR = ROOT / "submissions" / "runs"
+REPLAY_SCHEMA_PATH = ROOT / "harness" / "schema" / "replay.schema.json"
+LEADERBOARD_PATH = DATA_DIR / "leaderboard.json"
+
+SHA256_RE = re.compile(r"^sha256:[0-9a-f]{64}$")
 
 VALID_TIERS = {"permissive", "copyleft", "asset_restricted"}
 VALID_CATEGORIES = {
@@ -31,38 +37,12 @@ VALID_CATEGORIES = {
 }
 
 REQUIRED_GAME_FIELDS = [
-    "name",
-    "repo_url",
-    "category",
-    "license_tier",
-    "license_detail",
-    "language_engine",
-    "genre",
-    "optimization_objective",
-    "tas_replay_support",
-    "determinism_notes",
-    "spectator_appeal",
-    "spectator_reason",
+    "name", "repo_url", "category", "license_tier", "license_detail",
+    "language_engine", "genre", "optimization_objective",
+    "tas_replay_support", "determinism_notes", "spectator_appeal", "spectator_reason",
 ]
-
 REQUIRED_FW_FIELDS = [
-    "name",
-    "repo_url",
-    "role",
-    "license_tier",
-    "license_detail",
-    "language_engine",
-    "summary",
-]
-
-REQUIRED_RUN_FIELDS = [
-    "game",
-    "commit_sha",
-    "scenario",
-    "rng_seed",
-    "metric",
-    "replay_ref",
-    "verifier_command",
+    "name", "repo_url", "role", "license_tier", "license_detail", "language_engine", "summary",
 ]
 
 
@@ -117,6 +97,10 @@ def validate_frameworks(path: Path) -> tuple[int, list[str]]:
 
 def validate_runs(runs_dir: Path) -> tuple[int, list[str]]:
     errors: list[str] = []
+    if not REPLAY_SCHEMA_PATH.exists():
+        return 0, [f"Missing replay schema: {REPLAY_SCHEMA_PATH}"]
+    schema = json.loads(REPLAY_SCHEMA_PATH.read_text(encoding="utf-8"))
+    required = schema.get("required", [])
     if not runs_dir.exists():
         return 0, []
     files = sorted(runs_dir.glob("*.json"))
@@ -126,25 +110,61 @@ def validate_runs(runs_dir: Path) -> tuple[int, list[str]]:
         except Exception as e:
             errors.append(f"runs[{fp.name}]: invalid JSON ({e})")
             continue
-        for field in REQUIRED_RUN_FIELDS:
-            if field not in data or data[field] in (None, ""):
-                errors.append(f"runs[{fp.name}]: missing required field '{field}'")
+        for field in required:
+            if field not in data or data[field] is None or data[field] == "":
+                errors.append(f"runs[{fp.name}]: missing required replay field '{field}'")
+        if data.get("schema_version") != "1.0":
+            errors.append(f"runs[{fp.name}]: schema_version must be '1.0'")
+        if not isinstance(data.get("actions"), list):
+            errors.append(f"runs[{fp.name}]: 'actions' must be a list")
+        if not isinstance(data.get("frames_or_moves"), int) or data.get("frames_or_moves", -1) < 0:
+            errors.append(f"runs[{fp.name}]: 'frames_or_moves' must be non-negative int")
+        if not isinstance(data.get("final_score"), (int, float)):
+            errors.append(f"runs[{fp.name}]: 'final_score' must be numeric")
+        if not isinstance(data.get("higher_is_better"), bool):
+            errors.append(f"runs[{fp.name}]: 'higher_is_better' must be boolean")
+        h = data.get("determinism_hash")
+        if not isinstance(h, str) or not SHA256_RE.match(h):
+            errors.append(f"runs[{fp.name}]: invalid determinism_hash '{h}'")
     return len(files), errors
+
+
+def validate_leaderboard(path: Path) -> tuple[int, list[str]]:
+    errors: list[str] = []
+    if not path.exists():
+        return 0, [f"Missing leaderboard: {path}"]
+    lb = json.loads(path.read_text(encoding="utf-8"))
+    entries = lb.get("entries")
+    if not isinstance(entries, list):
+        return 0, ["leaderboard.json: 'entries' must be a list"]
+    if lb.get("total_runs") != len(entries):
+        errors.append(f"leaderboard.json: total_runs ({lb.get('total_runs')}) != len(entries) ({len(entries)})")
+    for i, e in enumerate(entries):
+        rf = e.get("run_file", "")
+        if not rf or not (ROOT / rf).exists():
+            errors.append(f"leaderboard[{i}]: run_file missing on disk: '{rf}'")
+        h = e.get("determinism_hash", "")
+        if not SHA256_RE.match(h):
+            errors.append(f"leaderboard[{i}]: invalid determinism_hash '{h}'")
+        if e.get("verified_double_run") is not True:
+            errors.append(f"leaderboard[{i}]: verified_double_run must be True")
+    return len(entries), errors
 
 
 def main() -> int:
     g_count, g_err = validate_games(DATA_DIR / "games.json")
     f_count, f_err = validate_frameworks(DATA_DIR / "frameworks.json")
     r_count, r_err = validate_runs(RUNS_DIR)
+    lb_count, lb_err = validate_leaderboard(LEADERBOARD_PATH)
 
-    all_errors = g_err + f_err + r_err
-    print(f"Validated: {g_count} games, {f_count} frameworks, {r_count} run submissions.")
+    all_errors = g_err + f_err + r_err + lb_err
+    print(f"Validated: {g_count} games, {f_count} frameworks, {r_count} replays, {lb_count} leaderboard entries.")
     if all_errors:
         print(f"FAILED with {len(all_errors)} error(s):", file=sys.stderr)
         for err in all_errors:
             print(f"  - {err}", file=sys.stderr)
         return 1
-    print("OK: All schemas, license tiers, appeal scores, and deduplication checks passed.")
+    print("OK: All catalog, replay schema, leaderboard, and deduplication checks passed.")
     return 0
 
 

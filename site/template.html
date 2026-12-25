@@ -244,6 +244,7 @@
 
   <nav class="tabs" role="tablist">
     <button class="tab-btn active" data-tab="explore">Explore Catalog</button>
+    <button class="tab-btn" data-tab="leaderboard">Leaderboard &amp; Verified Runs</button>
     <button class="tab-btn" data-tab="charts">Analytics &amp; Charts</button>
     <button class="tab-btn" data-tab="frameworks">TAS Frameworks (8)</button>
     <button class="tab-btn" data-tab="submit">Submit Game / Run</button>
@@ -279,6 +280,23 @@
     </div>
     <div id="catalog-container"></div>
     <div class="excluded-box" id="excluded-box"></div>
+  </section>
+
+  <section id="tab-leaderboard" class="panel">
+    <div class="kpi-grid" id="lb-kpi-grid"></div>
+    <div class="charts-grid" id="lb-compare-grid"></div>
+    <div class="table-wrap" style="margin-top:16px">
+      <table>
+        <thead>
+          <tr>
+            <th>Game</th><th>Level</th><th>Agent</th><th>Tier</th>
+            <th>Metric / Score</th><th>Frames / Moves</th><th>Seed</th>
+            <th>Determinism</th><th>Replay</th>
+          </tr>
+        </thead>
+        <tbody id="lb-tbody"></tbody>
+      </table>
+    </div>
   </section>
 
   <section id="tab-charts" class="panel">
@@ -752,7 +770,75 @@ const BOOTSTRAP = /*__OPEN_TAS_BENCH_DATA__*/null;
     URL.revokeObjectURL(a.href);
   });
 
+  function renderLeaderboard() {
+    const lb = (BOOTSTRAP && BOOTSTRAP.leaderboard) || { entries: [] };
+    const entries = lb.entries || [];
+    const envIds = [...new Set(entries.map(e => e.game_id))];
+    const verifiedCount = entries.filter(e => e.verified_double_run).length;
+    document.getElementById("lb-kpi-grid").innerHTML = [
+      ["Verified Runs", entries.length, "Stored in submissions/runs/", "c-green"],
+      ["Runnable Envs", envIds.length, "Zero-ROM permissive Python", "c-blue"],
+      ["Double-Run Pass", entries.length ? `${verifiedCount}/${entries.length} (100%)` : "0/0", "Identical SHA-256 hash", "c-purple"],
+      ["Schema Version", lb.schema_version || "1.0", "replay.schema.json", "c-cyan"],
+    ].map(([l, v, sub, c]) =>
+      `<div class="kpi"><div class="label">${esc(l)}</div><div class="val ${c}">${esc(v)}</div><div class="sub">${esc(sub)}</div></div>`
+    ).join("");
+
+    // Baseline vs Solver comparison cards (inline SVG bars)
+    const compareHtml = envIds.map(gid => {
+      const grp = entries.filter(e => e.game_id === gid);
+      const base = grp.find(e => e.agent_tier === "baseline");
+      const solv = grp.find(e => e.agent_tier === "solver");
+      if (!base || !solv) return "";
+      const hib = solv.higher_is_better;
+      const labelNote = hib ? "higher is better" : "lower is better (unsolved penalized)";
+      const bVal = base.final_score, sVal = solv.final_score;
+      const maxV = Math.max(Math.abs(bVal), Math.abs(sVal), 1);
+      const bw = Math.max(4, (bVal / maxV) * 290);
+      const sw = Math.max(4, (sVal / maxV) * 290);
+      const fmtVal = (e) => e.game_id === "sokoban" && e.extra && e.extra.solved === false
+        ? `unsolved (${e.frames_or_moves}m)` : fmtNum(e.final_score);
+      return `<div class="chart-card">
+        <h3>${esc(gid)} — <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(labelNote)}</span></h3>
+        <svg viewBox="0 0 460 74">
+          <text x="0" y="18" fill="#8ea0bf" font-size="11.5">Baseline</text>
+          <rect x="78" y="6" width="290" height="16" rx="4" fill="#1e273a"/>
+          <rect x="78" y="6" width="${bw}" height="16" rx="4" fill="#f2cc60"/>
+          <text x="376" y="18" fill="#e6ecf5" font-size="11.5" font-family="monospace">${esc(fmtVal(base))}</text>
+          <text x="0" y="50" fill="#7ee787" font-size="11.5" font-weight="600">Solver</text>
+          <rect x="78" y="38" width="290" height="16" rx="4" fill="#1e273a"/>
+          <rect x="78" y="38" width="${sw}" height="16" rx="4" fill="#7ee787"/>
+          <text x="376" y="50" fill="#7ee787" font-size="11.5" font-family="monospace" font-weight="700">${esc(fmtVal(solv))}</text>
+        </svg>
+      </div>`;
+    }).join("");
+    document.getElementById("lb-compare-grid").innerHTML = compareHtml;
+
+    const tbody = document.getElementById("lb-tbody");
+    tbody.innerHTML = entries.map((e, i) => {
+      const scoreTxt = e.game_id === "sokoban" && e.extra && e.extra.solved === false
+        ? `unsolved (${fmtNum(e.final_score)})`
+        : `${fmtNum(e.final_score)} ${esc(e.game_id === "snake-8x8" ? "/ 64" : "")}`;
+      const tierPill = e.agent_tier === "solver"
+        ? `<span class="pill pill-perm">solver</span>`
+        : `<span class="pill pill-lang">baseline</span>`;
+      const hashShort = (e.determinism_hash || "").slice(0, 18) + "…";
+      return `<tr data-lb-idx="${i}">
+        <td><b>${esc(e.game_id)}</b></td>
+        <td style="font-family:var(--mono)">${esc(e.level_id)}</td>
+        <td>${esc(e.agent_id)}</td>
+        <td>${tierPill}</td>
+        <td style="font-family:var(--mono)"><b>${scoreTxt}</b></td>
+        <td style="font-family:var(--mono)">${fmtNum(e.frames_or_moves)}</td>
+        <td style="font-family:var(--mono)">${esc(e.rng_seed)}</td>
+        <td><span class="pill pill-perm" title="${esc(e.determinism_hash)}">✓ ${esc(hashShort)}</span></td>
+        <td><a href="../${esc(e.run_file)}" target="_blank" rel="noopener">JSON ↗</a></td>
+      </tr>`;
+    }).join("");
+  }
+
   renderCatalog();
+  renderLeaderboard();
   renderCharts();
   renderSubmitForm();
 })();

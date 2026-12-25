@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-12-25T15:02:00+08:00",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin 25.5.0 arm64",
+    "clone_root": "/tmp/open-tas-external-check",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "3.14.7",
+      "node": "v26.3.0",
+      "npm": "available",
+      "make": "/usr/bin/make",
+      "clang++": "Apple clang 15.0.0",
+      "gcc": "/usr/bin/gcc",
+      "go": null,
+      "cmake": null,
+      "docker": null,
+      "php": null
+    }
+  },
+  "repos": [
+    {
+      "repo": "tombackert/ninja-game",
+      "game_id": "ninja-game",
+      "commit_sha": "095b9d244dffd9b275c2b43b3fa41fc362af259a",
+      "commit_short": "095b9d2",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "key_files": [
+        "scripts/training_env.py",
+        "game.py",
+        "requirements.txt",
+        "pyproject.toml",
+        "docs/rl-env-state.md",
+        "BENCHMARKS.md",
+        "data/levels.json"
+      ],
+      "headless_smoke_ran": false,
+      "headless_smoke_status": "blocked_missing_pygame_ce",
+      "smoke_error": "ModuleNotFoundError: No module named 'pygame'",
+      "documented_throughput": {
+        "source": "docs/rl-env-state.md & BENCHMARKS.md (not re-measured on this host)",
+        "benchmarks_md_training_env_steps_per_s": 53741,
+        "l0_sandbox_fast_sim_steps_per_s": "84000-92000",
+        "l0_vector_shaped_repeat1_steps_per_s": 24023,
+        "l9_heavy_48_enemies_repeat1_steps_per_s": 8666,
+        "in_memory_reset_ms": "0.09-1.08"
+      },
+      "adapter_spec": {
+        "tick_rate_hz": 60,
+        "action_space": "basic (8) or extended (12) integer action indices",
+        "metric_label": "frames",
+        "higher_is_better": false,
+        "headless_env_vars": {
+          "SDL_VIDEODRIVER": "dummy",
+          "SDL_AUDIODRIVER": "dummy"
+        }
+      },
+      "next_steps": [
+        "Create isolated Python venv (3.12 recommended or verify 3.14 wheel availability)",
+        "Install pygame-ce==2.5.6, numpy==2.2.6, certifi",
+        "Run TrainingEnv(headless=True, fast_sim=True) double-run SHA-256 determinism & throughput benchmark"
+      ]
+    },
+    {
+      "repo": "fogleman/rush",
+      "game_id": "rush-hour",
+      "commit_sha": "3e3b8396891d1802b30cb3129ae31fdedb319480",
+      "commit_short": "3e3b839",
+      "license_file": "LICENSE.md",
+      "license": "MIT",
+      "key_files": [
+        "model.go",
+        "solver.go",
+        "enumerator.go",
+        "generator.go",
+        "cpp/Makefile",
+        "cpp/src/main.cpp",
+        "cpp/src/board.h",
+        "server/main.py",
+        "web/app.js"
+      ],
+      "datasets_bundled": [],
+      "headless_smoke_ran": true,
+      "headless_smoke_status": "build_failed_missing_boost",
+      "smoke_error": "src/board.h:3:10: fatal error: 'boost/container/small_vector.hpp' file not found",
+      "adapter_spec": {
+        "tick_rate_hz": 0,
+        "action_space": "discrete piece-slide moves",
+        "metric_label": "moves",
+        "higher_is_better": false
+      },
+      "next_steps": [
+        "Install boost headers (e.g. brew install boost) to build cpp/bin/release/main",
+        "Install go to run Go solver/tests and cmd/solve",
+        "Provide external rush.db or pinned puzzle dataset (none committed in repo)"
+      ]
+    },
+    {
+      "repo": "utilForever/baba-is-auto",
+      "game_id": "baba-is-auto",
+      "commit_sha": "f507131729e8b4a12304a032e28434eb1ea7d5f8",
+      "commit_short": "f507131",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "key_files": [
+        "CMakeLists.txt",
+        "vcpkg.json",
+        "Dockerfile",
+        "setup.py",
+        "Sources/baba-is-auto",
+        "Extensions/BabaPython/CMakeLists.txt",
+        "Extensions/BabaRL",
+        "Resources/Maps",
+        "Tests/UnitTests"
+      ],
+      "headless_smoke_ran": false,
+      "headless_smoke_status": "blocked_missing_cmake_and_vcpkg",
+      "smoke_error": "cmake (>=3.31.6) and vcpkg not installed on host",
+      "adapter_spec": {
+        "tick_rate_hz": 0,
+        "action_space": "discrete directional grid moves via BabaPython pybind11 module",
+        "metric_label": "moves",
+        "higher_is_better": false
+      },
+      "next_steps": [
+        "Install cmake>=3.31.6 and vcpkg (doctest, pybind11) or build via repo Dockerfile",
+        "Keep BABA_BUILD_EDITOR=OFF for headless build without glfw3/imgui/stb",
+        "Expose thin Python adapter over BabaPython targeting Resources/Maps"
+      ]
+    },
+    {
+      "repo": "jakesgordon/javascript-tiny-platformer",
+      "game_id": "tiny-platformer",
+      "commit_sha": "50cbd06c410efe768b7c76f4458387a194130339",
+      "commit_short": "50cbd06",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "key_files": [
+        "index.html",
+        "platformer.js",
+        "level.json",
+        "level.tmx",
+        "tiles.png",
+        "fpsmeter.min.js"
+      ],
+      "headless_smoke_ran": true,
+      "headless_smoke_status": "syntax_ok_needs_dom_stub",
+      "smoke_error": null,
+      "adapter_spec": {
+        "tick_rate_hz": 60,
+        "fixed_dt_loop": "platformer.js:64 step=1/fps; lines 360-373 frame() accumulator calling update(step)",
+        "action_space": "per-tick {left, right, jump} booleans",
+        "metric_label": "frames",
+        "higher_is_better": false
+      },
+      "next_steps": [
+        "Write zero-dependency Node.js vm wrapper mocking window, document, canvas, FPSMeter, and get('level.json')",
+        "Drive update(step) directly at fixed dt=1/60 without requestAnimationFrame or rendering",
+        "Emit canonical replay JSON + sha256 state hash"
+      ]
+    },
+    {
+      "repo": "phoboslab/q1k3",
+      "game_id": "q1k3",
+      "commit_sha": "8ee934856c3f5de3c584724b9dd554314a911694",
+      "commit_short": "8ee9348",
+      "license_file": "LICENSE.md",
+      "license": "MIT (README notes modified Sonant-X audio is zlib-licensed)",
+      "key_files": [
+        "index.html",
+        "build.sh",
+        "pack_map.c",
+        "pack_model.php",
+        "pack_js.php",
+        "source/main.js",
+        "source/game.js",
+        "source/renderer.js",
+        "source/input.js",
+        "assets/maps",
+        "assets/models"
+      ],
+      "headless_smoke_ran": true,
+      "headless_smoke_status": "syntax_ok_needs_php_and_webgl",
+      "smoke_error": null,
+      "adapter_spec": {
+        "tick_rate_hz": 60,
+        "raf_entry_point": "source/main.js:123 requestAnimationFrame(run_frame); transitions run_frame=game_run at line 156",
+        "webgl_init": "source/main.js:62 r_init()",
+        "action_space": "per-frame movement/look/attack/jump/weapon input",
+        "metric_label": "frames",
+        "higher_is_better": false
+      },
+      "next_steps": [
+        "Install php to run pack_model.php in build.sh alongside gcc pack_map.c",
+        "Run index.html in headless Chromium (Playwright) with SwiftShader WebGL",
+        "Inject deterministic RAF + performance.now + input hook to step game_run(time_now)"
+      ]
+    },
+    {
+      "repo": "patronus-ai/speedrun_bench",
+      "game_id": "reference-harness",
+      "commit_sha": "8824f0eac7cc2081c364316a2229d8b85996f0b3",
+      "commit_short": "8824f0e",
+      "license_file": null,
+      "license": "NONE_FOUND",
+      "key_files": [
+        "games.lock",
+        "sandbox/docker-compose.base.yml",
+        "scripts/scorers/_lib.sh",
+        "scripts/scorers/supertux.sh",
+        "scripts/scorers/supertuxkart.sh",
+        "scripts/scorers/tuxemon.sh",
+        "scripts/stk_eval_service.py",
+        "scripts/stx_eval_service.py",
+        "scripts/tux_eval_service.py"
+      ],
+      "pinned_external_games": {
+        "supertux": "13986ddd56fe73dada6eeacf5f5b1eb2397f50d3",
+        "tuxemon": "7eec88e9ad120fc85c4174324966fdef02eded89",
+        "stk": "339cfeb6624669ed6a84a7e2f61801643fa09ebe"
+      },
+      "headless_smoke_ran": false,
+      "headless_smoke_status": "static_inspection_only_no_docker",
+      "smoke_error": "docker not installed on host",
+      "adapter_spec": {
+        "isolation_pattern": "internal agentnet (172.18.0.0/16) + proxy allowlist; separate eval-service container",
+        "scorer_protocol": "4-verb stdout KEY=value (vocab, score <cand>, verify <path>, post)",
+        "auth_header": "X-Eval-Secret (from EVAL_RESET_SECRET, popped at startup)",
+        "anti_cheat_examples": [
+          "EVAL_BUDGET=0 disables agent self-scoring",
+          "stk_eval_service.py _reject_header and _reject_warps"
+        ]
+      },
+      "next_steps": [
+        "Treat as architectural reference only until upstream adds an explicit LICENSE file",
+        "Optionally adopt vocab/score/verify + secret-gated re-verification pattern in open-tas-bench"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "open-tas-bench/harness/schema/replay.schema.json",
+  "title": "open-tas-bench Canonical Deterministic Replay",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "game_id",
+    "commit_sha",
+    "level_id",
+    "rng_seed",
+    "tick_rate_hz",
+    "actions",
+    "final_score",
+    "frames_or_moves",
+    "metric_label",
+    "higher_is_better",
+    "determinism_hash",
+    "agent_id",
+    "verified_at"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "game_id": { "type": "string", "minLength": 1 },
+    "commit_sha": { "type": "string", "minLength": 7 },
+    "level_id": { "type": "string", "minLength": 1 },
+    "rng_seed": { "type": ["integer", "string"] },
+    "tick_rate_hz": { "type": "number", "minimum": 0 },
+    "actions": {
+      "type": "array",
+      "items": { "type": ["string", "integer", "number", "boolean", "array", "object"] }
+    },
+    "final_score": { "type": "number" },
+    "frames_or_moves": { "type": "integer", "minimum": 0 },
+    "metric_label": { "type": "string", "minLength": 1 },
+    "higher_is_better": { "type": "boolean" },
+    "determinism_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "agent_id": { "type": "string", "minLength": 1 },
+    "verified_at": { "type": "string", "minLength": 10 },
+    "verified_double_run": { "type": "boolean" },
+    "notes": { "type": "string" },
+    "extra": { "type": "object" }
+  }
+}
