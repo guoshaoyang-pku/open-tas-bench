@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tower_defense_js",
+  "commit_sha": "b70ccbbb618a46b796d2a89ea92c4e1e4c28b0c0",
+  "level_id": "maze_blitz",
+  "rng_seed": 606,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 2,
+      "row": 5,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 2,
+      "row": 4,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 405,
+      "op": "UPGRADE",
+      "col": 2,
+      "row": 5
+    },
+    {
+      "tick": 855,
+      "op": "UPGRADE",
+      "col": 2,
+      "row": 5
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 913,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:d8846fbc8098b42e7c56e2fa6ad2e7562a1861f79c61c2c3136c9378495abad3",
+  "agent_id": "tas_maze_beam_v1",
+  "verified_at": "2026-12-25T23:21:14.740Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/noiron/tower-defense-js (MIT, commit b70ccbbb61, 3 tests). scenario=maze_blitz, status=gameOver, waves=0/12, lives=0/35, gold_spent=640, score=1400, path_len=17, towers=2, actions=4.",
+  "extra": {
+    "upstream_repo": "https://github.com/noiron/tower-defense-js",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:a93ecc2fca0191fb24d61a0a62a6b2278d1a91c943d54f519709afe046443b18",
+    "state_sha256": "sha256:b0324676bbd52c6ff6a68725d22a09692643dbf43481a624cbb5ec06527790b5",
+    "replay_verified": true,
+    "solved": false,
+    "status": "gameOver",
+    "waves_cleared": 0,
+    "total_waves": 12,
+    "lives_remaining": 0,
+    "starting_life": 35,
+    "gold_spent": 640,
+    "money_remaining": 40,
+    "game_score": 1400,
+    "enemies_killed": 14,
+    "enemies_leaked": 7,
+    "enemies_spawned": 33,
+    "final_path_length": 17,
+    "towers_count": 2,
+    "valid_actions": 4,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0125
+  }
+}

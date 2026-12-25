@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tower_defense_js",
+  "commit_sha": "b70ccbbb618a46b796d2a89ea92c4e1e4c28b0c0",
+  "level_id": "stage1_tight_budget",
+  "rng_seed": 202,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 1,
+      "row": 1,
+      "towerType": "BLOCK"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 2,
+      "row": 2,
+      "towerType": "BULLET"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 869,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:cc034efae7ec2a645c00b3a4ac9be4ba1436fd08fed5b2d715eb220f54c0c804",
+  "agent_id": "tas_maze_beam_v1",
+  "verified_at": "2026-12-25T23:21:14.303Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/noiron/tower-defense-js (MIT, commit b70ccbbb61, 3 tests). scenario=stage1_tight_budget, status=gameOver, waves=0/10, lives=0/40, gold_spent=250, score=300, path_len=13, towers=3, actions=2.",
+  "extra": {
+    "upstream_repo": "https://github.com/noiron/tower-defense-js",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:0a3c869e96f5d11fece946eba2502420d9c8ca7708f59eaecbd77b4026908bd5",
+    "state_sha256": "sha256:356ef12a15044c24b8d93625e7f2693e66ae15bdc4bc8357f545f4729a06cc58",
+    "replay_verified": true,
+    "solved": false,
+    "status": "gameOver",
+    "waves_cleared": 0,
+    "total_waves": 10,
+    "lives_remaining": 0,
+    "starting_life": 40,
+    "gold_spent": 250,
+    "money_remaining": 110,
+    "game_score": 300,
+    "enemies_killed": 3,
+    "enemies_leaked": 8,
+    "enemies_spawned": 23,
+    "final_path_length": 13,
+    "towers_count": 3,
+    "valid_actions": 2,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0105
+  }
+}

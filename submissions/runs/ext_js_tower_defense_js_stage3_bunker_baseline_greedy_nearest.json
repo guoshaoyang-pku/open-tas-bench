@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tower_defense_js",
+  "commit_sha": "b70ccbbb618a46b796d2a89ea92c4e1e4c28b0c0",
+  "level_id": "stage3_bunker",
+  "rng_seed": 404,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 7,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 6,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 8,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 7,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 6,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 600,
+      "op": "PLACE",
+      "col": 5,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 1200,
+      "op": "PLACE",
+      "col": 8,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 1800,
+      "op": "PLACE",
+      "col": 9,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 2400,
+      "op": "PLACE",
+      "col": 7,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 3000,
+      "op": "PLACE",
+      "col": 5,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 3600,
+      "op": "PLACE",
+      "col": 4,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 4200,
+      "op": "PLACE",
+      "col": 8,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 4800,
+      "op": "PLACE",
+      "col": 9,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 5400,
+      "op": "PLACE",
+      "col": 10,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 6000,
+      "op": "PLACE",
+      "col": 4,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 6600,
+      "op": "PLACE",
+      "col": 9,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 7200,
+      "op": "PLACE",
+      "col": 10,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 7800,
+      "op": "PLACE",
+      "col": 8,
+      "row": 3,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 8400,
+      "op": "PLACE",
+      "col": 11,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 9000,
+      "op": "PLACE",
+      "col": 10,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 9600,
+      "op": "PLACE",
+      "col": 9,
+      "row": 3,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 10200,
+      "op": "PLACE",
+      "col": 11,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 10800,
+      "op": "PLACE",
+      "col": 12,
+      "row": 0,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 11400,
+      "op": "PLACE",
+      "col": 11,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 12000,
+      "op": "PLACE",
+      "col": 8,
+      "row": 5,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 12600,
+      "op": "PLACE",
+      "col": 9,
+      "row": 4,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 13200,
+      "op": "PLACE",
+      "col": 10,
+      "row": 3,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 13800,
+      "op": "PLACE",
+      "col": 12,
+      "row": 1,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 14400,
+      "op": "PLACE",
+      "col": 8,
+      "row": 6,
+      "towerType": "BULLET"
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 14957,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:b25f0dd4182cb75910b4133b4a0c6512ca3ac6794a2e01ab3ad90902364e17ff",
+  "agent_id": "baseline_greedy_nearest",
+  "verified_at": "2026-12-25T23:21:14.546Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/noiron/tower-defense-js (MIT, commit b70ccbbb61, 3 tests). scenario=stage3_bunker, status=won, waves=10/10, lives=1000/1000, gold_spent=5800, score=25000, path_len=19, towers=37, actions=29.",
+  "extra": {
+    "upstream_repo": "https://github.com/noiron/tower-defense-js",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:bba8bfcfa8fa67a456ac5cee16f39929e5af37a3c036d9e60f737a25651bd3ea",
+    "state_sha256": "sha256:52fdd67f9ce4e0f38c2ae6a015b9d79f06ed64575a120ba04b46c468352891ea",
+    "replay_verified": true,
+    "solved": true,
+    "status": "won",
+    "waves_cleared": 10,
+    "total_waves": 10,
+    "lives_remaining": 1000,
+    "starting_life": 1000,
+    "gold_spent": 5800,
+    "money_remaining": 200,
+    "game_score": 25000,
+    "enemies_killed": 250,
+    "enemies_leaked": 0,
+    "enemies_spawned": 250,
+    "final_path_length": 19,
+    "towers_count": 37,
+    "valid_actions": 29,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0387
+  }
+}

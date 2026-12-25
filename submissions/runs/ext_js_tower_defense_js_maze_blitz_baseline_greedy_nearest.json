@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tower_defense_js",
+  "commit_sha": "b70ccbbb618a46b796d2a89ea92c4e1e4c28b0c0",
+  "level_id": "maze_blitz",
+  "rng_seed": 606,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 1,
+      "row": 5,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 0,
+      "row": 4,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 900,
+      "op": "PLACE",
+      "col": 2,
+      "row": 5,
+      "towerType": "BULLET"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 917,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:7e887d020303b88fcf558887a685537bda0acca52f37c01a920d1cbc7f7bd525",
+  "agent_id": "baseline_greedy_nearest",
+  "verified_at": "2026-12-25T23:21:14.726Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/noiron/tower-defense-js (MIT, commit b70ccbbb61, 3 tests). scenario=maze_blitz, status=gameOver, waves=0/12, lives=0/35, gold_spent=600, score=1000, path_len=17, towers=3, actions=3.",
+  "extra": {
+    "upstream_repo": "https://github.com/noiron/tower-defense-js",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:e3fbf7c2764e250fb403e8f72326b8ee08cbca6f6d4578649f60201981e798c2",
+    "state_sha256": "sha256:323eea5b249cd1b90604dc899f294d693f8e5a54845bf49281c841d116110545",
+    "replay_verified": true,
+    "solved": false,
+    "status": "gameOver",
+    "waves_cleared": 0,
+    "total_waves": 12,
+    "lives_remaining": 0,
+    "starting_life": 35,
+    "gold_spent": 600,
+    "money_remaining": 0,
+    "game_score": 1000,
+    "enemies_killed": 10,
+    "enemies_leaked": 7,
+    "enemies_spawned": 33,
+    "final_path_length": 17,
+    "towers_count": 3,
+    "valid_actions": 3,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0045
+  }
+}

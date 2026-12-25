@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_tower_defense_js",
+  "commit_sha": "b70ccbbb618a46b796d2a89ea92c4e1e4c28b0c0",
+  "level_id": "stage3_gauntlet",
+  "rng_seed": 505,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 8,
+      "row": 2,
+      "towerType": "BULLET"
+    },
+    {
+      "tick": 0,
+      "op": "PLACE",
+      "col": 8,
+      "row": 3,
+      "towerType": "LASER"
+    },
+    {
+      "tick": 450,
+      "op": "UPGRADE",
+      "col": 8,
+      "row": 2
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 1011,
+  "metric_label": "Waves cleared",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:4a754fe729bd7304bc2d5ffdeaebf2fbb8c50fc4b075fa36c014fdac3bc9483b",
+  "agent_id": "tas_maze_beam_v1",
+  "verified_at": "2026-12-25T23:21:14.720Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/noiron/tower-defense-js (MIT, commit b70ccbbb61, 3 tests). scenario=stage3_gauntlet, status=gameOver, waves=0/12, lives=0/40, gold_spent=520, score=900, path_len=17, towers=10, actions=3.",
+  "extra": {
+    "upstream_repo": "https://github.com/noiron/tower-defense-js",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "prng": "mulberry32",
+    "actions_sha256": "sha256:48b9ba6ca7f2111ec2e571330a86a36f7dcd1aaa54ac729173ff600a01e9c93e",
+    "state_sha256": "sha256:44e5f12b740f7c888587f5365206d821c3f977141dfa9fd4fada8f533e043717",
+    "replay_verified": true,
+    "solved": false,
+    "status": "gameOver",
+    "waves_cleared": 0,
+    "total_waves": 12,
+    "lives_remaining": 0,
+    "starting_life": 40,
+    "gold_spent": 520,
+    "money_remaining": 110,
+    "game_score": 900,
+    "enemies_killed": 9,
+    "enemies_leaked": 8,
+    "enemies_spawned": 32,
+    "final_path_length": 17,
+    "towers_count": 10,
+    "valid_actions": 3,
+    "invalid_actions": 0,
+    "elapsed_sec": 0.0135
+  }
+}
