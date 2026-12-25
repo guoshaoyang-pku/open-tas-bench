@@ -9459,5 +9459,43 @@
     "default_branch": "main",
     "homepage": "https://github.com/mbutler/pirate-cup",
     "fetch_status": "live_github"
+  },
+  {
+    "name": "TMNF-C (TrackMania Nations Forever Physics)",
+    "host": "github",
+    "repo": "adonis-singh/TMNF-C",
+    "repo_url": "https://github.com/adonis-singh/TMNF-C",
+    "repo_canonical": "https://github.com/adonis-singh/TMNF-C",
+    "category": "Racing / Time-Trial / Movement / Physics-Sport",
+    "license_tier": "permissive",
+    "license_detail": "MIT",
+    "license_spdx": "MIT",
+    "language_engine": "C",
+    "primary_language": "C",
+    "genre": "3D Time-Trial Arcade Racing Physics (100 Hz)",
+    "optimization_objective": "Clear 3-checkpoint synthetic Stadium S-chicane time-trial course in minimum 100 Hz ticks (finish_time_ms)",
+    "tas_replay_support": "Pure C11 harness compiling 29/29 unmodified TMNF-C src/*.c objects with bit-exact FP flags (-ffp-contract=off -fno-fast-math -fno-math-errno -fno-tree-slp-vectorize)",
+    "determinism_notes": "Pinned commit eb6be045970e; zero RNG/wall-clock/DOM calls; double-run SHA-256 verified (2 runs). Self-contained synthetic Stadium-like vehicle & 3-checkpoint chicane fixture (no proprietary TMNF assets).",
+    "spectator_appeal": 5,
+    "spectator_reason": "Bit-exact TrackMania Nations Forever physics engine in pure C11; beam64_coord_tas clears synthetic chicane in 691 ticks (6.91s) vs 972 ticks (9.72s) baseline (-28.91%).",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "description": "Clean-room pure C11 reimplementation of TrackMania Nations Forever (Stadium) vehicle physics with bit-exact IEEE-754 stepping at 100 Hz.",
+    "topics": [
+      "c",
+      "trackmania",
+      "tmnf",
+      "physics",
+      "racing",
+      "time-trial",
+      "bit-exact",
+      "tas"
+    ],
+    "latest_push": "2026-12-25",
+    "archived": false,
+    "default_branch": "main",
+    "homepage": "https://github.com/adonis-singh/TMNF-C",
+    "fetch_status": "live_github"
   }
 ]

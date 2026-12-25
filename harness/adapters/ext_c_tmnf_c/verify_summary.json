@@ -1,0 +1,34 @@
+{
+  "game_id": "ext_c_tmnf_c",
+  "level_id": "tmnf_c_synthetic_chicane",
+  "upstream_repo": "https://github.com/adonis-singh/TMNF-C",
+  "upstream_commit": "eb6be045970e",
+  "verified_double_run": true,
+  "baseline": {
+    "agent_id": "naive_center_baseline",
+    "finished": 1,
+    "ticks": 972,
+    "finish_time_ms": 9720,
+    "checkpoints": 3,
+    "off_track_ticks": 289,
+    "final_speed_mps": 25.4019,
+    "determinism_hash": "sha256:91d643e30b5001d65bf6ef09880b39a98aa9d8d45293bdfaaa6bd6405ce0fd7e",
+    "actions_sha256": "sha256:4d1e65b2b57b2105c832d521ef3e42017b2e922ea0ddbaee87a0282f1c566394"
+  },
+  "tas": {
+    "agent_id": "beam64_coord_tas",
+    "finished": 1,
+    "ticks": 691,
+    "finish_time_ms": 6910,
+    "checkpoints": 3,
+    "off_track_ticks": 192,
+    "final_speed_mps": 30.6046,
+    "determinism_hash": "sha256:77d10b5415f74f407dd4c7e923f1d9098df1b53dc380f3ce41e1c71872e7fdea",
+    "actions_sha256": "sha256:8e7ead631fdebd8e7499a21ffb373d92496aa981386a88266396a5ae7ebaad3e",
+    "search_elapsed_sec": 2.8895,
+    "delta_ticks_vs_baseline": -281,
+    "delta_ms_vs_baseline": -2810,
+    "delta_off_track_ticks_vs_baseline": -97,
+    "speedup_pct_vs_baseline": 28.91
+  }
+}
