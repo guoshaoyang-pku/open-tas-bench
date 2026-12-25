@@ -1,0 +1,337 @@
+{
+  "generated_at": "2026-12-25T17:36:00+08:00",
+  "batch": 8,
+  "clone_root": "/tmp/open-tas-ext-batch8",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "kernel": "Darwin 25.5.0 RELEASE_ARM64_T6050",
+    "tools": {
+      "git": "/usr/bin/git (2.39.3 Apple Git-146)",
+      "python3": "/opt/homebrew/bin/python3 (3.14.7)",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang version 15.0.0 (/usr/bin/clang)"
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "excluded_batch3_repos": [
+    "jakesgordon/javascript-racer",
+    "jakesgordon/javascript-tetris",
+    "phoboslab/underrun",
+    "dmcinnes/HTML5-Asteroids",
+    "Fragsurf/airaccel",
+    "nullpomino/nullpomino"
+  ],
+  "excluded_batch4_repos": [
+    "taniarascia/sokoban",
+    "jakesgordon/javascript-breakout",
+    "ghewgill/puzzles",
+    "patorjk/JavaScript-Snake",
+    "iamkun/tower_game",
+    "js13kGames/13th-floor"
+  ],
+  "excluded_batch5_repos": [
+    "js13kGames/xx142-b2exe",
+    "giotiskl/Canvas-Bird",
+    "ctbot000/rhythm-game",
+    "StrykerKKD/SpaceInvaders",
+    "js13kGames/radius-raid",
+    "fabiottini/ricochet-robot"
+  ],
+  "excluded_batch6_repos": [
+    "abagames/crisp-game-lib-portable",
+    "jakesgordon/javascript-pong",
+    "jakesgordon/javascript-snakes",
+    "jakesgordon/javascript-gauntlet",
+    "coding-pelican/game2048-c",
+    "svedev0/tetris-c"
+  ],
+  "excluded_batch7_repos": [
+    "js13kGames/out-of-office",
+    "js13kGames/rainbowball-2",
+    "kereszteszsolt/clear-field",
+    "jvns/snake",
+    "JoshuaS3/ncurses-minesweeper",
+    "vicentebolea/Pong-curses"
+  ],
+  "repos": [
+    {
+      "repo": "js13kGames/only-one",
+      "url": "https://github.com/js13kGames/only-one",
+      "language": "JavaScript",
+      "genre": "Arena Melee/Archer Action Survival (js13kGames 2023)",
+      "commit_sha": "93fa08f5f725388f57a27f762704d524fc017969",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Kontra source module (/kontra.mjs) for unminified main.js; bundled game.min.js (19,555 bytes) runs directly with minimal Canvas/DOM/AudioContext stubs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 2/2 .js files (main.js, game.min.js)",
+        "rng_clock_scan": {
+          "math_random": 4,
+          "date_now": 2,
+          "new_date": 0,
+          "performance_now": 2,
+          "request_animation_frame": 2,
+          "timers": 0
+        },
+        "headless_vm_test": "Passed in Node VM loading bundled game.min.js with minimal Canvas/DOM/Path2D/AudioContext/rAF stubs, fixed 1/60s clock, seeded LCG Math.random, and scripted Space/KeyD/KeyW inputs over 300 frames",
+        "run1_seed42": {
+          "frames": 300,
+          "draw_calls": 17558,
+          "rng_calls": 5,
+          "has_active_raf": true,
+          "trace_sha256": "e75cdd482d263c0c66748754e9e269dda000779ba9799a50625bdc41169c2895"
+        },
+        "run2_seed42": {
+          "frames": 300,
+          "draw_calls": 17558,
+          "rng_calls": 5,
+          "has_active_raf": true,
+          "trace_sha256": "e75cdd482d263c0c66748754e9e269dda000779ba9799a50625bdc41169c2895"
+        },
+        "run3_seed99": {
+          "frames": 300,
+          "draw_calls": 17558,
+          "rng_calls": 5,
+          "has_active_raf": true,
+          "trace_sha256": "16a21c57b46659c1d20e65ea3f2e705b70da61f799dc492c3a3097a42c8f2abb"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "aymanbagabas/jsminesweeper",
+      "url": "https://github.com/aymanbagabas/jsminesweeper",
+      "language": "JavaScript",
+      "genre": "Canvas Minesweeper Puzzle",
+      "commit_sha": "27eb1d09cf6ca06f8a0a160b596a916056f13d44",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM stubs"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 1/1 .js file (jsminesweeper.js, 303 lines)",
+        "rng_clock_scan": {
+          "math_random": 2,
+          "date_now": 0,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 0,
+          "timers": 1
+        },
+        "headless_vm_test": "Passed in Node VM calling init() and jsminesweeper(9, 9, 11) with seeded LCG Math.random and scripted click sequence [[0,0],[1,1],[2,2],[3,3],[4,4],[5,5]]",
+        "run1_seed42": {
+          "size": { "w": 9, "h": 9, "m": 11 },
+          "mine_count": 11,
+          "revealed": 46,
+          "end": false,
+          "win": false,
+          "applied_clicks": 6,
+          "board_sha256": "e945eac8b068b01109ff3812e1ebfd1907225410b9257cda42f51d2a3a21c4c4",
+          "sha256": "dd549a4c804278d38300b53846ec4daf3969f5954cf0370a0ba206981ef84a3b"
+        },
+        "run2_seed42": {
+          "size": { "w": 9, "h": 9, "m": 11 },
+          "mine_count": 11,
+          "revealed": 46,
+          "end": false,
+          "win": false,
+          "applied_clicks": 6,
+          "board_sha256": "e945eac8b068b01109ff3812e1ebfd1907225410b9257cda42f51d2a3a21c4c4",
+          "sha256": "dd549a4c804278d38300b53846ec4daf3969f5954cf0370a0ba206981ef84a3b"
+        },
+        "run3_seed99": {
+          "size": { "w": 9, "h": 9, "m": 11 },
+          "mine_count": 11,
+          "revealed": 81,
+          "end": true,
+          "win": false,
+          "applied_clicks": 3,
+          "board_sha256": "8855e10b1840b95171f2a352544a5cb5d090f3fb1e3acfb2c1f78eecdcf2b368",
+          "sha256": "1ec7438f1ad987f11b26baa77dc1213a6aedc524583ec952b88e310a2b3ad505"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "js13kGames/learn-to-code-cat",
+      "url": "https://github.com/js13kGames/learn-to-code-cat",
+      "language": "JavaScript",
+      "genre": "Grid Block-Placement Puzzle (js13kGames 2021)",
+      "commit_sha": "ce49bf0b2c727d2a372c2be389851c90ccc1350a",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal Canvas/DOM stubs (runtime index.html uses 6 plain global scripts with no build step)"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 72/72 .js files across repository",
+        "rng_clock_scan": {
+          "math_random": 29,
+          "date_now": 8,
+          "new_date": 0,
+          "performance_now": 0,
+          "request_animation_frame": 7,
+          "timers": 9
+        },
+        "headless_vm_test": "Passed in Node VM loading index.html's 6 global scripts (grid.js, blockade.js, cat.js, levels.js, ui.js, game.js), invoking window.onload(), stepping rAF at fixed 1/60s for 120 frames",
+        "run1_seed42": {
+          "frames": 120,
+          "draw_calls": 1573,
+          "has_active_raf": true,
+          "trace_sha256": "23ae1c0431a12985f709a26a4e81bc3c914fd6eff5681b1ad945f63b90ef5106"
+        },
+        "run2_seed42": {
+          "frames": 120,
+          "draw_calls": 1573,
+          "has_active_raf": true,
+          "trace_sha256": "23ae1c0431a12985f709a26a4e81bc3c914fd6eff5681b1ad945f63b90ef5106"
+        },
+        "run3_seed99": {
+          "frames": 120,
+          "draw_calls": 1573,
+          "has_active_raf": true,
+          "trace_sha256": "23ae1c0431a12985f709a26a4e81bc3c914fd6eff5681b1ad945f63b90ef5106"
+        },
+        "deterministic_double_run": true,
+        "seed_sensitive": false
+      }
+    },
+    {
+      "repo": "Sheep42/ncurses-snake",
+      "url": "https://github.com/Sheep42/ncurses-snake",
+      "language": "C",
+      "genre": "Terminal Snake (ncurses)",
+      "commit_sha": "0def0d67ee05e7a174e7a7ab636998f71f25f477",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0",
+        "system libncurses"
+      ],
+      "host_deps_missing": [
+        "None for native build; headless determinism uses a tiny ncurses.h + SEED time() shim"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only passed on 1/1 .c file (snake.c, 208 lines)",
+        "native_build": "clang -O2 ncurses-snake/snake.c -lncurses succeeded (exit 0)",
+        "rng_clock_scan": {
+          "rand": 2,
+          "srand": 1,
+          "time_call": 1,
+          "usleep_sleep": 2,
+          "clock": 0,
+          "getch": 1
+        },
+        "headless_shim_test": "Compiled unmodified snake.c against headless ncurses.h shim (80x24 virtual screen, deterministic scripted j/l/k/h inputs, SEED-overridden time(), FNV-1a trace hash) for 60 ticks",
+        "run1_seed42": { "reason": "max_ticks", "ticks": 60, "fnv1a": "847185f8" },
+        "run2_seed42": { "reason": "max_ticks", "ticks": 60, "fnv1a": "847185f8" },
+        "run3_seed99": { "reason": "max_ticks", "ticks": 60, "fnv1a": "fe459424" },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "marianodato/Pacman",
+      "url": "https://github.com/marianodato/Pacman",
+      "language": "C",
+      "genre": "Terminal Pacman vs AI (ncurses)",
+      "commit_sha": "80794bbc891da57fa6bd8adcda28538d8a201b03",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "Apple clang 15.0.0",
+        "system libncurses"
+      ],
+      "host_deps_missing": [
+        "None for native build; headless determinism uses a tiny ncurses.h + subwin + SEED time() shim"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only passed on 1/1 .c file (Pacman.c, 669 lines)",
+        "native_build": "clang -O2 Pacman/Pacman.c -lncurses succeeded (exit 0)",
+        "rng_clock_scan": {
+          "rand": 4,
+          "srand": 1,
+          "time_call": 1,
+          "usleep_sleep": 0,
+          "clock": 0,
+          "getch": 2
+        },
+        "headless_shim_test": "Compiled unmodified Pacman.c against headless ncurses.h shim (subwin/mvwin/wbkgd/wprintw traced via FNV-1a, cyclic arrow-key input script, SEED-overridden time())",
+        "run1_seed42": { "reason": "endwin", "ticks": 42, "windows": 2217, "fnv1a": "0b900bf0" },
+        "run2_seed42": { "reason": "endwin", "ticks": 42, "windows": 2217, "fnv1a": "0b900bf0" },
+        "run3_seed99": { "reason": "endwin", "ticks": 48, "windows": 2565, "fnv1a": "2d39bc4d" },
+        "deterministic_double_run": true,
+        "seed_sensitive": true
+      }
+    },
+    {
+      "repo": "js13kGames/two-ships-passing-in-the-night",
+      "url": "https://github.com/js13kGames/two-ships-passing-in-the-night",
+      "language": "JavaScript",
+      "genre": "3D WebGL2 Space Combat (js13kGames 2021)",
+      "commit_sha": "36e94d5b9be226ebd483f30ebc68f2d6330a3e0a",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "WebGL2 context (headless browser / Playwright / WebGL2 stub) and Pointer Lock API for full headless execution"
+      ],
+      "smoke_status": "pass_syntax_requires_webgl2",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 46/46 .js files across src/ and config",
+        "rng_clock_scan": {
+          "math_random": 8,
+          "date_now": 2,
+          "new_date": 0,
+          "performance_now": 1,
+          "request_animation_frame": 1,
+          "timers": 3
+        },
+        "entrypoint_notes": "src/index.js is a native ES module initializing canvas.getContext('webgl2') with custom Phong and shadow-map GLSL shaders and pointerLock_create()"
+      }
+    }
+  ]
+}

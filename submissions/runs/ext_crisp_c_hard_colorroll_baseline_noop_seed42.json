@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_hard_colorroll",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "hard_60s",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 3600,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:6db2275d0eb12bf99ee4eba829e0b910f2cf4e7a1bde35136fff65cc9c0a1000",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:39:20Z",
+  "verified_double_run": true,
+  "notes": "ext_crisp_c_hard strict benchmark (src/games/gameColorRoll.c, binary=harness/adapters/ext_crisp_c_b2/bin/colorroll); clear_rule: score >= 2500 (score-only; passive survival is trivial); cleared=False. Actions are RLE [start_frame, duration, mask] (a=0x01).",
+  "extra": {
+    "cleared": false,
+    "clear_rule": "score >= 2500 (score-only; passive survival is trivial)",
+    "target_score": 2500.0,
+    "target_survive_frames": null,
+    "allow_survive_clear": false,
+    "game_over": false,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 35661,
+    "seed99_hash": "sha256:dbf80af0530d4cc69d73c20b26a6ee72e2906729599265eddf71e13eb362b9a2",
+    "seed99_distinct": true,
+    "max_frames": 3600,
+    "binary_reused_readonly": "harness/adapters/ext_crisp_c_b2/bin/colorroll"
+  }
+}

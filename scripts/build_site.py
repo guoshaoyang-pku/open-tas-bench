@@ -62,15 +62,54 @@ def classify_engine(entry: dict[str, Any]) -> str:
 
 def is_cleared(entry: dict[str, Any]) -> bool:
     extra = entry.get("extra") or {}
-    for k in ("solved", "cleared", "won", "won_2048", "full_clear", "zero_loss", "completed_lap"):
+    status = str(extra.get("status") or "").lower()
+    if status in ("unsolved", "budget_exceeded", "failed", "lost", "kaboom", "timeout", "dead"):
+        return False
+    if any(
+        extra.get(k) is True
+        for k in ("lost", "crashed", "failed", "budget_exhausted", "step_budget_exceeded", "wall_clock_exceeded")
+    ):
+        return False
+    if extra.get("solved") is False or extra.get("cleared") is False or extra.get("won") is False:
+        return False
+
+    for k in (
+        "solved",
+        "cleared",
+        "won",
+        "won_2048",
+        "full_clear",
+        "zero_loss",
+        "zero_death_clear",
+        "completed_lap",
+        "level_cleared",
+        "level_completed",
+        "solved_by_search",
+        "wave_cleared",
+        "reached_goal",
+        "all_cleared",
+        "reached_summit",
+        "victory",
+        "finished",
+        "reached_target",
+        "landed_safe",
+        "cleared_40",
+        "survived_cap",
+        "tour_complete",
+    ):
         if extra.get(k) is True:
             return True
+
+    # Tatham native C solver runs and verified binary solved metrics
+    if extra.get("status_solved") == 1 and (entry.get("final_score") or 0) == 1.0:
+        return True
+    metric = (entry.get("metric_label") or "").lower()
+    if ("solved=1" in metric or "solved (1=verified" in metric) and (entry.get("final_score") or 0) == 1.0:
+        return True
+
     if extra.get("deaths") == 0 and extra.get("cleared") is not False and (entry.get("final_score") or 0) > 0:
         if "clear" in (entry.get("agent_id") or "").lower() or "clear" in (entry.get("run_file") or "").lower():
             return True
-    metric = (entry.get("metric_label") or "").lower()
-    if "solved=1" in metric and entry.get("final_score") == 1:
-        return True
     if extra.get("max_tile") and extra["max_tile"] >= 2048:
         return True
     return False

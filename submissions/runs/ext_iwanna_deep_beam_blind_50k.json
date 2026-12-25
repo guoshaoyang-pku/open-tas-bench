@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_iwanna_deep",
+  "commit_sha": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "level_id": "level-1-full-gauntlet",
+  "rng_seed": 42,
+  "tick_rate_hz": 50,
+  "actions": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 12,
+  "metric_label": "progress_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2048147756caf9f85e3d86431601f03ecb71be0f070f75660938c23315062281",
+  "agent_id": "beam_blind_warp_50k",
+  "verified_at": "2026-12-25T09:40:40.217Z",
+  "verified_double_run": true,
+  "notes": "Unassisted bounded beam search (NO hand-coded waypoints, Euclidean distance to warp heuristic, strict 50000-tick search budget).",
+  "extra": {
+    "upstream_repo": "omicronrex/aiwana.html",
+    "upstream_license": "Renex Engine License (custom permissive-with-conditions, copyright 2021 renex)",
+    "level_2_exists": false,
+    "solved": false,
+    "cleared": false,
+    "deaths": 0,
+    "max_x": 80,
+    "max_y": 139,
+    "min_dist_to_warp": 410.5,
+    "furthest_sector": "S1_top_corridor",
+    "rooms_reached": [
+      "S1_top_corridor"
+    ],
+    "sectors_count": 1,
+    "final_player": {
+      "x": 44,
+      "y": 139,
+      "hsp": -3,
+      "vsp": 0,
+      "jump": 0,
+      "djump": 1,
+      "uplk": 0,
+      "zlk": 0,
+      "xscale": -1,
+      "dead": 0,
+      "onplatform": 0
+    },
+    "warp": {
+      "x": 32,
+      "y": 544
+    },
+    "search_budget_ticks": 50000,
+    "search_ticks_used": 26010,
+    "budget_exhausted": false,
+    "dead_expansions_pruned": 0,
+    "unique_states_visited": 6937,
+    "unique_16px_tiles_visited": 36,
+    "beam_width": 120
+  }
+}

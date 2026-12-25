@@ -1,0 +1,125 @@
+{
+  "game_id": "ext_out_of_office_hard",
+  "upstream_repo": "https://github.com/js13kGames/out-of-office",
+  "commit_sha": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+  "upstream_license": "Apache-2.0",
+  "reused_adapter": "harness/adapters/ext_out_of_office/adapter.js (read-only)",
+  "level_id": "meadow_hard_gauntlet_w40",
+  "difficulty": {
+    "index": 2,
+    "name": "HARD",
+    "multiplier": 1.4,
+    "available_difficulties": [
+      {
+        "index": 0,
+        "name": "EASY",
+        "multiplier": 0.7
+      },
+      {
+        "index": 1,
+        "name": "NORMAL",
+        "multiplier": 1
+      },
+      {
+        "index": 2,
+        "name": "HARD",
+        "multiplier": 1.4
+      }
+    ]
+  },
+  "win_condition": {
+    "description": "Survive on HARD (dif=2, 1.4x enemy HP and spawn counts) to Wave 40 and defeat the PHOTOCOPIER final boss (k=12) while alive.",
+    "target_wave": 40,
+    "final_boss": "PHOTOCOPIER (k=12, base HP 2400, wave-40 HARD HP 16800)",
+    "boss_rota": [
+      {
+        "wave": 5,
+        "name": "CENSOR",
+        "kind": 3
+      },
+      {
+        "wave": 10,
+        "name": "ERASER",
+        "kind": 8
+      },
+      {
+        "wave": 15,
+        "name": "STAPLER",
+        "kind": 9
+      },
+      {
+        "wave": 20,
+        "name": "STAMP",
+        "kind": 10
+      },
+      {
+        "wave": 25,
+        "name": "SHREDDER",
+        "kind": 11
+      },
+      {
+        "wave": 40,
+        "name": "PHOTOCOPIER",
+        "kind": 12
+      }
+    ],
+    "max_ticks_budget": 80000
+  },
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "generated_at": "2026-12-25T09:39:37.613Z",
+  "runs": [
+    {
+      "name": "baseline_noop_hard",
+      "agent_id": "noop_baseline",
+      "agent_tier": "baseline",
+      "replay_file": "submissions/runs/ext_out_of_office_hard_baseline_noop_seed42.json",
+      "solved": false,
+      "end_reason": "game_over",
+      "death_tick": 554,
+      "survival_ticks": 645,
+      "frames_or_moves": 645,
+      "kills": 0,
+      "wave": 1,
+      "level": 1,
+      "bosses_killed": 0,
+      "photocopier_seen": false,
+      "photocopier_defeated": false,
+      "best_combo": 0,
+      "ash_pct": 0,
+      "final_player_hp": 0,
+      "final_player_mhp": 100,
+      "enemies_alive": 80,
+      "wells_alive": 1,
+      "sha256": "sha256:8cd6f4b9c27a9e79f117147c71bf7cfcee45ce172ca012e09bf16f3b520e880a",
+      "verified_double_run": true,
+      "elapsed_sec": 0.0178
+    },
+    {
+      "name": "scripted_kite_aim_hard",
+      "agent_id": "scripted_kite_aim_agent",
+      "agent_tier": "scripted",
+      "replay_file": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+      "solved": false,
+      "end_reason": "game_over",
+      "death_tick": 9557,
+      "survival_ticks": 9622,
+      "frames_or_moves": 9648,
+      "kills": 2536,
+      "wave": 6,
+      "level": 11,
+      "bosses_killed": 1,
+      "photocopier_seen": false,
+      "photocopier_defeated": false,
+      "best_combo": 2288,
+      "ash_pct": 7,
+      "final_player_hp": 0,
+      "final_player_mhp": 100,
+      "enemies_alive": 341,
+      "wells_alive": 4,
+      "sha256": "sha256:f06b450224cbe95d00822953206d46a266ba54859a0da36e09bc1fbdae4ea4b0",
+      "verified_double_run": true,
+      "elapsed_sec": 0.4687
+    }
+  ]
+}

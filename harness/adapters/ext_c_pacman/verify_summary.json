@@ -1,0 +1,83 @@
+{
+  "adapter_id": "ext_c_pacman",
+  "upstream_repo": "https://github.com/marianodato/Pacman",
+  "license": "MIT",
+  "commit_sha": "80794bbc891da57fa6bd8adcda28538d8a201b03",
+  "verified_at": "2026-12-25T09:41:23Z",
+  "all_passed": true,
+  "beats_baseline": true,
+  "arena": {
+    "width": 153,
+    "height": 38,
+    "pacman_width": 14,
+    "pacman_height": 7,
+    "velocity": 4,
+    "target_score": 100
+  },
+  "replays": [
+    "submissions/runs/ext_c_pacman_baseline_noop_seed42.json",
+    "submissions/runs/ext_c_pacman_scripted_food_racer_seed42.json"
+  ],
+  "baseline": {
+    "mode": "baseline",
+    "agent_id": "baseline_noop",
+    "seed": 42,
+    "sha256": "246a36d57c8bea3f55a3b60b566a3baa1927807e9b314eb759cd2aad173bf0e4",
+    "double_run_match": true,
+    "tape_replay_match": true,
+    "seed99_sha256": "ee6a8cfcfff7f5bf459f21943038a0469573f712d739a53937a1a6aacd5e8d09",
+    "seed99_score": 0,
+    "seed99_enemy_score": 100,
+    "seed99_won": false,
+    "seed99_moves": 150,
+    "seed99_distinct": true,
+    "solved": false,
+    "meta": {
+      "seed": 42,
+      "mode": "baseline",
+      "outcome": "lose",
+      "won": false,
+      "score_good": 0,
+      "score_bad": 100,
+      "score": 0,
+      "food_spawns": 10,
+      "ticks": 134,
+      "final_px": 0,
+      "final_py": 0,
+      "final_food_x": 49,
+      "final_food_y": 20,
+      "trace_fnv1a64": "b834a436c84b0225"
+    }
+  },
+  "scripted": {
+    "mode": "scripted",
+    "agent_id": "scripted_food_racer",
+    "seed": 42,
+    "sha256": "e4c8e0951109b774cdcc976eec876e3ff5c214e8dbf000e4bf511582a27e6784",
+    "double_run_match": true,
+    "tape_replay_match": true,
+    "seed99_sha256": "0fc7eabdc7a0c04ee020ade1dc1e885b516117683421ed994efe0bee6c9d4dc6",
+    "seed99_score": 100,
+    "seed99_enemy_score": 40,
+    "seed99_won": true,
+    "seed99_moves": 189,
+    "seed99_distinct": true,
+    "solved": true,
+    "meta": {
+      "seed": 42,
+      "mode": "scripted",
+      "outcome": "win",
+      "won": true,
+      "score_good": 100,
+      "score_bad": 50,
+      "score": 100,
+      "food_spawns": 15,
+      "ticks": 184,
+      "final_px": 80,
+      "final_py": 24,
+      "final_food_x": 59,
+      "final_food_y": 10,
+      "trace_fnv1a64": "6c6a328e39ed5c92"
+    }
+  }
+}

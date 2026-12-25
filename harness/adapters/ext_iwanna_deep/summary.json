@@ -1,0 +1,139 @@
+{
+  "suite_id": "ext_iwanna_deep",
+  "upstream_repo": "omicronrex/aiwana.html",
+  "upstream_commit_sha": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+  "upstream_path": "/tmp/open-tas-iwanna-ext/aiwana.html/aiwana.html",
+  "tick_rate_hz": 50,
+  "search_budget_ticks": 50000,
+  "verified_at": "2026-12-25T09:40:40.340Z",
+  "upstream_level_inventory": {
+    "levels_count": 2,
+    "playable_levels": [
+      1
+    ],
+    "level_2_exists": false,
+    "finding": "Upstream aiwana.html contains only levels[0] (title screen) and levels[1] (single 800x608 25x19 tile room with warp at tile (1,17)). Reaching the warp sets finished=1. There is no level-2+ room upstream.",
+    "levels": [
+      {
+        "level_index": 0,
+        "length": 475,
+        "playable": false,
+        "has_player": false,
+        "has_warp": false,
+        "spike_tiles": 0,
+        "platform_tiles": 0,
+        "save_tiles": 0
+      },
+      {
+        "level_index": 1,
+        "length": 475,
+        "playable": true,
+        "has_player": true,
+        "has_warp": true,
+        "spike_tiles": 59,
+        "platform_tiles": 2,
+        "save_tiles": 2
+      }
+    ]
+  },
+  "sector_order": [
+    "S1_top_corridor",
+    "S2_top_right_plat1",
+    "S3_right_zigzag_shaft",
+    "S4_mid_pit_plat2",
+    "S5_bottom_corridor",
+    "S6_center_climb_shaft",
+    "S7_left_descent",
+    "S8_warp_clear"
+  ],
+  "probes": [
+    {
+      "replay_file": "submissions/runs/ext_iwanna_deep_baseline_noop.json",
+      "agent_id": "baseline_noop",
+      "level_id": "level-1-full-gauntlet",
+      "solved": false,
+      "final_score": 0,
+      "ticks": 300,
+      "deaths": 0,
+      "max_x": 80,
+      "max_y": 139,
+      "min_dist_to_warp": 412.21,
+      "furthest_sector": "S1_top_corridor",
+      "rooms_reached": [
+        "S1_top_corridor"
+      ],
+      "search_budget_ticks": 0,
+      "search_ticks_used": 0,
+      "budget_exhausted": false,
+      "dead_expansions_pruned": 0,
+      "determinism_hash": "sha256:a3f1ae19847089183775425054e3b4784ad15ed224ba8ee03cacaec9c3a498db",
+      "verified_double_run": true
+    },
+    {
+      "replay_file": "submissions/runs/ext_iwanna_deep_reactive_jump.json",
+      "agent_id": "reactive_jump",
+      "level_id": "level-1-full-gauntlet",
+      "solved": false,
+      "final_score": -693,
+      "ticks": 800,
+      "deaths": 9,
+      "max_x": 287,
+      "max_y": 139,
+      "min_dist_to_warp": 412.21,
+      "furthest_sector": "S1_top_corridor",
+      "rooms_reached": [
+        "S1_top_corridor"
+      ],
+      "search_budget_ticks": 0,
+      "search_ticks_used": 0,
+      "budget_exhausted": false,
+      "dead_expansions_pruned": 0,
+      "determinism_hash": "sha256:813acb20b2bbf21df18694b638ab2aa580e8bf89eb29bf8d96e9cecaa9f97299",
+      "verified_double_run": true
+    },
+    {
+      "replay_file": "submissions/runs/ext_iwanna_deep_beam_blind_50k.json",
+      "agent_id": "beam_blind_warp_50k",
+      "level_id": "level-1-full-gauntlet",
+      "solved": false,
+      "final_score": 0,
+      "ticks": 12,
+      "deaths": 0,
+      "max_x": 80,
+      "max_y": 139,
+      "min_dist_to_warp": 410.5,
+      "furthest_sector": "S1_top_corridor",
+      "rooms_reached": [
+        "S1_top_corridor"
+      ],
+      "search_budget_ticks": 50000,
+      "search_ticks_used": 26010,
+      "budget_exhausted": false,
+      "dead_expansions_pruned": 0,
+      "determinism_hash": "sha256:2048147756caf9f85e3d86431601f03ecb71be0f070f75660938c23315062281",
+      "verified_double_run": true
+    },
+    {
+      "replay_file": "submissions/runs/ext_iwanna_deep_beam_novelty_50k.json",
+      "agent_id": "beam_novelty_50k",
+      "level_id": "level-1-full-gauntlet",
+      "solved": false,
+      "final_score": 207,
+      "ticks": 72,
+      "deaths": 0,
+      "max_x": 287,
+      "max_y": 139,
+      "min_dist_to_warp": 412.21,
+      "furthest_sector": "S1_top_corridor",
+      "rooms_reached": [
+        "S1_top_corridor"
+      ],
+      "search_budget_ticks": 50000,
+      "search_ticks_used": 50000,
+      "budget_exhausted": true,
+      "dead_expansions_pruned": 1517,
+      "determinism_hash": "sha256:36cb247849caed878cb9dd53d38abe924e8c5e61436782abe38076ddb1d17be6",
+      "verified_double_run": true
+    }
+  ]
+}
