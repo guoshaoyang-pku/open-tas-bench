@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_nonogram",
+  "commit_sha": "9019b8abb12b5a65c3bdd759d8516721ee5671f1",
+  "level_id": "anchor_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 0,
+      "cells": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 3,
+      "cells": [
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 4,
+      "cells": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 9,
+      "cells": [
+        135,
+        136,
+        137
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 9,
+      "cells": [
+        147,
+        148,
+        149
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 10,
+      "cells": [
+        150,
+        151,
+        152
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 10,
+      "cells": [
+        162,
+        163,
+        164
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 11,
+      "cells": [
+        166,
+        167
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 11,
+      "cells": [
+        177,
+        178
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 12,
+      "cells": [
+        182,
+        183
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 12,
+      "cells": [
+        191,
+        192
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 13,
+      "cells": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 14,
+      "cells": [
+        215,
+        216,
+        217,
+        218,
+        219
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 5,
+      "cells": [
+        20,
+        35
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 7,
+      "cells": [
+        82,
+        52,
+        67,
+        97,
+        112,
+        127,
+        142,
+        157,
+        172,
+        187,
+        202,
+        217
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 9,
+      "cells": [
+        24,
+        39
+      ]
+    }
+  ],
+  "final_score": 16,
+  "frames_or_moves": 16,
+  "metric_label": "stroke_count (lower is better; exact Konig bipartite min run-cover, 0 mistakes, 0 hints)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ab934e62a40b7b52acc792f023ddf892fb858b1b75c549c8fa582fa133f81410",
+  "agent_id": "tas_exact_konig_min_stroke_cover",
+  "verified_at": "2026-12-25T21:59:19.007Z",
+  "verified_double_run": true,
+  "notes": "Nonogram-Game 15x15 normal picture 'anchor' (tas). Double-run & unmodified playReducer replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ZoliQua/Nonogram-Game",
+    "upstream_version": "1.0.4",
+    "license": "MIT",
+    "picture_id": "anchor",
+    "picture_name_en": "Anchor",
+    "picture_set": "normal",
+    "grid_size": 15,
+    "policy": "tas",
+    "solved": true,
+    "mistakes": 0,
+    "hints": 0,
+    "backtracks": 0,
+    "filled_cells": 61,
+    "total_cells_painted": 65,
+    "stroke_count": 16,
+    "max_horizontal_runs": 25,
+    "max_vertical_runs": 28,
+    "konig_optimal_strokes": 16,
+    "propagation_rounds": 9,
+    "single_pass_resolved_cells": 15,
+    "single_pass_resolved_pct": 6.7,
+    "upstream_base_points": 1500,
+    "upstream_par_minutes": 8,
+    "upstream_score_at_1s": 1500,
+    "actions_sha256": "sha256:ecb5c2d1842f6f22ab21f53cffd8bdecea43fa08c11fd88dda8414c97bb871cd",
+    "state_sha256": "sha256:6cc57b333fdd1cca40f0697089b65e30e149c6b3a706033bd48ff669f6d54e0a",
+    "double_run_elapsed_ms": 7
+  }
+}

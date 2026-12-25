@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_siege_pinball",
+  "commit_sha": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "level_id": "nova_reactive",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 50,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 272,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 280,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 288,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 296,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 313,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 321,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 367,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 368,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 375,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 376,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 455,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 463,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 697,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 705,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 949,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 957,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 972,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 980,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1023,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1031,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1133,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1141,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1220,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1228,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1311,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1319,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1437,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1445,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1519,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1527,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1597,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1605,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1845,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1853,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1953,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1961,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2196,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2204,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2298,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2306,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2518,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2526,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2624,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2632,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2758,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2766,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2878,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2886,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2967,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2975,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2996,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3004,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3157,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3165,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3326,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3334,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3440,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3448,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3486,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3494,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3546,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3554,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3651,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3659,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3723,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3731,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3964,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3972,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4134,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 4142,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4288,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4296,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4335,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 4343,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4602,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4610,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4674,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4682,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 4915,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 4923,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5085,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 5093,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5239,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5247,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5286,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 5294,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5553,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5561,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5625,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5633,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 5866,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 5874,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6036,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 6044,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6190,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6198,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6237,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 6245,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6504,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6512,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6576,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6584,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6817,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 6825,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 6987,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 6995,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7141,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7149,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7188,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 7196,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7455,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7463,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7527,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7535,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7768,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 7776,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 7938,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 7946,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8092,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8100,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8139,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 8147,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8406,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8414,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8478,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8486,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8719,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 8727,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 8889,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 8897,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9043,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9051,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9090,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 9098,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9357,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9365,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9429,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9437,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9670,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 9678,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9840,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 9848,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 9994,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10002,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10041,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 10049,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10308,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10316,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10380,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10388,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10621,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 10629,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 10791,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 10799,
+      "left": false,
+      "right": false,
+      "plunger": false
+    }
+  ],
+  "final_score": 2365200,
+  "frames_or_moves": 10800,
+  "metric_label": "pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0a53a128594764f5ae815c86e8fb402f36911203aa8996f9887259badd716453",
+  "agent_id": "baseline_reactive_flipper",
+  "verified_at": "2026-12-25T22:00:27.810Z",
+  "verified_double_run": true,
+  "notes": "ArsalanRC/siege headless TS table=nova policy=reactive 60Hz (max_ticks=10800, balls=3, phase=playing, capped=true). Double-run & independent action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ArsalanRC/siege",
+    "license": "MIT",
+    "table": "nova",
+    "policy": "reactive",
+    "phase": "playing",
+    "capped": true,
+    "balls_left": 3,
+    "ball_number": 1,
+    "siege_level": 20,
+    "max_siege_level": 20,
+    "keeps_taken": 19,
+    "gates_opened": 20,
+    "targets_hit": 60,
+    "bumpers_hit": 23,
+    "slings_hit": 73,
+    "scoops_caught": 8,
+    "lamps_hit": 666,
+    "lamps_complete": 0,
+    "ball_saves": 0,
+    "drains": 0,
+    "action_changes": 156,
+    "actions_sha256": "sha256:bfde935e9fea2b8bdd3c9a995f9698e626d42856e94bbab3155e7c38d17152ce",
+    "state_sha256": "sha256:68ad491387e81c55718bfa0b337d18075dccd9672f69dbf50f569b60fe59371e",
+    "run1_ms": 104,
+    "run2_ms": 103,
+    "independent_replay_verified": true
+  }
+}

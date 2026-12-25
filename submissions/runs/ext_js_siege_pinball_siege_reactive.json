@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_siege_pinball",
+  "commit_sha": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "level_id": "siege_reactive",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 50,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 281,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 289,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 389,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 397,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 720,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 728,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 874,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 882,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1185,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1193,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1396,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 1446,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1677,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 1685,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1785,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1793,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2116,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2124,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2270,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2278,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2581,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 2589,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 2792,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 2842,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3073,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3081,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3181,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3189,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3512,
+      "left": true,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3520,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3666,
+      "left": true,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3674,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 3977,
+      "left": false,
+      "right": true,
+      "plunger": false
+    },
+    {
+      "t": 3985,
+      "left": false,
+      "right": false,
+      "plunger": false
+    }
+  ],
+  "final_score": 39975,
+  "frames_or_moves": 4116,
+  "metric_label": "pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d6744dd578cef318739e1d2e41f58284214efcc69679551c0f28f5ce4198fd7f",
+  "agent_id": "baseline_reactive_flipper",
+  "verified_at": "2026-12-25T22:00:03.106Z",
+  "verified_double_run": true,
+  "notes": "ArsalanRC/siege headless TS table=siege policy=reactive 60Hz (max_ticks=10800, balls=3, phase=gameOver, capped=false). Double-run & independent action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ArsalanRC/siege",
+    "license": "MIT",
+    "table": "siege",
+    "policy": "reactive",
+    "phase": "gameOver",
+    "capped": false,
+    "balls_left": 0,
+    "ball_number": 3,
+    "siege_level": 1,
+    "max_siege_level": 1,
+    "keeps_taken": 0,
+    "gates_opened": 3,
+    "targets_hit": 9,
+    "bumpers_hit": 12,
+    "slings_hit": 42,
+    "scoops_caught": 6,
+    "lamps_hit": 210,
+    "lamps_complete": 0,
+    "ball_saves": 0,
+    "drains": 3,
+    "action_changes": 36,
+    "actions_sha256": "sha256:fe40eb599de16580fa8d6e86fd7393da5ac8114a472ebdad3c8a01dabb230d2c",
+    "state_sha256": "sha256:5f94deaa8490477f239f8a8cb0773ad05ad2f730579d9e579038af9dcb0219e5",
+    "run1_ms": 47,
+    "run2_ms": 36,
+    "independent_replay_verified": true
+  }
+}

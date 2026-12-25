@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_nonogram",
+  "commit_sha": "9019b8abb12b5a65c3bdd759d8516721ee5671f1",
+  "level_id": "mirror_small_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        5
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        6
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        7
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        8
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        14
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        15
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        16
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        17
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        18
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        19
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        24
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        25
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        26
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        27
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        28
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        29
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        34
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        35
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        36
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        37
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        38
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        39
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        45
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        46
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        47
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        48
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        54
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        55
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        63
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        64
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        72
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        73
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        81
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        82
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        90
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "cells": [
+        91
+      ]
+    }
+  ],
+  "final_score": 36,
+  "frames_or_moves": 36,
+  "metric_label": "stroke_count (lower is better; exact Konig bipartite min run-cover, 0 mistakes, 0 hints)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:a341ccc183fcf9a9e357e1865d980dfe6c80c6a27de7799a32ee08f15d5e3ddd",
+  "agent_id": "baseline_row_major_single_cell",
+  "verified_at": "2026-12-25T21:59:19.007Z",
+  "verified_double_run": true,
+  "notes": "Nonogram-Game 10x10 dental picture 'mirror-small' (baseline). Double-run & unmodified playReducer replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ZoliQua/Nonogram-Game",
+    "upstream_version": "1.0.4",
+    "license": "MIT",
+    "picture_id": "mirror-small",
+    "picture_name_en": "Dental mirror",
+    "picture_set": "dental",
+    "grid_size": 10,
+    "policy": "baseline",
+    "solved": true,
+    "mistakes": 0,
+    "hints": 0,
+    "backtracks": 0,
+    "filled_cells": 36,
+    "total_cells_painted": 36,
+    "stroke_count": 36,
+    "max_horizontal_runs": 10,
+    "max_vertical_runs": 11,
+    "konig_optimal_strokes": 10,
+    "propagation_rounds": 8,
+    "single_pass_resolved_cells": 13,
+    "single_pass_resolved_pct": 13,
+    "upstream_base_points": 600,
+    "upstream_par_minutes": 3,
+    "upstream_score_at_1s": 600,
+    "actions_sha256": "sha256:e662d1e7dd0db08f989dd1f005bd5bec9f8e881a4b9eb62a2eb9300bd83b1354",
+    "state_sha256": "sha256:11c72b57081c5e2284b05a6d9da4733fec48a9b00e66d0666377f9c6433b41ad",
+    "double_run_elapsed_ms": 6
+  }
+}

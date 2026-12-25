@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_pinertia",
+  "commit_sha": "b4e85d0088d20b03c8bc45094d85d372100d4f4f",
+  "level_id": "aim_target_s42",
+  "rng_seed": 42,
+  "tick_rate_hz": 240,
+  "actions": [
+    {
+      "step": 221,
+      "id": "flipper",
+      "on": true
+    }
+  ],
+  "final_score": 272,
+  "frames_or_moves": 272,
+  "metric_label": "steps_to_target",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:1f29805f3995b82b42bad45f40441f696b2afe91978ee9f21b51961c6da65a4b",
+  "agent_id": "tas_exact_sweep_v1",
+  "verified_at": "2026-12-25T21:59:15.683Z",
+  "verified_double_run": true,
+  "extra": {
+    "table": "aim_target",
+    "source": "examples/aim.mjs",
+    "hit": true,
+    "flip_step": 221,
+    "max_steps": 720,
+    "action_count": 1
+  }
+}

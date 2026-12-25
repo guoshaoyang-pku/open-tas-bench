@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_nonogram",
+  "commit_sha": "9019b8abb12b5a65c3bdd759d8516721ee5671f1",
+  "level_id": "star_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 3,
+      "cells": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 4,
+      "cells": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 9,
+      "cells": [
+        90,
+        91
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "row",
+      "index": 9,
+      "cells": [
+        98,
+        99
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 1,
+      "cells": [
+        71,
+        81,
+        91
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 2,
+      "cells": [
+        52,
+        32,
+        42,
+        62,
+        72,
+        82
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 3,
+      "cells": [
+        23,
+        33,
+        43,
+        53,
+        63,
+        73
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 4,
+      "cells": [
+        4,
+        14,
+        24,
+        34,
+        44,
+        54,
+        64
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 5,
+      "cells": [
+        5,
+        15,
+        25,
+        35,
+        45,
+        55,
+        65
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 6,
+      "cells": [
+        26,
+        36,
+        46,
+        56,
+        66,
+        76
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 7,
+      "cells": [
+        57,
+        37,
+        47,
+        67,
+        77,
+        87
+      ]
+    },
+    {
+      "type": "stroke",
+      "tool": "fill",
+      "axis": "col",
+      "index": 8,
+      "cells": [
+        78,
+        88,
+        98
+      ]
+    }
+  ],
+  "final_score": 12,
+  "frames_or_moves": 12,
+  "metric_label": "stroke_count (lower is better; exact Konig bipartite min run-cover, 0 mistakes, 0 hints)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7b9cce34ffe6517c45f17042bfc675054be34608ddf19e567cbb132ed41b823b",
+  "agent_id": "tas_exact_konig_min_stroke_cover",
+  "verified_at": "2026-12-25T21:59:19.007Z",
+  "verified_double_run": true,
+  "notes": "Nonogram-Game 10x10 normal picture 'star' (tas). Double-run & unmodified playReducer replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ZoliQua/Nonogram-Game",
+    "upstream_version": "1.0.4",
+    "license": "MIT",
+    "picture_id": "star",
+    "picture_name_en": "Star",
+    "picture_set": "normal",
+    "grid_size": 10,
+    "policy": "tas",
+    "solved": true,
+    "mistakes": 0,
+    "hints": 0,
+    "backtracks": 0,
+    "filled_cells": 52,
+    "total_cells_painted": 66,
+    "stroke_count": 12,
+    "max_horizontal_runs": 13,
+    "max_vertical_runs": 14,
+    "konig_optimal_strokes": 12,
+    "propagation_rounds": 5,
+    "single_pass_resolved_cells": 32,
+    "single_pass_resolved_pct": 32,
+    "upstream_base_points": 600,
+    "upstream_par_minutes": 3,
+    "upstream_score_at_1s": 600,
+    "actions_sha256": "sha256:e29fdbfcca6fddc1376d880e2822a7eaac57c13b9cecd762a9395c63b84db7a2",
+    "state_sha256": "sha256:c839d7d03a72d126dcb667213c7dd26a49f8aa596ce89fd1945e2e7c59e83aeb",
+    "double_run_elapsed_ms": 2
+  }
+}

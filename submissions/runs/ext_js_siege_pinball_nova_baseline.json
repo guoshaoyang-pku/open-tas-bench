@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_siege_pinball",
+  "commit_sha": "535298ffa42fb1bca3a4861281f907e4714e9a32",
+  "level_id": "nova_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 50,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 411,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 461,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 792,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 842,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1203,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 1253,
+      "left": false,
+      "right": false,
+      "plunger": false
+    },
+    {
+      "t": 1584,
+      "left": false,
+      "right": false,
+      "plunger": true
+    },
+    {
+      "t": 1634,
+      "left": false,
+      "right": false,
+      "plunger": false
+    }
+  ],
+  "final_score": 6900,
+  "frames_or_moves": 1923,
+  "metric_label": "pinball_score (higher_is_better)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ac2b4c3716f0fac957e6594f93bc6853f5a476ba8c357584ba6d33794202347e",
+  "agent_id": "baseline_no_flip_auto_plunge",
+  "verified_at": "2026-12-25T22:00:27.502Z",
+  "verified_double_run": true,
+  "notes": "ArsalanRC/siege headless TS table=nova policy=baseline 60Hz (max_ticks=10800, balls=3, phase=gameOver, capped=false). Double-run & independent action-replay verified on pro5kvrdma2.",
+  "extra": {
+    "upstream_repo": "ArsalanRC/siege",
+    "license": "MIT",
+    "table": "nova",
+    "policy": "baseline",
+    "phase": "gameOver",
+    "capped": false,
+    "balls_left": 0,
+    "ball_number": 3,
+    "siege_level": 1,
+    "max_siege_level": 1,
+    "keeps_taken": 0,
+    "gates_opened": 0,
+    "targets_hit": 0,
+    "bumpers_hit": 5,
+    "slings_hit": 0,
+    "scoops_caught": 0,
+    "lamps_hit": 40,
+    "lamps_complete": 0,
+    "ball_saves": 2,
+    "drains": 3,
+    "action_changes": 10,
+    "actions_sha256": "sha256:744f1cc00e65c4a1d3e2ea70be1bd16e9b2bec466afc42ba17f7454a23042352",
+    "state_sha256": "sha256:1bab37035635323da0639c21eafa4d22aaffba4795b1409fb23acc951072947f",
+    "run1_ms": 14,
+    "run2_ms": 13,
+    "independent_replay_verified": true
+  }
+}
