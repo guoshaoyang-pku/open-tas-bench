@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "game_id": "billiards_micro",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "rack-3balls",
+  "rng_seed": 42,
+  "tick_rate_hz": 60.0,
+  "actions": [
+    "-8.7:560.0",
+    "180.8:560.0",
+    "0.4:560.0"
+  ],
+  "final_score": 3.0,
+  "frames_or_moves": 3,
+  "metric_label": "total_strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:1dd58af52da191cdff040c600275468e0fb5cf58576603a3d23595a5a3cb7fbd",
+  "agent_id": "ghost_ball_search_solver",
+  "agent_tier": "solver",
+  "verified_at": "2026-12-25T07:48:28+00:00",
+  "verified_double_run": true,
+  "notes": "Geometric ghost-ball + bankshot rollout search minimizing strokes and scratches.",
+  "extra": {
+    "level_id": "rack-3balls",
+    "total_strokes": 3,
+    "scratches": 0,
+    "pocketed": 3,
+    "total_object_balls": 3,
+    "all_cleared": true,
+    "total_ticks": 406,
+    "policy": "ghost_ball_rollout_search_solver"
+  }
+}

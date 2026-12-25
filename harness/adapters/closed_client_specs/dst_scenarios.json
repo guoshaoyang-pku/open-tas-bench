@@ -1,0 +1,431 @@
+{
+  "schema_version": "1.0",
+  "spec_id": "closed_client_dst_boss_specs_v1",
+  "source_of_truth": "data/closed_client_tier.json",
+  "license_tier": "closed_client_open_core",
+  "license_requirement": "BYO Klei cluster token and licensed Don't Starve Together dedicated server/client assets",
+  "status": "proposed_schema_unverified_in_engine",
+  "verified_in_engine": false,
+  "note": "Proposed schema only. ZERO completion times or world-record numbers are asserted.",
+  "runtime_stack": [
+    "mathielo/dst-dedicated-server",
+    "dstmodders/docker-dst-mod",
+    "dstmodders/klei-tools"
+  ],
+  "launch_protocol": {
+    "dedicated_server_wrapper": "mathielo/dst-dedicated-server",
+    "mod_build_container": "dstmodders/docker-dst-mod",
+    "asset_toolchain": "dstmodders/klei-tools",
+    "shards": [
+      "Master",
+      "Caves"
+    ],
+    "tick_rate_hz": 30,
+    "determinism_and_anti_cheat": "Pin exact DST build version, Lua boss-arena mod SHA-256, and cluster config; disable console/cheat commands; evaluate kiting frame timing, dodge cancels, and armor/resource caps server-side."
+  },
+  "scenario_count": 10,
+  "scenarios": [
+    {
+      "scenario_id": "deerclops",
+      "name": "Deerclops",
+      "game": "Don't Starve Together",
+      "phase": "Winter Seasonal",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "kiting frame timing",
+        "sanity-management",
+        "0-hit / min-armor"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_DEERCLOPS>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "moose_goose",
+      "name": "Moose/Goose",
+      "game": "Don't Starve Together",
+      "phase": "Spring Seasonal",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "weapon-drop dodge cancel",
+        "0-hit",
+        "min-ticks"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_MOOSE_GOOSE>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "antlion",
+      "name": "Antlion",
+      "game": "Don't Starve Together",
+      "phase": "Summer Desert",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "spike/castle ring dodge",
+        "0-hit",
+        "no-heal"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_ANTLION>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "bearger",
+      "name": "Bearger",
+      "game": "Don't Starve Together",
+      "phase": "Autumn Seasonal",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "ground-pound cancel kite",
+        "0-hit",
+        "min-armor"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_BEARGER>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "dragonfly",
+      "name": "Dragonfly",
+      "game": "Don't Starve Together",
+      "phase": "Raid Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "enrage/lavae control",
+        "0-hit",
+        "resource/armor cap"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_DRAGONFLY>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "bee_queen",
+      "name": "Bee Queen",
+      "game": "Don't Starve Together",
+      "phase": "Raid Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "grumble-bee kite spacing",
+        "no-heal",
+        "min-ticks"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_BEE_QUEEN>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "klaus",
+      "name": "Klaus",
+      "game": "Don't Starve Together",
+      "phase": "Winter Raid Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "deer-elemental dodge",
+        "phase-2 chomp kite",
+        "min-armor"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_KLAUS>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "toadstool",
+      "name": "Toadstool",
+      "game": "Don't Starve Together",
+      "phase": "Cave Raid Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "spore-tree chop timing",
+        "acid-rain cap",
+        "min-ticks"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_TOADSTOOL>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "ancient_fuelweaver",
+      "name": "Ancient Fuelweaver",
+      "game": "Don't Starve Together",
+      "phase": "Endgame Shadow Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "woven-shadow/snare control",
+        "0-hit",
+        "min-armor"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_ANCIENT_FUELWEAVER>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "celestial_champion",
+      "name": "Celestial Champion",
+      "game": "Don't Starve Together",
+      "phase": "Endgame Lunar Boss (3 phases)",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 30,
+      "primary_metric": "min_frames_30hz_kiting",
+      "constraints": [
+        "phase-3 beam/gestalt micro",
+        "0-hit",
+        "min-ticks"
+      ],
+      "execution_mode": "DST dedicated server + custom Lua boss-arena mod (kiting frame timing / dodge cancels)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_DST_ARENA_CELESTIAL_CHAMPION>",
+          "verified_in_engine": false
+        },
+        "rsg_variant": {
+          "mode_id": "random_seed_variant",
+          "shard_layout": "Master + Caves (as required by boss biome)",
+          "verified_in_engine": false
+        }
+      },
+      "anti_cheat_flags": {
+        "server_side_lua_evaluator": true,
+        "lock_mod_hashes": true,
+        "enforce_resource_and_armor_caps": true,
+        "disable_console_commands": true,
+        "separate_oracle_process": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_frames": null,
+      "world_record_reference": null,
+      "phases_count": 3,
+      "phase_notes": "Includes all 3 phases: Rolling/Slam, Spiked/Spin, and Enlightened Beam/Gestalt."
+    }
+  ]
+}

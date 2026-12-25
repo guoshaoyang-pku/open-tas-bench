@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "game_id": "mancala",
+  "env_name": "MancalaEnv",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "kalah_6x4",
+  "agent_id": "random_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    5,
+    0,
+    0,
+    2,
+    3,
+    4,
+    1,
+    2,
+    5,
+    3,
+    4,
+    5
+  ],
+  "plies": 32,
+  "winner": 2,
+  "solved": false,
+  "final_score": -12.0,
+  "frames_or_moves": 32,
+  "metric_label": "score_delta",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c76365d5de81f354f895bc744f47b21f9b35781193b1b655774c852c6b18bf6d",
+  "double_run_verified": true,
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:48:07+00:00",
+  "extra": {
+    "strategy": "seeded_random_legal_pit",
+    "p1_store": 18,
+    "p2_store": 30,
+    "score_delta": -12
+  }
+}

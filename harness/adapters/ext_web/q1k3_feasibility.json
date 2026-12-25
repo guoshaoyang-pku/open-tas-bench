@@ -1,0 +1,249 @@
+{
+  "schema": "open-tas-bench/ext-web-feasibility/1.0",
+  "checked_at": "2026-12-25T07:48:40.596Z",
+  "upstream_repo": "phoboslab/q1k3",
+  "upstream_license": "MIT (README notes modified Sonant-X audio is zlib-licensed)",
+  "expected_commit": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "actual_commit": "8ee934856c3f5de3c584724b9dd554314a911694",
+  "commit_match": true,
+  "repo_dir": "/tmp/open-tas-external-check/q1k3",
+  "gameplay_pass": false,
+  "status": "feasibility_verified_blocked_on_php_and_webgl_headless_runner",
+  "host_tools": {
+    "node": "v26.3.0",
+    "gcc": {
+      "available": true,
+      "path": "/usr/bin/gcc"
+    },
+    "php": {
+      "available": false,
+      "path": null
+    },
+    "uglify_js": {
+      "available": false,
+      "path": null
+    },
+    "roadroller": {
+      "available": false,
+      "path": null
+    },
+    "playwright_npm": false,
+    "puppeteer_npm": true
+  },
+  "pack_map_smoke": {
+    "ran": true,
+    "ok": true,
+    "m1_plb_bytes": 2566,
+    "m1_plb_sha256": "sha256:32bed3f540e79c7ea14b9cee6816380811efb26fcffe2c63b894e30711212768",
+    "m2_plb_bytes": 1982,
+    "m2_plb_sha256": "sha256:44fe10dbb9469aceae9c3cddfff3d443623163211e6e1eb22c5e270eda4f46dd"
+  },
+  "source_probe": {
+    "js_files_checked": 39,
+    "per_file_syntax_errors": [],
+    "concatenated_bundle_parse_ok": true,
+    "concatenated_bundle_parse_error": null,
+    "coupling": {
+      "webgl_calls": [
+        {
+          "file": "renderer.js",
+          "count": 79
+        }
+      ],
+      "raf_calls": [
+        {
+          "file": "game.js",
+          "count": 1
+        },
+        {
+          "file": "main.js",
+          "count": 2
+        }
+      ],
+      "dom_refs": [
+        {
+          "file": "document.js",
+          "count": 1
+        },
+        {
+          "file": "input.js",
+          "count": 3
+        },
+        {
+          "file": "main.js",
+          "count": 2
+        },
+        {
+          "file": "ttt.js",
+          "count": 1
+        }
+      ],
+      "audio_calls": [
+        {
+          "file": "audio.js",
+          "count": 5
+        },
+        {
+          "file": "entity.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_grenadelauncher.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_grenades.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_health.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_key.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_nailgun.js",
+          "count": 1
+        },
+        {
+          "file": "entity_pickup_nails.js",
+          "count": 1
+        },
+        {
+          "file": "entity_player.js",
+          "count": 2
+        },
+        {
+          "file": "main.js",
+          "count": 17
+        },
+        {
+          "file": "weapons.js",
+          "count": 3
+        }
+      ],
+      "math_random": [
+        {
+          "file": "audio.js",
+          "count": 1
+        },
+        {
+          "file": "entity.js",
+          "count": 5
+        },
+        {
+          "file": "entity_enemy.js",
+          "count": 5
+        },
+        {
+          "file": "entity_enemy_grunt.js",
+          "count": 2
+        },
+        {
+          "file": "entity_light.js",
+          "count": 2
+        },
+        {
+          "file": "entity_projectile_gib.js",
+          "count": 2
+        },
+        {
+          "file": "entity_projectile_grenade.js",
+          "count": 1
+        },
+        {
+          "file": "entity_torch.js",
+          "count": 2
+        },
+        {
+          "file": "ttt.js",
+          "count": 1
+        },
+        {
+          "file": "weapons.js",
+          "count": 2
+        }
+      ],
+      "timers": [
+        {
+          "file": "entity_enemy_hound.js",
+          "count": 2
+        },
+        {
+          "file": "entity_player.js",
+          "count": 1
+        },
+        {
+          "file": "game.js",
+          "count": 2
+        },
+        {
+          "file": "weapons.js",
+          "count": 2
+        }
+      ],
+      "fetch_calls": [
+        {
+          "file": "map.js",
+          "count": 1
+        },
+        {
+          "file": "model.js",
+          "count": 1
+        }
+      ],
+      "renderer_calls": [
+        {
+          "file": "entity.js",
+          "count": 1
+        },
+        {
+          "file": "entity_light.js",
+          "count": 1
+        },
+        {
+          "file": "entity_player.js",
+          "count": 2
+        },
+        {
+          "file": "entity_projectile_grenade.js",
+          "count": 1
+        },
+        {
+          "file": "entity_projectile_plasma.js",
+          "count": 1
+        },
+        {
+          "file": "entity_torch.js",
+          "count": 1
+        },
+        {
+          "file": "game.js",
+          "count": 2
+        },
+        {
+          "file": "main.js",
+          "count": 9
+        },
+        {
+          "file": "map.js",
+          "count": 1
+        },
+        {
+          "file": "renderer.js",
+          "count": 14
+        }
+      ]
+    }
+  },
+  "blockers_for_full_headless_tas": [
+    "pack_model.php requires php (not installed on host) or a JS/Python port of pack_model.php to build build/m.",
+    "source/game.js couples simulation updates directly with WebGL calls (r_prepare_frame, map_draw, r_end_frame) and AudioContext init on click.",
+    "Multiple source/*.js files call Math.random() without a seeded PRNG; deterministic TAS requires overriding Math.random in the harness.",
+    "Full execution requires either Playwright/Chromium with SwiftShader WebGL + virtualized requestAnimationFrame/performance.now, OR a dedicated headless stub separating entity._update() from r_* rendering calls."
+  ],
+  "replay_json_emitted": false,
+  "replay_json_note": "Intentionally NOT emitting submissions/runs/ext_q1k3_*.json to avoid faking a pass; scripts/validate_submission.py validates all *.json files in submissions/runs/ as verified replays."
+}

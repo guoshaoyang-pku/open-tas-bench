@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "game_id": "checkers_micro",
+  "env_name": "CheckersMicroEnv",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "endgame_6x6",
+  "agent_id": "alphabeta_agent",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "4,5->3,4",
+    "3,2->2,3",
+    "4,1->2,3->0,1",
+    "0,1->2,3",
+    "2,3->0,5"
+  ],
+  "plies": 9,
+  "winner": 1,
+  "solved": true,
+  "final_score": 1131.0,
+  "frames_or_moves": 9,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0435576a29f2a5721ad84a5209e37b940540fe1427354809c98e6357474cd369",
+  "double_run_verified": true,
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:48:05+00:00",
+  "extra": {
+    "strategy": "alphabeta_depth_6_fixed_opp",
+    "p1_material": 7,
+    "p2_material": 0
+  }
+}

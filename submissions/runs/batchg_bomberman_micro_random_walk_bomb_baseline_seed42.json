@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "bomberman_micro",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "arena-11x9",
+  "rng_seed": 42,
+  "tick_rate_hz": 10.0,
+  "actions": [
+    "bomb",
+    "up",
+    "left",
+    "left",
+    "down",
+    "right",
+    "left",
+    "left",
+    "bomb",
+    "up"
+  ],
+  "final_score": 10.0,
+  "frames_or_moves": 10,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ef3b3fd69b9c84e37b3f1712c0cc3f157403d0a3153642d87fef956fc3f342f6",
+  "agent_id": "random_walk_bomb_baseline",
+  "agent_tier": "baseline",
+  "verified_at": "2026-12-25T07:48:30+00:00",
+  "verified_double_run": true,
+  "notes": "seeded random walk + periodic blind bombs",
+  "extra": {
+    "ticks": 10,
+    "clear_frames": null,
+    "wave_cleared": false,
+    "alive": false,
+    "enemies_cleared": 0,
+    "enemies_remaining": 4,
+    "crates_broken": 1,
+    "points": 10,
+    "agent": "random_walk_bomb_baseline",
+    "policy": "seeded random walk + periodic blind bombs",
+    "snapshot_restore_verified": true
+  }
+}

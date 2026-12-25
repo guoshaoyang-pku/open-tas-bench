@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "game_id": "hashi_bridges",
+  "env_name": "HashiBridgesEnv",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "classic_7x7",
+  "agent_id": "constraint_backtrack_solver",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      15,
+      1
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      18,
+      2
+    ]
+  ],
+  "moves": 16,
+  "conflicts": 0,
+  "connected": true,
+  "solved": true,
+  "final_score": 992.0,
+  "frames_or_moves": 16,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ed2a64838b5aa39cee624d70cbd7ff4f9600d574654aa524f8f31d0269631f49",
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:48:11+00:00",
+  "extra": {
+    "strategy": "constraint_prop_crossing_connectivity_dfs",
+    "solved_by_search": true,
+    "backtracks": 6,
+    "nodes": 11
+  }
+}

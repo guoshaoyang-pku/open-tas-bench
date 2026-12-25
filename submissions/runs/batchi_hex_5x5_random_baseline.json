@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "game_id": "hex_5x5",
+  "env_name": "Hex5x5Env",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "standard_5x5",
+  "agent_id": "random_baseline",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    20,
+    3,
+    0,
+    13,
+    14
+  ],
+  "plies": 10,
+  "winner": 2,
+  "solved": false,
+  "final_score": -990.0,
+  "frames_or_moves": 10,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2961a7c6e398a34246925b2755ee0fdc9ade481c6041d87f8c985cb3e2051dbd",
+  "double_run_verified": true,
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:48:05+00:00",
+  "extra": {
+    "strategy": "seeded_random_legal_cell"
+  }
+}

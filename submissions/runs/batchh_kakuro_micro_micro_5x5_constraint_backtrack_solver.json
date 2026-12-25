@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "game_id": "kakuro_micro",
+  "env_name": "KakuroMicroEnv",
+  "commit_sha": "f3afb065442034267ddd43809cd8bd8aa37619a4",
+  "level_id": "micro_5x5",
+  "agent_id": "constraint_backtrack_solver",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      0,
+      3,
+      5
+    ],
+    [
+      1,
+      1,
+      8
+    ],
+    [
+      1,
+      2,
+      9
+    ],
+    [
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      2,
+      0,
+      5
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      3,
+      0,
+      8
+    ],
+    [
+      3,
+      1,
+      5
+    ],
+    [
+      3,
+      2,
+      7
+    ],
+    [
+      3,
+      3,
+      6
+    ],
+    [
+      3,
+      4,
+      1
+    ],
+    [
+      4,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      4
+    ]
+  ],
+  "moves": 18,
+  "conflicts": 0,
+  "filled": 18,
+  "solved": true,
+  "final_score": 991.0,
+  "frames_or_moves": 18,
+  "metric_label": "final_score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8f8f3696b1bae81af390533aae2bb351f9b1b34ee7df303329678e3816cdc455",
+  "verified_double_run": true,
+  "verified_at": "2026-12-25T07:48:11+00:00",
+  "extra": {
+    "strategy": "mrv_sum_bounds_backtracking",
+    "solved_by_search": true,
+    "backtracks": 2,
+    "nodes": 21
+  }
+}

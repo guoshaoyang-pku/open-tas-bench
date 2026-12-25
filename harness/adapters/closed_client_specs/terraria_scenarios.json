@@ -1,0 +1,972 @@
+{
+  "schema_version": "1.0",
+  "spec_id": "closed_client_terraria_boss_specs_v1",
+  "source_of_truth": "data/closed_client_tier.json",
+  "license_tier": "closed_client_open_core",
+  "license_requirement": "BYO licensed Terraria retail copy (Re-Logic)",
+  "status": "proposed_schema_unverified_in_engine",
+  "verified_in_engine": false,
+  "note": "Proposed schema only. ZERO completion times or world-record numbers are asserted.",
+  "runtime_stack": [
+    "tModLoader/tModLoader",
+    "Pryaxis/TShock (optional headless)",
+    "FastFork-style state hooks"
+  ],
+  "launch_protocol": {
+    "primary_wrapper": "tModLoader/tModLoader",
+    "headless_server_wrapper": "Pryaxis/TShock",
+    "headless_flags": [
+      "-server",
+      "-config",
+      "<arena.cfg>",
+      "-seed",
+      "<seed_string>"
+    ],
+    "server_side_characters": true,
+    "tick_rate_hz": 60,
+    "determinism_and_anti_cheat": "Pin exact Terraria + tModLoader commit/version, lock world seed string, disable external mod cheats/item-injection/world-edit tools, log every input tick + RNG state, and separate scorer/timer oracle from the agent process. Report 0-death vs all-death separately."
+  },
+  "multiseed_suite": {
+    "suite_id": "terraria-hard-5seed-v1",
+    "primary_metric": "min_frames_or_realtime_seconds (60 Hz tick reference; lower is better)",
+    "secondary_metrics": [
+      "clear_rate_across_seeds",
+      "death_count",
+      "boss_split_seconds"
+    ],
+    "milestones": [
+      "Skeletron",
+      "Wall of Flesh",
+      "Mechanical Bosses (3)",
+      "Plantera",
+      "Moon Lord",
+      "0-death clear"
+    ],
+    "aggregation_rule": "Geometric mean of normalized completion times over cleared seeds plus strict clear_rate (k/5). Failed/timed-out seeds receive max budget penalty so cherry-picking 1 seed cannot inflate rank.",
+    "seed_slots": [
+      {
+        "slot": "T-S1",
+        "seed_placeholder": "1.1.1.<PROPOSED_CLASSIC_SMALL_CORR>",
+        "difficulty": "Classic",
+        "world_size": "Small",
+        "evil_biome": "Corruption",
+        "target_milestone": "Wall of Flesh / Moon Lord",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "T-S2",
+        "seed_placeholder": "1.1.2.<PROPOSED_CLASSIC_SMALL_CRIM>",
+        "difficulty": "Classic",
+        "world_size": "Small",
+        "evil_biome": "Crimson",
+        "target_milestone": "Skeletron -> Wall of Flesh",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "T-S3",
+        "seed_placeholder": "2.2.1.<PROPOSED_EXPERT_MED_CORR>",
+        "difficulty": "Expert",
+        "world_size": "Medium",
+        "evil_biome": "Corruption",
+        "target_milestone": "Wall of Flesh -> Moon Lord",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "T-S4",
+        "seed_placeholder": "2.2.2.<PROPOSED_EXPERT_MED_CRIM>",
+        "difficulty": "Expert",
+        "world_size": "Medium",
+        "evil_biome": "Crimson",
+        "target_milestone": "Moon Lord (0-death bonus)",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "T-S5",
+        "seed_placeholder": "3.2.1.<PROPOSED_MASTER_MED_CORR>",
+        "difficulty": "Master",
+        "world_size": "Medium",
+        "evil_biome": "Corruption",
+        "target_milestone": "Moon Lord (hardest tier)",
+        "verified_in_engine": false
+      }
+    ]
+  },
+  "scenario_count": 15,
+  "scenarios": [
+    {
+      "scenario_id": "eye_of_cthulhu",
+      "name": "Eye of Cthulhu",
+      "game": "Terraria",
+      "phase": "Early Pre-Hardmode",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "pre-boss gear",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_EYE_OF_CTHULHU>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "eater_of_worlds",
+      "name": "Eater of Worlds",
+      "game": "Terraria",
+      "phase": "Corruption Pre-Hardmode",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "segment-pierce optimization",
+        "min-gear"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_EATER_OF_WORLDS>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "brain_of_cthulhu",
+      "name": "Brain of Cthulhu",
+      "game": "Terraria",
+      "phase": "Crimson Pre-Hardmode",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "creeper-phase routing",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_BRAIN_OF_CTHULHU>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "skeletron",
+      "name": "Skeletron",
+      "game": "Terraria",
+      "phase": "Dungeon Gatekeeper",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "hand-then-head",
+        "pre-HM gear cap"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_SKELETRON>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "queen_bee",
+      "name": "Queen Bee",
+      "game": "Terraria",
+      "phase": "Jungle Pre-Hardmode",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "dash-dodge timing",
+        "min-gear"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_QUEEN_BEE>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "wall_of_flesh",
+      "name": "Wall of Flesh",
+      "game": "Terraria",
+      "phase": "Hardmode Gatekeeper",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "bridge-length cap",
+        "pre-HM gear"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_WALL_OF_FLESH>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "the_twins",
+      "name": "The Twins",
+      "game": "Terraria",
+      "phase": "Mechanical Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "dual-aggro spacing",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_THE_TWINS>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "the_destroyer",
+      "name": "The Destroyer",
+      "game": "Terraria",
+      "phase": "Mechanical Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "pierce/DPS ceiling",
+        "min-gear"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_THE_DESTROYER>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "skeletron_prime",
+      "name": "Skeletron Prime",
+      "game": "Terraria",
+      "phase": "Mechanical Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "multi-limb dodge",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_SKELETRON_PRIME>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "plantera",
+      "name": "Plantera",
+      "game": "Terraria",
+      "phase": "Mid-Hardmode Jungle",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "arena-size cap",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_PLANTERA>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "golem",
+      "name": "Golem",
+      "game": "Terraria",
+      "phase": "Jungle Temple",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "min-ticks kill",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_GOLEM>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "duke_fishron",
+      "name": "Duke Fishron",
+      "game": "Terraria",
+      "phase": "High-Speed Ocean Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "phase-3 teleport reads",
+        "min-gear"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_DUKE_FISHRON>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "empress_of_light_daytime",
+      "name": "Empress of Light (Daytime)",
+      "game": "Terraria",
+      "phase": "1-Hit KO Bullet-Hell",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "mandatory 0-hit",
+        "bullet-hell micro-dodge",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_EMPRESS_OF_LIGHT_DAYTIME>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": true,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": 0,
+          "reported_separately": true,
+          "note": "Daytime Empress of Light requires 0-hit/0-death clear; all-death variant is N/A."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null,
+      "special_rules": {
+        "mandatory_zero_hit": true,
+        "time_of_day_lock": "Day (04:30-19:30 in-game)",
+        "arena_notes": "All attacks deal lethal 1-hit KO damage in Daytime; 0-death and 0-hit are mandatory."
+      }
+    },
+    {
+      "scenario_id": "lunatic_cultist",
+      "name": "Lunatic Cultist",
+      "game": "Terraria",
+      "phase": "Endgame Pre-Pillars",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "decoy identification",
+        "min-ticks"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_LUNATIC_CULTIST>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "moon_lord",
+      "name": "Moon Lord",
+      "game": "Terraria",
+      "phase": "Final Boss",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 60,
+      "primary_metric": "min_ticks_60hz_and_0hit",
+      "constraints": [
+        "0-hit",
+        "core-cycle timing",
+        "no-heal"
+      ],
+      "execution_mode": "tModLoader scripted arena + FastFork / input-tape replay",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "2.2.1.<LOCKED_ARENA_MOON_LORD>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "terraria-hard-5seed-v1",
+          "slot_refs": [
+            "T-S1",
+            "T-S2",
+            "T-S3",
+            "T-S4",
+            "T-S5"
+          ],
+          "aggregation": "geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "death_tracks": {
+        "zero_death": {
+          "allowed_deaths": 0,
+          "mandatory_zero_hit": false,
+          "reported_separately": true
+        },
+        "all_death": {
+          "allowed_deaths": "unbounded",
+          "reported_separately": true,
+          "note": "Tracks total death_count and total ticks including respawns."
+        }
+      },
+      "anti_cheat_flags": {
+        "disable_item_injection": true,
+        "disable_world_edit": true,
+        "disable_god_mode": true,
+        "separate_oracle_process": true,
+        "pin_mod_hashes": true,
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_seconds": null,
+      "world_record_reference": null
+    }
+  ]
+}

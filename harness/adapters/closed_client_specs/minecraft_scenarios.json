@@ -1,0 +1,703 @@
+{
+  "schema_version": "1.0",
+  "spec_id": "closed_client_minecraft_scenarios_v1",
+  "source_of_truth": "data/closed_client_tier.json",
+  "license_tier": "closed_client_open_core",
+  "license_requirement": "BYO licensed Minecraft Java Edition copy (Mojang/Microsoft EULA)",
+  "java_version_pin": "Pin exact release jar + Fabric API version (e.g., 1.16.1 RSG/SSG standard or 1.20.1 modern track; never mix versions in one leaderboard)",
+  "status": "proposed_schema_unverified_in_engine",
+  "verified_in_engine": false,
+  "note": "Proposed schema only. ZERO completion times or world-record numbers are asserted.",
+  "archetype_note": "Canonical 5 Play-as-Mob scenarios match data/closed_client_tier.json (skeleton_sniper, creeper_detonation, enderman_blink_duel, blaze_aerial_barrage, iron_golem_vs_horde). Piglin- and Warden-style playable mob kits are optional future extension archetypes not counted in the canonical 5.",
+  "optional_future_mob_archetypes": [
+    {
+      "archetype_id": "piglin_bastion_raider_ext",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "note": "Optional extension archetype; excluded from canonical count (5)."
+    },
+    {
+      "archetype_id": "warden_blind_hunter_ext",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "note": "Optional extension archetype; excluded from canonical count (5)."
+    }
+  ],
+  "runtime_stack": [
+    "FabricMC/fabric-api",
+    "PrismarineJS/mineflayer",
+    "cabaletta/baritone",
+    "MinecraftTAS/TASmod",
+    "RedLime/SpeedRunIGT",
+    "PaperMC/Paper (headless TPS)"
+  ],
+  "launch_protocol": {
+    "headless_server_core": "PaperMC/Paper",
+    "mod_loader": "FabricMC/fabric-api",
+    "bot_api": "PrismarineJS/mineflayer",
+    "pathfinder_optional": "cabaletta/baritone",
+    "tas_playback": [
+      "MinecraftTAS/TASmod",
+      "MinecraftTAS/LoTAS"
+    ],
+    "timing_oracle": "RedLime/SpeedRunIGT",
+    "tick_rate_hz": 20,
+    "determinism_and_anti_cheat": "Pin exact Minecraft version, Fabric mod list hashes, Java runtime version, and difficulty (Normal/Hard). Record world seed, full input tape (TASmod) or bot action log (Mineflayer), and separate SpeedRunIGT oracle from agent control. Flag baritone/pathfinding-assisted vs pure vision/protocol runs distinctly."
+  },
+  "multiseed_suite": {
+    "suite_id": "minecraft-hard-5seed-v1",
+    "primary_metric": "min_igt_ticks (20 Hz game ticks via SpeedRunIGT; lower is better)",
+    "secondary_metrics": [
+      "rta_seconds",
+      "clear_rate_across_seeds",
+      "advancements_completed"
+    ],
+    "milestones": [
+      "Nether entry",
+      "Bastion + Fortress",
+      "Stronghold entry",
+      "Ender Dragon Any% (SSG/RSG)",
+      "All Advancements (extended track)"
+    ],
+    "aggregation_rule": "Median and geometric mean IGT ticks across cleared seeds alongside strict clear_rate (k/5). Separate SSG (Set Seed Glitchless) from RSG (Random Seed Glitchless) / held-out unseen seeds.",
+    "seed_slots": [
+      {
+        "slot": "MC-S1",
+        "seed_placeholder": "<PROPOSED_SPAWN_PLAINS_CLOSE_BASTION>",
+        "biome_profile": "Plains/village spawn, close Bastion & Fortress",
+        "category_track": "Any% SSG (baseline)",
+        "target_milestone": "Ender Dragon kill",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "MC-S2",
+        "seed_placeholder": "<PROPOSED_OCEAN_SHIPWRECK_SPLIT>",
+        "biome_profile": "Coastal/ocean spawn, shipwreck entry, split Nether travel",
+        "category_track": "Any% RSG-like held-out",
+        "target_milestone": "Bastion + Fortress -> Dragon",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "MC-S3",
+        "seed_placeholder": "<PROPOSED_FOREST_DISTANT_FORTRESS>",
+        "biome_profile": "Forest/taiga spawn, long Nether Fortress traversal",
+        "category_track": "Any% RSG-like held-out",
+        "target_milestone": "Nether entry -> Dragon",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "MC-S4",
+        "seed_placeholder": "<PROPOSED_DESERT_TEMPLE_HIGH_RNG>",
+        "biome_profile": "Desert/savanna spawn, high-variance barter/blaze routing",
+        "category_track": "Any% RSG-like held-out",
+        "target_milestone": "Ender Dragon kill",
+        "verified_in_engine": false
+      },
+      {
+        "slot": "MC-S5",
+        "seed_placeholder": "<PROPOSED_HARD_MODE_LONG_HORIZON>",
+        "biome_profile": "Diverse multi-biome seed, Hard difficulty",
+        "category_track": "All Advancements / Hard Any%",
+        "target_milestone": "Extended milestone / Dragon",
+        "verified_in_engine": false
+      }
+    ]
+  },
+  "counts": {
+    "minecraft_siege": 6,
+    "minecraft_play_as_mob": 5,
+    "total_scenarios": 11
+  },
+  "siege_scenarios": [
+    {
+      "scenario_id": "village_raid",
+      "name": "Village Raid Wave Defense",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "all waves cleared",
+        "0 villager deaths",
+        "min ticks"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_VILLAGE_RAID>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "night_horde_siege",
+      "name": "Night Zombie/Skeleton Horde Siege",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "survive dawn / clear horde",
+        "0-hit bonus",
+        "fixed gear cap"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_NIGHT_HORDE_SIEGE>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "nether_bastion_ambush",
+      "name": "Nether Bastion Ambush",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "loot target + survive",
+        "no-totem",
+        "min IGT ticks"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_NETHER_BASTION_AMBUSH>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "warden_stealth_kill",
+      "name": "Warden Stealth / Kill",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "sonic-boom dodge",
+        "no-death",
+        "min gear/ticks"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_WARDEN_STEALTH_KILL>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "wither_duel",
+      "name": "Wither Duel",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "min IGT ticks",
+        "no-heal",
+        "no-cheese surface variant"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_WITHER_DUEL>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    },
+    {
+      "scenario_id": "ender_dragon_solo",
+      "name": "Ender Dragon Solo",
+      "game": "Minecraft",
+      "subtrack": "Siege / Survival",
+      "track_key": "minecraft_siege",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "min_igt_ticks_20hz",
+      "constraints": [
+        "crystal-cycle timing",
+        "one-cycle bonus",
+        "min IGT ticks"
+      ],
+      "execution_mode": "Fabric/TASmod input tape or Mineflayer/Baritone scripted bot (flagged separately)",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_ENDER_DRAGON_SOLO>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": true,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null
+    }
+  ],
+  "play_as_mob_scenarios": [
+    {
+      "scenario_id": "skeleton_sniper",
+      "name": "Skeleton Archer Precision Sniper",
+      "game": "Minecraft",
+      "subtrack": "Play-as-Mob",
+      "track_key": "minecraft_play_as_mob",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "objective_score_and_min_ticks_20hz",
+      "constraints": [
+        "max accuracy / hit-rate",
+        "min ticks to eliminate target",
+        "fixed arrow budget"
+      ],
+      "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_SKELETON_SNIPER>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": false,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null,
+      "asymmetric_role": "skeleton_sniper"
+    },
+    {
+      "scenario_id": "creeper_detonation",
+      "name": "Creeper Stealth / Detonation Timing",
+      "game": "Minecraft",
+      "subtrack": "Play-as-Mob",
+      "track_key": "minecraft_play_as_mob",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "objective_score_and_min_ticks_20hz",
+      "constraints": [
+        "maximize lethal blast proximity",
+        "undetected approach bonus",
+        "min ticks"
+      ],
+      "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_CREEPER_DETONATION>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": false,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null,
+      "asymmetric_role": "creeper_detonation"
+    },
+    {
+      "scenario_id": "enderman_blink_duel",
+      "name": "Enderman Blink-Dodge Duel",
+      "game": "Minecraft",
+      "subtrack": "Play-as-Mob",
+      "track_key": "minecraft_play_as_mob",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "objective_score_and_min_ticks_20hz",
+      "constraints": [
+        "0 projectile hits",
+        "optimal teleport flank",
+        "min ticks to win"
+      ],
+      "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_ENDERMAN_BLINK_DUEL>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": false,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null,
+      "asymmetric_role": "enderman_blink_duel"
+    },
+    {
+      "scenario_id": "blaze_aerial_barrage",
+      "name": "Blaze Aerial Barrage",
+      "game": "Minecraft",
+      "subtrack": "Play-as-Mob",
+      "track_key": "minecraft_play_as_mob",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "objective_score_and_min_ticks_20hz",
+      "constraints": [
+        "3-fireball volley precision",
+        "elevation control",
+        "min ticks"
+      ],
+      "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_BLAZE_AERIAL_BARRAGE>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": false,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null,
+      "asymmetric_role": "blaze_aerial_barrage"
+    },
+    {
+      "scenario_id": "iron_golem_vs_horde",
+      "name": "Iron Golem vs Horde",
+      "game": "Minecraft",
+      "subtrack": "Play-as-Mob",
+      "track_key": "minecraft_play_as_mob",
+      "status": "proposed_schema_unverified_in_engine",
+      "verified_in_engine": false,
+      "tick_rate_hz": 20,
+      "primary_metric": "objective_score_and_min_ticks_20hz",
+      "constraints": [
+        "clear wave fastest",
+        "min HP lost",
+        "knockback chain optimization"
+      ],
+      "execution_mode": "Asymmetric Fabric mob-control mod / scripted policy harness",
+      "seed_variants": "fixed_seed_arena + random_seed_variant",
+      "seed_modes": {
+        "ssg": {
+          "mode_id": "fixed_seed_arena",
+          "seed_placeholder": "<LOCKED_ARENA_IRON_GOLEM_VS_HORDE>",
+          "verified_in_engine": false
+        },
+        "rsg_5seed_suite": {
+          "suite_id": "minecraft-hard-5seed-v1",
+          "slot_refs": [
+            "MC-S1",
+            "MC-S2",
+            "MC-S3",
+            "MC-S4",
+            "MC-S5"
+          ],
+          "aggregation": "median_and_geometric_mean_plus_clear_rate_k_of_5"
+        }
+      },
+      "control_flags": {
+        "baritone_assisted_allowed": false,
+        "flag_baritone_separately": true,
+        "rng_manip_allowed_only_in_lotas_subtrack": true,
+        "timing_oracle": "RedLime/SpeedRunIGT",
+        "separate_oracle_process": true
+      },
+      "anti_cheat_flags": {
+        "pin_minecraft_version": true,
+        "pin_fabric_mod_hashes": true,
+        "pin_java_runtime": true,
+        "difficulty_lock": "Normal_or_Hard_explicit",
+        "double_run_determinism_hash": true
+      },
+      "replay_schema_ref": "harness/schema/replay.schema.json",
+      "completion_time_ticks": null,
+      "world_record_reference": null,
+      "asymmetric_role": "iron_golem_vs_horde"
+    }
+  ]
+}
