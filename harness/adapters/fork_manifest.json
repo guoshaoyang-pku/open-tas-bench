@@ -1,0 +1,477 @@
+{
+  "schema_version": "open-tas-bench/fork-manifest/1.0",
+  "mode": "READ_ONLY_MANIFEST",
+  "generated_at": "2026-12-25T09:06:01Z",
+  "sources_scanned": {
+    "upstream_md_count": 19,
+    "smoke_json_files": [
+      "external_smoke_results.json",
+      "external_smoke_batch2.json",
+      "external_smoke_batch3.json",
+      "external_smoke_batch4.json",
+      "external_smoke_batch5.json"
+    ],
+    "replay_dir": "submissions/runs/ext_*.json"
+  },
+  "summary": {
+    "verified_permissive_repo_count": 19,
+    "ready_for_fork_and_vendor_count": 19,
+    "total_verified_permissive_replays": 70,
+    "total_double_run_verified_replays": 70,
+    "license_breakdown": {
+      "MIT": 17,
+      "MIT / Zlib": 1,
+      "BSD-3-Clause": 1
+    },
+    "engine_type_breakdown": {
+      "Native C": 1,
+      "JS VM": 16,
+      "Python (pygame-ce headless)": 1,
+      "WebGL Puppeteer": 1
+    },
+    "smoke_only_permissive_count": 10,
+    "excluded_non_permissive_count": 2
+  },
+  "verified_permissive_repos": [
+    {
+      "owner_repo": "ghewgill/puzzles",
+      "url": "https://github.com/ghewgill/puzzles",
+      "pinned_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+      "license": "MIT",
+      "verified_replay_count": 19,
+      "double_run_verified_count": 19,
+      "engine_type": "Native C",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_tatham_puzzles",
+      "upstream_md_files": [
+        "harness/adapters/ext_tatham_b2/UPSTREAM.md",
+        "harness/adapters/ext_tatham_b3/UPSTREAM.md",
+        "harness/adapters/ext_tatham_b4_api/UPSTREAM.md",
+        "harness/adapters/ext_tatham_puzzles/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch4.json",
+      "stars_in_catalog": 228,
+      "notes": "16 compiled CLI puzzles (b1+b2+b3); zero GUI deps (clang -O2 + nullfe.c)"
+    },
+    {
+      "owner_repo": "increpare/PuzzleScript",
+      "url": "https://github.com/increpare/PuzzleScript",
+      "pinned_sha": "8abf7da0ba8a5d183751933387fb23f2be890999",
+      "license": "MIT",
+      "verified_replay_count": 16,
+      "double_run_verified_count": 16,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_puzzlescript",
+      "upstream_md_files": [
+        "harness/adapters/ext_puzzlescript/UPSTREAM.md",
+        "harness/adapters/ext_puzzlescript_b2/UPSTREAM.md",
+        "harness/adapters/ext_puzzlescript_b3/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch2.json",
+      "stars_in_catalog": null,
+      "notes": "8 bundled demo games (b1+b2+b3); zero external npm deps"
+    },
+    {
+      "owner_repo": "tombackert/ninja-game",
+      "url": "https://github.com/tombackert/ninja-game",
+      "pinned_sha": "095b9d244dffd9b275c2b43b3fa41fc362af259a",
+      "license": "MIT",
+      "verified_replay_count": 3,
+      "double_run_verified_count": 3,
+      "engine_type": "Python (pygame-ce headless)",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_ninja",
+      "upstream_md_files": [
+        "harness/adapters/ext_ninja/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_results.json",
+      "stars_in_catalog": null,
+      "notes": "Requires isolated venv with pygame-ce==2.5.6 + numpy; dummy SDL drivers"
+    },
+    {
+      "owner_repo": "ctbot000/rhythm-game",
+      "url": "https://github.com/ctbot000/rhythm-game",
+      "pinned_sha": "1a42d2e082cdf3890b4fca886484973db49df0e2",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_rhythm_game",
+      "upstream_md_files": [
+        "harness/adapters/ext_rhythm_game/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch5.json",
+      "stars_in_catalog": 1,
+      "notes": "Unmodified ES modules (songs.js, chart.js) at 1000 Hz"
+    },
+    {
+      "owner_repo": "dmcinnes/HTML5-Asteroids",
+      "url": "https://github.com/dmcinnes/HTML5-Asteroids",
+      "pinned_sha": "930301cbda83ed3b120f64b801d937d077ee2da0",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_asteroids",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_batch3.json",
+      "stars_in_catalog": 355,
+      "notes": "Unmodified vector typeface + game.js; real pointInPolygon"
+    },
+    {
+      "owner_repo": "fabiottini/ricochet-robot",
+      "url": "https://github.com/fabiottini/ricochet-robot",
+      "pinned_sha": "345679d179020e06381f28c9a86580777d7656de",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_ricochet_robot",
+      "upstream_md_files": [
+        "harness/adapters/ext_ricochet_robot/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch5.json",
+      "stars_in_catalog": 0,
+      "notes": "RNG-free unmodified json/table/robotManager.js"
+    },
+    {
+      "owner_repo": "gabrielecirulli/2048",
+      "url": "https://github.com/gabrielecirulli/2048",
+      "pinned_sha": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_2048",
+      "upstream_md_files": [
+        "harness/adapters/ext_2048/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch2.json",
+      "stars_in_catalog": null,
+      "notes": "Unmodified tile/grid/game_manager in Node vm"
+    },
+    {
+      "owner_repo": "giotiskl/Canvas-Bird",
+      "url": "https://github.com/giotiskl/Canvas-Bird",
+      "pinned_sha": "9337781a4d4f9da7aa9d6c652bd559f5df907a68",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_canvas_bird",
+      "upstream_md_files": [
+        "harness/adapters/ext_canvas_bird/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch5.json",
+      "stars_in_catalog": 6,
+      "notes": "Single-file app.js; zero external deps"
+    },
+    {
+      "owner_repo": "jakesgordon/javascript-breakout",
+      "url": "https://github.com/jakesgordon/javascript-breakout",
+      "pinned_sha": "eed59e2affa9423b93d2ac8ff93061bb88b33284",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_js_breakout",
+      "upstream_md_files": [
+        "harness/adapters/ext_js_breakout/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch4.json",
+      "stars_in_catalog": 78,
+      "notes": "Unmodified game/breakout/levels.js in Node vm"
+    },
+    {
+      "owner_repo": "jakesgordon/javascript-racer",
+      "url": "https://github.com/jakesgordon/javascript-racer",
+      "pinned_sha": "3e8a060b5900755db27f899612a74a77427c853e",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_racer",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_batch3.json",
+      "stars_in_catalog": 1185,
+      "notes": "v4.final.html fixed 60 Hz; zero external deps"
+    },
+    {
+      "owner_repo": "jakesgordon/javascript-tetris",
+      "url": "https://github.com/jakesgordon/javascript-tetris",
+      "pinned_sha": "e5c0c42f7dac0f3514a55eff656c6e22e95d68ed",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_js_tetris",
+      "upstream_md_files": [
+        "harness/adapters/ext_js_tetris/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch3.json",
+      "stars_in_catalog": 749,
+      "notes": "Unmodified stats.js + inline script in Node vm"
+    },
+    {
+      "owner_repo": "jakesgordon/javascript-tiny-platformer",
+      "url": "https://github.com/jakesgordon/javascript-tiny-platformer",
+      "pinned_sha": "50cbd06c410efe768b7c76f4458387a194130339",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_web",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_results.json",
+      "stars_in_catalog": null,
+      "notes": "Pure JS platformer; >190k steps/s headless"
+    },
+    {
+      "owner_repo": "js13kGames/radius-raid",
+      "url": "https://github.com/js13kGames/radius-raid",
+      "pinned_sha": "556f01b1fe8162d435729640e5e6c9e1d9363dc1",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_radius_raid",
+      "upstream_md_files": [
+        "harness/adapters/ext_radius_raid/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch5.json",
+      "stars_in_catalog": 0,
+      "notes": "16 unmodified JS files in Node vm with jsfxr stubbed"
+    },
+    {
+      "owner_repo": "js13kGames/xx142-b2exe",
+      "url": "https://github.com/js13kGames/xx142-b2exe",
+      "pinned_sha": "e85923f5728742cd462c958a7b25f72ec385d7ca",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_xx142_b2exe",
+      "upstream_md_files": [
+        "harness/adapters/ext_xx142_b2exe/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch5.json",
+      "stars_in_catalog": 2,
+      "notes": "RNG-free fixed 20 Hz ghost-replay puzzle platformer"
+    },
+    {
+      "owner_repo": "patorjk/JavaScript-Snake",
+      "url": "https://github.com/patorjk/JavaScript-Snake",
+      "pinned_sha": "3243086c0badb4b4c6bedfe6d95d5a52a7caaa88",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_js_snake",
+      "upstream_md_files": [
+        "harness/adapters/ext_js_snake/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch4.json",
+      "stars_in_catalog": 598,
+      "notes": "Unmodified src/js/snake.js using built-in AI API"
+    },
+    {
+      "owner_repo": "phoboslab/q1k3",
+      "url": "https://github.com/phoboslab/q1k3",
+      "pinned_sha": "8ee934856c3f5de3c584724b9dd554314a911694",
+      "license": "MIT / Zlib",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "WebGL Puppeteer",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_web",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_results.json",
+      "stars_in_catalog": null,
+      "notes": "Core MIT; modified Sonant-X audio Zlib. Headless SwiftShader WebGL verified (~111 FPS)"
+    },
+    {
+      "owner_repo": "phoboslab/underrun",
+      "url": "https://github.com/phoboslab/underrun",
+      "pinned_sha": "f933e29152d7fc1ca61d4b3eaa8b29551d7d7a62",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_underrun",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_batch3.json",
+      "stars_in_catalog": 1112,
+      "notes": "Pure Node vm with zlib PNG decoder + WebGL stub; LICENSE.md is MIT (package.json boilerplate says ISC)"
+    },
+    {
+      "owner_repo": "taniarascia/sokoban",
+      "url": "https://github.com/taniarascia/sokoban",
+      "pinned_sha": "23ee71c46566506d85445130c78dfae2b6347792",
+      "license": "MIT",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_tania_sokoban",
+      "upstream_md_files": [
+        "harness/adapters/ext_tania_sokoban/UPSTREAM.md"
+      ],
+      "smoke_source": "harness/adapters/external_smoke_batch4.json",
+      "stars_in_catalog": 91,
+      "notes": "RNG-free unmodified constants/utils/Sokoban.js"
+    },
+    {
+      "owner_repo": "wayou/t-rex-runner",
+      "url": "https://github.com/wayou/t-rex-runner",
+      "pinned_sha": "5455bfa408ec6b707c7300ff194b7390733a766d",
+      "license": "BSD-3-Clause",
+      "verified_replay_count": 2,
+      "double_run_verified_count": 2,
+      "engine_type": "JS VM",
+      "ready_for_fork_and_vendor": true,
+      "primary_adapter": "harness/adapters/ext_trex",
+      "upstream_md_files": [],
+      "smoke_source": "harness/adapters/external_smoke_batch2.json",
+      "stars_in_catalog": null,
+      "notes": "Unmodified index.js at fixed 60 Hz"
+    }
+  ],
+  "smoke_only_permissive_candidates": [
+    {
+      "owner_repo": "Fragsurf/airaccel",
+      "url": "https://github.com/Fragsurf/airaccel",
+      "pinned_sha": "09c85458a1989cf57e49152e0603395acac37e50",
+      "license": "MIT",
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "language": "TypeScript",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch3.json"
+    },
+    {
+      "owner_repo": "StrykerKKD/SpaceInvaders",
+      "url": "https://github.com/StrykerKKD/SpaceInvaders",
+      "pinned_sha": "6de3f7cfe5ec0cc07e8a437bd80af7b6246c3c1d",
+      "license": "MIT",
+      "smoke_status": "syntax_ok",
+      "language": "JavaScript",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch5.json"
+    },
+    {
+      "owner_repo": "fogleman/rush",
+      "url": "https://github.com/fogleman/rush",
+      "pinned_sha": "3e3b8396891d1802b30cb3129ae31fdedb319480",
+      "license": "MIT",
+      "smoke_status": "build_failed_missing_boost",
+      "language": null,
+      "integration_effort": null,
+      "smoke_source": "harness/adapters/external_smoke_results.json"
+    },
+    {
+      "owner_repo": "godfryd/noiz2sa",
+      "url": "https://github.com/godfryd/noiz2sa",
+      "pinned_sha": "56488e754835bf7f22b4833f5a40c598d1e49360",
+      "license": "BSD-2-Clause",
+      "smoke_status": "partial_syntax_ok_blocked_no_sdl1",
+      "language": "C++",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch2.json"
+    },
+    {
+      "owner_repo": "iamkun/tower_game",
+      "url": "https://github.com/iamkun/tower_game",
+      "pinned_sha": "c6fa84afe179b661fa71cf7cc8788d0c47ca2875",
+      "license": "MIT",
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "language": "JavaScript",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch4.json"
+    },
+    {
+      "owner_repo": "js13kGames/13th-floor",
+      "url": "https://github.com/js13kGames/13th-floor",
+      "pinned_sha": "21c2274be34e97c309db0d396f4caf56fbd5f270",
+      "license": "MIT",
+      "smoke_status": "syntax_ok_missing_npm_deps",
+      "language": "TypeScript",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch4.json"
+    },
+    {
+      "owner_repo": "mgerdes/Open-Golf",
+      "url": "https://github.com/mgerdes/Open-Golf",
+      "pinned_sha": "b9029f1e80c3110ae3d4fc9300854bdaeef96508",
+      "license": "MIT",
+      "smoke_status": "core_c_syntax_ok_blocked_no_cmake",
+      "language": "C",
+      "integration_effort": "medium",
+      "smoke_source": "harness/adapters/external_smoke_batch2.json"
+    },
+    {
+      "owner_repo": "mpSchrader/gym-sokoban",
+      "url": "https://github.com/mpSchrader/gym-sokoban",
+      "pinned_sha": "8e06e44e8bf3bb8bc73eeb1e7f0354508ce3fc89",
+      "license": "MIT",
+      "smoke_status": "ast_ok_blocked_missing_python_deps",
+      "language": "Python",
+      "integration_effort": "easy",
+      "smoke_source": "harness/adapters/external_smoke_batch2.json"
+    },
+    {
+      "owner_repo": "nullpomino/nullpomino",
+      "url": "https://github.com/nullpomino/nullpomino",
+      "pinned_sha": "4de098dd0b48d991247313d8dba30b9721e6f9d9",
+      "license": "BSD-3-Clause",
+      "smoke_status": "static_ok_blocked_missing_jdk_maven",
+      "language": "Java",
+      "integration_effort": "hard",
+      "smoke_source": "harness/adapters/external_smoke_batch3.json"
+    },
+    {
+      "owner_repo": "utilForever/baba-is-auto",
+      "url": "https://github.com/utilForever/baba-is-auto",
+      "pinned_sha": "f507131729e8b4a12304a032e28434eb1ea7d5f8",
+      "license": "MIT",
+      "smoke_status": "blocked_missing_cmake_and_vcpkg",
+      "language": null,
+      "integration_effort": null,
+      "smoke_source": "harness/adapters/external_smoke_results.json"
+    }
+  ],
+  "excluded_non_permissive_or_unlicensed": [
+    {
+      "owner_repo": "patronus-ai/speedrun_bench",
+      "url": "https://github.com/patronus-ai/speedrun_bench",
+      "pinned_sha": "8824f0eac7cc2081c364316a2229d8b85996f0b3",
+      "license": "NONE_FOUND",
+      "smoke_status": "static_inspection_only_no_docker",
+      "language": null,
+      "integration_effort": null,
+      "smoke_source": "harness/adapters/external_smoke_results.json"
+    },
+    {
+      "owner_repo": "omicronrex/aiwana.html",
+      "url": "https://github.com/omicronrex/aiwana.html",
+      "pinned_sha": "50de84f318a2b137cb4b4c75445b36d9fa49cb68",
+      "license": "Renex Engine License (NOASSERTION)",
+      "smoke_status": "adapted_double_run_verified_3_replays",
+      "language": "JavaScript/HTML",
+      "integration_effort": "easy",
+      "smoke_source": "harness/adapters/ext_iwanna/README.md"
+    }
+  ]
+}

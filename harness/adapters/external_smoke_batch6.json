@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-12-25T17:06:00+08:00",
+  "batch": 6,
+  "clone_root": "/tmp/open-tas-ext-batch6",
+  "host": {
+    "hostname": "Mac.lan",
+    "os": "Darwin arm64",
+    "kernel": "Darwin 25.5.0 RELEASE_ARM64_T6050",
+    "tools": {
+      "git": "/usr/bin/git",
+      "python3": "/opt/homebrew/bin/python3",
+      "node": "v26.3.0 (/opt/homebrew/bin/node)",
+      "clang": "Apple clang version 15.0.0 (/usr/bin/clang)"
+    }
+  },
+  "excluded_batch1_repos": [
+    "tombackert/ninja-game",
+    "jakesgordon/javascript-tiny-platformer",
+    "phoboslab/q1k3",
+    "fogleman/rush",
+    "utilForever/baba-is-auto",
+    "patronus-ai/speedrun_bench"
+  ],
+  "excluded_batch2_repos": [
+    "gabrielecirulli/2048",
+    "increpare/PuzzleScript",
+    "wayou/t-rex-runner",
+    "mpSchrader/gym-sokoban",
+    "mgerdes/Open-Golf",
+    "godfryd/noiz2sa"
+  ],
+  "excluded_batch3_repos": [
+    "jakesgordon/javascript-racer",
+    "jakesgordon/javascript-tetris",
+    "phoboslab/underrun",
+    "dmcinnes/HTML5-Asteroids",
+    "Fragsurf/airaccel",
+    "nullpomino/nullpomino"
+  ],
+  "excluded_batch4_repos": [
+    "taniarascia/sokoban",
+    "jakesgordon/javascript-breakout",
+    "ghewgill/puzzles",
+    "patorjk/JavaScript-Snake",
+    "iamkun/tower_game",
+    "13th-floor"
+  ],
+  "excluded_batch5_repos": [
+    "js13kGames/xx142-b2exe",
+    "giotiskl/Canvas-Bird",
+    "ctbot000/rhythm-game",
+    "StrykerKKD/SpaceInvaders",
+    "js13kGames/radius-raid",
+    "fabiottini/ricochet-robot"
+  ],
+  "repos": [
+    {
+      "repo": "abagames/crisp-game-lib-portable",
+      "url": "https://github.com/abagames/crisp-game-lib-portable",
+      "language": "C",
+      "genre": "Classic Arcade Mini-Game Suite (16 games)",
+      "stars_in_catalog": null,
+      "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+      "license_file": "LICENSE.txt",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)",
+        "libm (-lm)"
+      ],
+      "host_deps_missing": [],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 8/8 src/lib/*.c and 17/17 src/games/*.c files",
+        "rng_clock_scan_lib": {
+          "rand": 0,
+          "srand": 0,
+          "time": 1,
+          "clock": 0,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 0
+        },
+        "rng_clock_scan_games": {
+          "rand": 0,
+          "srand": 0,
+          "time": 0,
+          "clock": 0,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 0
+        },
+        "headless_c_test": "Compiled /tmp/cglp_smoke with clang -std=c11 -O2 linking all src/lib/*.c and src/games/*.c plus a 9-function machineDependent.h HAL stub hashing all md_drawRect/md_drawCharacter/md_clear* calls across 180 frames with fixed time()=1700000000",
+        "run1_mode0": {
+          "ticks": 44,
+          "draws": 3421,
+          "fnv1a64": "4a7e0c84804ae7c5"
+        },
+        "run2_mode0": {
+          "ticks": 44,
+          "draws": 3421,
+          "fnv1a64": "4a7e0c84804ae7c5"
+        },
+        "run3_mode1": {
+          "ticks": 170,
+          "draws": 4027,
+          "fnv1a64": "c4f224b4ac25c0ae"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Pure C library with built-in XorShift32 PRNG (setRandomSeed), clean 9-function machineDependent.h HAL, and 16 classic arcade games (Thunder, PakuPaku, PinClimb, Froooog, Reflector, Survivor, etc.) with zero RNG/clock calls in game code. Single time() call lives in src/lib/random.c:setRandomSeedWithTime().",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jakesgordon/javascript-pong",
+      "url": "https://github.com/jakesgordon/javascript-pong",
+      "language": "JavaScript",
+      "genre": "Classic Arcade (Pong)",
+      "stars_in_catalog": null,
+      "commit_sha": "ca3240536e4f79ab7144388e56ed19de715b6662",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "Minimal DOM/Canvas/loadImages stubs for headless stepping"
+      ],
+      "smoke_status": "pass_headless_deterministic",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 2/2 core .js files (game.js, pong.js)",
+        "rng_clock_scan_game": {
+          "math_random": 1,
+          "date_now": 0,
+          "new_date": 1,
+          "performance_now": 0,
+          "request_animation_frame": 2,
+          "timers": 2
+        },
+        "headless_vm_test": "Passed in Node VM loading game.js and pong.js with seeded LCG Math.random (seed 42), virtualized Date, stubbed Game.loadImages and runner, calling pong.start(1) and stepping pong.update(1/60) for 120 ticks",
+        "run1_mode0": {
+          "ticks": 120,
+          "ball": { "x": 336, "y": 460.5459, "dx": 173.5, "dy": 173.5 },
+          "leftY": 243,
+          "rightY": 157.2,
+          "scores": [0, 0],
+          "sha256": "c6399d0ff653cffbabb54a66bc6fbf3588318596a4350149226f1006726780bd"
+        },
+        "run2_mode0": {
+          "ticks": 120,
+          "ball": { "x": 336, "y": 460.5459, "dx": 173.5, "dy": 173.5 },
+          "leftY": 243,
+          "rightY": 157.2,
+          "scores": [0, 0],
+          "sha256": "c6399d0ff653cffbabb54a66bc6fbf3588318596a4350149226f1006726780bd"
+        },
+        "run3_mode1": {
+          "ticks": 120,
+          "ball": { "x": 336, "y": 460.5459, "dx": 173.5, "dy": 173.5 },
+          "leftY": 210,
+          "rightY": 157.2,
+          "scores": [0, 0],
+          "sha256": "0869521feb1288460be1cbb87e20172f9db896205b5148abc612f914721574ff"
+        },
+        "det_match_same_input": true,
+        "diverged_diff_input": true
+      },
+      "determinism_notes": "Clean Object.construct(Pong, runner, cfg) lifecycle with explicit update(dt). Only 1 Math.random() and 1 new Date() across game.js + pong.js.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jakesgordon/javascript-snakes",
+      "url": "https://github.com/jakesgordon/javascript-snakes",
+      "language": "JavaScript",
+      "genre": "Classic Arcade (Snake)",
+      "stars_in_catalog": null,
+      "commit_sha": "4ed98daa36d1c219576dabd3e67bc19236ab2b0b",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "DOM/Canvas/audio/state-machine stubs (or headless Chromium) for full loop"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 9/9 non-vendor .js files",
+        "rng_clock_scan_game": {
+          "math_random": 14,
+          "date_now": 0,
+          "new_date": 7,
+          "performance_now": 0,
+          "request_animation_frame": 10,
+          "timers": 7
+        }
+      },
+      "determinism_notes": "Zero build step; note README states royalty-free graphics/sounds are licensed only for the original project, so adapter should run logic-only/headless without redistributing media assets.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "jakesgordon/javascript-gauntlet",
+      "url": "https://github.com/jakesgordon/javascript-gauntlet",
+      "language": "JavaScript",
+      "genre": "Action / Dungeon Crawler (Gauntlet-style)",
+      "stars_in_catalog": null,
+      "commit_sha": "2f9020dc642ba3bf98fd20a55015699a46e05f37c",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "node v26.3.0"
+      ],
+      "host_deps_missing": [
+        "DOM/Canvas/audio/level-XHR stubs (or headless Chromium) for full loop"
+      ],
+      "smoke_status": "syntax_ok",
+      "smoke_details": {
+        "syntax_check": "node --check passed on 8/8 non-vendor .js files",
+        "rng_clock_scan_game": {
+          "math_random": 6,
+          "date_now": 0,
+          "new_date": 2,
+          "performance_now": 0,
+          "request_animation_frame": 8,
+          "timers": 5
+        }
+      },
+      "determinism_notes": "Clean modular JS game loop under js/gauntlet.js and js/game/. Note README specifies third-party music/SFX/sprites are not MIT-redistributable; headless simulation should use stubbed assets.",
+      "integration_effort": "medium"
+    },
+    {
+      "repo": "coding-pelican/game2048-c",
+      "url": "https://github.com/coding-pelican/game2048-c",
+      "language": "C",
+      "genre": "Puzzle (2048)",
+      "stars_in_catalog": null,
+      "commit_sha": "900a6338618a8d6a5983117cbe8a507b68c94537",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)"
+      ],
+      "host_deps_missing": [
+        "Annex-K memcpy_s (not provided by macOS libc)"
+      ],
+      "smoke_status": "syntax_partial_fail",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 passed on 1/2 .c files (main.c ok; game2048.c failed at line 94: call to undeclared function 'memcpy_s')",
+        "rng_clock_scan": {
+          "rand": 0,
+          "srand": 2,
+          "time": 4,
+          "clock": 4,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 0
+        }
+      },
+      "determinism_notes": "Tiny 2-file C puzzle repo; replacing MSVC/Annex-K memcpy_s with standard memcpy and fixing srand(time(NULL)) enables easy headless macOS compilation.",
+      "integration_effort": "easy"
+    },
+    {
+      "repo": "svedev0/tetris-c",
+      "url": "https://github.com/svedev0/tetris-c",
+      "language": "C",
+      "genre": "Classic Arcade / Puzzle (Tetris)",
+      "stars_in_catalog": null,
+      "commit_sha": "a43f5bb592aa691da0fdc188bdbaaab18ca2e3da",
+      "license_file": "LICENSE",
+      "license": "MIT",
+      "license_verified": true,
+      "host_deps_available": [
+        "clang (Apple clang 15.0.0)"
+      ],
+      "host_deps_missing": [
+        "Windows headers (<conio.h>, <windows.h>)"
+      ],
+      "smoke_status": "syntax_fail_windows_only",
+      "smoke_details": {
+        "syntax_check": "clang -fsyntax-only -std=c11 failed on 2/2 .c files (tetris.c:1: fatal error: 'conio.h' file not found; tetris-ext.c:1: fatal error: 'conio.h' file not found)",
+        "rng_clock_scan": {
+          "rand": 2,
+          "srand": 0,
+          "time": 0,
+          "clock": 4,
+          "gettimeofday": 0,
+          "arc4random": 0,
+          "conio_or_win": 4
+        }
+      },
+      "determinism_notes": "Windows-console-only Tetris implementation (<conio.h>/<windows.h>). Requires POSIX/headless input-timing shim or porting before Darwin arm64 execution.",
+      "integration_effort": "medium"
+    }
+  ]
+}

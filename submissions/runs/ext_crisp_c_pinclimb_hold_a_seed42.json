@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_pinclimb",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [
+    [
+      0,
+      620,
+      1
+    ]
+  ],
+  "final_score": 192.0,
+  "frames_or_moves": 620,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7fad135adf69c9cecc23f317efa3229ca70aeb37891be32a2b48cfa1cae4ca57",
+  "agent_id": "hold_a",
+  "verified_at": "2026-12-25T09:08:59Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePinClimb.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 15507,
+    "seed99_hash": "sha256:699fd9a18586949244fd50e4cee08845141aa6c9ace18291c52a30a1449ed048",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

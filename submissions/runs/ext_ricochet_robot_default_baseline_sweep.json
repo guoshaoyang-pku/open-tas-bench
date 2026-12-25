@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_ricochet_robot",
+  "commit_sha": "345679d179020e06381f28c9a86580777d7656de",
+  "level_id": "default-16x16-yellow-11-9",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    "blue:D",
+    "blue:R",
+    "red:D",
+    "red:R",
+    "green:D",
+    "green:R",
+    "yellow:D",
+    "yellow:R",
+    "blue:U",
+    "blue:L",
+    "red:U",
+    "red:L",
+    "green:U",
+    "green:L",
+    "yellow:U",
+    "yellow:L"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 16,
+  "metric_label": "moves (lower is better; solved=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4",
+  "agent_id": "baseline-cyclic-sweep",
+  "verified_at": "2026-12-25T09:04:00.836Z",
+  "verified_double_run": true,
+  "notes": "Deterministic 16-move cyclic sweep baseline across blue/red/green/yellow on unmodified fabiottini/ricochet-robot default 16x16 board in Node vm.",
+  "extra": {
+    "upstream_repo": "fabiottini/ricochet-robot",
+    "upstream_url": "https://github.com/fabiottini/ricochet-robot",
+    "upstream_license": "MIT",
+    "solved": false,
+    "moves": 16,
+    "destination": {
+      "row": 11,
+      "col": 9,
+      "color": "yellow"
+    },
+    "final_robots": {
+      "blue": {
+        "row": 4,
+        "col": 0
+      },
+      "red": {
+        "row": 0,
+        "col": 4
+      },
+      "yellow": {
+        "row": 0,
+        "col": 0
+      },
+      "green": {
+        "row": 0,
+        "col": 5
+      }
+    },
+    "policy": "cyclic_sweep_4robots_dr_ul",
+    "run1_ms": 2.365,
+    "verified_double_run_hashes": [
+      "cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4",
+      "cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4"
+    ],
+    "solver_expanded_nodes": 0
+  }
+}

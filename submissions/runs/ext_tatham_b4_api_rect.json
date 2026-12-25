@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-rect",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-7x7-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S011100111111111111111111111111101100100000110011100000000100000100000001101110111111"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b68bc8398ee470c40bc8e25fb7f6f68e7ad7d397c0a0ca39e06a8710a160f460",
+  "agent_id": "tatham_native_c_api_solver:rect",
+  "verified_at": "2026-12-25T09:07:48Z",
+  "verified_double_run": true,
+  "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "rect",
+    "driver": "headless_solve.c",
+    "params": "7x7",
+    "generated_game_id": "7x7:a2b3h4a2a6_4_4a3a5e2e3a2b3f6a",
+    "status_orig": 0,
+    "status_solved": 1,
+    "stdout_sha256": "5e3482bb8b4ec5d3ffe3145ceab89fb10f2169d78fae914906eff784fe940ec7",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "249c9f6970353ed59558c4389200fd410c63ae717dcedd0d5532c9b7321a4981",
+    "run1_time_ms": 360.53,
+    "run2_time_ms": 3.49,
+    "binary_bytes": 73256
+  }
+}

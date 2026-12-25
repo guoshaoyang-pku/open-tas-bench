@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T09:04:12+00:00",
-  "total_runs": 266,
-  "total_envs": 106,
+  "generated_at": "2026-12-25T09:14:10+00:00",
+  "total_runs": 290,
+  "total_envs": 121,
   "skipped_runs": 0,
   "entries": [
     {
@@ -2089,6 +2089,354 @@
       "action_count": 1082
     },
     {
+      "run_file": "submissions/runs/ext_crisp_c_balltour_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_balltour",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0.0,
+      "frames_or_moves": 895,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c30bf14e09ab0f259f6ce099766c986526df71231efcbedeb9f87b7ec9a8db66",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameBallTour.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 11365,
+        "seed99_hash": "sha256:a8c88486ed456729652a1bdd6cff57f3cf4c53dae632fb3662e84f6fcaa95ae6",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_balltour_pulse_a_p45_w4_seed42.json",
+      "game_id": "ext_crisp_c_balltour",
+      "level_id": "default",
+      "agent_id": "pulse_a_p45_w4",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 9.0,
+      "frames_or_moves": 637,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:54ff623848b9ff6371a0c33b7863b990c706dceff3817334b70cfd5265be03dd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameBallTour.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 8520,
+        "seed99_hash": "sha256:01c13256e456a118642e67716561bed89c40f6250ead5e948e35d491fff8ee4d",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 15
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_pakupaku_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_pakupaku",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 10.0,
+      "frames_or_moves": 52,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3399a891bcba218b148617ec37d013c1ab579fd1003e2e9cf34d756b36e0078b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePakuPaku.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          50
+        ],
+        "draw_calls": 1295,
+        "seed99_hash": "sha256:f30217a329a7148e8d933ebe91773e4a3319dceceed9025773a204f681156da6",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_pakupaku_timed_turn_p90_ph60_seed42.json",
+      "game_id": "ext_crisp_c_pakupaku",
+      "level_id": "default",
+      "agent_id": "timed_turn_p90_ph60",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 16.0,
+      "frames_or_moves": 138,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:394594829578559c36fd05af2ab813dbf5ac934c8372e89937cd77fb54e59661",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePakuPaku.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          50
+        ],
+        "draw_calls": 3225,
+        "seed99_hash": "sha256:542c1f74c630048b899b7df73a79472b6da902ea243749050b36315e7a3e5482",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 2
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_pinclimb_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_pinclimb",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0.0,
+      "frames_or_moves": 857,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d530303dfa7f4e0225a7f749973b726fb204395e95e1f5fbf388c3d786eae280",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePinClimb.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 14121,
+        "seed99_hash": "sha256:bc796bce789770e91bc1d0b56efd600691495ea63c1e85fe92d3bc985698e35c",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_pinclimb_hold_a_seed42.json",
+      "game_id": "ext_crisp_c_pinclimb",
+      "level_id": "default",
+      "agent_id": "hold_a",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 192.0,
+      "frames_or_moves": 620,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7fad135adf69c9cecc23f317efa3229ca70aeb37891be32a2b48cfa1cae4ca57",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePinClimb.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 15507,
+        "seed99_hash": "sha256:699fd9a18586949244fd50e4cee08845141aa6c9ace18291c52a30a1449ed048",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 1
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_rwheel_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_rwheel",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0.0,
+      "frames_or_moves": 48,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7526eef2e1c3c5e7385888526d780e56dfab2cb9065f5ecb81c06791c2f0e9a4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameRWheel.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 5309,
+        "seed99_hash": "sha256:24801779437321f662c18a36e257656d92e34d7a684a03b0dcc0d57d32ee6d06",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_rwheel_pulse_jump_p45_w4_seed42.json",
+      "game_id": "ext_crisp_c_rwheel",
+      "level_id": "default",
+      "agent_id": "pulse_jump_p45_w4",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 6.0,
+      "frames_or_moves": 360,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:62c6e560d961959b60e56e85062c28262ef12f8e62c46d60bc56104a8480db70",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameRWheel.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 45714,
+        "seed99_hash": "sha256:d93c6925ab842618b1758a7acae16cb3ecbd3f7943942f87efc3a97a105ee52f",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_survivor_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_survivor",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 5.0,
+      "frames_or_moves": 471,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1d13b468ea6b379601c6ba0d503dae1cac15d334d7b7aea60220108f75eab973",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameSurvivor.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 29112,
+        "seed99_hash": "sha256:d13d4571b6ffaa78a29c76b858bada2df1c8d438ae5f66481c3364de5cb6d55c",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_survivor_pulse_jump_p45_w4_seed42.json",
+      "game_id": "ext_crisp_c_survivor",
+      "level_id": "default",
+      "agent_id": "pulse_jump_p45_w4",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 13.0,
+      "frames_or_moves": 757,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:5ada53156ed38183a5b828c66c75e641a50f844d80ce21c0d14e8e10eabf19fe",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameSurvivor.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 41223,
+        "seed99_hash": "sha256:29c06e4fc5d39da409be3af4c8018813c5719728336a156645c4d90e472e330f",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 17
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_thunder_baseline_noop_seed42.json",
+      "game_id": "ext_crisp_c_thunder",
+      "level_id": "default",
+      "agent_id": "baseline_noop",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 174.0,
+      "frames_or_moves": 776,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:133c83c424ea8600ccc7ba15023427c2f39c474ce68e8e97720a7b99692617ce",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameThunder.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 71301,
+        "seed99_hash": "sha256:bae8e815d368170cf8d97363d8033361080e059ba064af41ad7aceddbacaa674",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_crisp_c_thunder_timed_turn_p150_ph20_seed42.json",
+      "game_id": "ext_crisp_c_thunder",
+      "level_id": "default",
+      "agent_id": "timed_turn_p150_ph20",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 284.0,
+      "frames_or_moves": 1594,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:5d0acf1e44918deaaa3a84409b948b5a324a38bb6e6590423ad369fc2265a8c6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:59Z",
+      "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameThunder.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+      "extra": {
+        "game_over": true,
+        "view": [
+          100,
+          100
+        ],
+        "draw_calls": 151072,
+        "seed99_hash": "sha256:1d850040161a9b7bf414744c7c6a5f23dfbd47ec111d22c6f8906705becf9137",
+        "seed99_distinct": true,
+        "max_frames": 1800
+      },
+      "action_count": 10
+    },
+    {
       "run_file": "submissions/runs/ext_iwanna_aiwana_level1_baseline.json",
       "game_id": "ext_iwanna_aiwana",
       "level_id": "level-1",
@@ -2289,6 +2637,82 @@
         ]
       },
       "action_count": 10800
+    },
+    {
+      "run_file": "submissions/runs/ext_js_pong_baseline_noop_seed42.json",
+      "game_id": "ext_js_pong",
+      "level_id": "single-player",
+      "agent_id": "noop_baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 1,
+      "frames_or_moves": 3126,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f6ba2ae8493bf81a951e23b701de47872d532c7af6172475bc43f8a34a03e549",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:04.545Z",
+      "notes": "Static paddle baseline over unmodified jakesgordon/javascript-pong in Node vm (seed=42, LCG, 60 Hz).",
+      "extra": {
+        "player1_score": 1,
+        "player2_score": 9,
+        "score_diff": -8,
+        "winner": 1,
+        "left_hits": 2,
+        "right_hits": 3,
+        "end_reason": "match_complete",
+        "playing": false,
+        "policy": "noop_static_paddle",
+        "upstream_repo": "https://github.com/jakesgordon/javascript-pong",
+        "upstream_license": "MIT",
+        "rng_algo": "lcg_1664525_1013904223",
+        "elapsed_sec": 0.056,
+        "throughput_ticks_per_sec": 55811.13,
+        "verified_double_run_hashes": [
+          "f6ba2ae8493bf81a951e23b701de47872d532c7af6172475bc43f8a34a03e549",
+          "f6ba2ae8493bf81a951e23b701de47872d532c7af6172475bc43f8a34a03e549"
+        ]
+      },
+      "action_count": 3126
+    },
+    {
+      "run_file": "submissions/runs/ext_js_pong_scripted_ball_tracking_seed42.json",
+      "game_id": "ext_js_pong",
+      "level_id": "single-player",
+      "agent_id": "scripted_ball_tracking",
+      "agent_tier": "agent",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 9,
+      "frames_or_moves": 20944,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:cbd072db7a8ad3cc3d7950fab87079939ebbcc9da65283f1a55166f81939d380",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:08:05.024Z",
+      "notes": "Scripted ball-tracking agent with wall-bounce intercept prediction over unmodified jakesgordon/javascript-pong in Node vm (seed=42, LCG, 60 Hz).",
+      "extra": {
+        "player1_score": 9,
+        "player2_score": 0,
+        "score_diff": 9,
+        "winner": 0,
+        "left_hits": 90,
+        "right_hits": 90,
+        "end_reason": "match_complete",
+        "playing": false,
+        "policy": "ball_y_intercept_tracking_paddle",
+        "upstream_repo": "https://github.com/jakesgordon/javascript-pong",
+        "upstream_license": "MIT",
+        "rng_algo": "lcg_1664525_1013904223",
+        "elapsed_sec": 0.3036,
+        "throughput_ticks_per_sec": 68984.95,
+        "verified_double_run_hashes": [
+          "cbd072db7a8ad3cc3d7950fab87079939ebbcc9da65283f1a55166f81939d380",
+          "cbd072db7a8ad3cc3d7950fab87079939ebbcc9da65283f1a55166f81939d380"
+        ]
+      },
+      "action_count": 20944
     },
     {
       "run_file": "submissions/runs/ext_js_snake_baseline_straight_seed42.json",
@@ -2581,6 +3005,84 @@
       "action_count": 240
     },
     {
+      "run_file": "submissions/runs/ext_radius_raid_baseline_noop_seed42.json",
+      "game_id": "ext_radius_raid",
+      "level_id": "arcade_endless",
+      "agent_id": "noop_baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 0,
+      "frames_or_moves": 1245,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:33a178ca60f023cb579e965672df78c067c4847a7eda4b6734fca9a947b52d17",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:04:18.157Z",
+      "notes": "No-op baseline over unmodified js13kGames/radius-raid in Node vm (seed=42, 32-bit LCG, virtual Date.now, manual rAF at 60 Hz).",
+      "extra": {
+        "end_reason": "death",
+        "kills": 0,
+        "level": 1,
+        "bullets_fired": 0,
+        "powerups_collected": 0,
+        "final_hero_life": -0.0125,
+        "final_hero_x": 800,
+        "final_hero_y": 600,
+        "enemies_alive": 39,
+        "policy": "noop",
+        "upstream_repo": "https://github.com/js13kGames/radius-raid",
+        "upstream_license": "MIT",
+        "rng_algo": "lcg_nr_32",
+        "elapsed_sec": 0.1102,
+        "throughput_ticks_per_sec": 11299.03,
+        "verified_double_run_hashes": [
+          "33a178ca60f023cb579e965672df78c067c4847a7eda4b6734fca9a947b52d17",
+          "33a178ca60f023cb579e965672df78c067c4847a7eda4b6734fca9a947b52d17"
+        ]
+      },
+      "action_count": 1245
+    },
+    {
+      "run_file": "submissions/runs/ext_radius_raid_scripted_aim_dodge_seed42.json",
+      "game_id": "ext_radius_raid",
+      "level_id": "arcade_endless",
+      "agent_id": "scripted_aim_dodge_agent",
+      "agent_tier": "scripted",
+      "rng_seed": 42,
+      "tick_rate_hz": 60,
+      "final_score": 570,
+      "frames_or_moves": 3600,
+      "metric_label": "score",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:04:19.202Z",
+      "notes": "Scripted aim/shoot/dodge agent over unmodified js13kGames/radius-raid in Node vm (seed=42, 32-bit LCG, virtual Date.now, manual rAF at 60 Hz).",
+      "extra": {
+        "end_reason": "max_ticks",
+        "kills": 69,
+        "level": 3,
+        "bullets_fired": 600,
+        "powerups_collected": 0,
+        "final_hero_life": 1,
+        "final_hero_x": 800,
+        "final_hero_y": 582.000046,
+        "enemies_alive": 4,
+        "policy": "nearest_enemy_lead_aim_repulsive_dodge",
+        "upstream_repo": "https://github.com/js13kGames/radius-raid",
+        "upstream_license": "MIT",
+        "rng_algo": "lcg_nr_32",
+        "elapsed_sec": 0.5091,
+        "throughput_ticks_per_sec": 7070.81,
+        "verified_double_run_hashes": [
+          "924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973",
+          "924d860cd5ce429f478bbd8905e97474c0d38a07742e398b662b4814dc5c8973"
+        ]
+      },
+      "action_count": 3600
+    },
+    {
       "run_file": "submissions/runs/ext_rhythm_game_cherry_byte_hard_perfect_autoplay.json",
       "game_id": "ext_rhythm_game",
       "level_id": "cherry-byte:hard",
@@ -2689,6 +3191,120 @@
         ]
       },
       "action_count": 454
+    },
+    {
+      "run_file": "submissions/runs/ext_ricochet_robot_default_baseline_sweep.json",
+      "game_id": "ext_ricochet_robot",
+      "level_id": "default-16x16-yellow-11-9",
+      "agent_id": "baseline-cyclic-sweep",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 16,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:04:00.836Z",
+      "notes": "Deterministic 16-move cyclic sweep baseline across blue/red/green/yellow on unmodified fabiottini/ricochet-robot default 16x16 board in Node vm.",
+      "extra": {
+        "upstream_repo": "fabiottini/ricochet-robot",
+        "upstream_url": "https://github.com/fabiottini/ricochet-robot",
+        "upstream_license": "MIT",
+        "solved": false,
+        "moves": 16,
+        "destination": {
+          "row": 11,
+          "col": 9,
+          "color": "yellow"
+        },
+        "final_robots": {
+          "blue": {
+            "row": 4,
+            "col": 0
+          },
+          "red": {
+            "row": 0,
+            "col": 4
+          },
+          "yellow": {
+            "row": 0,
+            "col": 0
+          },
+          "green": {
+            "row": 0,
+            "col": 5
+          }
+        },
+        "policy": "cyclic_sweep_4robots_dr_ul",
+        "run1_ms": 2.365,
+        "verified_double_run_hashes": [
+          "cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4",
+          "cad90786a70cc6053ee278b0aa1756a0c91b28c16fd5ce7eccdb04d81bbaadf4"
+        ],
+        "solver_expanded_nodes": 0
+      },
+      "action_count": 16
+    },
+    {
+      "run_file": "submissions/runs/ext_ricochet_robot_default_bfs_optimal.json",
+      "game_id": "ext_ricochet_robot",
+      "level_id": "default-16x16-yellow-11-9",
+      "agent_id": "bfs-optimal-solver",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 0,
+      "final_score": 1,
+      "frames_or_moves": 11,
+      "metric_label": "moves (lower is better; solved=1)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:04:00.948Z",
+      "notes": "Exact BFS shortest-move solution on unmodified fabiottini/ricochet-robot default 16x16 board (target yellow at 11,9; expanded 218283 nodes, visited 421795 canonical states in 106.545ms).",
+      "extra": {
+        "upstream_repo": "fabiottini/ricochet-robot",
+        "upstream_url": "https://github.com/fabiottini/ricochet-robot",
+        "upstream_license": "MIT",
+        "solved": true,
+        "moves": 11,
+        "destination": {
+          "row": 11,
+          "col": 9,
+          "color": "yellow"
+        },
+        "final_robots": {
+          "blue": {
+            "row": 0,
+            "col": 0
+          },
+          "red": {
+            "row": 0,
+            "col": 1
+          },
+          "yellow": {
+            "row": 11,
+            "col": 9
+          },
+          "green": {
+            "row": 0,
+            "col": 3
+          }
+        },
+        "policy": "bfs_optimal_helper_symmetry",
+        "run1_ms": 1.508,
+        "verified_double_run_hashes": [
+          "8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+          "8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580"
+        ],
+        "solver_expanded_nodes": 218283,
+        "solver_visited_states": 421795,
+        "solver_elapsed_ms": 106.545,
+        "upstream_optimal_ref_moves": 11,
+        "upstream_optimal_ref_solved": false
+      },
+      "action_count": 11
     },
     {
       "run_file": "submissions/runs/ext_tania_sokoban_level1_baseline_cyclic.json",
@@ -7590,6 +8206,74 @@
       "action_count": 60
     },
     {
+      "run_file": "submissions/runs/ext_tatham_b4_api_bridges.json",
+      "game_id": "tatham-bridges",
+      "level_id": "default-7x7m2-seed42",
+      "agent_id": "tatham_native_c_api_solver:bridges",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 67,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1c83f3da7da4359d7cc4b67cb8ae886c4e6c1b9b811927f756cfc2d9d581cf8f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:47Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "bridges",
+        "driver": "headless_solve.c",
+        "params": "7x7m2",
+        "generated_game_id": "7x7m2:2a1a1a3a3a4a2c1e2e4a3k3b5b4",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "d5e323df60977fa74c27a30bae84697d0b8a3d4b6393f89875c15bca6eb9c2d4",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "27bed6c87cafc8b4508394c78aaaf0209a6961d133513d63c3cd1833d47d2fd5",
+        "run1_time_ms": 365.34,
+        "run2_time_ms": 3.14,
+        "binary_bytes": 75184
+      },
+      "action_count": 67
+    },
+    {
+      "run_file": "submissions/runs/ext_tatham_b4_api_dominosa.json",
+      "game_id": "tatham-dominosa",
+      "level_id": "default-6-seed42",
+      "agent_id": "tatham_native_c_api_solver:dominosa",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 29,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d34891e30e2722dc9f20b98f7cb41fb5802e12d5d3f2c78f19dfa6282aa94d2e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:47Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "dominosa",
+        "driver": "headless_solve.c",
+        "params": "6",
+        "generated_game_id": "6:01635200312645152233134215134440436154066361002522604556",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "fd76558bd5c183299616b4b16600260d9afd68b4504bd8ded109a6817699f38f",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "f9aac1ebc580880f4fd873e556dc5368f48b429021c027d504f5f042f6809be3",
+        "run1_time_ms": 393.98,
+        "run2_time_ms": 4.26,
+        "binary_bytes": 56976
+      },
+      "action_count": 29
+    },
+    {
       "run_file": "submissions/runs/ext_tatham_b2_filling.json",
       "game_id": "tatham-filling",
       "level_id": "default-13x9-seed42",
@@ -7886,6 +8570,74 @@
       "action_count": 1
     },
     {
+      "run_file": "submissions/runs/ext_tatham_b4_api_range.json",
+      "game_id": "tatham-range",
+      "level_id": "default-9x6-seed42",
+      "agent_id": "tatham_native_c_api_solver:range",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 81,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:7d2f12ab90d3b17e21d0b8eb4b75fed0b7429474264d52fee71b330a6f8c9cd7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:48Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "range",
+        "driver": "headless_solve.c",
+        "params": "9x6",
+        "generated_game_id": "9x6:b5e3_10_14a13c13e7h9e11c7a6_4_5e3b",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "f10ed7963526979b36ac3a51e22410c2c6b424c97866ec3c88e7d0ea5dde7d89",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "184d04fce70dfdbf77f84746b6629d4bf11814d7171355ec54d38bf1cc96f89c",
+        "run1_time_ms": 421.6,
+        "run2_time_ms": 3.74,
+        "binary_bytes": 74424
+      },
+      "action_count": 81
+    },
+    {
+      "run_file": "submissions/runs/ext_tatham_b4_api_rect.json",
+      "game_id": "tatham-rect",
+      "level_id": "default-7x7-seed42",
+      "agent_id": "tatham_native_c_api_solver:rect",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 1,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:b68bc8398ee470c40bc8e25fb7f6f68e7ad7d397c0a0ca39e06a8710a160f460",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:48Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "rect",
+        "driver": "headless_solve.c",
+        "params": "7x7",
+        "generated_game_id": "7x7:a2b3h4a2a6_4_4a3a5e2e3a2b3f6a",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "5e3482bb8b4ec5d3ffe3145ceab89fb10f2169d78fae914906eff784fe940ec7",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "249c9f6970353ed59558c4389200fd410c63ae717dcedd0d5532c9b7321a4981",
+        "run1_time_ms": 360.53,
+        "run2_time_ms": 3.49,
+        "binary_bytes": 73256
+      },
+      "action_count": 1
+    },
+    {
       "run_file": "submissions/runs/ext_tatham_b3_signpost.json",
       "game_id": "tatham-signpost",
       "level_id": "default-4x4-seed42",
@@ -8104,6 +8856,74 @@
         "solver_run2_time_ms": 2.27,
         "gen_binary_bytes": 92536,
         "solver_binary_bytes": 93040
+      },
+      "action_count": 1
+    },
+    {
+      "run_file": "submissions/runs/ext_tatham_b4_api_tracks.json",
+      "game_id": "tatham-tracks",
+      "level_id": "default-8x8-seed42",
+      "agent_id": "tatham_native_c_api_solver:tracks",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 308,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:375f78bf4691fea4b71b5dea0bc91fca3267205f3beb780bbf6208bf51143f18",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:48Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "tracks",
+        "driver": "headless_solve.c",
+        "params": "8x8",
+        "generated_game_id": "8x8:x6z3i9b,2,3,6,6,2,S3,2,2,2,2,4,S3,2,5,5,3",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "62a74c93a4ff1cba8981b824bbdf204fd53c54055e2ba4a07f77838143a3f1e5",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "acc8ce3aed455237ddec9727a2944b949a14da7cbf85841715a1cfaecf3a3c47",
+        "run1_time_ms": 358.82,
+        "run2_time_ms": 5.0,
+        "binary_bytes": 91392
+      },
+      "action_count": 308
+    },
+    {
+      "run_file": "submissions/runs/ext_tatham_b4_api_undead.json",
+      "game_id": "tatham-undead",
+      "level_id": "default-4x4-seed42",
+      "agent_id": "tatham_native_c_api_solver:undead",
+      "agent_tier": "solver",
+      "rng_seed": 42,
+      "tick_rate_hz": 0.0,
+      "final_score": 1.0,
+      "frames_or_moves": 1,
+      "metric_label": "solved (1=verified)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:bbe90bc9f28fe496506f1d313319a78d19663af7545ad12ab7a54c7210545967",
+      "verified_double_run": true,
+      "verified_at": "2026-12-25T09:07:49Z",
+      "notes": "Native C headless API build of ghewgill/puzzles (01c3e382) with clang -O2 + headless_solve.c + nullfe.c (no upstream STANDALONE_SOLVER CLI); seed=42 double-run SHA-256 verified with status_solved=+1.",
+      "extra": {
+        "upstream_repo": "https://github.com/ghewgill/puzzles",
+        "upstream_license": "MIT",
+        "puzzle": "undead",
+        "driver": "headless_solve.c",
+        "params": "4x4",
+        "generated_game_id": "4x4:4,5,3,cLLhLaL,0,3,3,0,0,4,2,4,2,3,1,2,1,2,1,2",
+        "status_orig": 0,
+        "status_solved": 1,
+        "stdout_sha256": "dc5afe81a11f056d657cf078c9de0264428764417faddf30a033aa31735c799f",
+        "alt_seed": 99,
+        "alt_seed_stdout_sha256": "68c8d0761bcf210809163ff3a6e5b879dcb9975ead8ed784a38db76a8e536640",
+        "run1_time_ms": 351.96,
+        "run2_time_ms": 4.82,
+        "binary_bytes": 73040
       },
       "action_count": 1
     },

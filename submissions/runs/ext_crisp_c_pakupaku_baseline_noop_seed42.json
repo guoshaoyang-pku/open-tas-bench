@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_pakupaku",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 10.0,
+  "frames_or_moves": 52,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3399a891bcba218b148617ec37d013c1ab579fd1003e2e9cf34d756b36e0078b",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:08:59Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter (src/games/gamePakuPaku.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      50
+    ],
+    "draw_calls": 1295,
+    "seed99_hash": "sha256:f30217a329a7148e8d933ebe91773e4a3319dceceed9025773a204f681156da6",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

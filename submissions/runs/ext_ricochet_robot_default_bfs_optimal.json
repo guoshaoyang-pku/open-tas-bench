@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_ricochet_robot",
+  "commit_sha": "345679d179020e06381f28c9a86580777d7656de",
+  "level_id": "default-16x16-yellow-11-9",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    "yellow:D",
+    "green:R",
+    "yellow:U",
+    "yellow:R",
+    "yellow:U",
+    "yellow:R",
+    "yellow:D",
+    "yellow:L",
+    "yellow:D",
+    "yellow:L",
+    "yellow:D"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 11,
+  "metric_label": "moves (lower is better; solved=1)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+  "agent_id": "bfs-optimal-solver",
+  "verified_at": "2026-12-25T09:04:00.948Z",
+  "verified_double_run": true,
+  "notes": "Exact BFS shortest-move solution on unmodified fabiottini/ricochet-robot default 16x16 board (target yellow at 11,9; expanded 218283 nodes, visited 421795 canonical states in 106.545ms).",
+  "extra": {
+    "upstream_repo": "fabiottini/ricochet-robot",
+    "upstream_url": "https://github.com/fabiottini/ricochet-robot",
+    "upstream_license": "MIT",
+    "solved": true,
+    "moves": 11,
+    "destination": {
+      "row": 11,
+      "col": 9,
+      "color": "yellow"
+    },
+    "final_robots": {
+      "blue": {
+        "row": 0,
+        "col": 0
+      },
+      "red": {
+        "row": 0,
+        "col": 1
+      },
+      "yellow": {
+        "row": 11,
+        "col": 9
+      },
+      "green": {
+        "row": 0,
+        "col": 3
+      }
+    },
+    "policy": "bfs_optimal_helper_symmetry",
+    "run1_ms": 1.508,
+    "verified_double_run_hashes": [
+      "8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580",
+      "8cb3a2c8892511737c183ee22a0a935754aad7d5b6f9a25159011eb543d0a580"
+    ],
+    "solver_expanded_nodes": 218283,
+    "solver_visited_states": 421795,
+    "solver_elapsed_ms": 106.545,
+    "upstream_optimal_ref_moves": 11,
+    "upstream_optimal_ref_solved": false
+  }
+}

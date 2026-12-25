@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_balltour",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 895,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c30bf14e09ab0f259f6ce099766c986526df71231efcbedeb9f87b7ec9a8db66",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:08:59Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameBallTour.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 11365,
+    "seed99_hash": "sha256:a8c88486ed456729652a1bdd6cff57f3cf4c53dae632fb3662e84f6fcaa95ae6",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}

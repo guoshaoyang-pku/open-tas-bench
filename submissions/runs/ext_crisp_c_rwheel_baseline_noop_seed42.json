@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_crisp_c_rwheel",
+  "commit_sha": "7c318dc87f1f6fb8cc03449613d8fdba73b380e9",
+  "level_id": "default",
+  "rng_seed": 42,
+  "tick_rate_hz": 60,
+  "actions": [],
+  "final_score": 0.0,
+  "frames_or_moves": 48,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7526eef2e1c3c5e7385888526d780e56dfab2cb9065f5ecb81c06791c2f0e9a4",
+  "agent_id": "baseline_noop",
+  "verified_at": "2026-12-25T09:08:59Z",
+  "verified_double_run": true,
+  "notes": "crisp-game-lib-portable headless native C adapter (src/games/gameRWheel.c); actions are RLE [start_frame, duration, mask] (a=0x01,b=0x02,down=0x04,up=0x08,right=0x10,left=0x20).",
+  "extra": {
+    "game_over": true,
+    "view": [
+      100,
+      100
+    ],
+    "draw_calls": 5309,
+    "seed99_hash": "sha256:24801779437321f662c18a36e257656d92e34d7a684a03b0dcc0d57d32ee6d06",
+    "seed99_distinct": true,
+    "max_frames": 1800
+  }
+}
