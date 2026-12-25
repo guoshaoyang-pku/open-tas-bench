@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_towerclaudefence",
+  "commit_sha": "c023de1196ed0670d6b1b1b92bf42c91eb8d3848",
+  "level_id": "dust_ridge_outpost_brutal",
+  "rng_seed": "dust-ridge-outpost:brutal",
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "cmd": {
+        "type": "build",
+        "defId": "picket",
+        "col": 17,
+        "row": 4
+      }
+    },
+    {
+      "t": 15,
+      "cmd": {
+        "type": "build",
+        "defId": "thumper",
+        "col": 16,
+        "row": 4
+      }
+    },
+    {
+      "t": 30,
+      "cmd": {
+        "type": "build",
+        "defId": "picket",
+        "col": 6,
+        "row": 8
+      }
+    },
+    {
+      "t": 45,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 5,
+        "row": 4
+      }
+    },
+    {
+      "t": 60,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 3585,
+      "cmd": {
+        "type": "build",
+        "defId": "longshot",
+        "col": 15,
+        "row": 4
+      }
+    },
+    {
+      "t": 8670,
+      "cmd": {
+        "type": "build",
+        "defId": "stasis",
+        "col": 6,
+        "row": 4
+      }
+    },
+    {
+      "t": 8940,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 1
+      }
+    },
+    {
+      "t": 18435,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 7,
+        "row": 8
+      }
+    },
+    {
+      "t": 19695,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 2
+      }
+    },
+    {
+      "t": 24255,
+      "cmd": {
+        "type": "build",
+        "defId": "thumper",
+        "col": 7,
+        "row": 4
+      }
+    }
+  ],
+  "final_score": 18073,
+  "frames_or_moves": 27035,
+  "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + cash + max(0,60000-ticks) + early_bonus*2",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1d7cc09e693943cfc703d8126455096b965281bcad331d90ef846e90ec60ca31",
+  "actions_sha256": "sha256:b24933f849c63560008d7b13342314ed94e84eb3565a819aebf6e3baaf90f27e",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-25T19:19:16.571Z",
+  "verified_double_run": true,
+  "notes": "Baseline greedy fixed-order build cycle on highest path coverage; no powers, no early wave calls.",
+  "extra": {
+    "repo_url": "https://github.com/petsto/towerclaudefence",
+    "license": "MIT",
+    "map_id": "dust-ridge-outpost",
+    "map_size": "24x16",
+    "paths": 1,
+    "difficulty_id": "brutal",
+    "fixed_dt": 0.016666666666666666,
+    "rng_calls": 0,
+    "cleared": false,
+    "status": "defeat",
+    "wave_reached": 9,
+    "wave_count": 15,
+    "lives": 0,
+    "start_lives": 10,
+    "leaks": 8,
+    "leak_lives": 10,
+    "cash": 73,
+    "sim_seconds": 450.583333,
+    "kills": 117,
+    "total_damage": 16701.71,
+    "early_call_bonus_total": 0,
+    "towers_built": 8,
+    "towers_final": 8,
+    "upgrades_done": 2,
+    "powers_used": 0,
+    "waves_called": 1,
+    "action_count": 11,
+    "rejected_commands": 0,
+    "solver": "baseline_greedy",
+    "search_evals": 1,
+    "search_ms": 385
+  }
+}

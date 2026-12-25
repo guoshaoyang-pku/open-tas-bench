@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_towerclaudefence",
+  "commit_sha": "c023de1196ed0670d6b1b1b92bf42c91eb8d3848",
+  "level_id": "cinder_forge_normal",
+  "rng_seed": "cinder-forge:normal",
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "t": 0,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 17,
+        "row": 8
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 17,
+        "row": 9
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 16,
+        "row": 8
+      }
+    },
+    {
+      "t": 0,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 20,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 18,
+        "row": 8
+      }
+    },
+    {
+      "t": 800,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 980,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 16,
+        "row": 9
+      }
+    },
+    {
+      "t": 1600,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 1700,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 18,
+        "row": 9
+      }
+    },
+    {
+      "t": 1800,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 19,
+        "row": 8
+      }
+    },
+    {
+      "t": 2460,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 3040,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 11,
+        "row": 9
+      }
+    },
+    {
+      "t": 3220,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 3600,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 8
+      }
+    },
+    {
+      "t": 4120,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 13,
+        "row": 9
+      }
+    },
+    {
+      "t": 4200,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 5000,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 13,
+        "row": 10
+      }
+    },
+    {
+      "t": 5140,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 5400,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 8
+      }
+    },
+    {
+      "t": 5520,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 11,
+        "row": 8
+      }
+    },
+    {
+      "t": 5720,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 7120,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 17,
+        "row": 5
+      }
+    },
+    {
+      "t": 7180,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 7200,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 8
+      }
+    },
+    {
+      "t": 7280,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 14,
+        "row": 9
+      }
+    },
+    {
+      "t": 7920,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 16,
+        "row": 5
+      }
+    },
+    {
+      "t": 8320,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 8340,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 1
+      }
+    },
+    {
+      "t": 9000,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 8
+      }
+    },
+    {
+      "t": 9000,
+      "cmd": {
+        "type": "usePower",
+        "power": "lance_strike",
+        "col": 9,
+        "row": 4
+      }
+    },
+    {
+      "t": 9340,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 2
+      }
+    },
+    {
+      "t": 9480,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 10100,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 14,
+        "row": 10
+      }
+    },
+    {
+      "t": 10100,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 11,
+        "row": 5
+      }
+    },
+    {
+      "t": 10140,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 20,
+        "row": 7
+      }
+    },
+    {
+      "t": 10520,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 10800,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 7
+      }
+    },
+    {
+      "t": 11080,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 18,
+        "row": 5
+      }
+    },
+    {
+      "t": 11280,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 10,
+        "row": 5
+      }
+    },
+    {
+      "t": 11340,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 11920,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 11940,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 20,
+        "row": 6
+      }
+    },
+    {
+      "t": 12600,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 7
+      }
+    },
+    {
+      "t": 13380,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 1
+      }
+    },
+    {
+      "t": 13480,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 13500,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 2
+      }
+    },
+    {
+      "t": 14400,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 15,
+        "row": 7
+      }
+    },
+    {
+      "t": 14440,
+      "cmd": {
+        "type": "build",
+        "defId": "arc_coil",
+        "col": 10,
+        "row": 8
+      }
+    },
+    {
+      "t": 14660,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 10,
+        "row": 9
+      }
+    },
+    {
+      "t": 15000,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 15020,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 11,
+        "row": 4
+      }
+    },
+    {
+      "t": 15680,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 17,
+        "row": 4
+      }
+    },
+    {
+      "t": 15820,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 16200,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 14,
+        "row": 7
+      }
+    },
+    {
+      "t": 17000,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 21,
+        "row": 7
+      }
+    },
+    {
+      "t": 17360,
+      "cmd": {
+        "type": "build",
+        "defId": "breacher",
+        "col": 10,
+        "row": 4
+      }
+    },
+    {
+      "t": 17360,
+      "cmd": {
+        "type": "callWave"
+      }
+    },
+    {
+      "t": 17420,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 7
+      }
+    },
+    {
+      "t": 18000,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 14,
+        "row": 7
+      }
+    },
+    {
+      "t": 18000,
+      "cmd": {
+        "type": "usePower",
+        "power": "lance_strike",
+        "col": 3,
+        "row": 1
+      }
+    },
+    {
+      "t": 18680,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 7
+      }
+    },
+    {
+      "t": 18700,
+      "cmd": {
+        "type": "upgrade",
+        "towerId": 8
+      }
+    },
+    {
+      "t": 19800,
+      "cmd": {
+        "type": "usePower",
+        "power": "tremor_mines",
+        "col": 14,
+        "row": 7
+      }
+    }
+  ],
+  "final_score": 292250,
+  "frames_or_moves": 20554,
+  "metric_label": "Composite score: cleared(+100k) + zero_leaks(+50k) + lives*5k + cash + max(0,60000-ticks) + early_bonus*2",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:236519a0c07f925f5606671693433140448815e89fcbcaf5e13b50a88d941676",
+  "actions_sha256": "sha256:5647d91cdf1b745f62ae48bd7fa03603e1c6ea2a6d49a445dac29f0f3e43b996",
+  "agent_id": "tas_threat_earlycall",
+  "verified_at": "2026-12-25T19:20:18.659Z",
+  "verified_double_run": true,
+  "notes": "TAS-optimized threat-model tower placement/upgrade/targeting/power/early-call search (refine_settle_0.95, 32 evals).",
+  "extra": {
+    "repo_url": "https://github.com/petsto/towerclaudefence",
+    "license": "MIT",
+    "map_id": "cinder-forge",
+    "map_size": "22x14",
+    "paths": 2,
+    "difficulty_id": "normal",
+    "fixed_dt": 0.016666666666666666,
+    "rng_calls": 0,
+    "cleared": true,
+    "status": "victory",
+    "wave_reached": 18,
+    "wave_count": 18,
+    "lives": 20,
+    "start_lives": 20,
+    "leaks": 0,
+    "leak_lives": 0,
+    "cash": 764,
+    "sim_seconds": 342.566667,
+    "kills": 294,
+    "total_damage": 85232.95,
+    "early_call_bonus_total": 1020,
+    "towers_built": 25,
+    "towers_final": 25,
+    "upgrades_done": 7,
+    "powers_used": 13,
+    "waves_called": 18,
+    "action_count": 63,
+    "rejected_commands": 0,
+    "solver": "tas_threat_earlycall",
+    "best_config": {
+      "label": "refine_settle_0.95",
+      "margin": 2.2,
+      "settle": 0.95,
+      "slowValue": 20,
+      "bossDistraction": 0.35,
+      "horizon": 4,
+      "upgradeBias": 1,
+      "stepEvery": 20,
+      "usePowers": true,
+      "earlyCallMaxEnemies": 4,
+      "earlyCallWhenNoBoss": false
+    },
+    "search_evals": 32,
+    "search_ms": 26948
+  }
+}

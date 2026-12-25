@@ -1,0 +1,11 @@
+export const SELL_REFUND = 0.7;
+export const UNDO_REFUND = 1;
+export const WAVE_CLEAR_BASE = 30;
+export const WAVE_CLEAR_PER_WAVE = 6;
+export const BOSS_WAVE_CLEAR_MULT = 2;
+export const WAVE_COUNTDOWN = 15;
+export const WAVE_MAX_HOLD = 40;
+export const EARLY_CALL_PER_SECOND = 4;
+export const EARLY_CALL_MAX = 60;
+export const MID_BOSS_HP_MULT = 0.55;
+export const MID_BOSS_BOUNTY = 200;

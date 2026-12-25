@@ -1,0 +1,1472 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_asteroid_fleet",
+  "commit_sha": "f3716470",
+  "level_id": "frontier_12m_seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 10,
+  "actions": [
+    {
+      "t": 10,
+      "o": {
+        "type": "setStance",
+        "scope": "fleet",
+        "patch": {
+          "mining": "greedy"
+        }
+      }
+    },
+    {
+      "t": 10,
+      "o": {
+        "type": "setPower",
+        "mode": "income"
+      }
+    },
+    {
+      "t": 10,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 10,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 280,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 350,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "setLoadout",
+        "cls": "drone",
+        "modules": [
+          "laser"
+        ]
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "applyLoadout",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "setLoadout",
+        "cls": "barge",
+        "modules": [
+          "compressor",
+          "tractor"
+        ]
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "applyLoadout",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "setLoadout",
+        "cls": "hauler",
+        "modules": [
+          "tractor"
+        ]
+      }
+    },
+    {
+      "t": 390,
+      "o": {
+        "type": "applyLoadout",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 430,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 450,
+      "o": {
+        "type": "buyShip",
+        "cls": "scout"
+      }
+    },
+    {
+      "t": 490,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 500,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 510,
+      "o": {
+        "type": "warp",
+        "systemId": 1
+      }
+    },
+    {
+      "t": 670,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 670,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 770,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 780,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 830,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 860,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 890,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 900,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 970,
+      "o": {
+        "type": "warp",
+        "systemId": 2
+      }
+    },
+    {
+      "t": 1130,
+      "o": {
+        "type": "setLoadout",
+        "cls": "fighter",
+        "modules": [
+          "laser",
+          "shield"
+        ]
+      }
+    },
+    {
+      "t": 1130,
+      "o": {
+        "type": "applyLoadout",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 1130,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 1220,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 1240,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 1260,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 1290,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 1320,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 1350,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 1370,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 1420,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 1460,
+      "o": {
+        "type": "buyHangar",
+        "hangarType": "launch"
+      }
+    },
+    {
+      "t": 1470,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 1480,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 1490,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 1500,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1500,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1500,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 1510,
+      "o": {
+        "type": "warp",
+        "systemId": 4
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buyShip",
+        "cls": "repair"
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1670,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 1750,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1750,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 1760,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1770,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1780,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 1810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 1830,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 1980,
+      "o": {
+        "type": "warp",
+        "systemId": 5
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyHangar",
+        "hangarType": "cargo"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 2140,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2150,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2150,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 2150,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2150,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2220,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2240,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2250,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 2330,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 2450,
+      "o": {
+        "type": "warp",
+        "systemId": 6
+      }
+    },
+    {
+      "t": 2610,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 2610,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 2690,
+      "o": {
+        "type": "buyHangar",
+        "hangarType": "launch"
+      }
+    },
+    {
+      "t": 2690,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2690,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2700,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2700,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2700,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2700,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2710,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2710,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2710,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 2710,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2710,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2720,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2720,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2720,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2730,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2730,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2740,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 2740,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 2750,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 2750,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2750,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2760,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 2770,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 2770,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 2770,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2770,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2780,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2790,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 2800,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 2810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 2810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 2840,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 2860,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 2880,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 2880,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 2880,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2880,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2880,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2890,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 2900,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 2910,
+      "o": {
+        "type": "warp",
+        "systemId": 8
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 3070,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 3160,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3180,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 3230,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 3300,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3300,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3300,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3340,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 3360,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3370,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3370,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3440,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3440,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3440,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3470,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 3500,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3500,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3510,
+      "o": {
+        "type": "warp",
+        "systemId": 6
+      }
+    },
+    {
+      "t": 3670,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 3670,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 3670,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3670,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 3730,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 3810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 3820,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 3820,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 3820,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 3820,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3820,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3830,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3830,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 3940,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 4160,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 4160,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 4360,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 4380,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 4410,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 4420,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 4440,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 4470,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 4590,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 4810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    },
+    {
+      "t": 5040,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 5050,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 5060,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 5
+      }
+    },
+    {
+      "t": 5180,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 5260,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 5330,
+      "o": {
+        "type": "upgradeRefinery"
+      }
+    },
+    {
+      "t": 5370,
+      "o": {
+        "type": "buyShip",
+        "cls": "hauler"
+      }
+    },
+    {
+      "t": 5690,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 5720,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 5740,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 5800,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 6050,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 1
+      }
+    },
+    {
+      "t": 6420,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 2
+      }
+    },
+    {
+      "t": 6490,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 6690,
+      "o": {
+        "type": "buyShip",
+        "cls": "barge"
+      }
+    },
+    {
+      "t": 6810,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 3
+      }
+    },
+    {
+      "t": 6810,
+      "o": {
+        "type": "buyShip",
+        "cls": "fighter"
+      }
+    },
+    {
+      "t": 6810,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 6820,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 6820,
+      "o": {
+        "type": "buyShip",
+        "cls": "drone"
+      }
+    },
+    {
+      "t": 7160,
+      "o": {
+        "type": "buySlot",
+        "hangarId": 4
+      }
+    }
+  ],
+  "final_score": 1317220.83,
+  "frames_or_moves": 7200,
+  "metric_label": "Ore Value Delivered (credits eq.)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:96917f87b71153d5535344d24b75dc491617d086aad7944243a368278033f859",
+  "agent_id": "tas_fleet_opt_v1",
+  "verified_at": "2026-12-25T19:19:39.712Z",
+  "verified_double_run": true,
+  "notes": "Headless TAS-optimized fleet/mining/economy/module/warp order schedule driving unmodified src/sim/.",
+  "extra": {
+    "tick": 7200,
+    "system_id": 6,
+    "tier": 3,
+    "furthest_tier": 3,
+    "credits": 16174.03,
+    "credits_earned": 1197324.03,
+    "ore_value_delivered": 1317220.83,
+    "income_avg": 2817.59,
+    "rp_500k": 3,
+    "ships_total": 63,
+    "ship_counts": {
+      "drone": 43,
+      "barge": 5,
+      "hauler": 5,
+      "fighter": 8,
+      "scout": 1,
+      "repair": 1,
+      "harvester": 0
+    },
+    "ships_lost": 38,
+    "hangars": 5,
+    "slots": 94,
+    "refinery": 7,
+    "energy": 994.26,
+    "ore_buffered": 1831,
+    "hull": 2000,
+    "jumps_count": 7,
+    "tiers_reached": {
+      "1": 0,
+      "2": 112.1,
+      "3": 260.1
+    },
+    "actions_sha256": "sha256:1081471a933a3a5307b0a50ddd39dbe18a62e8cc7a495e6ddf327ddb10251cd9",
+    "orders_issued": 194,
+    "completed_horizon": true,
+    "horizon_ticks": 7200,
+    "upstream_repo": "https://github.com/deadronos/asteroid-fleet",
+    "upstream_license": "MIT",
+    "action_encoding": "Sparse legal UI order events: [{t: tick, o: Order}]",
+    "solver_version": "tas_fleet_opt_v1",
+    "search_elapsed_sec": 94.53,
+    "candidates_evaluated": 260,
+    "best_params": {
+      "actInterval": 10,
+      "miningStance": "greedy",
+      "underFire": "retreatHull",
+      "powerMode": "income",
+      "useModules": true,
+      "moduleMinCredits": 180,
+      "moduleMinShips": 8,
+      "droneModule": "laser",
+      "bargeModule": "compressor",
+      "bargeModule2": "tractor",
+      "haulerModule": "tractor",
+      "fighterModule": "laser",
+      "fighterModule2": "shield",
+      "minDrones": 6,
+      "dronesPerBarge": 8,
+      "bargeOffset": 2,
+      "minHaulers": 1,
+      "haulersPerBarge": 1,
+      "scouts": 1,
+      "minFighters": 2,
+      "fighterShare": 0.2,
+      "repairs": 1,
+      "harvesters": 0,
+      "warpBase": 6,
+      "warpPerDist": 4,
+      "maxDistance": 6,
+      "calmBeforeWarp": 30,
+      "waitForNoWave": true,
+      "arrivalReserve": 400,
+      "retreatShare": 0.35,
+      "lossWindow": 120,
+      "refineryOreGate": 100,
+      "checkRefineryLimit": true,
+      "maxRefinery": 8,
+      "buysPerPass": 10,
+      "hangarPattern": [
+        "launch",
+        "cargo"
+      ]
+    }
+  }
+}
