@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-1",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": 0,
+      "power": 0.58640621
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 1,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7360a9836a0cd41727808685f68ee55c1357db2ab1c3cf68d4b4e2169cff6a38",
+  "agent_id": "tas_search_v2",
+  "verified_at": "2026-12-25T21:49:05.551Z",
+  "verified_double_run": true,
+  "notes": "v2 continuous-input fewest-ticks + cleanest-cup-entry TAS search (7200x100 grid + 24-basin local refinement) on Straight Through Cache (par 2).",
+  "extra": {
+    "hole_index": 0,
+    "hole_name": "Straight Through Cache",
+    "par": 2,
+    "pickup_limit": 7,
+    "sunk": true,
+    "picked_up": false,
+    "penalty_strokes": 0,
+    "score_to_par": -1,
+    "score_label": "Ace",
+    "total_keyframes": 46,
+    "total_duration_ms": 1483,
+    "actions_sha256": "sha256:6e8f827a4e016ce5f8d22be23f579094225f417c51edfef3e884f95a362b962d",
+    "final_dist_to_cup": 0,
+    "entry_tick": 89,
+    "cup_entry_speed": 248.98,
+    "cup_entry_dist": 17.99,
+    "bounces": 0,
+    "sand_steps": 15,
+    "rough_steps": 0,
+    "aces_found_in_grid": 1772,
+    "search_evaluations": 738816,
+    "search_elapsed_ms": 721
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-course",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": 0,
+      "power": 0.58640621
+    },
+    {
+      "angle": 0.38299171,
+      "power": 0.99382266
+    },
+    {
+      "angle": -0.18762289,
+      "power": 0.45
+    },
+    {
+      "angle": 1.08525391,
+      "power": 0.64098437
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3",
+  "agent_id": "tas_search_v2",
+  "verified_at": "2026-12-25T21:49:11.977Z",
+  "verified_double_run": true,
+  "notes": "Full 3-hole Durable Links course v2 TAS optimal shots (fewest strokes, fewest ticks, cleanest cup entry).",
+  "extra": {
+    "course_id": "edge-links",
+    "course_name": "Durable Links",
+    "hole_pars": [
+      2,
+      3,
+      4
+    ],
+    "total_par": 9,
+    "strokes_by_hole": [
+      1,
+      1,
+      2
+    ],
+    "all_sunk": true,
+    "penalty_strokes": 0,
+    "score_to_par": -5,
+    "total_ticks": 403,
+    "total_keyframes": 207,
+    "total_duration_ms": 6754,
+    "actions_sha256": "sha256:bc9c533e3bc0e7d00e7b6c96298d01dd99397360699d2721d8c8602910571dd8"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-3",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": -0.18762289,
+      "power": 0.45
+    },
+    {
+      "angle": 1.08525391,
+      "power": 0.64098437
+    }
+  ],
+  "final_score": 2,
+  "frames_or_moves": 2,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:d8a3bf7d383445281dc334535cead92eda2c5b73ffb6d20d3214873435ff51a9",
+  "agent_id": "tas_search_v2",
+  "verified_at": "2026-12-25T21:49:11.975Z",
+  "verified_double_run": true,
+  "notes": "v2 deep 14400x200 + 5-basin Ace search (closest capture-speed pass 125.65px, closest any-speed pass 125.65px) found no Ace; 2-stroke beam+refinement optimized fewest total ticks.",
+  "extra": {
+    "hole_index": 2,
+    "hole_name": "Workers Bunker Run",
+    "par": 4,
+    "pickup_limit": 9,
+    "sunk": true,
+    "picked_up": false,
+    "penalty_strokes": 0,
+    "score_to_par": -2,
+    "score_label": "Eagle",
+    "total_keyframes": 78,
+    "total_duration_ms": 2554,
+    "actions_sha256": "sha256:064d6e403f022feb3705b147401192ac15044f819c3f2fc22ec183dc0c82e413",
+    "final_dist_to_cup": 0,
+    "total_ticks": 151,
+    "shot1_ticks": 71,
+    "shot2_ticks": 80,
+    "cup_entry_speed": 256.61,
+    "cup_entry_dist": 17.985,
+    "bounces_by_shot": [
+      1,
+      2
+    ],
+    "sand_steps_by_shot": [
+      38,
+      3
+    ],
+    "rough_steps_by_shot": [
+      0,
+      0
+    ],
+    "ace_search_grid": "14400x200",
+    "ace_min_pass_dist_cap_speed": 125.652,
+    "ace_min_pass_dist_any_speed": 125.652,
+    "ace_min_final_dist": 125.652,
+    "ace_best_near_miss": {
+      "angle": -1.09158707,
+      "power": 1,
+      "dCap": 125.652,
+      "dAny": 125.652,
+      "passSp": 10.41,
+      "bounces": 2,
+      "sand": 18
+    },
+    "search_evaluations": 11039349,
+    "search_elapsed_ms": 5907
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "course_id": "edge-links",
+  "course_name": "Durable Links",
+  "holes": [
+    {
+      "level_id": "edge-links-1",
+      "file": "ext_js_golf_2d_demo_edge-links-1_tas_v2.json",
+      "strokes": 1,
+      "sunk": true,
+      "score_label": "Ace",
+      "entry_tick": 89,
+      "keyframes": 46,
+      "duration_ms": 1483,
+      "cup_entry_speed": 248.98,
+      "cup_entry_dist": 17.99,
+      "bounces": 0,
+      "sand_steps": 15,
+      "rough_steps": 0,
+      "actions": [
+        {
+          "angle": 0,
+          "power": 0.58640621
+        }
+      ],
+      "actions_sha256": "sha256:6e8f827a4e016ce5f8d22be23f579094225f417c51edfef3e884f95a362b962d",
+      "determinism_hash": "sha256:7360a9836a0cd41727808685f68ee55c1357db2ab1c3cf68d4b4e2169cff6a38",
+      "search_evaluations": 738816,
+      "search_elapsed_ms": 721
+    },
+    {
+      "level_id": "edge-links-2",
+      "file": "ext_js_golf_2d_demo_edge-links-2_tas_v2.json",
+      "strokes": 1,
+      "sunk": true,
+      "score_label": "Ace",
+      "entry_tick": 163,
+      "keyframes": 83,
+      "duration_ms": 2717,
+      "cup_entry_speed": 113.29,
+      "cup_entry_dist": 17.997,
+      "bounces": 3,
+      "sand_steps": 0,
+      "rough_steps": 0,
+      "actions": [
+        {
+          "angle": 0.38299171,
+          "power": 0.99382266
+        }
+      ],
+      "actions_sha256": "sha256:495d64534b70beb818e50553a409a5cc7fe537678f38a67d424557062428bf3b",
+      "determinism_hash": "sha256:ed8ac880146cc2b32294a3b132c0c8b0029d6aaa871a4842a5e871064979b102",
+      "search_evaluations": 721344,
+      "search_elapsed_ms": 516
+    },
+    {
+      "level_id": "edge-links-3",
+      "file": "ext_js_golf_2d_demo_edge-links-3_tas_v2.json",
+      "strokes": 2,
+      "sunk": true,
+      "score_label": "Eagle",
+      "total_ticks": 151,
+      "shot1_ticks": 71,
+      "shot2_ticks": 80,
+      "keyframes": 78,
+      "duration_ms": 2554,
+      "cup_entry_speed": 256.61,
+      "cup_entry_dist": 17.985,
+      "bounces_by_shot": [
+        1,
+        2
+      ],
+      "ace_min_pass_dist_cap_speed": 125.652,
+      "ace_min_pass_dist_any_speed": 125.652,
+      "ace_min_final_dist": 125.652,
+      "ace_best_near_miss": {
+        "angle": -1.09158707,
+        "power": 1,
+        "dCap": 125.652,
+        "dAny": 125.652,
+        "passSp": 10.41,
+        "bounces": 2,
+        "sand": 18
+      },
+      "actions": [
+        {
+          "angle": -0.18762289,
+          "power": 0.45
+        },
+        {
+          "angle": 1.08525391,
+          "power": 0.64098437
+        }
+      ],
+      "actions_sha256": "sha256:064d6e403f022feb3705b147401192ac15044f819c3f2fc22ec183dc0c82e413",
+      "determinism_hash": "sha256:d8a3bf7d383445281dc334535cead92eda2c5b73ffb6d20d3214873435ff51a9",
+      "search_evaluations": 11039349,
+      "search_elapsed_ms": 5907
+    }
+  ],
+  "course": {
+    "level_id": "edge-links-course",
+    "file": "ext_js_golf_2d_demo_edge-links-course_tas_v2.json",
+    "total_par": 9,
+    "strokes": 4,
+    "strokes_by_hole": [
+      1,
+      1,
+      2
+    ],
+    "score_to_par": -5,
+    "all_sunk": true,
+    "total_ticks": 403,
+    "keyframes": 207,
+    "duration_ms": 6754,
+    "actions_sha256": "sha256:bc9c533e3bc0e7d00e7b6c96298d01dd99397360699d2721d8c8602910571dd8",
+    "determinism_hash": "sha256:ecc22d633df91ebca5c52ca631063a2c0f4713dfd6a560dd736839ad99d02cf3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_golf_2d_demo",
+  "commit_sha": "073ebcb314f0bd758b4557ebc11802a96f5d6b76",
+  "level_id": "edge-links-2",
+  "rng_seed": 0,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "angle": 0.38299171,
+      "power": 0.99382266
+    }
+  ],
+  "final_score": 1,
+  "frames_or_moves": 1,
+  "metric_label": "strokes",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ed8ac880146cc2b32294a3b132c0c8b0029d6aaa871a4842a5e871064979b102",
+  "agent_id": "tas_search_v2",
+  "verified_at": "2026-12-25T21:49:06.068Z",
+  "verified_double_run": true,
+  "notes": "v2 continuous-input fewest-ticks + cleanest-cup-entry TAS search (7200x100 grid + 24-basin local refinement) on Dogleg Durable (par 3).",
+  "extra": {
+    "hole_index": 1,
+    "hole_name": "Dogleg Durable",
+    "par": 3,
+    "pickup_limit": 8,
+    "sunk": true,
+    "picked_up": false,
+    "penalty_strokes": 0,
+    "score_to_par": -2,
+    "score_label": "Ace",
+    "total_keyframes": 83,
+    "total_duration_ms": 2717,
+    "actions_sha256": "sha256:495d64534b70beb818e50553a409a5cc7fe537678f38a67d424557062428bf3b",
+    "final_dist_to_cup": 0,
+    "entry_tick": 163,
+    "cup_entry_speed": 113.29,
+    "cup_entry_dist": 17.997,
+    "bounces": 3,
+    "sand_steps": 0,
+    "rough_steps": 0,
+    "aces_found_in_grid": 18,
+    "search_evaluations": 721344,
+    "search_elapsed_ms": 516
+  }
+}
