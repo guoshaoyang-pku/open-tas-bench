@@ -1,0 +1,76 @@
+{
+  "game_id": "ext_js_speedy_bird",
+  "upstream_repo": "jonathanperis/speedy-bird-lynx",
+  "commit_sha": "f384de770522",
+  "target_pipes": 100,
+  "results": [
+    {
+      "seed": 42,
+      "baseline": {
+        "file": "ext_js_speedy_bird_baseline_s42.json",
+        "pipes": 0,
+        "deaths": 1,
+        "death_cause": "pipe_collision",
+        "flaps": 5,
+        "ticks": 217,
+        "min_clearance_px": 2.32,
+        "cadence_valid": true,
+        "determinism_hash": "sha256:2b064418af773ed42accd2fe7d1040ae8ca3c7af756343d1cf95fa4e2d82db8d",
+        "actions_sha256": "sha256:d7e6768fa648574cc5167b60484487f973a0b9e1c3ada1efff984f6d7cb01385"
+      },
+      "tas": {
+        "file": "ext_js_speedy_bird_tas_s42.json",
+        "pipes": 100,
+        "deaths": 0,
+        "death_cause": null,
+        "flaps": 109,
+        "ticks": 5468,
+        "min_clearance_px": 12.47,
+        "cadence_valid": true,
+        "determinism_hash": "sha256:2d39cb0d0834ff131d8c6c9fae8a4e1654084df0cf92968c7e2e42dadea563dc",
+        "actions_sha256": "sha256:bb57855b7f3cbc3e6dafc4d7580ff8e85abd70eedd7607e4a03828ed0af0bc26",
+        "search": {
+          "policy": "exact_physics_forward_dp_minflap_maxmargin",
+          "y_bin_px": 2,
+          "min_flap_gap_ticks": 3,
+          "search_ms": 1791,
+          "peak_frontier": 12360
+        }
+      }
+    },
+    {
+      "seed": 99,
+      "baseline": {
+        "file": "ext_js_speedy_bird_baseline_s99.json",
+        "pipes": 0,
+        "deaths": 1,
+        "death_cause": "pipe_collision",
+        "flaps": 5,
+        "ticks": 212,
+        "min_clearance_px": 0.69,
+        "cadence_valid": true,
+        "determinism_hash": "sha256:dce4e8d6ee0d707c94ad54396b5b4fcd8dcce166112cc0d448e4d345e7e3a7c9",
+        "actions_sha256": "sha256:67f80d74d8a8b346e1e0dba719373c133413cdbeb9b562260472b722cc482665"
+      },
+      "tas": {
+        "file": "ext_js_speedy_bird_tas_s99.json",
+        "pipes": 100,
+        "deaths": 0,
+        "death_cause": null,
+        "flaps": 109,
+        "ticks": 5468,
+        "min_clearance_px": 13.28,
+        "cadence_valid": true,
+        "determinism_hash": "sha256:0dfaa0214f567fddcbe3264bbeaecb2236a85c6fe80ad251fd66e4cbeb98462c",
+        "actions_sha256": "sha256:16e20d82b2f09cb8794e7471a2be8f4258157a36cd67d0ac27dc960ac4be22ca",
+        "search": {
+          "policy": "exact_physics_forward_dp_minflap_maxmargin",
+          "y_bin_px": 2,
+          "min_flap_gap_ticks": 3,
+          "search_ms": 1654,
+          "peak_frontier": 12360
+        }
+      }
+    }
+  ]
+}

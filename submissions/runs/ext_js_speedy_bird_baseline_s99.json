@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_speedy_bird",
+  "commit_sha": "f384de770522",
+  "level_id": "pipes_100_s99",
+  "rng_seed": 99,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "tick": 0,
+      "action": "flap"
+    },
+    {
+      "tick": 51,
+      "action": "flap"
+    },
+    {
+      "tick": 95,
+      "action": "flap"
+    },
+    {
+      "tick": 146,
+      "action": "flap"
+    },
+    {
+      "tick": 197,
+      "action": "flap"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 212,
+  "metric_label": "pipes_cleared",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:dce4e8d6ee0d707c94ad54396b5b4fcd8dcce166112cc0d448e4d345e7e3a7c9",
+  "agent_id": "speedy_bird_baseline_reactive_v1",
+  "verified_at": "2026-12-25T18:47:47.317Z",
+  "verified_double_run": true,
+  "notes": "jonathanperis/speedy-bird-lynx (f384de770522) baseline run, target=100 pipes, flaps=5, deaths=1, cadence_valid=true",
+  "extra": {
+    "upstream_repo": "jonathanperis/speedy-bird-lynx",
+    "license": "MIT",
+    "mode": "baseline",
+    "target_pipes": 100,
+    "pipes_cleared": 0,
+    "cleared_target": false,
+    "alive": false,
+    "deaths": 1,
+    "death_cause": "pipe_collision",
+    "die_tick": 212,
+    "flaps": 5,
+    "ticks": 212,
+    "duration_sec": 3.53,
+    "min_clearance_px": 0.69,
+    "cadence_valid": true,
+    "actions_sha256": "sha256:67f80d74d8a8b346e1e0dba719373c133413cdbeb9b562260472b722cc482665"
+  }
+}

@@ -1,6 +1,6 @@
 // TAS v2 solver for bridge-mind/claude-opus-5.5-zombies-game (ext_js_dead_signal_zombies).
-// Routes: Defense first -> Upgrade bench (-58.9, 13) for Tier I rifle (1.65x dmg) ->
-//         Hunt WARDEN-9 (headshots + runner-first kiting + smart grenades) ->
+// Routes: Defense first (with hit-and-run safety kite) -> Upgrade bench (-58.9, 13) for
+//         Tier I rifle (1.65x dmg) -> Hunt WARDEN-9 (ADS headshots + grenades + kiting) ->
 //         Radio -> LZ Hold -> Helicopter Extraction.
 // Emits pure discrete per-tick actions: [bitmask, mouseDXInt, mouseDYInt] at 60 Hz.
 import { HeadlessGame, BIT, MISSION, NavGrid } from './adapter.mjs';
@@ -63,6 +63,7 @@ function findBestTarget(g, opts = {}) {
   let nearestThreatDist = Infinity;
   let nearestRunnerDist = Infinity;
   let closeCount = 0;
+  let veryCloseCount = 0;
 
   for (const z of g.enemies.zombies) {
     if (!z.alive) continue;
@@ -70,6 +71,7 @@ function findBestTarget(g, opts = {}) {
     if (d < nearestThreatDist) nearestThreatDist = d;
     if (z.type === 'runner' && d < nearestRunnerDist) nearestRunnerDist = d;
     if (d < 8.5) closeCount++;
+    if (d < 5.0) veryCloseCount++;
     if (d > maxRange) continue;
 
     let pt = zombieAimPoint(z, headshot);
@@ -80,18 +82,18 @@ function findBestTarget(g, opts = {}) {
     }
 
     let score = -d * 3.0;
-    if (d < 4.5) score += 500 - d * 40;
-    else if (d < 9.5) score += 160 - d * 8;
-    if (z.type === 'runner') score += d < 14 ? 220 : 80;
+    if (d < 4.5) score += 600 - d * 50;
+    else if (d < 10.0) score += 200 - d * 10;
+    if (z.type === 'runner') score += d < 15 ? 260 : 90;
     if (z.type === 'armored') score += 30;
-    if (z.elite) score += preferElite ? (d > 7 && nearestRunnerDist > 7 ? 210 : 50) : 40;
+    if (z.elite) score += preferElite ? (d > 8 && nearestRunnerDist > 8 ? 220 : 40) : 40;
 
     if (score > bestScore) {
       bestScore = score;
       best = { z, d, pt };
     }
   }
-  return { best, nearestThreatDist, nearestRunnerDist, closeCount };
+  return { best, nearestThreatDist, nearestRunnerDist, closeCount, veryCloseCount };
 }
 
 function totalAmmo(g) {
@@ -137,7 +139,7 @@ function nearestDrop(g, maxDist = 14) {
   return best;
 }
 
-function countCluster(g, cx, cz, radius = 6.5) {
+function countCluster(g, cx, cz, radius = 6.8) {
   let n = 0;
   for (const z of g.enemies.zombies) {
     if (!z.alive) continue;
@@ -151,44 +153,49 @@ function shouldPlate(v, nearestThreatDist, phase) {
   if (v.plates <= 0 || v.plateT > 0) return false;
   // Armor max is 150 (3 plates x 50). Plating fills to the next multiple of 50.
   const missingInSlot = 50 - (v.armor % 50);
-  const fullGain = (v.armor < 150) && (v.armor % 50 === 0 || missingInSlot >= 35);
-  if (v.armor <= 0) return nearestThreatDist > 2.0 || v.health < 55;
+  const fullGain = (v.armor < 150) && (v.armor % 50 === 0 || missingInSlot >= 25);
+  if (v.armor <= 0) return nearestThreatDist > 1.8 || v.health < 65;
   if (v.armor < 150 && fullGain) {
-    if (v.armor <= 50 && nearestThreatDist > 2.8) return true;
-    if (v.armor <= 100 && nearestThreatDist > 4.5) return true;
-    if (v.armor < 150 && nearestThreatDist > 7.0) return true;
+    if (v.armor <= 50 && nearestThreatDist > 2.5) return true;
+    if (v.armor <= 100 && nearestThreatDist > 4.0) return true;
+    if (v.armor < 150 && nearestThreatDist > 6.0) return true;
   }
   return false;
 }
 
 export function runTasV2(seed, opts = {}) {
-  const maxTicks = opts.maxTicks ?? 48000;
+  const maxTicks = opts.maxTicks ?? 54000;
   const cfg = {
     defenseFirst: opts.defenseFirst ?? true,
     buyTier1: opts.buyTier1 ?? true,
     buyTier2: opts.buyTier2 ?? false,
-    orbitSpeed: opts.orbitSpeed ?? 0.042,
-    orbitRadius: opts.orbitRadius ?? 7.8,
-    lzOrbitRadius: opts.lzOrbitRadius ?? 10.5,
+    farmCratesBeforeDef: opts.farmCratesBeforeDef ?? 0,
+    orbitSpeed: opts.orbitSpeed ?? 0.045,
+    orbitRadius: opts.orbitRadius ?? 8.2,
+    lzOrbitRadius: opts.lzOrbitRadius ?? 11.0,
     headshotAlways: opts.headshotAlways ?? true,
     bodyDistThresh: opts.bodyDistThresh ?? 0,
-    engageRangeGo: opts.engageRangeGo ?? 32,
-    burstMod: opts.burstMod ?? 10,
-    burstOn: opts.burstOn ?? 8,
-    kiteSprintDist: opts.kiteSprintDist ?? 5.2,
-    huntMinDist: opts.huntMinDist ?? 13.5,
-    huntMaxDist: opts.huntMaxDist ?? 24.0,
-    crateDetourDist: opts.crateDetourDist ?? 14.0,
-    ammoBuyThresh: opts.ammoBuyThresh ?? 110,
-    plateBuyThresh: opts.plateBuyThresh ?? 4,
-    grenadeBuyThresh: opts.grenadeBuyThresh ?? 3,
+    engageRangeGo: opts.engageRangeGo ?? 34,
+    burstMod: opts.burstMod ?? 12,
+    burstOn: opts.burstOn ?? 5,
+    kiteSprintDist: opts.kiteSprintDist ?? 6.2,
+    defEscapeDist: opts.defEscapeDist ?? 5.0,
+    defEscapeCount: opts.defEscapeCount ?? 4,
+    defEscapeRadius: opts.defEscapeRadius ?? 18.0,
+    defEscapeTimer: opts.defEscapeTimer ?? 55,
+    plateCooldownTicks: opts.plateCooldownTicks ?? 85,
+    huntMinDist: opts.huntMinDist ?? 14.0,
+    huntMaxDist: opts.huntMaxDist ?? 25.0,
+    crateDetourDist: opts.crateDetourDist ?? 18.0,
+    ammoBuyThresh: opts.ammoBuyThresh ?? 120,
+    plateBuyThresh: opts.plateBuyThresh ?? 5,
+    grenadeBuyThresh: opts.grenadeBuyThresh ?? 4,
     upgradeCashMin: opts.upgradeCashMin ?? 2500,
-    fireErrClose: opts.fireErrClose ?? 0.14,
-    fireErrMid: opts.fireErrMid ?? 0.055,
-    fireErrFar: opts.fireErrFar ?? 0.032,
-    adsMinDist: opts.adsMinDist ?? 4.2,
-    adsReadyThresh: opts.adsReadyThresh ?? 0.28,
-    skipRadioAmmoStop: opts.skipRadioAmmoStop ?? 20,
+    fireErrClose: opts.fireErrClose ?? 0.12,
+    fireErrMid: opts.fireErrMid ?? 0.04,
+    fireErrFar: opts.fireErrFar ?? 0.025,
+    adsMinDist: opts.adsMinDist ?? 3.8,
+    adsReadyThresh: opts.adsReadyThresh ?? 0.85,
     trace: opts.trace ?? false,
   };
 
@@ -226,6 +233,7 @@ export function runTasV2(seed, opts = {}) {
   let orbitAngle = 0;
   let orbitDir = 1;
   let orbitFlipCooldown = 0;
+  let escapingTimer = 0;
   let lastPhase = '';
   const events = [];
 
@@ -245,6 +253,7 @@ export function runTasV2(seed, opts = {}) {
     if (interactCooldown > 0) interactCooldown--;
     if (plateCooldown > 0) plateCooldown--;
     if (orbitFlipCooldown > 0) orbitFlipCooldown--;
+    if (escapingTimer > 0) escapingTimer--;
 
     if (t % 20 === 0) {
       const moved = Math.hypot(p.pos.x - lastX, p.pos.z - lastZ);
@@ -254,7 +263,6 @@ export function runTasV2(seed, opts = {}) {
       else stuckCount = 0;
     }
 
-    // Core mission phase
     let phase = 'defense_go';
     let objX = poi.transmitter.x;
     let objZ = poi.transmitter.z;
@@ -269,10 +277,14 @@ export function runTasV2(seed, opts = {}) {
       phase = 'lz_hold'; objX = poi.lzPad.x; objZ = poi.lzPad.z;
     } else if (m.extraction.state === 'unlocked') {
       phase = 'radio_go'; objX = poi.radio.x; objZ = poi.radio.z;
+    } else if ((wantTier1 || wantTier2) && (m.defense.status !== 'active' || g.mission.stats.cratesLooted >= 1)) {
+      // Wait: if we have $2500 and rifleTier === 0, go upgrade immediately even mid-defense (decay is only 0.004/s!)
+      phase = 'upgrade_go'; objX = upgStation.x; objZ = upgStation.z;
     } else if (m.defense.status === 'active') {
       phase = 'defense_hold'; objX = poi.transmitter.x; objZ = poi.transmitter.z;
-    } else if ((wantTier1 || wantTier2) && m.defense.status !== 'active') {
-      phase = 'upgrade_go'; objX = upgStation.x; objZ = upgStation.z;
+    } else if (cfg.farmCratesBeforeDef > 0 && m.stats.cratesLooted < cfg.farmCratesBeforeDef && rifleTier === 0) {
+      const c = nearestCrate(g, 160);
+      if (c) { phase = 'resupply_crate'; objX = c.spot.x; objZ = c.spot.z; }
     } else if (cfg.defenseFirst && m.defense.status === 'inactive') {
       phase = 'defense_go'; objX = poi.transmitter.x; objZ = poi.transmitter.z;
     } else if (eliteAlive) {
@@ -281,29 +293,29 @@ export function runTasV2(seed, opts = {}) {
       phase = 'defense_go'; objX = poi.transmitter.x; objZ = poi.transmitter.z;
     }
 
-    const needAmmoBuy = rAmmo < (phase === 'hunt' ? cfg.ammoBuyThresh : 60);
-    const needPlateBuy = v.plates < 2;
+    const needAmmoBuy = rAmmo < (phase === 'hunt' || phase === 'defense_go' ? cfg.ammoBuyThresh : 60);
+    const needPlateBuy = v.plates < (phase === 'defense_go' ? 4 : 2);
     const reserveForUpgrade = (cfg.buyTier1 && rifleTier === 0) ? 2500 : 0;
     const spareCash = g.loadout.cash - reserveForUpgrade;
 
     const ammoDrop = nearestDrop(g, ammoLeft < 100 ? 22 : 9);
-    const nearCrate = nearestCrate(g, ammoLeft < 85 ? 55 : cfg.crateDetourDist);
+    const nearCrate = nearestCrate(g, ammoLeft < 85 ? 60 : cfg.crateDetourDist);
 
     if (phase !== 'board' && phase !== 'defense_hold' && phase !== 'upgrade_go') {
-      if (ammoDrop && (phase !== 'lz_hold' || Math.hypot(ammoDrop.x - poi.lzPad.x, ammoDrop.z - poi.lzPad.z) < 15)) {
+      if (ammoDrop && (phase !== 'lz_hold' || Math.hypot(ammoDrop.x - poi.lzPad.x, ammoDrop.z - poi.lzPad.z) < 16)) {
         phase = 'resupply_drop';
         objX = ammoDrop.x;
         objZ = ammoDrop.z;
       } else if (buyStation && (
         (rAmmo < 35 && g.loadout.cash >= 400) ||
-        ((needAmmoBuy || needPlateBuy) && spareCash >= 400 && Math.hypot(buyStation.x - p.pos.x, buyStation.z - p.pos.z) < 42)
-      ) && (phase !== 'radio_go' || rAmmo < cfg.skipRadioAmmoStop)) {
+        ((needAmmoBuy || needPlateBuy) && spareCash >= 400 && Math.hypot(buyStation.x - p.pos.x, buyStation.z - p.pos.z) < (phase === 'defense_go' ? 95 : 48))
+      ) && (phase !== 'radio_go' || rAmmo < 25)) {
         phase = 'resupply_buy';
         objX = buyStation.x;
         objZ = buyStation.z;
       } else if (nearCrate && phase !== 'lz_hold' && (
-        rAmmo < 65 ||
-        Math.hypot(nearCrate.spot.x - p.pos.x, nearCrate.spot.z - p.pos.z) < (rifleTier === 0 ? cfg.crateDetourDist : 8)
+        rAmmo < 70 ||
+        Math.hypot(nearCrate.spot.x - p.pos.x, nearCrate.spot.z - p.pos.z) < (rifleTier === 0 ? cfg.crateDetourDist : 9)
       )) {
         phase = 'resupply_crate';
         objX = nearCrate.spot.x;
@@ -316,12 +328,12 @@ export function runTasV2(seed, opts = {}) {
     }
 
     if (cfg.trace && phase !== lastPhase) {
-      events.push({ t, s: Number((t / 60).toFixed(1)), phase, cash: g.loadout.cash, tier: rifleTier, hp: Math.round(v.health), armor: Math.round(v.armor), plates: v.plates, ammo: rAmmo, eliteHp: g.enemies.elite && g.enemies.elite.alive ? Math.round(g.enemies.elite.hp) : 0 });
+      events.push({ t, s: Number((t / 60).toFixed(1)), phase, cash: g.loadout.cash, tier: rifleTier, hp: Math.round(v.health), armor: Math.round(v.armor), plates: v.plates, ammo: rAmmo, eliteHp: g.enemies.elite && g.enemies.elite.alive ? Math.round(g.enemies.elite.hp) : 0, def: Number(m.defense.progress.toFixed(2)) });
       lastPhase = phase;
     }
 
-    const { best, nearestThreatDist, nearestRunnerDist, closeCount } = findBestTarget(g, {
-      maxRange: phase === 'hunt' ? 58 : 46,
+    const { best, nearestThreatDist, nearestRunnerDist, closeCount, veryCloseCount } = findBestTarget(g, {
+      maxRange: phase === 'hunt' ? 60 : 48,
       preferElite: phase === 'hunt',
       headshot: cfg.headshotAlways,
     });
@@ -338,11 +350,11 @@ export function runTasV2(seed, opts = {}) {
       const dxz = p.pos.x - z.pos.x;
       const dzz = p.pos.z - z.pos.z;
       const d = Math.hypot(dxz, dzz);
-      const safeR = z.elite ? 12.5 : z.type === 'runner' ? 8.5 : 5.8;
+      const safeR = z.elite ? 13.5 : z.type === 'runner' ? 9.5 : 6.2;
       if (d > 0.05 && d < safeR) {
         const w = (safeR - d) / safeR;
-        dodgeX += (dxz / d) * w * (z.elite ? 3.8 : 3.2);
-        dodgeZ += (dzz / d) * w * (z.elite ? 3.8 : 3.2);
+        dodgeX += (dxz / d) * w * (z.elite ? 4.2 : 3.5);
+        dodgeZ += (dzz / d) * w * (z.elite ? 4.2 : 3.5);
       }
     }
 
@@ -352,14 +364,28 @@ export function runTasV2(seed, opts = {}) {
     const objDist = Math.hypot(objX - p.pos.x, objZ - p.pos.z);
 
     if (phase === 'defense_hold') {
-      const needEscape = (v.armor <= 0 && v.health < 55 && nearestThreatDist < 4.5) || v.plateT > 0;
-      if (needEscape) {
-        mvX = dodgeX;
-        mvZ = dodgeZ;
+      // Hit-and-run defense: decay is only 0.004/s! When swarmed or hurt, kite a controlled circle around (40,6).
+      const triggerEscape = (
+        (v.armor <= 0 && (v.health < 75 || nearestThreatDist < 5.0)) ||
+        (nearestThreatDist < cfg.defEscapeDist) ||
+        (veryCloseCount >= 2) ||
+        (closeCount >= cfg.defEscapeCount && v.armor < 100) ||
+        (v.plateT > 0)
+      );
+      if (triggerEscape) escapingTimer = Math.max(escapingTimer, cfg.defEscapeTimer);
+      if (escapingTimer > 0 && nearestThreatDist > 7.5 && v.armor >= 50 && v.plateT <= 0) {
+        escapingTimer = 0;
+      }
+      if (escapingTimer > 0) {
+        orbitAngle += orbitDir * (cfg.orbitSpeed * 1.15);
+        const goalX = poi.transmitter.x + Math.cos(orbitAngle) * cfg.defEscapeRadius;
+        const goalZ = poi.transmitter.z + Math.sin(orbitAngle) * cfg.defEscapeRadius;
+        mvX = goalX - p.pos.x;
+        mvZ = goalZ - p.pos.z;
         wantSprint = v.plateT <= 0;
       } else {
         orbitAngle += orbitDir * cfg.orbitSpeed;
-        if (orbitFlipCooldown <= 0 && nearestThreatDist < 3.6) {
+        if (orbitFlipCooldown <= 0 && nearestThreatDist < 4.0) {
           orbitDir = -orbitDir;
           orbitFlipCooldown = 45;
         }
@@ -367,17 +393,17 @@ export function runTasV2(seed, opts = {}) {
         const goalZ = poi.transmitter.z + Math.sin(orbitAngle) * cfg.orbitRadius;
         mvX = goalX - p.pos.x;
         mvZ = goalZ - p.pos.z;
-        wantSprint = nearestRunnerDist < cfg.kiteSprintDist;
+        wantSprint = nearestRunnerDist < cfg.kiteSprintDist - 0.5;
         if (objDist > 8.6) {
           const nd = navDirection(poi.transmitter.x, poi.transmitter.z, 20);
           mvX = nd.x;
           mvZ = nd.z;
-          wantSprint = true;
+          wantSprint = nearestThreatDist > 4.5;
         }
       }
     } else if (phase === 'lz_hold') {
       orbitAngle += orbitDir * cfg.orbitSpeed;
-      if (orbitFlipCooldown <= 0 && nearestThreatDist < 4.5) {
+      if (orbitFlipCooldown <= 0 && nearestThreatDist < 5.0) {
         orbitDir = -orbitDir;
         orbitFlipCooldown = 45;
       }
@@ -385,8 +411,8 @@ export function runTasV2(seed, opts = {}) {
       const goalZ = poi.lzPad.z + Math.sin(orbitAngle) * cfg.lzOrbitRadius;
       mvX = goalX - p.pos.x;
       mvZ = goalZ - p.pos.z;
-      wantSprint = nearestRunnerDist < cfg.kiteSprintDist;
-      if (objDist > 16) {
+      wantSprint = nearestRunnerDist < cfg.kiteSprintDist || (v.armor <= 0 && nearestThreatDist < 8);
+      if (objDist > 18) {
         const nd = navDirection(poi.lzPad.x, poi.lzPad.z, 20);
         mvX = nd.x;
         mvZ = nd.z;
@@ -404,13 +430,13 @@ export function runTasV2(seed, opts = {}) {
         const bl = Math.hypot(bx, bz) || 1;
         mvX = bx / bl;
         mvZ = bz / bl;
-        wantSprint = nearestThreatDist < 6.0 || objDist < 8.5;
+        wantSprint = nearestThreatDist < 7.0 || objDist < 9.5;
       } else {
         const a = Math.atan2(p.pos.z - objZ, p.pos.x - objX) + orbitDir * 0.045;
         const ring = (cfg.huntMinDist + cfg.huntMaxDist) * 0.5;
         mvX = (objX + Math.cos(a) * ring) - p.pos.x;
         mvZ = (objZ + Math.sin(a) * ring) - p.pos.z;
-        wantSprint = nearestRunnerDist < cfg.kiteSprintDist;
+        wantSprint = nearestRunnerDist < cfg.kiteSprintDist || (v.armor <= 0 && nearestThreatDist < 8);
       }
     } else {
       const nd = navDirection(objX, objZ, 28);
@@ -419,7 +445,7 @@ export function runTasV2(seed, opts = {}) {
       wantSprint = true;
     }
 
-    if (phase === 'board' && objDist < 7.0) {
+    if (phase === 'board' && objDist < 7.5) {
       dodgeX = 0;
       dodgeZ = 0;
     }
@@ -427,7 +453,7 @@ export function runTasV2(seed, opts = {}) {
     let finalX = mvX / mvLen + dodgeX;
     let finalZ = mvZ / mvLen + dodgeZ;
 
-    if (phase === 'defense_hold' && !(v.armor <= 0 && v.health < 55 && nearestThreatDist < 4.5) && v.plateT <= 0) {
+    if (phase === 'defense_hold' && escapingTimer <= 0 && v.plateT <= 0) {
       const nx = p.pos.x + finalX * 0.8;
       const nz = p.pos.z + finalZ * 0.8;
       if (Math.hypot(nx - poi.transmitter.x, nz - poi.transmitter.z) > MISSION.defenseRadius - 0.5) {
@@ -438,8 +464,8 @@ export function runTasV2(seed, opts = {}) {
 
     if (stuckCount > 1) {
       const jitterA = t * 0.21;
-      finalX += Math.cos(jitterA) * 2.5;
-      finalZ += Math.sin(jitterA) * 2.5;
+      finalX += Math.cos(jitterA) * 2.6;
+      finalZ += Math.sin(jitterA) * 2.6;
     }
 
     let dx = 0;
@@ -449,7 +475,7 @@ export function runTasV2(seed, opts = {}) {
 
     if (plateCooldown <= 0 && shouldPlate(v, nearestThreatDist, phase)) {
       extraMask |= BIT.PLATE;
-      plateCooldown = 85;
+      plateCooldown = cfg.plateCooldownTicks;
     }
 
     if (w && g.loadout.active === 0 && w.mag <= 0 && w.reserve <= 0 && g.loadout.slots[1] && (g.loadout.slots[1].mag + g.loadout.slots[1].reserve > 0)) {
@@ -458,14 +484,19 @@ export function runTasV2(seed, opts = {}) {
       extraMask |= BIT.WEAPON1;
     }
 
-    const sprintOnlyPhase = (phase === 'board') || (phase === 'upgrade_go' && nearestThreatDist > 5.5 && objDist > 4.0);
-    const canShoot = best && aimPt && v.plateT <= 0 && !sprintOnlyPhase;
+    // Never stop to shoot while fleeing at close range or rushing straight to upgrade bench / helicopter!
+    const sprintOnlyPhase = (phase === 'board') || (phase === 'upgrade_go' && nearestThreatDist > 4.5 && objDist > 3.5);
+    const mustSprintEscape = (
+      (nearestRunnerDist < cfg.kiteSprintDist - 0.6 && (v.armor < 50 || v.health < 75)) ||
+      (nearestThreatDist < 3.4 && v.armor <= 0) ||
+      (phase === 'defense_hold' && escapingTimer > 20 && nearestThreatDist < 4.8 && v.armor < 50)
+    );
+    const canShoot = best && aimPt && v.plateT <= 0 && !sprintOnlyPhase && !mustSprintEscape;
     const shouldEngage = canShoot && (
       phase === 'defense_hold' || phase === 'hunt' || phase === 'lz_hold' || best.d < cfg.engageRangeGo
     );
 
     if (shouldEngage) {
-      const mustSprintKite = nearestRunnerDist < cfg.kiteSprintDist - 0.8 && best.d > 4.2 && v.health < 75;
       const tx = aimPt.x - p.pos.x;
       const ty = aimPt.y - p.eyeY;
       const tz = aimPt.z - p.pos.z;
@@ -474,15 +505,15 @@ export function runTasV2(seed, opts = {}) {
       const targetPitch = Math.atan2(ty, horiz);
       [dx, dy] = quantizeLook(p, targetYaw, targetPitch, 800);
       const aimErr = Math.hypot(wrapAngle(targetYaw - p.yaw), targetPitch - p.pitch);
-      const useAds = !mustSprintKite && best.d > cfg.adsMinDist;
+      const useAds = best.d > cfg.adsMinDist;
       if (useAds) extraMask |= BIT.AIM;
       if (w && w.mag <= 0) {
         extraMask |= BIT.RELOAD;
-      } else if (!mustSprintKite) {
-        const fireThresh = best.d < 5.0 ? cfg.fireErrClose : best.d < 14 ? cfg.fireErrMid : cfg.fireErrFar;
-        const readyAds = !useAds || g.weapons.adsT > cfg.adsReadyThresh || best.d < 6.0;
+      } else {
+        const fireThresh = best.d < 5.0 ? cfg.fireErrClose : best.d < 15 ? cfg.fireErrMid : cfg.fireErrFar;
+        const readyAds = !useAds || g.weapons.adsT >= cfg.adsReadyThresh || best.d < 4.5;
         if (aimErr < fireThresh && readyAds) {
-          if (best.d < 11 || (t % cfg.burstMod) < cfg.burstOn) extraMask |= BIT.FIRE;
+          if (best.d < 6.5 || (t % cfg.burstMod) < cfg.burstOn) extraMask |= BIT.FIRE;
         }
         wantSprint = false;
       }
