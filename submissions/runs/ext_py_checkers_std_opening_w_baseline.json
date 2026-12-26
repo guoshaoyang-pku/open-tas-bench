@@ -1,0 +1,749 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers",
+  "commit_sha": "fa3e1c4987683617d92db5c149312e962066f03c",
+  "level_id": "std_opening_w_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "g3-f4",
+      "start": [
+        5,
+        6
+      ],
+      "end": [
+        4,
+        5
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 2,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "b6-c5",
+      "start": [
+        2,
+        1
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 3,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "f4-e5",
+      "start": [
+        4,
+        5
+      ],
+      "end": [
+        3,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 4,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "d6xf4",
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        4,
+        5
+      ],
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 5,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "e3xg5",
+      "start": [
+        5,
+        4
+      ],
+      "end": [
+        3,
+        6
+      ],
+      "captures": [
+        [
+          4,
+          5
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 6,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "h6xf4",
+      "start": [
+        2,
+        7
+      ],
+      "end": [
+        4,
+        5
+      ],
+      "captures": [
+        [
+          3,
+          6
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 7,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d2-e3",
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 8,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "f4xd2",
+      "start": [
+        4,
+        5
+      ],
+      "end": [
+        6,
+        3
+      ],
+      "captures": [
+        [
+          5,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 9,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "c1xe3",
+      "start": [
+        7,
+        2
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [
+        [
+          6,
+          3
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 10,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "c7-d6",
+      "start": [
+        1,
+        2
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 11,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "a3-b4",
+      "start": [
+        5,
+        0
+      ],
+      "end": [
+        4,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 12,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "c5xc1=K",
+      "start": [
+        3,
+        2
+      ],
+      "end": [
+        7,
+        2
+      ],
+      "captures": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "promoted": true
+    },
+    {
+      "ply": 13,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "c3-d4",
+      "start": [
+        5,
+        2
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 14,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "a7-b6",
+      "start": [
+        1,
+        0
+      ],
+      "end": [
+        2,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 15,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d4-c5",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 16,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "d6xb4",
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        4,
+        1
+      ],
+      "captures": [
+        [
+          3,
+          2
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 17,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "e3-d4",
+      "start": [
+        5,
+        4
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 18,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "e7-d6",
+      "start": [
+        1,
+        4
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 19,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "f2-e3",
+      "start": [
+        6,
+        5
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 20,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "b4-c3",
+      "start": [
+        4,
+        1
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 21,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d4-c5",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 22,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "b6xf2",
+      "start": [
+        2,
+        1
+      ],
+      "end": [
+        6,
+        5
+      ],
+      "captures": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 23,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "g1xe3",
+      "start": [
+        7,
+        6
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [
+        [
+          6,
+          5
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 24,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "g7-h6",
+      "start": [
+        1,
+        6
+      ],
+      "end": [
+        2,
+        7
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 25,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "e3-d4",
+      "start": [
+        5,
+        4
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 26,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "d6-e5",
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        3,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 27,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d4-c5",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 28,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "h6-g5",
+      "start": [
+        2,
+        7
+      ],
+      "end": [
+        3,
+        6
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 29,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "c5-d6",
+      "start": [
+        3,
+        2
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 30,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "g5-f4",
+      "start": [
+        3,
+        6
+      ],
+      "end": [
+        4,
+        5
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 31,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "h2-g3",
+      "start": [
+        6,
+        7
+      ],
+      "end": [
+        5,
+        6
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 32,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "f4xh2",
+      "start": [
+        4,
+        5
+      ],
+      "end": [
+        6,
+        7
+      ],
+      "captures": [
+        [
+          5,
+          6
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 33,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d6-c7",
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        1,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 34,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "b8xd6",
+      "start": [
+        0,
+        1
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [
+        [
+          1,
+          2
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 35,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "a1-b2",
+      "start": [
+        7,
+        0
+      ],
+      "end": [
+        6,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 36,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "c3xa1=K",
+      "start": [
+        5,
+        2
+      ],
+      "end": [
+        7,
+        0
+      ],
+      "captures": [
+        [
+          6,
+          1
+        ]
+      ],
+      "promoted": true
+    },
+    {
+      "ply": 37,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "e1-d2",
+      "start": [
+        7,
+        4
+      ],
+      "end": [
+        6,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 38,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "c1xe3",
+      "start": [
+        7,
+        2
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [
+        [
+          6,
+          3
+        ]
+      ],
+      "promoted": false
+    }
+  ],
+  "final_score": -297,
+  "frames_or_moves": 38,
+  "metric_label": "win_margin_score (win: 200+15*margin-plies, draw: 15*margin, loss: -200+15*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:11e42b061124d8226ab4734be45e1d08fa69313433b74e5a6436ca02eb94fe5c",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:09:14.689433Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Standard Opening (Agent=White, 12v12) | policy=baseline | opp=fixed_opp_d2 | outcome=loss | pieces=0v9 | margin=-9 | plies=38 | score=-297 | verified step-by-step against unmodified upstream engine.game.Game.",
+  "extra": {
+    "upstream_repo": "aryanap07/Checkers",
+    "upstream_url": "https://github.com/aryanap07/Checkers",
+    "license": "MIT",
+    "position_id": "std_opening_w",
+    "position_name": "Standard Opening (Agent=White, 12v12)",
+    "position_kind": "opening",
+    "difficulty_tier": "hard",
+    "agent_player": "WHITE",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d2",
+    "outcome": "loss",
+    "winner": "BLACK",
+    "is_draw": false,
+    "draw_reason": null,
+    "solved": false,
+    "is_cleared": false,
+    "plies": 38,
+    "max_plies": 120,
+    "agent_moves": 19,
+    "start_pieces": {
+      "WHITE": 12,
+      "BLACK": 12
+    },
+    "final_pieces": {
+      "WHITE": 0,
+      "BLACK": 9
+    },
+    "final_detail": {
+      "WHITE": 0,
+      "BLACK": 9,
+      "WHITE_MEN": 0,
+      "WHITE_KINGS": 0,
+      "BLACK_MEN": 7,
+      "BLACK_KINGS": 2
+    },
+    "piece_margin": -9,
+    "search_nodes": 103,
+    "tt_hits": 0,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1.0,
+    "tas_max_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 16.74,
+    "actions_sha256": "sha256:932723b35f496eb170967fabb911d995fe38dff98c35f338e5cc928309d37fce",
+    "state_sha256": "sha256:7161ad6af21e25e157541c9dafa7c40a5f92f2f477f0e989a861deef756c7197"
+  }
+}

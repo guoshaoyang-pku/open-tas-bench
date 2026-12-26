@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bridges_solver",
+  "commit_sha": "8d168c393b42c423fd2081be36b5accd548fbe98",
+  "level_id": "bs_15x9_i29_rect_hard_p38",
+  "rng_seed": 1038,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "r1": 0,
+      "c1": 0,
+      "r2": 2,
+      "c2": 0,
+      "count": 1
+    },
+    {
+      "r1": 0,
+      "c1": 8,
+      "r2": 2,
+      "c2": 8,
+      "count": 1
+    },
+    {
+      "r1": 1,
+      "c1": 7,
+      "r2": 4,
+      "c2": 7,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 0,
+      "r2": 14,
+      "c2": 0,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 4,
+      "r2": 2,
+      "c2": 6,
+      "count": 1
+    },
+    {
+      "r1": 2,
+      "c1": 4,
+      "r2": 7,
+      "c2": 4,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 6,
+      "r2": 5,
+      "c2": 6,
+      "count": 1
+    },
+    {
+      "r1": 2,
+      "c1": 8,
+      "r2": 8,
+      "c2": 8,
+      "count": 1
+    },
+    {
+      "r1": 3,
+      "c1": 1,
+      "r2": 3,
+      "c2": 3,
+      "count": 2
+    },
+    {
+      "r1": 3,
+      "c1": 1,
+      "r2": 6,
+      "c2": 1,
+      "count": 1
+    },
+    {
+      "r1": 4,
+      "c1": 7,
+      "r2": 7,
+      "c2": 7,
+      "count": 1
+    },
+    {
+      "r1": 5,
+      "c1": 2,
+      "r2": 8,
+      "c2": 2,
+      "count": 1
+    },
+    {
+      "r1": 6,
+      "c1": 1,
+      "r2": 13,
+      "c2": 1,
+      "count": 1
+    },
+    {
+      "r1": 7,
+      "c1": 4,
+      "r2": 7,
+      "c2": 7,
+      "count": 2
+    },
+    {
+      "r1": 8,
+      "c1": 2,
+      "r2": 8,
+      "c2": 8,
+      "count": 2
+    },
+    {
+      "r1": 8,
+      "c1": 2,
+      "r2": 11,
+      "c2": 2,
+      "count": 2
+    },
+    {
+      "r1": 8,
+      "c1": 8,
+      "r2": 14,
+      "c2": 8,
+      "count": 2
+    },
+    {
+      "r1": 11,
+      "c1": 5,
+      "r2": 11,
+      "c2": 7,
+      "count": 1
+    },
+    {
+      "r1": 11,
+      "c1": 5,
+      "r2": 13,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 13,
+      "c1": 1,
+      "r2": 13,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 13,
+      "c1": 5,
+      "r2": 13,
+      "c2": 7,
+      "count": 1
+    },
+    {
+      "r1": 14,
+      "c1": 0,
+      "r2": 14,
+      "c2": 2,
+      "count": 2
+    },
+    {
+      "r1": 14,
+      "c1": 2,
+      "r2": 14,
+      "c2": 8,
+      "count": 1
+    }
+  ],
+  "final_score": 10023,
+  "frames_or_moves": 23,
+  "metric_label": "Penalty-adjusted bridge edges (edges + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:62e73ea7a02e5257f7f0cbe953975ae58aca12230a676a931e41135f56f74bf1",
+  "agent_id": "baseline_single_pass_forced_v1",
+  "verified_at": "2026-12-26T00:09:16.299Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/tonivrbic/bridges-solver (MIT, v1.4.0, commit 8d168c393b). Grid=15x9, islands=29, difficulty=hard, test_idx=38. solved=false, connected=false, edges=23, bridges=32, score=10023, errors=0, crossings=0, steps=1.",
+  "extra": {
+    "upstream_repo": "https://github.com/tonivrbic/bridges-solver",
+    "upstream_version": "1.4.0",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "rows": 15,
+    "cols": 9,
+    "islands": 29,
+    "difficulty": "hard",
+    "upstream_test_index": 38,
+    "actions_sha256": "sha256:0b31b2ec24087512745b95b8b43cb143d1e6e690fc9b4059b4d0d7b4e7862078",
+    "state_sha256": "sha256:f19be36f08b9795e2df72499b5fe8f80ca8310dd69788829604cbcd5a1b0de6f",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": false,
+    "upstream_reported_solved": null,
+    "connected": false,
+    "unsatisfied_islands": 15,
+    "errors_count": 0,
+    "crossing_errors": 0,
+    "total_bridges": 32,
+    "solver_steps": 1,
+    "elapsed_sec": 0.000115
+  }
+}

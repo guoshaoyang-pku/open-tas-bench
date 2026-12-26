@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers",
+  "commit_sha": "fa3e1c4987683617d92db5c149312e962066f03c",
+  "level_id": "tactical_jump_mid_b_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "c7-d6",
+      "start": [
+        1,
+        2
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 2,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "e5xc7",
+      "start": [
+        3,
+        4
+      ],
+      "end": [
+        1,
+        2
+      ],
+      "captures": [
+        [
+          2,
+          3
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 3,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "b8xd6",
+      "start": [
+        0,
+        1
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [
+        [
+          1,
+          2
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 4,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "g3-f4",
+      "start": [
+        5,
+        6
+      ],
+      "end": [
+        4,
+        5
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 5,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "f8-g7",
+      "start": [
+        0,
+        5
+      ],
+      "end": [
+        1,
+        6
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 6,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "b2-c3",
+      "start": [
+        6,
+        1
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 7,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "f6-e5",
+      "start": [
+        2,
+        5
+      ],
+      "end": [
+        3,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 8,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "d4xf6",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 9,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "g7xe1=K",
+      "start": [
+        1,
+        6
+      ],
+      "end": [
+        7,
+        4
+      ],
+      "captures": [
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "promoted": true
+    },
+    {
+      "ply": 10,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "d2-e3",
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        5,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 11,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "e1-d2",
+      "start": [
+        7,
+        4
+      ],
+      "end": [
+        6,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 12,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "e3-d4",
+      "start": [
+        5,
+        4
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 13,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "d2xb4",
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        4,
+        1
+      ],
+      "captures": [
+        [
+          5,
+          2
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 14,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "h4-g5",
+      "start": [
+        4,
+        7
+      ],
+      "end": [
+        3,
+        6
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 15,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "b4-c3",
+      "start": [
+        4,
+        1
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 16,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "g5-h6",
+      "start": [
+        3,
+        6
+      ],
+      "end": [
+        2,
+        7
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 17,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "c3xe5",
+      "start": [
+        5,
+        2
+      ],
+      "end": [
+        3,
+        4
+      ],
+      "captures": [
+        [
+          4,
+          3
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 18,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "h6-g7",
+      "start": [
+        2,
+        7
+      ],
+      "end": [
+        1,
+        6
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 19,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "h8xf6",
+      "start": [
+        0,
+        7
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "captures": [
+        [
+          1,
+          6
+        ]
+      ],
+      "promoted": false
+    }
+  ],
+  "final_score": 241,
+  "frames_or_moves": 19,
+  "metric_label": "win_margin_score (win: 200+15*margin-plies, draw: 15*margin, loss: -200+15*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:97aa6b4e5db2aad521d511183591a4b21cbdffb7fc587249d9ec46dccc5402f4",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:09:44.545823Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Tactical Double-Jump Motif (Agent=Black, 7v7) | policy=tas | opp=fixed_opp_d2 | outcome=win | pieces=4v0 | margin=4 | plies=19 | score=241 | verified step-by-step against unmodified upstream engine.game.Game.",
+  "extra": {
+    "upstream_repo": "aryanap07/Checkers",
+    "upstream_url": "https://github.com/aryanap07/Checkers",
+    "license": "MIT",
+    "position_id": "tactical_jump_mid_b",
+    "position_name": "Tactical Double-Jump Motif (Agent=Black, 7v7)",
+    "position_kind": "midgame",
+    "difficulty_tier": "medium",
+    "agent_player": "BLACK",
+    "policy": "tas",
+    "opponent": "fixed_opp_d2",
+    "outcome": "win",
+    "winner": "BLACK",
+    "is_draw": false,
+    "draw_reason": null,
+    "solved": true,
+    "is_cleared": true,
+    "plies": 19,
+    "max_plies": 120,
+    "agent_moves": 10,
+    "start_pieces": {
+      "WHITE": 7,
+      "BLACK": 6
+    },
+    "final_pieces": {
+      "WHITE": 0,
+      "BLACK": 4
+    },
+    "final_detail": {
+      "WHITE": 0,
+      "BLACK": 4,
+      "WHITE_MEN": 0,
+      "WHITE_KINGS": 0,
+      "BLACK_MEN": 3,
+      "BLACK_KINGS": 1
+    },
+    "piece_margin": 4,
+    "search_nodes": 7997,
+    "tt_hits": 265,
+    "max_depth_reached": 6,
+    "avg_completed_depth": 3.5,
+    "tas_max_depth": 6,
+    "tas_node_budget": 25000,
+    "elapsed_ms": 279.94,
+    "actions_sha256": "sha256:796bff763f5251434fb4898e155be929c7f5443658a2d957b24bd30364019098",
+    "state_sha256": "sha256:0105cb0ab3ccb2ed484cd5181e2c108c9de96933b39ca6406cdc94709d0f7b49"
+  }
+}

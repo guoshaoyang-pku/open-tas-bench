@@ -1,0 +1,22 @@
+# ext_js_bridges_solver — Upstream Metadata
+
+- **Repository**: https://github.com/tonivrbic/bridges-solver
+- **Package**: `bridges-solver` v1.4.0
+- **Commit**: `8d168c393b42c423fd2081be36b5accd548fbe98` (`8d168c393b`)
+- **Language**: JavaScript/TypeScript (prebuilt CJS bundle `lib/index.cjs.js`, vendored under `vendor/index.cjs.js`, zero deps/RNG/DOM)
+- **License**: MIT (`LICENSE`)
+- **Shims Applied**: None (`PASS_CORE`). Zero `Math.random`, `Date.now`, `performance.now`, or DOM calls.
+- **Curated Puzzles (8 diverse Hashiwokakero boards from upstream `test/puzzles.ts`)**:
+  - `bs_7x7_i12_easy_p0` (7×7, 12 islands, easy, test index 0)
+  - `bs_7x7_i14_hard_p9` (7×7, 14 islands, hard, test index 9)
+  - `bs_10x10_i22_norm_p30` (10×10, 22 islands, normal, test index 30)
+  - `bs_10x10_i18_med_p7` (10×10, 18 islands, medium, test index 7)
+  - `bs_10x10_i24_hard_p6` (10×10, 24 islands, hard, test index 6)
+  - `bs_10x10_i37_vhard_p35` (10×10, 37 islands, very-hard, test index 35)
+  - `bs_15x9_i29_rect_hard_p38` (15×9 rectangular, 29 islands, hard, test index 38)
+  - `bs_15x15_i41_hard_p8` (15×15, 41 islands, hard, test index 8)
+- **Benchmark Agents**:
+  - `baseline_single_pass_forced_v1`: Single-pass forced-bridge deduction only (no iteration, no isolation pruning, no backtracking)
+  - `tas_upstream_bridges_solver_v1`: Exact upstream `tonivrbic/bridges-solver` (`solver(board, depth=2, checkForMultipleSolutions=false)`)
+- **Metric**: `Penalty-adjusted bridge edges (edges + 10000 if unsolved, lower is better)` (`higher_is_better: false`), with top-level `solved` propagated into `extra.solved`.
+- **Verification**: All solves and strict double-run determinism checks (`determinism_hash`, `actions_sha256`, `state_sha256`) executed off-Mac on `pro5kvrdma2` (`nice -n 10`, Node v22.24.0, CPU-only, `/dev/shm/bridges_solver_work`, cleaned after transfer).

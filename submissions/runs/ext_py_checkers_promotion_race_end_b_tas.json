@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers",
+  "commit_sha": "fa3e1c4987683617d92db5c149312e962066f03c",
+  "level_id": "promotion_race_end_b_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "f4xd2",
+      "start": [
+        4,
+        5
+      ],
+      "end": [
+        6,
+        3
+      ],
+      "captures": [
+        [
+          5,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 2,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "b2-c3",
+      "start": [
+        6,
+        1
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 3,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "b4-a3",
+      "start": [
+        4,
+        1
+      ],
+      "end": [
+        5,
+        0
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 4,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "c3-d4",
+      "start": [
+        5,
+        2
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 5,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "g7-f6",
+      "start": [
+        1,
+        6
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 6,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "d4-e5",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        3,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 7,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "f6xd4",
+      "start": [
+        2,
+        5
+      ],
+      "end": [
+        4,
+        3
+      ],
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 8,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "c5-b6",
+      "start": [
+        3,
+        2
+      ],
+      "end": [
+        2,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 9,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "c7xa5",
+      "start": [
+        1,
+        2
+      ],
+      "end": [
+        3,
+        0
+      ],
+      "captures": [
+        [
+          2,
+          1
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 10,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "a1-b2",
+      "start": [
+        7,
+        0
+      ],
+      "end": [
+        6,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 11,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "a3xc1=K",
+      "start": [
+        5,
+        0
+      ],
+      "end": [
+        7,
+        2
+      ],
+      "captures": [
+        [
+          6,
+          1
+        ]
+      ],
+      "promoted": true
+    }
+  ],
+  "final_score": 249,
+  "frames_or_moves": 11,
+  "metric_label": "win_margin_score (win: 200+15*margin-plies, draw: 15*margin, loss: -200+15*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:af65a416976f92c948bd6962795d7bba4694e28f7ea0ccd178c270bc3cd1be0f",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:09:52.522995Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Promotion Race Endgame (Agent=Black, 4v4) | policy=tas | opp=fixed_opp_d2 | outcome=win | pieces=4v0 | margin=4 | plies=11 | score=249 | verified step-by-step against unmodified upstream engine.game.Game.",
+  "extra": {
+    "upstream_repo": "aryanap07/Checkers",
+    "upstream_url": "https://github.com/aryanap07/Checkers",
+    "license": "MIT",
+    "position_id": "promotion_race_end_b",
+    "position_name": "Promotion Race Endgame (Agent=Black, 4v4)",
+    "position_kind": "endgame",
+    "difficulty_tier": "medium",
+    "agent_player": "BLACK",
+    "policy": "tas",
+    "opponent": "fixed_opp_d2",
+    "outcome": "win",
+    "winner": "BLACK",
+    "is_draw": false,
+    "draw_reason": null,
+    "solved": true,
+    "is_cleared": true,
+    "plies": 11,
+    "max_plies": 120,
+    "agent_moves": 6,
+    "start_pieces": {
+      "WHITE": 4,
+      "BLACK": 4
+    },
+    "final_pieces": {
+      "WHITE": 0,
+      "BLACK": 4
+    },
+    "final_detail": {
+      "WHITE": 0,
+      "BLACK": 4,
+      "WHITE_MEN": 0,
+      "WHITE_KINGS": 0,
+      "BLACK_MEN": 3,
+      "BLACK_KINGS": 1
+    },
+    "piece_margin": 4,
+    "search_nodes": 1563,
+    "tt_hits": 113,
+    "max_depth_reached": 6,
+    "avg_completed_depth": 2.67,
+    "tas_max_depth": 6,
+    "tas_node_budget": 25000,
+    "elapsed_ms": 45.68,
+    "actions_sha256": "sha256:4402b99e281cd28a643f194fd8382dfd64530d09d5bb592bc63fe05868eea2e9",
+    "state_sha256": "sha256:2743464720af774e710fae3afb6391a4c60248404f5e74ea737861366e85bb51"
+  }
+}

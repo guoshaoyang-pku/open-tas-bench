@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers",
+  "commit_sha": "fa3e1c4987683617d92db5c149312e962066f03c",
+  "level_id": "precision_endgame_2v2_b_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "c7-d6",
+      "start": [
+        1,
+        2
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 2,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "g5-f6",
+      "start": [
+        3,
+        6
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 3,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "d4-c3",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 4,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "d2xb4",
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        4,
+        1
+      ],
+      "captures": [
+        [
+          5,
+          2
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 5,
+      "player": "BLACK",
+      "role": "agent",
+      "move": "d6-c5",
+      "start": [
+        2,
+        3
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 6,
+      "player": "WHITE",
+      "role": "opponent",
+      "move": "b4xd6",
+      "start": [
+        4,
+        1
+      ],
+      "end": [
+        2,
+        3
+      ],
+      "captures": [
+        [
+          3,
+          2
+        ]
+      ],
+      "promoted": false
+    }
+  ],
+  "final_score": -224,
+  "frames_or_moves": 6,
+  "metric_label": "win_margin_score (win: 200+15*margin-plies, draw: 15*margin, loss: -200+15*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:bad3ff3ef8d21674c723e4ac9aa57fd0cc34e6c224f65c7f89666998aba30b45",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:09:52.618325Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Sharp 2v2 King Endgame (Agent=Black, 2v2) | policy=baseline | opp=fixed_opp_d2 | outcome=loss | pieces=0v2 | margin=-2 | plies=6 | score=-224 | verified step-by-step against unmodified upstream engine.game.Game.",
+  "extra": {
+    "upstream_repo": "aryanap07/Checkers",
+    "upstream_url": "https://github.com/aryanap07/Checkers",
+    "license": "MIT",
+    "position_id": "precision_endgame_2v2_b",
+    "position_name": "Sharp 2v2 King Endgame (Agent=Black, 2v2)",
+    "position_kind": "endgame",
+    "difficulty_tier": "easy",
+    "agent_player": "BLACK",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d2",
+    "outcome": "loss",
+    "winner": "WHITE",
+    "is_draw": false,
+    "draw_reason": null,
+    "solved": false,
+    "is_cleared": false,
+    "plies": 6,
+    "max_plies": 120,
+    "agent_moves": 3,
+    "start_pieces": {
+      "WHITE": 2,
+      "BLACK": 2
+    },
+    "final_pieces": {
+      "WHITE": 2,
+      "BLACK": 0
+    },
+    "final_detail": {
+      "WHITE": 2,
+      "BLACK": 0,
+      "WHITE_MEN": 1,
+      "WHITE_KINGS": 1,
+      "BLACK_MEN": 0,
+      "BLACK_KINGS": 0
+    },
+    "piece_margin": -2,
+    "search_nodes": 16,
+    "tt_hits": 0,
+    "max_depth_reached": 1,
+    "avg_completed_depth": 1.0,
+    "tas_max_depth": 1,
+    "tas_node_budget": null,
+    "elapsed_ms": 0.97,
+    "actions_sha256": "sha256:0500a85ef99185ad5a1a3643afe2e66c06bf0e3d8d6a26909856ed3f0e746fc8",
+    "state_sha256": "sha256:26dc704f42f79a5a8c8d701dcd98fa4115414d57762585edbad611a8048d4ae8"
+  }
+}

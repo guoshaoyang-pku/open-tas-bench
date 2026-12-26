@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ricochet_robots",
+  "commit_sha": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+  "level_id": "rr_03_upstream_lwall_6",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "red:W",
+    "red:N",
+    "blue:N",
+    "blue:W",
+    "red:S",
+    "red:E"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "moves_to_solve",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8f97a6ff61430b787e633e217f8408fb235ee055cf3eb056ecfda5b34caa295f",
+  "actions_sha256": "sha256:a6bd48b479117269e1de0a777104351e4e7ab668510adcbd46186785a01b7fc2",
+  "state_sha256": "sha256:59d724a3b21eb1adcb1c63e019a52d03cd3e8bf2f871b2b832a6ee67fa920c06",
+  "agent_id": "tas_opt_astar",
+  "verified_at": "2026-12-26T00:10:06Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "johnnoel/ricochet-robots-solver (438189a9c9, MIT); level=rr_03_upstream_lwall_6, difficulty=medium, agent=tas_opt_astar, status=solved, solved=true, moves=6, states_expanded=2474.",
+  "extra": {
+    "upstream_repo": "johnnoel/ricochet-robots-solver",
+    "upstream_url": "https://github.com/johnnoel/ricochet-robots-solver",
+    "upstream_commit": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+    "license": "MIT",
+    "shim": "flatqueue_shim.mjs (deterministic binary min-heap w/ FIFO tie-break) + perf_now_shim.mjs (zero-clock)",
+    "board_name": "upstream_src_game_json",
+    "target": {
+      "x": 4,
+      "y": 4,
+      "colour": "red"
+    },
+    "robot_count": 5,
+    "difficulty": "medium",
+    "status": "solved",
+    "solved": true,
+    "timed_out": false,
+    "states_expanded": 2474,
+    "solve_ms": 47,
+    "replay_valid": true,
+    "double_run_verified": true
+  }
+}

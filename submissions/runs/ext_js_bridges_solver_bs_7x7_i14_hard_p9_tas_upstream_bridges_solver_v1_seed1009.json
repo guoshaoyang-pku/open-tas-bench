@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bridges_solver",
+  "commit_sha": "8d168c393b42c423fd2081be36b5accd548fbe98",
+  "level_id": "bs_7x7_i14_hard_p9",
+  "rng_seed": 1009,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "r1": 0,
+      "c1": 0,
+      "r2": 0,
+      "c2": 3,
+      "count": 2
+    },
+    {
+      "r1": 0,
+      "c1": 0,
+      "r2": 3,
+      "c2": 0,
+      "count": 2
+    },
+    {
+      "r1": 0,
+      "c1": 3,
+      "r2": 0,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 0,
+      "c1": 5,
+      "r2": 2,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 1,
+      "c1": 6,
+      "r2": 6,
+      "c2": 6,
+      "count": 1
+    },
+    {
+      "r1": 2,
+      "c1": 3,
+      "r2": 2,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 2,
+      "c1": 3,
+      "r2": 6,
+      "c2": 3,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 5,
+      "r2": 5,
+      "c2": 5,
+      "count": 1
+    },
+    {
+      "r1": 3,
+      "c1": 0,
+      "r2": 3,
+      "c2": 2,
+      "count": 1
+    },
+    {
+      "r1": 3,
+      "c1": 0,
+      "r2": 5,
+      "c2": 0,
+      "count": 2
+    },
+    {
+      "r1": 4,
+      "c1": 1,
+      "r2": 6,
+      "c2": 1,
+      "count": 2
+    },
+    {
+      "r1": 6,
+      "c1": 1,
+      "r2": 6,
+      "c2": 3,
+      "count": 1
+    },
+    {
+      "r1": 6,
+      "c1": 3,
+      "r2": 6,
+      "c2": 6,
+      "count": 2
+    }
+  ],
+  "final_score": 13,
+  "frames_or_moves": 13,
+  "metric_label": "Penalty-adjusted bridge edges (edges + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:f940a0bdf2dc419825a1be1d7ba58b0173ee385d65ba21a8650d861e08ce2bf8",
+  "agent_id": "tas_upstream_bridges_solver_v1",
+  "verified_at": "2026-12-26T00:09:16.271Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/tonivrbic/bridges-solver (MIT, v1.4.0, commit 8d168c393b). Grid=7x7, islands=14, difficulty=hard, test_idx=9. solved=true, connected=true, edges=13, bridges=19, score=13, errors=0, crossings=0, steps=2.",
+  "extra": {
+    "upstream_repo": "https://github.com/tonivrbic/bridges-solver",
+    "upstream_version": "1.4.0",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "rows": 7,
+    "cols": 7,
+    "islands": 14,
+    "difficulty": "hard",
+    "upstream_test_index": 9,
+    "actions_sha256": "sha256:4b1d39cdac5fca84dd572ac55aaced5319033bc228528565ca3f3cc8eaa2aa91",
+    "state_sha256": "sha256:619b08de529309a327ea73bb8d101617870e3e14ba776f0d97139abb5a6a5e40",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": true,
+    "upstream_reported_solved": true,
+    "connected": true,
+    "unsatisfied_islands": 0,
+    "errors_count": 0,
+    "crossing_errors": 0,
+    "total_bridges": 19,
+    "solver_steps": 2,
+    "elapsed_sec": 0.00162
+  }
+}

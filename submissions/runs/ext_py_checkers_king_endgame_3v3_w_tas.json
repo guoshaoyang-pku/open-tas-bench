@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers",
+  "commit_sha": "fa3e1c4987683617d92db5c149312e962066f03c",
+  "level_id": "king_endgame_3v3_w_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d4xf6",
+      "start": [
+        4,
+        3
+      ],
+      "end": [
+        2,
+        5
+      ],
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 2,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "b6-c5",
+      "start": [
+        2,
+        1
+      ],
+      "end": [
+        3,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 3,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "d2-c3",
+      "start": [
+        6,
+        3
+      ],
+      "end": [
+        5,
+        2
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 4,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "c5-b4",
+      "start": [
+        3,
+        2
+      ],
+      "end": [
+        4,
+        1
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 5,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "c3xa5",
+      "start": [
+        5,
+        2
+      ],
+      "end": [
+        3,
+        0
+      ],
+      "captures": [
+        [
+          4,
+          1
+        ]
+      ],
+      "promoted": false
+    },
+    {
+      "ply": 6,
+      "player": "BLACK",
+      "role": "opponent",
+      "move": "f8-e7",
+      "start": [
+        0,
+        5
+      ],
+      "end": [
+        1,
+        4
+      ],
+      "captures": [],
+      "promoted": false
+    },
+    {
+      "ply": 7,
+      "player": "WHITE",
+      "role": "agent",
+      "move": "f6xd8",
+      "start": [
+        2,
+        5
+      ],
+      "end": [
+        0,
+        3
+      ],
+      "captures": [
+        [
+          1,
+          4
+        ]
+      ],
+      "promoted": false
+    }
+  ],
+  "final_score": 238,
+  "frames_or_moves": 7,
+  "metric_label": "win_margin_score (win: 200+15*margin-plies, draw: 15*margin, loss: -200+15*margin+plies)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0f1c638083b2c589b67117b19726530cf6490e7e463a8c9048ed40d80d36648e",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:09:52.599964Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Mixed Kings & Men Endgame (Agent=White, 3v3) | policy=tas | opp=fixed_opp_d2 | outcome=win | pieces=3v0 | margin=3 | plies=7 | score=238 | verified step-by-step against unmodified upstream engine.game.Game.",
+  "extra": {
+    "upstream_repo": "aryanap07/Checkers",
+    "upstream_url": "https://github.com/aryanap07/Checkers",
+    "license": "MIT",
+    "position_id": "king_endgame_3v3_w",
+    "position_name": "Mixed Kings & Men Endgame (Agent=White, 3v3)",
+    "position_kind": "endgame",
+    "difficulty_tier": "medium",
+    "agent_player": "WHITE",
+    "policy": "tas",
+    "opponent": "fixed_opp_d2",
+    "outcome": "win",
+    "winner": "WHITE",
+    "is_draw": false,
+    "draw_reason": null,
+    "solved": true,
+    "is_cleared": true,
+    "plies": 7,
+    "max_plies": 120,
+    "agent_moves": 4,
+    "start_pieces": {
+      "WHITE": 3,
+      "BLACK": 3
+    },
+    "final_pieces": {
+      "WHITE": 3,
+      "BLACK": 0
+    },
+    "final_detail": {
+      "WHITE": 3,
+      "BLACK": 0,
+      "WHITE_MEN": 2,
+      "WHITE_KINGS": 1,
+      "BLACK_MEN": 0,
+      "BLACK_KINGS": 0
+    },
+    "piece_margin": 3,
+    "search_nodes": 568,
+    "tt_hits": 6,
+    "max_depth_reached": 5,
+    "avg_completed_depth": 2.0,
+    "tas_max_depth": 6,
+    "tas_node_budget": 25000,
+    "elapsed_ms": 17.24,
+    "actions_sha256": "sha256:6f3770039c28a085b82e59d7b6fb62155043507be8e037e9929cfe2e7c44dfa4",
+    "state_sha256": "sha256:48fb69ce2c5128902c78162bbb34c0ee4948dcc6d6f48b22d1ece36625c5ca86"
+  }
+}

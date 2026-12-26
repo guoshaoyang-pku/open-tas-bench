@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ricochet_robots",
+  "commit_sha": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+  "level_id": "rr_04_crossboard_7",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [],
+  "final_score": 999,
+  "frames_or_moves": 0,
+  "metric_label": "moves_to_solve",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:65545c4efb499e818234675730d63ef83b56a728bd7d14830e087636beb42191",
+  "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "state_sha256": "sha256:62413f85ce885386f589f01a7c79882bd8c13a238c61a31233b12cc16b0ddc12",
+  "agent_id": "baseline_greedy_dfs",
+  "verified_at": "2026-12-26T00:10:06Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "johnnoel/ricochet-robots-solver (438189a9c9, MIT); level=rr_04_crossboard_7, difficulty=medium, agent=baseline_greedy_dfs, status=unsolved, solved=false, moves=0, states_expanded=183.",
+  "extra": {
+    "upstream_repo": "johnnoel/ricochet-robots-solver",
+    "upstream_url": "https://github.com/johnnoel/ricochet-robots-solver",
+    "upstream_commit": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+    "license": "MIT",
+    "shim": "flatqueue_shim.mjs (deterministic binary min-heap w/ FIFO tie-break) + perf_now_shim.mjs (zero-clock)",
+    "board_name": "alt_board_2",
+    "target": {
+      "x": 5,
+      "y": 11,
+      "colour": "yellow"
+    },
+    "robot_count": 4,
+    "difficulty": "medium",
+    "status": "unsolved",
+    "solved": false,
+    "timed_out": false,
+    "states_expanded": 183,
+    "solve_ms": 2,
+    "replay_valid": true,
+    "double_run_verified": true
+  }
+}

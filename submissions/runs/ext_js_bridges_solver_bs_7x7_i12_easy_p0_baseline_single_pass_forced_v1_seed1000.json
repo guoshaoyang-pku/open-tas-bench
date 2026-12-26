@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bridges_solver",
+  "commit_sha": "8d168c393b42c423fd2081be36b5accd548fbe98",
+  "level_id": "bs_7x7_i12_easy_p0",
+  "rng_seed": 1000,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "r1": 0,
+      "c1": 1,
+      "r2": 0,
+      "c2": 3,
+      "count": 1
+    },
+    {
+      "r1": 0,
+      "c1": 3,
+      "r2": 0,
+      "c2": 6,
+      "count": 1
+    },
+    {
+      "r1": 0,
+      "c1": 3,
+      "r2": 4,
+      "c2": 3,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 0,
+      "r2": 2,
+      "c2": 2,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 0,
+      "r2": 6,
+      "c2": 0,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 4,
+      "r2": 2,
+      "c2": 6,
+      "count": 2
+    },
+    {
+      "r1": 2,
+      "c1": 6,
+      "r2": 6,
+      "c2": 6,
+      "count": 1
+    },
+    {
+      "r1": 4,
+      "c1": 1,
+      "r2": 4,
+      "c2": 3,
+      "count": 1
+    },
+    {
+      "r1": 4,
+      "c1": 3,
+      "r2": 4,
+      "c2": 5,
+      "count": 2
+    },
+    {
+      "r1": 6,
+      "c1": 0,
+      "r2": 6,
+      "c2": 6,
+      "count": 2
+    }
+  ],
+  "final_score": 10010,
+  "frames_or_moves": 10,
+  "metric_label": "Penalty-adjusted bridge edges (edges + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:553082770297709dda3826ba1ac2f21de9d675ceb24ce19237cdfa1115db6fd7",
+  "agent_id": "baseline_single_pass_forced_v1",
+  "verified_at": "2026-12-26T00:09:16.265Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/tonivrbic/bridges-solver (MIT, v1.4.0, commit 8d168c393b). Grid=7x7, islands=12, difficulty=easy, test_idx=0. solved=false, connected=false, edges=10, bridges=16, score=10010, errors=0, crossings=0, steps=1.",
+  "extra": {
+    "upstream_repo": "https://github.com/tonivrbic/bridges-solver",
+    "upstream_version": "1.4.0",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "rows": 7,
+    "cols": 7,
+    "islands": 12,
+    "difficulty": "easy",
+    "upstream_test_index": 0,
+    "actions_sha256": "sha256:7c9bcd51a9d41b334727c697b8f903d10b77ff122b7a504f5e0c9761858d233d",
+    "state_sha256": "sha256:6e13a13812dded520a191cd3477b3571ff5f1a98ce5ddafd7bc72d42f80e011b",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": false,
+    "upstream_reported_solved": null,
+    "connected": false,
+    "unsatisfied_islands": 4,
+    "errors_count": 0,
+    "crossing_errors": 0,
+    "total_bridges": 16,
+    "solver_steps": 1,
+    "elapsed_sec": 0.000393
+  }
+}

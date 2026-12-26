@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_ricochet_robots",
+  "commit_sha": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+  "level_id": "rr_08_vault_bank_9",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "blue:W",
+    "blue:S",
+    "blue:W",
+    "yellow:W",
+    "yellow:N",
+    "yellow:W",
+    "yellow:S",
+    "blue:E",
+    "blue:N"
+  ],
+  "final_score": 9,
+  "frames_or_moves": 9,
+  "metric_label": "moves_to_solve",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:bc0c4f2d3da3d6e63ab43a6b2bc097ba75a2eb8a98c7097ff24f885598be1151",
+  "actions_sha256": "sha256:e85d3db9af5382509bec90bb94375e0266027b975c482f2de986ea327c1e9c97",
+  "state_sha256": "sha256:ffe1de82a4970358f3dc876c45f025934a6af95181c2b52c9a207a38a7d8d6e9",
+  "agent_id": "tas_opt_astar",
+  "verified_at": "2026-12-26T00:10:06Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "johnnoel/ricochet-robots-solver (438189a9c9, MIT); level=rr_08_vault_bank_9, difficulty=very_hard, agent=tas_opt_astar, status=solved, solved=true, moves=9, states_expanded=4448.",
+  "extra": {
+    "upstream_repo": "johnnoel/ricochet-robots-solver",
+    "upstream_url": "https://github.com/johnnoel/ricochet-robots-solver",
+    "upstream_commit": "438189a9c9b1819ecacc1fe7345ec28b99d656a1",
+    "license": "MIT",
+    "shim": "flatqueue_shim.mjs (deterministic binary min-heap w/ FIFO tie-break) + perf_now_shim.mjs (zero-clock)",
+    "board_name": "alt_board_2",
+    "target": {
+      "x": 9,
+      "y": 3,
+      "colour": "blue"
+    },
+    "robot_count": 4,
+    "difficulty": "very_hard",
+    "status": "solved",
+    "solved": true,
+    "timed_out": false,
+    "states_expanded": 4448,
+    "solve_ms": 41,
+    "replay_valid": true,
+    "double_run_verified": true
+  }
+}

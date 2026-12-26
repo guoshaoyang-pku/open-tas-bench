@@ -1,0 +1,23 @@
+# ext_js_daybook_akari — Upstream Metadata
+
+- **Repository**: https://github.com/gandazgul/daybook
+- **Package**: `daybook-puzzles` v1.0.0 (`src/akari.ts`)
+- **Commit**: `2ba394374bc6545720dfc0098eb59eff8121aaec` (`2ba394374b`)
+- **License**: MIT (Copyright (c) 2026 Carlos Ravelo, `LICENSE`)
+- **Language / Runtime**: TypeScript (zero runtime dependencies in `src/akari.ts`, zero `Math.random`, zero `Date.now`), imported cleanly in Node.js v22.24.0 (`--experimental-transform-types`)
+- **Upstream Quirk Found**:
+  - `generateAkari` uses a fixed `7 + rng.int(5)` wall count and falls back to a hardcoded 6x6 board when no unique board is found within 160 attempts. For sizes `5x5`–`8x8`, upstream `generateAkari` produces valid unique puzzles directly. For `9x9`–`14x14`, `generate_puzzles.mts` scales the wall count (~25–28% walls) while calling upstream `Random`, `adjacent`, `akariSight`, `solveAkari`, and `validAkari` directly to prove uniqueness (`count === 1`, `exhausted === false`).
+- **Curated Puzzles (8 diverse Akari / Light Up puzzles, all uniquely solvable)**:
+  - `akari_5x5_easy_s101` (5x5, easy, seed `101`, `upstream_generateAkari`, 9 walls / 3 numbered, 7 bulbs)
+  - `akari_6x6_easy_s202` (6x6, easy, seed `202`, `upstream_generateAkari`, 9 walls / 6 numbered, 7 bulbs)
+  - `akari_7x7_med_s303` (7x7, medium, seed `303`, `upstream_generateAkari`, 10 walls / 5 numbered, 8 bulbs)
+  - `akari_8x8_med_s404` (8x8, medium, seed `404`, `upstream_generateAkari`, 10 walls / 8 numbered, 13 bulbs, upstream `nodes=37`)
+  - `akari_9x9_hard_s505` (9x9, hard, seed `505`, `scaled_wall_upstream_solver`, 22 walls / 10 numbered, 15 bulbs, upstream `nodes=5`)
+  - `akari_10x10_hard_s606` (10x10, hard, seed `606`, `scaled_wall_upstream_solver`, 28 walls / 12 numbered, 18 bulbs, upstream `nodes=1`)
+  - `akari_12x12_xh_s707` (12x12, extra-hard, seed `707`, `scaled_wall_upstream_solver`, 39 walls / 21 numbered, 24 bulbs, upstream `nodes=45`)
+  - `akari_14x14_exp_s808` (14x14, expert, seed `808`, `scaled_wall_upstream_solver`, 51 walls / 23 numbered, 31 bulbs, upstream `nodes=11`)
+- **Benchmark Agents**:
+  - `baseline_single_pass_forced_v1`: Single-pass forced-bulb deduction only (one clue pass + one unlit-sightline pass, no fixed-point iteration, no backtracking) — **0/8 cleared**
+  - `tas_csp_prop_bt_v1`: Exact deterministic constraint propagation + MRV backtracking (with sightline-coverage tie-break, `maxNodes=200000`) — **8/8 cleared**
+- **Metric**: `Penalty-adjusted bulb placements (actions + 10000 if unsolved, lower is better)` (`higher_is_better: false`), with top-level `solved` propagated into `extra.solved`.
+- **Verification**: All puzzle generation, solving, upstream `validAkari` cross-checks (`16/16`, `0` mismatches), and strict double-run determinism checks (`determinism_hash`, `actions_sha256`, `state_sha256`) executed off-Mac on `pro5kvrdma2` (`nice -n 10`, CPU-only, `/dev/shm/daybook_akari_work`, cleaned afterward).
