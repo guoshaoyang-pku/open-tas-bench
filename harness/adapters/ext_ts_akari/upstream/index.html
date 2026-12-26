@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akari — constraint-propagation Light Up solver</title>
+    <meta
+      name="description"
+      content="Akari (Light Up / 美術館) with a constraint-propagation solver: sound wall-count, mutual-visibility and illumination rules propagated to a fixpoint, plus a backtracking search that proves every bundled puzzle has a unique solution."
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Aka<span>ri</span></h1>
+        <p class="sub">
+          Light up every white cell. A bulb shines along its row and column until
+          a wall stops it. No bulb may light another; a number is exactly how many
+          bulbs touch that wall. Click a cell: bulb → mark → clear.
+        </p>
+      </header>
+
+      <div id="wrap">
+        <div id="board" aria-label="akari board"></div>
+      </div>
+
+      <div class="hud">
+        <span id="status"></span>
+      </div>
+
+      <div class="controls">
+        <label>Puzzle
+          <select id="puzzle"></select>
+        </label>
+        <button id="hint">Hint</button>
+        <button id="solve">Solve</button>
+        <button id="clear">Clear</button>
+      </div>
+
+      <p class="note">
+        The solver is two layers. First a <strong>sound propagation</strong> pass
+        applies three strict rules to a <strong>fixpoint</strong>: a numbered wall
+        whose bulbs already equal its number empties its other neighbours (and if
+        its remaining slots are exactly what's still needed, they're all bulbs); a
+        bulb <strong>empties every cell it can see</strong> (two bulbs in one beam
+        is a contradiction); and a still-dark cell whose <strong>last possible
+        light source</strong> is a single cell forces a bulb there. Each is an
+        implication, never a guess — that's exactly what <em>Hint</em> replays.
+        When logic stalls, a <strong>backtracking search</strong> takes the
+        darkest cell with the fewest candidates, tries a bulb, lets propagation
+        prune, and <em>proves</em> the answer is unique. Every bundled board's
+        clues are derived by the solver from its own wall layout, then thinned
+        while the solution stays the one and only.
+      </p>
+    </main>
+  </body>
+  <script type="module" src="/src/main.ts"></script>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "akari",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Akari (Light Up / 美術館) with a constraint-propagation solver: sound wall-count, mutual-visibility and illumination rules propagated to a fixpoint, plus a backtracking search that proves every bundled puzzle has a unique solution. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT",
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}
