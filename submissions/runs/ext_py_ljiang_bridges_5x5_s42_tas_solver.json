@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "5x5_s42_tas_solver",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "final_score": 101770,
+  "frames_or_moves": 6,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0429fbab35eaa7fcb8b5ce2d0def8ea806c834489941cefbe2f447f93ff869a3",
+  "agent_id": "tas_exact_solver",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "5x5_s42 (5x5, 7 islands, normal) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 1,
+      "u": 1,
+      "v": 2,
+      "orient": "h",
+      "coords": [
+        0,
+        3,
+        4
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 1,
+      "edge": 2,
+      "u": 3,
+      "v": 4,
+      "orient": "h",
+      "coords": [
+        1,
+        2,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 2,
+      "edge": 3,
+      "u": 5,
+      "v": 6,
+      "orient": "h",
+      "coords": [
+        4,
+        0,
+        4
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 3,
+      "edge": 4,
+      "u": 0,
+      "v": 5,
+      "orient": "v",
+      "coords": [
+        0,
+        4,
+        0
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 4,
+      "edge": 5,
+      "u": 1,
+      "v": 4,
+      "orient": "v",
+      "coords": [
+        0,
+        1,
+        3
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 5,
+      "edge": 6,
+      "u": 2,
+      "v": 6,
+      "orient": "v",
+      "coords": [
+        0,
+        4,
+        4
+      ],
+      "bridges": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "5x5_s42",
+    "puzzle_source": "generated",
+    "difficulty_tier": "normal",
+    "description": "Generated 5x5 (seed=42, 7 islands)",
+    "size": 5,
+    "candidate_edges": 7,
+    "policy": "tas_solver",
+    "method": "upstream_solve_puzzle_backtracking",
+    "total_islands": 7,
+    "satisfied_islands": 7,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": true,
+    "bridges_placed": 7,
+    "solved": true,
+    "verification_reason": "\u5408\u6cd5",
+    "actions_sha256": "sha256:870db3a825aecc741bfb794bf82d13ace8a0837e3edea8ab1cdc253f898f21fa",
+    "state_sha256": "sha256:b17f55c1e3c9b714e78b34638ae3eb101703106b6398dfb79552528741992661",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": "1 . . 3 2\n. . 1 3 .\n. . . . .\n. . . . .\n2 . . . 2",
+    "solution_grid": "1           3 \u2500 2\n\u2502           \u2551   \u2502\n\u2502       1 \u2500 3   \u2502\n\u2502               \u2502\n\u2502               \u2502\n\u2502               \u2502\n\u2502               \u2502\n\u2502               \u2502\n2 \u2500 \u2500 \u2500 \u2500 \u2500 \u2500 \u2500 2",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.099,
+    "run1_elapsed_ms": 0.099,
+    "run2_elapsed_ms": 0.096,
+    "double_run_elapsed_ms": 0.196
+  }
+}

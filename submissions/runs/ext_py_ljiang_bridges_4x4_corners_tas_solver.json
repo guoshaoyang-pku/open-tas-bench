@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "4x4_corners_tas_solver",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "final_score": 101440,
+  "frames_or_moves": 4,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:787bb439e65b6af0d269bf1af21ecf42ae00ea44ab730ab11450f5fda84e2a16",
+  "agent_id": "tas_exact_solver",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4x4_corners (4x4, 4 islands, easy) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 0,
+      "u": 0,
+      "v": 1,
+      "orient": "h",
+      "coords": [
+        0,
+        0,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 1,
+      "edge": 1,
+      "u": 2,
+      "v": 3,
+      "orient": "h",
+      "coords": [
+        3,
+        0,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 2,
+      "edge": 2,
+      "u": 0,
+      "v": 2,
+      "orient": "v",
+      "coords": [
+        0,
+        3,
+        0
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 3,
+      "edge": 3,
+      "u": 1,
+      "v": 3,
+      "orient": "v",
+      "coords": [
+        0,
+        3,
+        3
+      ],
+      "bridges": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "4x4_corners",
+    "puzzle_source": "handcrafted",
+    "difficulty_tier": "easy",
+    "description": "Handcrafted 4x4 corners from upstream selftest()",
+    "size": 4,
+    "candidate_edges": 4,
+    "policy": "tas_solver",
+    "method": "upstream_solve_puzzle_backtracking",
+    "total_islands": 4,
+    "satisfied_islands": 4,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": true,
+    "bridges_placed": 4,
+    "solved": true,
+    "verification_reason": "\u5408\u6cd5",
+    "actions_sha256": "sha256:dc8314f223e56f121526f597c11970de1a3ceab58c69caf25a54f97e2eac763f",
+    "state_sha256": "sha256:15f33a4457f76eebf2d5a922e63f7c78275157d2213445bdf0c81eba3aa75c55",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": "2 . . 2\n. . . .\n. . . .\n2 . . 2",
+    "solution_grid": "2 \u2500 \u2500 \u2500 \u2500 \u2500 2\n\u2502           \u2502\n\u2502           \u2502\n\u2502           \u2502\n\u2502           \u2502\n\u2502           \u2502\n2 \u2500 \u2500 \u2500 \u2500 \u2500 2",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.048,
+    "run1_elapsed_ms": 0.048,
+    "run2_elapsed_ms": 0.039,
+    "double_run_elapsed_ms": 0.086
+  }
+}

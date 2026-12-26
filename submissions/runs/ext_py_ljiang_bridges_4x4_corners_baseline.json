@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "4x4_corners_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "final_score": 440,
+  "frames_or_moves": 2,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4f1196dfe661ec813e66252c4de5167b84815cf48b855ef2aa28099a7012409b",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "4x4_corners (4x4, 4 islands, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 0,
+      "u": 0,
+      "v": 1,
+      "orient": "h",
+      "coords": [
+        0,
+        0,
+        3
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 1,
+      "edge": 1,
+      "u": 2,
+      "v": 3,
+      "orient": "h",
+      "coords": [
+        3,
+        0,
+        3
+      ],
+      "bridges": 2
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "4x4_corners",
+    "puzzle_source": "handcrafted",
+    "difficulty_tier": "easy",
+    "description": "Handcrafted 4x4 corners from upstream selftest()",
+    "size": 4,
+    "candidate_edges": 4,
+    "policy": "baseline",
+    "method": "single_pass_greedy_canonical_order",
+    "total_islands": 4,
+    "satisfied_islands": 4,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": false,
+    "bridges_placed": 4,
+    "solved": false,
+    "verification_reason": "\u5c9b\u6ca1\u6709\u8fde\u6210\u6574\u4f53",
+    "actions_sha256": "sha256:af19a4cb760662a80b366f9652612d2a68c72e63f00107280e331ca6d75006af",
+    "state_sha256": "sha256:a4ef5584181540e75d2bec0a180c2f772d02a8590ea08cccd56fddfd34ec9066",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": "2 . . 2\n. . . .\n. . . .\n2 . . 2",
+    "solution_grid": "2 \u2550 \u2550 \u2550 \u2550 \u2550 2\n             \n             \n             \n             \n             \n2 \u2550 \u2550 \u2550 \u2550 \u2550 2",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.01,
+    "run1_elapsed_ms": 0.01,
+    "run2_elapsed_ms": 0.007,
+    "double_run_elapsed_ms": 0.017
+  }
+}

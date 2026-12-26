@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "7x7_s55_baseline",
+  "rng_seed": 55,
+  "tick_rate_hz": 0,
+  "final_score": 102240,
+  "frames_or_moves": 10,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3c5fff8074863a34919d996a537f8221e4b361bf80d6a8dadce65724e19f91fc",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "7x7_s55 (7x7, 11 islands, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 0,
+      "u": 0,
+      "v": 1,
+      "orient": "h",
+      "coords": [
+        0,
+        1,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 1,
+      "edge": 1,
+      "u": 1,
+      "v": 2,
+      "orient": "h",
+      "coords": [
+        0,
+        3,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 2,
+      "edge": 2,
+      "u": 2,
+      "v": 3,
+      "orient": "h",
+      "coords": [
+        0,
+        5,
+        6
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 3,
+      "edge": 3,
+      "u": 5,
+      "v": 6,
+      "orient": "h",
+      "coords": [
+        2,
+        0,
+        2
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 4,
+      "edge": 4,
+      "u": 9,
+      "v": 10,
+      "orient": "h",
+      "coords": [
+        5,
+        0,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 5,
+      "edge": 5,
+      "u": 1,
+      "v": 4,
+      "orient": "v",
+      "coords": [
+        0,
+        1,
+        3
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 6,
+      "edge": 6,
+      "u": 2,
+      "v": 7,
+      "orient": "v",
+      "coords": [
+        0,
+        3,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 7,
+      "edge": 7,
+      "u": 7,
+      "v": 8,
+      "orient": "v",
+      "coords": [
+        3,
+        4,
+        5
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 8,
+      "edge": 8,
+      "u": 8,
+      "v": 10,
+      "orient": "v",
+      "coords": [
+        4,
+        5,
+        5
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 9,
+      "edge": 9,
+      "u": 5,
+      "v": 9,
+      "orient": "v",
+      "coords": [
+        2,
+        5,
+        0
+      ],
+      "bridges": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "7x7_s55",
+    "puzzle_source": "generated",
+    "difficulty_tier": "hard",
+    "description": "Generated 7x7 (seed=55, 11 islands)",
+    "size": 7,
+    "candidate_edges": 10,
+    "policy": "baseline",
+    "method": "single_pass_greedy_canonical_order",
+    "total_islands": 11,
+    "satisfied_islands": 11,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": true,
+    "bridges_placed": 14,
+    "solved": true,
+    "verification_reason": "\u5408\u6cd5",
+    "actions_sha256": "sha256:8d0f0ecf8448f424ca0479d651c40d6e3d172c718dfa6b0e4d7171e536bdf904",
+    "state_sha256": "sha256:a8a0cbaf9db6d58c77fe242aeebb358a2b5c3c2c2209695ecbb0296d428a0338",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": ". 1 . 5 . 5 1\n. . . 2 . . .\n2 . 1 . . . .\n. . . . . 3 .\n. . . . . 2 .\n3 . . . . 3 .\n. . . . . . .",
+    "solution_grid": "    1 \u2500 \u2500 \u2500 5 \u2550 \u2550 \u2550 5 \u2500 1\n            \u2551       \u2551    \n            2       \u2551    \n                    \u2551    \n2 \u2500 \u2500 \u2500 1           \u2551    \n\u2502                   \u2551    \n\u2502                   3    \n\u2502                   \u2502    \n\u2502                   2    \n\u2502                   \u2502    \n3 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 3    \n                         \n                         ",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.016,
+    "run1_elapsed_ms": 0.016,
+    "run2_elapsed_ms": 0.016,
+    "double_run_elapsed_ms": 0.032
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_relsqui_protocards",
+  "commit_sha": "846be5204825cfe832fa06eecdba66cbd621c2e3",
+  "level_id": "deal_s707_d_tas_solver",
+  "rng_seed": 707,
+  "tick_rate_hz": 0,
+  "final_score": 110101,
+  "frames_or_moves": 12,
+  "metric_label": "cribbage_round_score (win_bonus=+100000 if player_total>opp_total, +1000*player_total, +(net_score+100))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:74d99c197816c8107724137014a4d6e1be879b404b7cfddbb5070ef8f30b8c36",
+  "agent_id": "tas_ev_minimax",
+  "verified_at": "2026-12-26T02:29:50.089998Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "deal_s707_d (dealer, hard) tas_solver: player=10 vs opp=9 (net=+1). Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "phase": "discard",
+      "actor": "player",
+      "keep": [
+        "4d",
+        "5d",
+        "6s",
+        "7c"
+      ],
+      "discard": [
+        "9s",
+        "Qs"
+      ]
+    },
+    {
+      "i": 1,
+      "phase": "discard",
+      "actor": "opponent",
+      "keep": [
+        "5c",
+        "Jc",
+        "Qc",
+        "Kh"
+      ],
+      "discard": [
+        "2d",
+        "7d"
+      ]
+    },
+    {
+      "i": 2,
+      "phase": "peg",
+      "actor": "opponent",
+      "card": "5c",
+      "count": 5,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 3,
+      "phase": "peg",
+      "actor": "player",
+      "card": "6s",
+      "count": 11,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 4,
+      "phase": "peg",
+      "actor": "opponent",
+      "card": "Jc",
+      "count": 21,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 5,
+      "phase": "peg",
+      "actor": "player",
+      "card": "7c",
+      "count": 28,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 6,
+      "phase": "peg",
+      "actor": "player",
+      "card": "GO",
+      "count": 28,
+      "points": 1,
+      "reasons": [
+        "go"
+      ]
+    },
+    {
+      "i": 7,
+      "phase": "peg",
+      "actor": "opponent",
+      "card": "Qc",
+      "count": 10,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 8,
+      "phase": "peg",
+      "actor": "player",
+      "card": "5d",
+      "count": 15,
+      "points": 2,
+      "reasons": [
+        "fifteen"
+      ]
+    },
+    {
+      "i": 9,
+      "phase": "peg",
+      "actor": "opponent",
+      "card": "Kh",
+      "count": 25,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 10,
+      "phase": "peg",
+      "actor": "player",
+      "card": "4d",
+      "count": 29,
+      "points": 0,
+      "reasons": []
+    },
+    {
+      "i": 11,
+      "phase": "peg",
+      "actor": "player",
+      "card": "LAST",
+      "count": 29,
+      "points": 1,
+      "reasons": [
+        "last_card"
+      ]
+    }
+  ],
+  "extra": {
+    "upstream_repo": "relsqui/protocards",
+    "upstream_url": "https://github.com/relsqui/protocards",
+    "upstream_commit": "846be5204825cfe832fa06eecdba66cbd621c2e3",
+    "license": "MIT",
+    "deal_id": "deal_s707_d",
+    "difficulty_tier": "hard",
+    "description": "Deterministic deal seed=707 (player is dealer)",
+    "policy": "tas_solver",
+    "method": "exact_46_cut_ev_discard_exact_minimax_peg",
+    "is_dealer": true,
+    "player_six": [
+      "4d",
+      "5d",
+      "6s",
+      "7c",
+      "9s",
+      "Qs"
+    ],
+    "opp_six": [
+      "2d",
+      "5c",
+      "7d",
+      "Jc",
+      "Qc",
+      "Kh"
+    ],
+    "starter": "As",
+    "player_keep": [
+      "4d",
+      "5d",
+      "6s",
+      "7c"
+    ],
+    "player_disc": [
+      "9s",
+      "Qs"
+    ],
+    "opp_keep": [
+      "5c",
+      "Jc",
+      "Qc",
+      "Kh"
+    ],
+    "opp_disc": [
+      "2d",
+      "7d"
+    ],
+    "crib": [
+      "2d",
+      "7d",
+      "9s",
+      "Qs"
+    ],
+    "discard_info": {
+      "method": "exact_46_cut_ev_plus_crib",
+      "expected_hand_ev": 9.7391,
+      "crib_adjustment": 1.25,
+      "total_ev": 10.9891
+    },
+    "player_peg_pts": 4,
+    "opp_peg_pts": 0,
+    "player_hand_pts": 6,
+    "player_hand_breakdown": {
+      "fifteens": 2,
+      "pairs": 0,
+      "runs": 4,
+      "flush": 0,
+      "heels": 0,
+      "nobs": 0
+    },
+    "opp_hand_pts": 9,
+    "opp_hand_breakdown": {
+      "fifteens": 6,
+      "pairs": 0,
+      "runs": 3,
+      "flush": 0,
+      "heels": 0,
+      "nobs": 0
+    },
+    "crib_pts": 0,
+    "crib_breakdown": {
+      "fifteens": 0,
+      "pairs": 0,
+      "runs": 0,
+      "flush": 0,
+      "heels": 0,
+      "nobs": 0
+    },
+    "player_total": 10,
+    "opp_total": 9,
+    "net_score": 1,
+    "solved": true,
+    "actions_sha256": "sha256:3ada7306eb72e9db93fb1d79dad9291d4be04d0ec769cf8e024b51a1ec65e626",
+    "state_sha256": "sha256:ef67e01e734e69aa1bf69aa7910d8b56209b75ccdca8648369178838e44f6687",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 45.524,
+    "run1_elapsed_ms": 45.524,
+    "run2_elapsed_ms": 45.467,
+    "double_run_elapsed_ms": 90.992
+  }
+}

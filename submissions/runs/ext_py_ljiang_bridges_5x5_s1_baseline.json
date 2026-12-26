@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "5x5_s1_baseline",
+  "rng_seed": 1,
+  "tick_rate_hz": 0,
+  "final_score": 101650,
+  "frames_or_moves": 5,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:037c4d00a4f4895cd93704003e6806db5a6f23da039f098f2e6971fbe0d36d8f",
+  "agent_id": "baseline_greedy",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "5x5_s1 (5x5, 6 islands, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 0,
+      "u": 0,
+      "v": 1,
+      "orient": "h",
+      "coords": [
+        0,
+        2,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 1,
+      "edge": 1,
+      "u": 1,
+      "v": 2,
+      "orient": "h",
+      "coords": [
+        0,
+        3,
+        4
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 2,
+      "edge": 2,
+      "u": 4,
+      "v": 5,
+      "orient": "h",
+      "coords": [
+        3,
+        0,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 3,
+      "edge": 3,
+      "u": 1,
+      "v": 3,
+      "orient": "v",
+      "coords": [
+        0,
+        1,
+        3
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 4,
+      "edge": 4,
+      "u": 3,
+      "v": 5,
+      "orient": "v",
+      "coords": [
+        1,
+        3,
+        3
+      ],
+      "bridges": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "5x5_s1",
+    "puzzle_source": "generated",
+    "difficulty_tier": "easy",
+    "description": "Generated 5x5 (seed=1, 6 islands)",
+    "size": 5,
+    "candidate_edges": 5,
+    "policy": "baseline",
+    "method": "single_pass_greedy_canonical_order",
+    "total_islands": 6,
+    "satisfied_islands": 6,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": true,
+    "bridges_placed": 5,
+    "solved": true,
+    "verification_reason": "\u5408\u6cd5",
+    "actions_sha256": "sha256:316cc50b0874c3894afe852f7e96f39c98b6aad16638ba45a50f8069ca12fede",
+    "state_sha256": "sha256:c5ecfa7e5005b782f9273bcf69c1c73e325090331c3c8fd161b94a7fde495ea7",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": ". . 1 3 1\n. . . 2 .\n. . . . .\n1 . . 2 .\n. . . . .",
+    "solution_grid": "        1 \u2500 3 \u2500 1\n            \u2502    \n            2    \n            \u2502    \n            \u2502    \n            \u2502    \n1 \u2500 \u2500 \u2500 \u2500 \u2500 2    \n                 \n                 ",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.009,
+    "run1_elapsed_ms": 0.009,
+    "run2_elapsed_ms": 0.007,
+    "double_run_elapsed_ms": 0.016
+  }
+}

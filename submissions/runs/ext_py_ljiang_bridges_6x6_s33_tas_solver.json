@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ljiang_bridges",
+  "commit_sha": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+  "level_id": "6x6_s33_tas_solver",
+  "rng_seed": 33,
+  "tick_rate_hz": 0,
+  "final_score": 102140,
+  "frames_or_moves": 9,
+  "metric_label": "bridges_score (solved_bonus=+100000, +1000*connected, +100*satisfied_islands, +10*bridges_placed, -min(conflicts,9999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:5520cf9522c48cdcbf3ea7fd8ceb745470cfc3e78ffb1df4f20480f41b7c3d2a",
+  "agent_id": "tas_exact_solver",
+  "verified_at": "2026-12-26T02:23:23.223139Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "6x6_s33 (6x6, 10 islands, hard) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "edge": 0,
+      "u": 0,
+      "v": 1,
+      "orient": "h",
+      "coords": [
+        1,
+        4,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 1,
+      "edge": 1,
+      "u": 2,
+      "v": 3,
+      "orient": "h",
+      "coords": [
+        2,
+        2,
+        4
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 2,
+      "edge": 2,
+      "u": 3,
+      "v": 4,
+      "orient": "h",
+      "coords": [
+        2,
+        4,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 3,
+      "edge": 3,
+      "u": 5,
+      "v": 6,
+      "orient": "h",
+      "coords": [
+        3,
+        1,
+        2
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 4,
+      "edge": 4,
+      "u": 8,
+      "v": 9,
+      "orient": "h",
+      "coords": [
+        5,
+        0,
+        5
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 5,
+      "edge": 5,
+      "u": 0,
+      "v": 3,
+      "orient": "v",
+      "coords": [
+        1,
+        2,
+        4
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 6,
+      "edge": 6,
+      "u": 3,
+      "v": 7,
+      "orient": "v",
+      "coords": [
+        2,
+        4,
+        4
+      ],
+      "bridges": 2
+    },
+    {
+      "i": 7,
+      "edge": 8,
+      "u": 4,
+      "v": 9,
+      "orient": "v",
+      "coords": [
+        2,
+        5,
+        5
+      ],
+      "bridges": 1
+    },
+    {
+      "i": 8,
+      "edge": 9,
+      "u": 2,
+      "v": 6,
+      "orient": "v",
+      "coords": [
+        2,
+        3,
+        2
+      ],
+      "bridges": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "ljiang9/bridges",
+    "upstream_url": "https://github.com/ljiang9/bridges",
+    "upstream_commit": "1514a3520590acd45dd32bc09ccdf0fa14ceab9d",
+    "license": "MIT",
+    "puzzle_id": "6x6_s33",
+    "puzzle_source": "generated",
+    "difficulty_tier": "hard",
+    "description": "Generated 6x6 (seed=33, 10 islands)",
+    "size": 6,
+    "candidate_edges": 10,
+    "policy": "tas_solver",
+    "method": "upstream_solve_puzzle_backtracking",
+    "total_islands": 10,
+    "satisfied_islands": 10,
+    "degree_deficit": 0,
+    "crossings": 0,
+    "connected": true,
+    "bridges_placed": 14,
+    "solved": true,
+    "verification_reason": "\u5408\u6cd5",
+    "actions_sha256": "sha256:312e9960b5b77cd9c72fd39c394d161d34d32d72fc589ceb56a6c605dab11a0d",
+    "state_sha256": "sha256:94f41e047bf83a9e6ab2a687b4d57fdea70c0ac01985a15636bd1e106e77ebb0",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "puzzle_grid": ". . . . . .\n. . . . 4 2\n. . 2 . 7 3\n. 1 2 . . .\n. . . . 2 .\n2 . . . . 3",
+    "solution_grid": "                     \n                     \n                4 \u2550 2\n                \u2551    \n        2 \u2500 \u2500 \u2500 7 \u2550 3\n        \u2502       \u2551   \u2502\n    1 \u2500 2       \u2551   \u2502\n                \u2551   \u2502\n                2   \u2502\n                    \u2502\n2 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 \u2550 3",
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.09,
+    "run1_elapsed_ms": 0.09,
+    "run2_elapsed_ms": 0.147,
+    "double_run_elapsed_ms": 0.237
+  }
+}
