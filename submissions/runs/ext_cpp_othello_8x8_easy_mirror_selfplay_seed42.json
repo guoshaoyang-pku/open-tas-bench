@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_othello",
+  "commit_sha": "ada654e337cbee5928185d4fcf8bd45da9b4d63b",
+  "level_id": "8x8-easy-mirror-selfplay",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "turn": 0,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "C4",
+      "black_before": 2,
+      "white_before": 2
+    },
+    {
+      "ply": 2,
+      "turn": 1,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 4,
+      "white_before": 1,
+      "inferred_move": "C3"
+    },
+    {
+      "ply": 3,
+      "turn": 2,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "C2",
+      "black_before": 3,
+      "white_before": 3
+    },
+    {
+      "ply": 4,
+      "turn": 3,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 5,
+      "white_before": 2,
+      "inferred_move": "B2"
+    },
+    {
+      "ply": 5,
+      "turn": 4,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "A2",
+      "black_before": 4,
+      "white_before": 4
+    },
+    {
+      "ply": 6,
+      "turn": 5,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 6,
+      "white_before": 3,
+      "inferred_move": "A1"
+    },
+    {
+      "ply": 7,
+      "turn": 6,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "D3",
+      "black_before": 5,
+      "white_before": 5
+    },
+    {
+      "ply": 8,
+      "turn": 7,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 4,
+      "inferred_move": "A3"
+    },
+    {
+      "ply": 9,
+      "turn": 8,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "B3",
+      "black_before": 6,
+      "white_before": 6
+    },
+    {
+      "ply": 10,
+      "turn": 9,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 8,
+      "white_before": 5,
+      "inferred_move": "B4"
+    },
+    {
+      "ply": 11,
+      "turn": 10,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "A4",
+      "black_before": 7,
+      "white_before": 7
+    },
+    {
+      "ply": 12,
+      "turn": 11,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 5,
+      "inferred_move": "A5"
+    },
+    {
+      "ply": 13,
+      "turn": 12,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "B1",
+      "black_before": 9,
+      "white_before": 7
+    },
+    {
+      "ply": 14,
+      "turn": 13,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 6,
+      "inferred_move": "C1"
+    },
+    {
+      "ply": 15,
+      "turn": 14,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "E6",
+      "black_before": 9,
+      "white_before": 9
+    },
+    {
+      "ply": 16,
+      "turn": 15,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 8,
+      "inferred_move": "B5"
+    },
+    {
+      "ply": 17,
+      "turn": 16,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "A6",
+      "black_before": 9,
+      "white_before": 11
+    },
+    {
+      "ply": 18,
+      "turn": 17,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 10,
+      "inferred_move": "A7"
+    },
+    {
+      "ply": 19,
+      "turn": 18,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "pass",
+      "black_before": 10,
+      "white_before": 12
+    },
+    {
+      "ply": 20,
+      "turn": 19,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 12,
+      "inferred_move": "B6"
+    },
+    {
+      "ply": 21,
+      "turn": 20,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "pass",
+      "black_before": 9,
+      "white_before": 14
+    },
+    {
+      "ply": 22,
+      "turn": 21,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 14,
+      "inferred_move": "C5"
+    },
+    {
+      "ply": 23,
+      "turn": 22,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "pass",
+      "black_before": 6,
+      "white_before": 18
+    },
+    {
+      "ply": 24,
+      "turn": 23,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 6,
+      "white_before": 18,
+      "inferred_move": "E2"
+    },
+    {
+      "ply": 25,
+      "turn": 24,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "D2",
+      "black_before": 5,
+      "white_before": 20
+    },
+    {
+      "ply": 26,
+      "turn": 25,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 19,
+      "inferred_move": "E1"
+    },
+    {
+      "ply": 27,
+      "turn": 26,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "D1",
+      "black_before": 6,
+      "white_before": 21
+    },
+    {
+      "ply": 28,
+      "turn": 27,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 8,
+      "white_before": 20,
+      "inferred_move": "E3"
+    },
+    {
+      "ply": 29,
+      "turn": 28,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "F1",
+      "black_before": 5,
+      "white_before": 24
+    },
+    {
+      "ply": 30,
+      "turn": 29,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 23,
+      "inferred_move": "D6"
+    },
+    {
+      "ply": 31,
+      "turn": 30,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "C6",
+      "black_before": 6,
+      "white_before": 25
+    },
+    {
+      "ply": 32,
+      "turn": 31,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 23,
+      "inferred_move": "C7"
+    },
+    {
+      "ply": 33,
+      "turn": 32,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "B7",
+      "black_before": 8,
+      "white_before": 25
+    },
+    {
+      "ply": 34,
+      "turn": 33,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 24,
+      "inferred_move": "B8"
+    },
+    {
+      "ply": 35,
+      "turn": 34,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "A8",
+      "black_before": 9,
+      "white_before": 26
+    },
+    {
+      "ply": 36,
+      "turn": 35,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 25,
+      "inferred_move": "C8"
+    },
+    {
+      "ply": 37,
+      "turn": 36,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "D8",
+      "black_before": 10,
+      "white_before": 27
+    },
+    {
+      "ply": 38,
+      "turn": 37,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 13,
+      "white_before": 25,
+      "inferred_move": "D7"
+    },
+    {
+      "ply": 39,
+      "turn": 38,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "F3",
+      "black_before": 10,
+      "white_before": 29
+    },
+    {
+      "ply": 40,
+      "turn": 39,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 12,
+      "white_before": 28,
+      "inferred_move": "E7"
+    },
+    {
+      "ply": 41,
+      "turn": 40,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "E8",
+      "black_before": 9,
+      "white_before": 32
+    },
+    {
+      "ply": 42,
+      "turn": 41,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 15,
+      "white_before": 27,
+      "inferred_move": "F2"
+    },
+    {
+      "ply": 43,
+      "turn": 42,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "G3",
+      "black_before": 13,
+      "white_before": 30
+    },
+    {
+      "ply": 44,
+      "turn": 43,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 15,
+      "white_before": 29,
+      "inferred_move": "F4"
+    },
+    {
+      "ply": 45,
+      "turn": 44,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "F5",
+      "black_before": 13,
+      "white_before": 32
+    },
+    {
+      "ply": 46,
+      "turn": 45,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 15,
+      "white_before": 31,
+      "inferred_move": "F6"
+    },
+    {
+      "ply": 47,
+      "turn": 46,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "F7",
+      "black_before": 14,
+      "white_before": 33
+    },
+    {
+      "ply": 48,
+      "turn": 47,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 16,
+      "white_before": 32,
+      "inferred_move": "F8"
+    },
+    {
+      "ply": 49,
+      "turn": 48,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "G8",
+      "black_before": 15,
+      "white_before": 34
+    },
+    {
+      "ply": 50,
+      "turn": 49,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 17,
+      "white_before": 33,
+      "inferred_move": "G1"
+    },
+    {
+      "ply": 51,
+      "turn": 50,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "pass",
+      "black_before": 13,
+      "white_before": 38
+    },
+    {
+      "ply": 52,
+      "turn": 51,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 13,
+      "white_before": 38,
+      "inferred_move": "G2"
+    },
+    {
+      "ply": 53,
+      "turn": 52,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "H1",
+      "black_before": 12,
+      "white_before": 40
+    },
+    {
+      "ply": 54,
+      "turn": 53,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 19,
+      "white_before": 34,
+      "inferred_move": "G4"
+    },
+    {
+      "ply": 55,
+      "turn": 54,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "G5",
+      "black_before": 13,
+      "white_before": 41
+    },
+    {
+      "ply": 56,
+      "turn": 55,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 16,
+      "white_before": 39,
+      "inferred_move": "G6"
+    },
+    {
+      "ply": 57,
+      "turn": 56,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "G7",
+      "black_before": 13,
+      "white_before": 43
+    },
+    {
+      "ply": 58,
+      "turn": 57,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 15,
+      "white_before": 42,
+      "inferred_move": "H7"
+    },
+    {
+      "ply": 59,
+      "turn": 58,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "H2",
+      "black_before": 13,
+      "white_before": 45
+    },
+    {
+      "ply": 60,
+      "turn": 59,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 16,
+      "white_before": 43,
+      "inferred_move": "H3"
+    },
+    {
+      "ply": 61,
+      "turn": 60,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "H4",
+      "black_before": 15,
+      "white_before": 45
+    },
+    {
+      "ply": 62,
+      "turn": 61,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 19,
+      "white_before": 42,
+      "inferred_move": "H5"
+    },
+    {
+      "ply": 63,
+      "turn": 62,
+      "side": "B",
+      "policy": "first_valid_scan",
+      "move": "H6",
+      "black_before": 17,
+      "white_before": 45
+    },
+    {
+      "ply": 64,
+      "turn": 63,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 22,
+      "white_before": 41,
+      "inferred_move": "H8"
+    }
+  ],
+  "final_score": -26,
+  "frames_or_moves": 64,
+  "metric_label": "disc_diff (black - white)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8d81613697ce4bd689113ea8406bc684636b681b0afd29bb235a54bf5e6a877d",
+  "agent_id": "first_valid_scan",
+  "verified_at": "2026-12-25T11:34:23Z",
+  "verified_double_run": true,
+  "notes": "8x8 single-player mirror self-play: Black column-major first-valid-scan vs unmodified upstream TAiEasy.",
+  "extra": {
+    "board_size": 8,
+    "mode": "single",
+    "black_policy": "first_valid_scan",
+    "white_policy": "upstream_easy_ai",
+    "black_discs": 19,
+    "white_discs": 45,
+    "disc_diff": -26,
+    "outcome": "white_win",
+    "winner_text": "White WINS!",
+    "passes": 4,
+    "total_turns": 64,
+    "final_board": "WWWWWWWB/WWWWWWWB/WWWWWWWB/WWWWWBWB/WWWBWWBB/WWBWWWBB/WBWWWWWW/BBBBBBBW",
+    "run2_hash": "sha256:8d81613697ce4bd689113ea8406bc684636b681b0afd29bb235a54bf5e6a877d"
+  }
+}

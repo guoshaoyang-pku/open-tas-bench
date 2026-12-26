@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_gomoku_ai_fork",
+  "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+  "level_id": "match-fork-vs-greedy-white-v1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      7,
+      7
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      10,
+      4
+    ]
+  ],
+  "final_score": 1,
+  "frames_or_moves": 26,
+  "metric_label": "match_outcome_fork_white",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:362dc78447cd1eba38132d23dcbabe0cdf2a7f02220fedd79cc0f0a6112d2002",
+  "agent_id": "gomoku_ai_fork_ts_ab",
+  "verified_at": "2026-12-25T11:26:30Z",
+  "verified_double_run": true,
+  "notes": "greedy_threat (Black) vs gomoku_ai_fork_ts_ab (White): winner=white (five_in_a_row) in 26 plies.",
+  "extra": {
+    "upstream_repo": "https://github.com/sen-ltd/gomoku-ai",
+    "black_agent": "greedy_threat",
+    "white_agent": "gomoku_ai_fork_ts_ab",
+    "winner": "white",
+    "reason": "five_in_a_row",
+    "plies": 26
+  }
+}

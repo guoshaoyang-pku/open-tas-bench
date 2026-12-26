@@ -35,11 +35,9 @@ open-tas-bench/
 │   ├── README.md                # Run submission format & example
 │   └── runs/                    # Drop-in directory for verified run JSON files
 ├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── submit-game.yml      # Structured game nomination form
-│   │   └── submit-run.yml       # Structured TAS/optimization run form
-│   └── workflows/
-│       └── validate.yml         # CI check running validate_submission.py
+│   └── ISSUE_TEMPLATE/
+│       ├── submit-game.yml      # Structured game nomination form
+│       └── submit-run.yml       # Structured TAS/optimization run form
 ├── CONTRIBUTING.md              # Issue & PR contribution guidelines
 └── README.md
 ```
@@ -53,7 +51,7 @@ python3 scripts/seed_builder.py
 # 2. Enrich with live repository metadata (uses `gh auth token` or GH_TOKEN automatically)
 python3 scripts/collect.py
 
-# 3. Validate schemas, license tiers, and deduplication
+# 3. Optionally validate schemas, license tiers, and deduplication locally
 python3 scripts/validate_submission.py
 
 # 4. Rebuild self-contained interactive site

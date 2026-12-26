@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_gomoku_ai",
+  "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+  "level_id": "match-vs-naive-black-v1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      7,
+      7
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      8,
+      6
+    ]
+  ],
+  "final_score": 1,
+  "frames_or_moves": 11,
+  "metric_label": "match_outcome_ai_black",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b2d5cffc8f61f5469d8e5756be6238598291c29581863acc55e5681d57ea6278",
+  "agent_id": "gomoku_ai_medium_d2",
+  "verified_at": "2026-12-25T11:13:16Z",
+  "verified_double_run": true,
+  "notes": "gomoku_ai_medium (Black) vs naive_adjacent (White): winner=black (five_in_a_row) in 11 plies.",
+  "extra": {
+    "upstream_repo": "https://github.com/sen-ltd/gomoku-ai",
+    "black_agent": "gomoku_ai_medium",
+    "white_agent": "naive_adjacent",
+    "winner": "black",
+    "reason": "five_in_a_row",
+    "plies": 11
+  }
+}

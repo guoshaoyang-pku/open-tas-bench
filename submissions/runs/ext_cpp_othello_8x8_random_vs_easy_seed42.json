@@ -1,0 +1,395 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_othello",
+  "commit_sha": "ada654e337cbee5928185d4fcf8bd45da9b4d63b",
+  "level_id": "8x8-random-vs-upstream-easy",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "turn": 0,
+      "side": "B",
+      "policy": "random",
+      "move": "C4",
+      "black_before": 2,
+      "white_before": 2
+    },
+    {
+      "ply": 2,
+      "turn": 1,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 4,
+      "white_before": 1,
+      "inferred_move": "C3"
+    },
+    {
+      "ply": 3,
+      "turn": 2,
+      "side": "B",
+      "policy": "random",
+      "move": "C2",
+      "black_before": 3,
+      "white_before": 3
+    },
+    {
+      "ply": 4,
+      "turn": 3,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 5,
+      "white_before": 2,
+      "inferred_move": "B2"
+    },
+    {
+      "ply": 5,
+      "turn": 4,
+      "side": "B",
+      "policy": "random",
+      "move": "E6",
+      "black_before": 4,
+      "white_before": 4
+    },
+    {
+      "ply": 6,
+      "turn": 5,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 6,
+      "white_before": 3,
+      "inferred_move": "B4"
+    },
+    {
+      "ply": 7,
+      "turn": 6,
+      "side": "B",
+      "policy": "random",
+      "move": "A2",
+      "black_before": 5,
+      "white_before": 5
+    },
+    {
+      "ply": 8,
+      "turn": 7,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 4,
+      "inferred_move": "A1"
+    },
+    {
+      "ply": 9,
+      "turn": 8,
+      "side": "B",
+      "policy": "random",
+      "move": "B3",
+      "black_before": 6,
+      "white_before": 6
+    },
+    {
+      "ply": 10,
+      "turn": 9,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 8,
+      "white_before": 5,
+      "inferred_move": "A3"
+    },
+    {
+      "ply": 11,
+      "turn": 10,
+      "side": "B",
+      "policy": "random",
+      "move": "A4",
+      "black_before": 6,
+      "white_before": 8
+    },
+    {
+      "ply": 12,
+      "turn": 11,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 6,
+      "inferred_move": "A5"
+    },
+    {
+      "ply": 13,
+      "turn": 12,
+      "side": "B",
+      "policy": "random",
+      "move": "D3",
+      "black_before": 7,
+      "white_before": 9
+    },
+    {
+      "ply": 14,
+      "turn": 13,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 7,
+      "inferred_move": "D1"
+    },
+    {
+      "ply": 15,
+      "turn": 14,
+      "side": "B",
+      "policy": "random",
+      "move": "B1",
+      "black_before": 8,
+      "white_before": 10
+    },
+    {
+      "ply": 16,
+      "turn": 15,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 9,
+      "inferred_move": "C1"
+    },
+    {
+      "ply": 17,
+      "turn": 16,
+      "side": "B",
+      "policy": "random",
+      "move": "pass",
+      "black_before": 9,
+      "white_before": 11
+    },
+    {
+      "ply": 18,
+      "turn": 17,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 11,
+      "inferred_move": "C5"
+    },
+    {
+      "ply": 19,
+      "turn": 18,
+      "side": "B",
+      "policy": "random",
+      "move": "B5",
+      "black_before": 6,
+      "white_before": 15
+    },
+    {
+      "ply": 20,
+      "turn": 19,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 13,
+      "inferred_move": "B6"
+    },
+    {
+      "ply": 21,
+      "turn": 20,
+      "side": "B",
+      "policy": "random",
+      "move": "A7",
+      "black_before": 8,
+      "white_before": 15
+    },
+    {
+      "ply": 22,
+      "turn": 21,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 14,
+      "inferred_move": "B7"
+    },
+    {
+      "ply": 23,
+      "turn": 22,
+      "side": "B",
+      "policy": "random",
+      "move": "A6",
+      "black_before": 9,
+      "white_before": 16
+    },
+    {
+      "ply": 24,
+      "turn": 23,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 15,
+      "inferred_move": "A8"
+    },
+    {
+      "ply": 25,
+      "turn": 24,
+      "side": "B",
+      "policy": "random",
+      "move": "B8",
+      "black_before": 9,
+      "white_before": 18
+    },
+    {
+      "ply": 26,
+      "turn": 25,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 12,
+      "white_before": 16,
+      "inferred_move": "C6"
+    },
+    {
+      "ply": 27,
+      "turn": 26,
+      "side": "B",
+      "policy": "random",
+      "move": "pass",
+      "black_before": 7,
+      "white_before": 22
+    },
+    {
+      "ply": 28,
+      "turn": 27,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 22,
+      "inferred_move": "C8"
+    },
+    {
+      "ply": 29,
+      "turn": 28,
+      "side": "B",
+      "policy": "random",
+      "move": "pass",
+      "black_before": 6,
+      "white_before": 24
+    },
+    {
+      "ply": 30,
+      "turn": 29,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 6,
+      "white_before": 24,
+      "inferred_move": "E2"
+    },
+    {
+      "ply": 31,
+      "turn": 30,
+      "side": "B",
+      "policy": "random",
+      "move": "D2",
+      "black_before": 5,
+      "white_before": 26
+    },
+    {
+      "ply": 32,
+      "turn": 31,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 7,
+      "white_before": 25,
+      "inferred_move": "D6"
+    },
+    {
+      "ply": 33,
+      "turn": 32,
+      "side": "B",
+      "policy": "random",
+      "move": "C7",
+      "black_before": 3,
+      "white_before": 30
+    },
+    {
+      "ply": 34,
+      "turn": 33,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 5,
+      "white_before": 29,
+      "inferred_move": "D7"
+    },
+    {
+      "ply": 35,
+      "turn": 34,
+      "side": "B",
+      "policy": "random",
+      "move": "pass",
+      "black_before": 3,
+      "white_before": 32
+    },
+    {
+      "ply": 36,
+      "turn": 35,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 3,
+      "white_before": 32,
+      "inferred_move": "F3"
+    },
+    {
+      "ply": 37,
+      "turn": 36,
+      "side": "B",
+      "policy": "random",
+      "move": "E3",
+      "black_before": 2,
+      "white_before": 34
+    },
+    {
+      "ply": 38,
+      "turn": 37,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 4,
+      "white_before": 33,
+      "inferred_move": "E7"
+    }
+  ],
+  "final_score": -38,
+  "frames_or_moves": 38,
+  "metric_label": "disc_diff (black - white)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:61ec28c9ad53ddaa5f8d1c08edcbec7a52d75553f1ce1acc119450c929989594",
+  "agent_id": "random_seeded",
+  "verified_at": "2026-12-25T11:34:23Z",
+  "verified_double_run": true,
+  "notes": "8x8 single-player: Black seeded random (seed=42) vs unmodified upstream TAiEasy.",
+  "extra": {
+    "board_size": 8,
+    "mode": "single",
+    "black_policy": "random",
+    "white_policy": "upstream_easy_ai",
+    "black_discs": 0,
+    "white_discs": 38,
+    "disc_diff": -38,
+    "outcome": "white_win",
+    "winner_text": "White WINS!",
+    "passes": 4,
+    "total_turns": 38,
+    "final_board": "WWWW..../WWWWW.../WWWWWW../WWWWW.../WWWWW.../WWWWW.../WWWWW.../WWW.....",
+    "run2_hash": "sha256:61ec28c9ad53ddaa5f8d1c08edcbec7a52d75553f1ce1acc119450c929989594"
+  }
+}

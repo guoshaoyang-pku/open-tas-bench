@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_gomoku_ai_fork",
+  "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+  "level_id": "hard-tactical-v1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "id": "p01_open_four_win",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p02_closed_four_win",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p03_gapped_four_h_win",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p04_gapped_four_d_win",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p05_block_open_four",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p06_block_closed_four",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p07_block_gapped_four_d",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p08_double_three_fork",
+      "move": [
+        7,
+        10
+      ],
+      "solved": false
+    },
+    {
+      "id": "p09_four_three_vcf",
+      "move": [
+        7,
+        8
+      ],
+      "solved": true
+    },
+    {
+      "id": "p10_block_four_three_trap",
+      "move": [
+        7,
+        8
+      ],
+      "solved": true
+    }
+  ],
+  "final_score": 9,
+  "frames_or_moves": 10,
+  "metric_label": "tactical_puzzles_solved",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:33454a3ff3358828268fc9098951bc592b78890a893b6d52043783dbd288f27f",
+  "agent_id": "gomoku_ai_fork_ts_ab",
+  "verified_at": "2026-12-25T11:26:30Z",
+  "verified_double_run": true,
+  "notes": "gomoku_ai_fork_ts_ab solved 9/10 tactical puzzles vs upstream gomoku_ai_medium_d2 8/10.",
+  "extra": {
+    "upstream_repo": "https://github.com/sen-ltd/gomoku-ai",
+    "baseline_medium_d2_solved": 8,
+    "puzzles": [
+      {
+        "id": "p01_open_four_win",
+        "kind": "open_four_immediate_win",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          4
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p02_closed_four_win",
+        "kind": "closed_four_immediate_win",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          9
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p03_gapped_four_h_win",
+        "kind": "horizontal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p04_gapped_four_d_win",
+        "kind": "diagonal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p05_block_open_four",
+        "kind": "open_four_block",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          4
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p06_block_closed_four",
+        "kind": "closed_four_block",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "fork_move": [
+          7,
+          9
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          9
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p07_block_gapped_four_d",
+        "kind": "diagonal_gapped_four_block",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          7
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          7
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p08_double_three_fork",
+        "kind": "double_open_three_fork",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "fork_move": [
+          7,
+          10
+        ],
+        "fork_solved": false,
+        "medium_move": [
+          7,
+          10
+        ],
+        "medium_solved": false
+      },
+      {
+        "id": "p09_four_three_vcf",
+        "kind": "four_three_vcf_win",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "fork_move": [
+          7,
+          8
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          7,
+          8
+        ],
+        "medium_solved": true
+      },
+      {
+        "id": "p10_block_four_three_trap",
+        "kind": "anti_four_three_block",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "fork_move": [
+          7,
+          8
+        ],
+        "fork_solved": true,
+        "medium_move": [
+          8,
+          5
+        ],
+        "medium_solved": false
+      }
+    ]
+  }
+}

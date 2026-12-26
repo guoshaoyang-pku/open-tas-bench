@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_gomoku_ai",
+  "commit_sha": "e24995dad2f010a4420190433171907cb1099bd0",
+  "level_id": "hard-tactical-v1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "id": "p01_open_four_win",
+      "move": [
+        7,
+        4
+      ],
+      "solved": true
+    },
+    {
+      "id": "p02_closed_four_win",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p03_gapped_four_h_win",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p04_gapped_four_d_win",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p05_block_open_four",
+      "move": [
+        7,
+        4
+      ],
+      "solved": true
+    },
+    {
+      "id": "p06_block_closed_four",
+      "move": [
+        7,
+        9
+      ],
+      "solved": true
+    },
+    {
+      "id": "p07_block_gapped_four_d",
+      "move": [
+        7,
+        7
+      ],
+      "solved": true
+    },
+    {
+      "id": "p08_double_three_fork",
+      "move": [
+        7,
+        10
+      ],
+      "solved": false
+    },
+    {
+      "id": "p09_four_three_vcf",
+      "move": [
+        7,
+        8
+      ],
+      "solved": true
+    },
+    {
+      "id": "p10_block_four_three_trap",
+      "move": [
+        8,
+        5
+      ],
+      "solved": false
+    }
+  ],
+  "final_score": 8,
+  "frames_or_moves": 10,
+  "metric_label": "tactical_puzzles_solved",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a7190f112a0ea649a0df9a3f5ad479b05a9dee88790ab322f12ef42e7dc06bc6",
+  "agent_id": "gomoku_ai_medium_d2",
+  "verified_at": "2026-12-25T11:13:16Z",
+  "verified_double_run": true,
+  "notes": "sen-ltd/gomoku-ai medium (depth=2) solved 8/10 tactical puzzles vs greedy_threat 9/10. Upstream evaluateBoard scores consecutive runs only (no static gapped-4/3 detection).",
+  "extra": {
+    "upstream_repo": "https://github.com/sen-ltd/gomoku-ai",
+    "difficulty": "medium",
+    "baseline_greedy_solved": 9,
+    "puzzles": [
+      {
+        "id": "p01_open_four_win",
+        "kind": "open_four_immediate_win",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "ai_move": [
+          7,
+          4
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          4
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p02_closed_four_win",
+        "kind": "closed_four_immediate_win",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "ai_move": [
+          7,
+          9
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          9
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p03_gapped_four_h_win",
+        "kind": "horizontal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "ai_move": [
+          7,
+          7
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          7
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p04_gapped_four_d_win",
+        "kind": "diagonal_gapped_four_win",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "ai_move": [
+          7,
+          7
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          7
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p05_block_open_four",
+        "kind": "open_four_block",
+        "targets": [
+          [
+            7,
+            4
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "ai_move": [
+          7,
+          4
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          4
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p06_block_closed_four",
+        "kind": "closed_four_block",
+        "targets": [
+          [
+            7,
+            9
+          ]
+        ],
+        "ai_move": [
+          7,
+          9
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          9
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p07_block_gapped_four_d",
+        "kind": "diagonal_gapped_four_block",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "ai_move": [
+          7,
+          7
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          7
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p08_double_three_fork",
+        "kind": "double_open_three_fork",
+        "targets": [
+          [
+            7,
+            7
+          ]
+        ],
+        "ai_move": [
+          7,
+          10
+        ],
+        "ai_solved": false,
+        "greedy_move": [
+          7,
+          10
+        ],
+        "greedy_solved": false
+      },
+      {
+        "id": "p09_four_three_vcf",
+        "kind": "four_three_vcf_win",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "ai_move": [
+          7,
+          8
+        ],
+        "ai_solved": true,
+        "greedy_move": [
+          7,
+          8
+        ],
+        "greedy_solved": true
+      },
+      {
+        "id": "p10_block_four_three_trap",
+        "kind": "anti_four_three_block",
+        "targets": [
+          [
+            7,
+            8
+          ]
+        ],
+        "ai_move": [
+          8,
+          5
+        ],
+        "ai_solved": false,
+        "greedy_move": [
+          7,
+          8
+        ],
+        "greedy_solved": true
+      }
+    ]
+  }
+}

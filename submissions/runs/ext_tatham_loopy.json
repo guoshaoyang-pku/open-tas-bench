@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-loopy",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-10x10t0-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S0y1n2n3y4y5n6y7y8y9y10n11y12n13y14n15y16y17n18n19y20y21y22n23y24n25y26n27n28y29y30y31y32n33y34n35y36n37y38n39n40y41y42y43n44n45y46y47n48y49n50n51n52n53y54y55n56y57y58n59y60y61n62n63n64y65y66n67y68y69y70n71n72n73n74y75n76y77n78n79y80n81y82y83n84y85n86n87y88n89n90y91n92n93y94y95n96y97n98n99n100y101y102y103y104n105n106y107y108n109n110y111n112n113y114y115y116n117y118y119n120n121y122n123y124n125n126y127y128n129n130y131y132y133n134n135y136y137n138y139n140y141n142y143y144y145y146n147n148y149y150n151n152y153n154y155y156n157n158n159y160n161y162n163n164n165y166n167n168y169y170n171n172n173y174y175n176y177n178y179n180y181y182n183y184n185y186n187y188n189n190y191y192y193y194n195y196n197y198y199y200y201y202y203n204y205y206y207n208n209y210n211y212n213y214y215y216n217n218n219n"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7ff262e4853df4b2feeadac383df2231843cccb8dfd2cafe3e937bc9eb707ce1",
+  "agent_id": "tatham_native_c_solver:loopy",
+  "verified_at": "2026-12-25T08:53:27Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against loopysolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "loopy",
+    "params": "10x10t0",
+    "generated_game_id": "10x10t0:c231322a23203b1b2g21c213a1g2c32b20313b2c23c21j3a3a32c3a3a2b211",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "d4a9a9006ca65baa31a40a7e200a1213d6b3c831d6d0506e03c20305a2ee8b15",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "9059aa694e189f91fc228893f62f86180ccb58981013fbe70240fd217b9e7d89",
+    "solver_stdout_sha256": "9131af250bed9db3c2ffb5caca0a805e2585b0f74cf35944737e3b810996ef49",
+    "gen_time_ms": 383.17,
+    "gen_run2_time_ms": 3.99,
+    "solver_time_ms": 287.08,
+    "solver_run2_time_ms": 2.81,
+    "gen_binary_bytes": 163816,
+    "solver_binary_bytes": 163976
+  }
+}

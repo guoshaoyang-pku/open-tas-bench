@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_misterqueen",
+  "commit_sha": "24c402a8cb31c1dfa432c54d60a3b541f1472096",
+  "level_id": "canonical-10-tactical-endgame-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "wac018_q_sac_m4:b7b2:cp=-105:d=6:n=341798:ok=0",
+    "discovered_mate_m3:f6a6:mate=99995:d=6:n=24706:ok=1",
+    "qh8_sac_m3:c3h8:mate=99995:d=6:n=105749:ok=1",
+    "qd1_sac_m3:d6d1:mate=99995:d=6:n=54057:ok=1",
+    "wac001_qg6:g3g6:mate=99997:d=6:n=270791:ok=1",
+    "wac004_qxh7:h6h7:mate=99997:d=4:n=7968:ok=1",
+    "bk05_qc4:c6c4:mate=99997:d=4:n=5196:ok=1",
+    "reti_1921_endgame:h8h7:cp=-30:d=6:n=1273:ok=0",
+    "wac002_hard_rook_sac:f6g7:cp=30:d=6:n=6164:ok=0",
+    "lucena_endgame:c1c7:cp=110:d=6:n=5582:ok=0"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 823284,
+  "metric_label": "tactics_solved_of_10",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:96a4162ae70b7f0c78b25c9a30987f4fba95cf2209f967b47c1f4834954e8cc1",
+  "agent_id": "misterqueen_c99_nobook_depth6",
+  "verified_at": "2026-12-25T14:19:37Z",
+  "verified_double_run": true,
+  "notes": "Unmodified https://github.com/fogleman/MisterQueen (MisterQueen, MIT, 24c402a8cb31) deterministic out-of-book (`go infinite` sets search.use_book=0, search.duration=0) at depth cap 6 (timeout=15s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 6/10 (0 timeouts, 823284 nodes).",
+  "extra": {
+    "upstream_repo": "https://github.com/fogleman/MisterQueen",
+    "engine_name": "MisterQueen",
+    "license": "MIT",
+    "depth_cap": 6,
+    "own_book": false,
+    "book_disable_mechanism": "go infinite sets search.use_book=0 and search.duration=0 in src/uci.c",
+    "per_fen_timeout_s": 15.0,
+    "solved_count": 6,
+    "total_positions": 10,
+    "timeout_count": 0,
+    "total_nodes": 823284,
+    "double_run_match": true,
+    "run2_hash": "sha256:96a4162ae70b7f0c78b25c9a30987f4fba95cf2209f967b47c1f4834954e8cc1",
+    "timing_fields_stripped": [
+      "time",
+      "nps"
+    ],
+    "positions": [
+      {
+        "id": "wac018_q_sac_m4",
+        "fen": "r4r1k/1R1R2p1/7p/8/8/3Q1Ppq/P7/6K1 w - - 0 1",
+        "targets": [
+          "d3h7"
+        ],
+        "bestmove": "b7b2",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -105,
+        "nodes": 341798,
+        "pv": "b7b2 a8e8 d3d1 f8f3 d7g7 h3f5"
+      },
+      {
+        "id": "discovered_mate_m3",
+        "fen": "r5rk/5p1p/5R2/4B3/8/8/7P/7K w - - 0 1",
+        "targets": [
+          "f6a6",
+          "f6g6"
+        ],
+        "bestmove": "f6a6",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99995,
+        "nodes": 24706,
+        "pv": "f6a6 f7f6 e5f6 g8g7 a6a8 a1a1"
+      },
+      {
+        "id": "qh8_sac_m3",
+        "fen": "r1b3kr/ppp1Bp1p/1b6/n2P4/2p3q1/2Q2N2/P4PPP/RN2R1K1 w - - 1 0",
+        "targets": [
+          "c3h8"
+        ],
+        "bestmove": "c3h8",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99995,
+        "nodes": 105749,
+        "pv": "c3h8 g8h8 e7f6 h8g8 e1e8 a1a1"
+      },
+      {
+        "id": "qd1_sac_m3",
+        "fen": "1k1r4/pp1b1R2/3q2pp/4p3/2B5/4Q3/PPP2B2/2K5 b - - 0 1",
+        "targets": [
+          "d6d1"
+        ],
+        "bestmove": "d6d1",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99995,
+        "nodes": 54057,
+        "pv": "d6d1 c1d1 d7g4 d1e1 d8d1 a1a1"
+      },
+      {
+        "id": "wac001_qg6",
+        "fen": "2rr3k/pp3pp1/1nnqbN1p/3pN3/2pP4/2P3Q1/PPB4P/R4RK1 w - - 0 1",
+        "targets": [
+          "g3g6"
+        ],
+        "bestmove": "g3g6",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99997,
+        "nodes": 270791,
+        "pv": "g3g6 f7g6 e5g6"
+      },
+      {
+        "id": "wac004_qxh7",
+        "fen": "r1bq2rk/pp3pbp/2p1p1pQ/7P/3P4/2PB1N2/PP3PPR/2KR4 w - - 0 1",
+        "targets": [
+          "h6h7"
+        ],
+        "bestmove": "h6h7",
+        "final_depth": 4,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99997,
+        "nodes": 7968,
+        "pv": "h6h7 h8h7 h5g6 a1a1"
+      },
+      {
+        "id": "bk05_qc4",
+        "fen": "5k2/6pp/p1qN4/1p1p4/3P4/2PKP2Q/PP3r2/3R4 b - - 0 1",
+        "targets": [
+          "c6c4"
+        ],
+        "bestmove": "c6c4",
+        "final_depth": 4,
+        "timed_out": false,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 99997,
+        "nodes": 5196,
+        "pv": "c6c4 d6c4 b5c4 a1a1"
+      },
+      {
+        "id": "reti_1921_endgame",
+        "fen": "7K/8/k1P5/7p/8/8/8/8 w - - 0 1",
+        "targets": [
+          "h8g7"
+        ],
+        "bestmove": "h8h7",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": -30,
+        "nodes": 1273,
+        "pv": "h8h7 a6b6 h7h6 b6c6 h6h5 c6b7"
+      },
+      {
+        "id": "wac002_hard_rook_sac",
+        "fen": "8/7p/5k2/5p2/p1p2P2/Pr1pPK2/1P1R3P/8 b - - 0 1",
+        "targets": [
+          "b3b2"
+        ],
+        "bestmove": "f6g7",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 30,
+        "nodes": 6164,
+        "pv": "f6g7 f3g2 g7g8 g2g1 h7h6 h2h3"
+      },
+      {
+        "id": "lucena_endgame",
+        "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+        "targets": [
+          "c1c4"
+        ],
+        "bestmove": "c1c7",
+        "final_depth": 6,
+        "timed_out": false,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 110,
+        "nodes": 5582,
+        "pv": "c1c7 a2b2 c7g7 d8e8 b8a7 e8f8"
+      }
+    ]
+  }
+}

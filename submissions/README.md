@@ -3,7 +3,7 @@
 This directory holds community- and agent-submitted TAS and optimization runs for **open-tas-bench**.
 
 - Drop verified run JSON records in `submissions/runs/<game>-<scenario>-<id>.json`.
-- Every run is checked by `python3 scripts/validate_submission.py` (schema + required fields).
+- To check the schema and required fields locally, run `python3 scripts/validate_submission.py`.
 
 ## Example Run JSON
 

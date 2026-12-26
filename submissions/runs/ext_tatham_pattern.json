@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "game_id": "tatham-pattern",
+  "commit_sha": "01c3e382d9c7013f0bb4eb9f1ff2d19bb05d4241",
+  "level_id": "default-15x15-seed42",
+  "rng_seed": 42,
+  "tick_rate_hz": 0.0,
+  "actions": [
+    "S100111011100000100111111100000110111110000011110111110000011110111000000011101111000000011111111000100011101111100100011100011000110011000000000001011010000100101011111000110111011000011100111001001111100011100001111100001100"
+  ],
+  "final_score": 1.0,
+  "frames_or_moves": 1,
+  "metric_label": "solved (1=verified)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2ded7775ce5ed25012fa6debaed49f170b4eed757246e9232cae98bb1dc3e285",
+  "agent_id": "tatham_native_c_solver:pattern",
+  "verified_at": "2026-12-25T08:53:27Z",
+  "verified_double_run": true,
+  "notes": "Native C headless build of ghewgill/puzzles (01c3e382) with clang -O2 -DSTANDALONE_SOLVER + nullfe.c; seed=42 double-run verified and cross-checked against patternsolver.",
+  "extra": {
+    "upstream_repo": "https://github.com/ghewgill/puzzles",
+    "upstream_license": "MIT",
+    "puzzle": "pattern",
+    "params": "15x15",
+    "generated_game_id": "15x15:9.1/3.1.2/3.1.2/8.2/9.3/9.3/3.1.5/4.1/2/2.3.3/1.3/6/2/10/11/1.3.3/1.7/2.5.2/2.5.2/2.3.2/1.4.2/6.1.2/1.5.1.2/1.2.2.2/1.2/1.1.1.1.2/3.2.3.2/3.3.1/5.3/5.2",
+    "status_orig": 0,
+    "status_solved": 1,
+    "gen_stdout_sha256": "0c848bd450bb7d3809081aff6c1355075e4ba6d7838b050796a5a9c9386391a5",
+    "alt_seed": 99,
+    "alt_seed_stdout_sha256": "0672c733b6a613fb271f6276e51e9cf0ea9cd2a87c466dbd2816eea2ccbebe3c",
+    "solver_stdout_sha256": "9dc1852dbe89ac17307b70940a82a54c3bf4e280921031e109c7bea8b6ee72d6",
+    "gen_time_ms": 366.16,
+    "gen_run2_time_ms": 7.01,
+    "solver_time_ms": 318.24,
+    "solver_run2_time_ms": 7.43,
+    "gen_binary_bytes": 55880,
+    "solver_binary_bytes": 56064
+  }
+}

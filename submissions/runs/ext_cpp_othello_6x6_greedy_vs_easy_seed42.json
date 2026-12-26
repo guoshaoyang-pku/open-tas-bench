@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_othello",
+  "commit_sha": "ada654e337cbee5928185d4fcf8bd45da9b4d63b",
+  "level_id": "6x6-greedy-vs-upstream-easy",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "turn": 0,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "B3",
+      "black_before": 2,
+      "white_before": 2
+    },
+    {
+      "ply": 2,
+      "turn": 1,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 4,
+      "white_before": 1,
+      "inferred_move": "B2"
+    },
+    {
+      "ply": 3,
+      "turn": 2,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "B1",
+      "black_before": 3,
+      "white_before": 3
+    },
+    {
+      "ply": 4,
+      "turn": 3,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 5,
+      "white_before": 2,
+      "inferred_move": "A1"
+    },
+    {
+      "ply": 5,
+      "turn": 4,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "C2",
+      "black_before": 4,
+      "white_before": 4
+    },
+    {
+      "ply": 6,
+      "turn": 5,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 6,
+      "white_before": 3,
+      "inferred_move": "B4"
+    },
+    {
+      "ply": 7,
+      "turn": 6,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "B5",
+      "black_before": 4,
+      "white_before": 6
+    },
+    {
+      "ply": 8,
+      "turn": 7,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 2,
+      "inferred_move": "A4"
+    },
+    {
+      "ply": 9,
+      "turn": 8,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "D5",
+      "black_before": 7,
+      "white_before": 5
+    },
+    {
+      "ply": 10,
+      "turn": 9,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 3,
+      "inferred_move": "B6"
+    },
+    {
+      "ply": 11,
+      "turn": 10,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "A5",
+      "black_before": 9,
+      "white_before": 5
+    },
+    {
+      "ply": 12,
+      "turn": 11,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 4,
+      "inferred_move": "A6"
+    },
+    {
+      "ply": 13,
+      "turn": 12,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "pass",
+      "black_before": 10,
+      "white_before": 6
+    },
+    {
+      "ply": 14,
+      "turn": 13,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 6,
+      "inferred_move": "C1"
+    },
+    {
+      "ply": 15,
+      "turn": 14,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "pass",
+      "black_before": 9,
+      "white_before": 8
+    },
+    {
+      "ply": 16,
+      "turn": 15,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 8,
+      "inferred_move": "A3"
+    },
+    {
+      "ply": 17,
+      "turn": 16,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "A2",
+      "black_before": 8,
+      "white_before": 10
+    },
+    {
+      "ply": 18,
+      "turn": 17,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 10,
+      "white_before": 9,
+      "inferred_move": "C5"
+    },
+    {
+      "ply": 19,
+      "turn": 18,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "D1",
+      "black_before": 6,
+      "white_before": 14
+    },
+    {
+      "ply": 20,
+      "turn": 19,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 8,
+      "white_before": 13,
+      "inferred_move": "E1"
+    },
+    {
+      "ply": 21,
+      "turn": 20,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "C6",
+      "black_before": 7,
+      "white_before": 15
+    },
+    {
+      "ply": 22,
+      "turn": 21,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 12,
+      "inferred_move": "D2"
+    },
+    {
+      "ply": 23,
+      "turn": 22,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "E2",
+      "black_before": 10,
+      "white_before": 14
+    },
+    {
+      "ply": 24,
+      "turn": 23,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 12,
+      "white_before": 13,
+      "inferred_move": "D6"
+    },
+    {
+      "ply": 25,
+      "turn": 24,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "E3",
+      "black_before": 6,
+      "white_before": 20
+    },
+    {
+      "ply": 26,
+      "turn": 25,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 18,
+      "inferred_move": "E4"
+    },
+    {
+      "ply": 27,
+      "turn": 26,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "F2",
+      "black_before": 5,
+      "white_before": 23
+    },
+    {
+      "ply": 28,
+      "turn": 27,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 9,
+      "white_before": 20,
+      "inferred_move": "F1"
+    },
+    {
+      "ply": 29,
+      "turn": 28,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "F4",
+      "black_before": 8,
+      "white_before": 22
+    },
+    {
+      "ply": 30,
+      "turn": 29,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 12,
+      "white_before": 19,
+      "inferred_move": "E5"
+    },
+    {
+      "ply": 31,
+      "turn": 30,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "F3",
+      "black_before": 7,
+      "white_before": 25
+    },
+    {
+      "ply": 32,
+      "turn": 31,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 11,
+      "white_before": 22,
+      "inferred_move": "F5"
+    },
+    {
+      "ply": 33,
+      "turn": 32,
+      "side": "B",
+      "policy": "greedy_max_flip",
+      "move": "E6",
+      "black_before": 8,
+      "white_before": 26
+    },
+    {
+      "ply": 34,
+      "turn": 33,
+      "side": "W",
+      "policy": "upstream_easy_ai",
+      "move": "AI_ENTER",
+      "black_before": 12,
+      "white_before": 23,
+      "inferred_move": "F6"
+    }
+  ],
+  "final_score": -16,
+  "frames_or_moves": 34,
+  "metric_label": "disc_diff (black - white)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:13012a9b911d998058fc7043b6876ae644d3644a01c1086bee091f3efda09eed",
+  "agent_id": "greedy_max_flip",
+  "verified_at": "2026-12-25T11:34:23Z",
+  "verified_double_run": true,
+  "notes": "6x6 single-player: Black greedy max-flip vs unmodified upstream TAiEasy.",
+  "extra": {
+    "board_size": 6,
+    "mode": "single",
+    "black_policy": "greedy_max_flip",
+    "white_policy": "upstream_easy_ai",
+    "black_discs": 10,
+    "white_discs": 26,
+    "disc_diff": -16,
+    "outcome": "white_win",
+    "winner_text": "White WINS!",
+    "passes": 2,
+    "total_turns": 34,
+    "final_board": "WWWWWW/BWBBWW/WBBBBW/WWBWBW/WWWBWW/WWWWWW",
+    "run2_hash": "sha256:13012a9b911d998058fc7043b6876ae644d3644a01c1086bee091f3efda09eed"
+  }
+}

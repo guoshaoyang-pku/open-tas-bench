@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_dungeonscoundrel",
+  "commit_sha": "ea1642b5b0e094d887abc5e55015699a46e05f37c",
+  "level_id": "classic-hard-clear-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "step": 1,
+      "action": "click_card",
+      "index": 0,
+      "card": "5\u2666(5)"
+    },
+    {
+      "step": 2,
+      "action": "click_card",
+      "index": 0,
+      "card": "10\u2660(10)"
+    },
+    {
+      "step": 3,
+      "action": "click_card",
+      "index": 0,
+      "card": "7\u2665(7)"
+    },
+    {
+      "step": 4,
+      "action": "click_card",
+      "index": 0,
+      "card": "7\u2666(7)"
+    },
+    {
+      "step": 5,
+      "action": "click_card",
+      "index": 0,
+      "card": "3\u2665(3)"
+    },
+    {
+      "step": 6,
+      "action": "click_card",
+      "index": 0,
+      "card": "J\u2660(11)"
+    },
+    {
+      "step": 7,
+      "action": "click_card",
+      "index": 0,
+      "card": "4\u2663(4)"
+    },
+    {
+      "step": 8,
+      "action": "click_card",
+      "index": 0,
+      "card": "9\u2663(9)"
+    },
+    {
+      "step": 9,
+      "action": "click_card",
+      "index": 0,
+      "card": "SP:super_heal"
+    },
+    {
+      "step": 10,
+      "action": "click_card",
+      "index": 0,
+      "card": "8\u2663(8)"
+    },
+    {
+      "step": 11,
+      "action": "click_card",
+      "index": 0,
+      "card": "9\u2666(9)"
+    },
+    {
+      "step": 12,
+      "action": "click_card",
+      "index": 0,
+      "card": "SP:dodge"
+    },
+    {
+      "step": 13,
+      "action": "click_card",
+      "index": 0,
+      "card": "3\u2660(3)"
+    },
+    {
+      "step": 14,
+      "action": "click_card",
+      "index": 0,
+      "card": "2\u2666(2)"
+    },
+    {
+      "step": 15,
+      "action": "click_card",
+      "index": 0,
+      "card": "10\u2666(10)"
+    },
+    {
+      "step": 16,
+      "action": "click_card",
+      "index": 0,
+      "card": "3\u2663(3)"
+    },
+    {
+      "step": 17,
+      "action": "click_card",
+      "index": 0,
+      "card": "5\u2663(5)"
+    },
+    {
+      "step": 18,
+      "action": "click_card",
+      "index": 0,
+      "card": "K\u2660(13)"
+    },
+    {
+      "step": 19,
+      "action": "click_card",
+      "index": 0,
+      "card": "10\u2665(10)"
+    },
+    {
+      "step": 20,
+      "action": "click_card",
+      "index": 0,
+      "card": "Q\u2660(12)"
+    },
+    {
+      "step": 21,
+      "action": "click_card",
+      "index": 0,
+      "card": "8\u2660(8)"
+    },
+    {
+      "step": 22,
+      "action": "click_card",
+      "index": 0,
+      "card": "2\u2663(2)"
+    },
+    {
+      "step": 23,
+      "action": "click_card",
+      "index": 0,
+      "card": "J\u2663(11)"
+    }
+  ],
+  "final_score": 483,
+  "frames_or_moves": 23,
+  "metric_label": "score",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:86e6507497309e13cb4028061a1dacee269a44c45097101961c45b4bc4c00a8c",
+  "agent_id": "ext_js_dungeonscoundrel_baseline_noop",
+  "verified_at": "2026-12-25T14:15:53Z",
+  "verified_double_run": true,
+  "notes": "Classic Hard (classic-hard-clear-v1) | solved=False | end_reason=death | slain_by=a J\u2663 monster | hp=-2/20 | rooms_cleared=5 | rooms_avoided=0 | monsters_slain=13 | deck_remaining=26 | final_boss_defeated=False",
+  "extra": {
+    "upstream_repo": "https://github.com/ehgzao/DungeonScoundrel",
+    "license": "MIT",
+    "policy": "baseline_noop",
+    "solved": false,
+    "victory": false,
+    "end_reason": "death",
+    "slain_by": "a J\u2663 monster",
+    "final_hp": -2,
+    "max_hp": 20,
+    "rooms_cleared": 5,
+    "rooms_avoided": 0,
+    "monsters_slain": 13,
+    "weapons_equipped": 5,
+    "potions_used": 3,
+    "total_healing": 13,
+    "total_damage": 52,
+    "max_combo": 2,
+    "gold_earned": 58,
+    "deck_remaining": 26,
+    "final_boss_spawned": false,
+    "final_boss_defeated": false,
+    "seed_divergence_verified": true,
+    "target": {
+      "require_victory": true,
+      "min_final_hp": 10,
+      "min_score": 3000,
+      "min_rooms_cleared": 12
+    }
+  }
+}

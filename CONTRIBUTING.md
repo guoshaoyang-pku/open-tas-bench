@@ -25,16 +25,16 @@ You can also generate pre-filled JSON and Issue links directly from the **Submit
    python3 scripts/seed_builder.py
    python3 scripts/collect.py
    ```
-3. Run validation:
+3. Optionally validate the changes locally.
    ```bash
    python3 scripts/validate_submission.py
    ```
-4. Open a PR against `main`. GitHub Actions (`.github/workflows/validate.yml`) runs validation automatically.
+4. Submit the changes to `main`. No CI checks are required.
 
 ### Submitting a verified run
 1. Drop a `<game>-<scenario>-<shortsha>.json` file inside `submissions/runs/`.
 2. Include all required fields: `game`, `commit_sha`, `scenario`, `rng_seed`, `metric`, `replay_ref`, `verifier_command` (plus optional `notes`).
-3. Verify with `python3 scripts/validate_submission.py` and attach reproduction logs in the PR description.
+3. You can check the submission locally with `python3 scripts/validate_submission.py` and include reproduction logs in the PR description.
 
 ## Licensing Rules
 

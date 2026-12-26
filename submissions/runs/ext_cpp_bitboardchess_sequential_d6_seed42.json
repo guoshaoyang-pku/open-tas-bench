@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_bitboardchess",
+  "commit_sha": "145848ebd4e5934c34826d43f681aba425e50560",
+  "level_id": "canonical-opening-tactical-seq-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "fools_mate_m1:e7e5,d8h4:ok=1",
+    "e4_opening:e7e5:ok=1",
+    "d4_opening:g8f6:ok=1",
+    "c4_english:e7e5:ok=1",
+    "nf3_reti:d7d5:ok=1",
+    "f4_bird:d7d5:ok=1",
+    "g4_grob:d7d5:ok=1",
+    "b3_larsen:d7d5:ok=1",
+    "h4_kadas:e7e5:ok=1",
+    "a4_ware:e7e5:ok=1"
+  ],
+  "final_score": 10,
+  "frames_or_moves": 11,
+  "metric_label": "sequences_solved_of_10",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:50dba2b6675b70b0d259409fa804edad0371f542854aa07b8043b690e32844f1",
+  "agent_id": "bitboardchess_sequential_d6",
+  "verified_at": "2026-12-25T11:13:01Z",
+  "verified_double_run": true,
+  "notes": "Unmodified 1liale/BitboardChess (MIT, 145848ebd4e5) via `game human sequential` (NNUE alpha-beta (prefDepth=6, no move ordering)). Upstream `load` (FEN) segfaults (exit -11) because src/main.cpp calls setupPlayers(ss) before constructing Board(fenString), so the 10 canonical FENs are honestly recorded as blocked. Solved 10/10 canonical sequences.",
+  "extra": {
+    "upstream_repo": "https://github.com/1liale/BitboardChess",
+    "license": "MIT",
+    "engine_mode": "sequential",
+    "depth": 6,
+    "nnue_weights": "nn-04cf2b4ed1da.nnue",
+    "fen_load_supported": false,
+    "fen_load_probe": {
+      "command": "load sequential human 7K/8/k1P5/7p/8/8/8/8",
+      "exit_code": -11,
+      "crashed": true,
+      "reason": "src/main.cpp calls setupPlayers(ss) before chessBoard = new Board(fenString), passing nullptr to Computer"
+    },
+    "canonical_fens_blocked": [
+      "wac001",
+      "wac002",
+      "wac004",
+      "wac018",
+      "bk05",
+      "lucena",
+      "reti_1921",
+      "discovered_mate_m3",
+      "qh8_sac_m3",
+      "qd1_sac_m3"
+    ],
+    "solved_count": 10,
+    "total_sequences": 10,
+    "total_engine_moves": 11,
+    "double_run_match": true,
+    "run2_hash": "sha256:50dba2b6675b70b0d259409fa804edad0371f542854aa07b8043b690e32844f1",
+    "sequences": [
+      {
+        "id": "fools_mate_m1",
+        "label": "Fool's Mate trap (1. f3 e5 2. g4 Qh4#)",
+        "white_moves": [
+          "f2f3",
+          "g2g4"
+        ],
+        "targets": [
+          "d8h4"
+        ],
+        "engine_moves": [
+          "e7e5",
+          "d8h4"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE",
+          "QUIET"
+        ],
+        "bestmove": "d8h4",
+        "checkmate": true,
+        "solved": true
+      },
+      {
+        "id": "e4_opening",
+        "label": "King's Pawn Opening (1. e4)",
+        "white_moves": [
+          "e2e4"
+        ],
+        "targets": [
+          "e7e5",
+          "c7c5",
+          "e7e6",
+          "c7c6",
+          "d7d5",
+          "g8f6",
+          "d7d6"
+        ],
+        "engine_moves": [
+          "e7e5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "e7e5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "d4_opening",
+        "label": "Queen's Pawn Opening (1. d4)",
+        "white_moves": [
+          "d2d4"
+        ],
+        "targets": [
+          "d7d5",
+          "g8f6",
+          "e7e6",
+          "c7c5",
+          "f7f5"
+        ],
+        "engine_moves": [
+          "g8f6"
+        ],
+        "move_types": [
+          "QUIET"
+        ],
+        "bestmove": "g8f6",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "c4_english",
+        "label": "English Opening (1. c4)",
+        "white_moves": [
+          "c2c4"
+        ],
+        "targets": [
+          "e7e5",
+          "c7c5",
+          "g8f6",
+          "e7e6",
+          "c7c6"
+        ],
+        "engine_moves": [
+          "e7e5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "e7e5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "nf3_reti",
+        "label": "Reti Opening (1. Nf3)",
+        "white_moves": [
+          "g1f3"
+        ],
+        "targets": [
+          "d7d5",
+          "g8f6",
+          "c7c5",
+          "e7e6"
+        ],
+        "engine_moves": [
+          "d7d5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "d7d5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "f4_bird",
+        "label": "Bird's Opening (1. f4)",
+        "white_moves": [
+          "f2f4"
+        ],
+        "targets": [
+          "d7d5",
+          "e7e5",
+          "g8f6",
+          "c7c5"
+        ],
+        "engine_moves": [
+          "d7d5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "d7d5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "g4_grob",
+        "label": "Grob's Attack (1. g4)",
+        "white_moves": [
+          "g2g4"
+        ],
+        "targets": [
+          "d7d5",
+          "e7e5",
+          "c7c5"
+        ],
+        "engine_moves": [
+          "d7d5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "d7d5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "b3_larsen",
+        "label": "Larsen's Opening (1. b3)",
+        "white_moves": [
+          "b2b3"
+        ],
+        "targets": [
+          "e7e5",
+          "d7d5",
+          "g8f6",
+          "c7c5"
+        ],
+        "engine_moves": [
+          "d7d5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "d7d5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "h4_kadas",
+        "label": "Kadas Opening (1. h4)",
+        "white_moves": [
+          "h2h4"
+        ],
+        "targets": [
+          "d7d5",
+          "e7e5",
+          "c7c5"
+        ],
+        "engine_moves": [
+          "e7e5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "e7e5",
+        "checkmate": false,
+        "solved": true
+      },
+      {
+        "id": "a4_ware",
+        "label": "Ware Opening (1. a4)",
+        "white_moves": [
+          "a2a4"
+        ],
+        "targets": [
+          "e7e5",
+          "d7d5",
+          "g8f6",
+          "c7c5"
+        ],
+        "engine_moves": [
+          "e7e5"
+        ],
+        "move_types": [
+          "DOUBLE_MOVE"
+        ],
+        "bestmove": "e7e5",
+        "checkmate": false,
+        "solved": true
+      }
+    ]
+  }
+}

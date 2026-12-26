@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_chess_baislicka_wac_d14",
+  "commit_sha": "2dae4e5bc3845303ece38c98f5f5e4d13a05fd19",
+  "level_id": "wac-hard-10-v1",
+  "rng_seed": 42,
+  "tick_rate_hz": 1.0,
+  "actions": [
+    "wac230_rb4_quiet_sac:b7h7:cp=159:n=4529892:ok=0",
+    "wac141_qxf4_deep_tac:c1f4:mate=12:n=4669378:ok=1",
+    "wac163_qg2_sac:c6d5:cp=71:n=12527140:ok=0",
+    "wac146_bishop_endgame:f5h3:cp=351:n=468836:ok=1",
+    "wac200_ra7_deflect:a1a7:mate=12:n=329348:ok=1",
+    "wac291_h3_quiet_luft:h2h3:cp=461:n=6985602:ok=1",
+    "wac248_qc5_check:d6c5:cp=93:n=43191446:ok=1",
+    "wac164_rxc4_exchange_sac:c2c4:cp=282:n=11692437:ok=1",
+    "wac142_re8_or_f6:e1e8:cp=423:n=8335289:ok=1",
+    "wac266_rxh2_deep_sac:h8h2:mate=12:n=303652:ok=1"
+  ],
+  "final_score": 8,
+  "frames_or_moves": 93033020,
+  "metric_label": "tactics_solved_of_10",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8621277a2d667920d931c915f7bbb85e301c3c9cde9692c66931211fbb3a5cff",
+  "agent_id": "baislicka_depth13",
+  "verified_at": "2026-12-25T11:25:32Z",
+  "verified_double_run": true,
+  "notes": "Unmodified kz04px/Baislicka (MIT, 2dae4e5bc384) reused read-only on the 10 disjoint Win At Chess hard FENs from ext_c_chess_baislicka_wac_hard (fixed depth 13, Hash=32MB, timeout=30.0s/FEN, fresh subprocess per FEN, time/nps stripped). Solved 8/10 positions, 0 timeouts (93033020 nodes).",
+  "extra": {
+    "upstream_repo": "https://github.com/kz04px/Baislicka",
+    "license": "MIT",
+    "binary_reused_from": "harness/adapters/ext_c_chess_baislicka/bin/baislicka",
+    "depth": 13,
+    "hash_mb": 32,
+    "per_fen_timeout_s": 30.0,
+    "solved_count": 8,
+    "timeout_count": 0,
+    "total_positions": 10,
+    "total_nodes": 93033020,
+    "double_run_match": true,
+    "run2_hash": "sha256:8621277a2d667920d931c915f7bbb85e301c3c9cde9692c66931211fbb3a5cff",
+    "timing_fields_stripped": [
+      "time",
+      "nps"
+    ],
+    "positions": [
+      {
+        "id": "wac230_rb4_quiet_sac",
+        "wac_id": "WAC.230",
+        "category": "quiet_sacrifice",
+        "fen": "2b5/1r6/2kBp1p1/p2pP1P1/2pP4/1pP3K1/1R3P2/8 b - - 0 1",
+        "targets": [
+          "b7b4"
+        ],
+        "bestmove": "b7h7",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 159,
+        "nodes": 4529892,
+        "pv": "b7h7 b2b1 c8a6 b1e1 c6b5 f2f4 a5a4 e1e2 h7h1 e2h2 h1c1 d6b4 c1e1",
+        "elapsed_s": 1.299
+      },
+      {
+        "id": "wac141_qxf4_deep_tac",
+        "wac_id": "WAC.141",
+        "category": "long_sacrifice",
+        "fen": "4r1k1/p1qr1p2/2pb1Bp1/1p5p/3P1n1R/1B3P2/PP3PK1/2Q4R w - - 0 1",
+        "targets": [
+          "c1f4"
+        ],
+        "bestmove": "c1f4",
+        "timed_out": false,
+        "last_completed_depth": 10,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 12,
+        "nodes": 4669378,
+        "pv": "c1f4 d6e7 h4h5 e7f6 f4f6 g6h5 h1h5 c7h2 h5h2 d7d4 f6f7",
+        "elapsed_s": 1.439
+      },
+      {
+        "id": "wac163_qg2_sac",
+        "wac_id": "WAC.163",
+        "category": "long_sacrifice",
+        "fen": "5rk1/2p4p/2p4r/3P4/4p1b1/1Q2NqPp/PP3P1K/R4R2 b - - 0 1",
+        "targets": [
+          "f3g2"
+        ],
+        "bestmove": "c6d5",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": false,
+        "score_type": "cp",
+        "score_value": 71,
+        "nodes": 12527140,
+        "pv": "c6d5 b3d5 g4e6 d5c6 f3e2 c6e4 e2b2 a1c1 f8f2 f1f2 b2f2 h2h1 c7c5 c1c5 f2e1 h1h2 e1f2 h2h1",
+        "elapsed_s": 3.981
+      },
+      {
+        "id": "wac146_bishop_endgame",
+        "wac_id": "WAC.146",
+        "category": "quiet_endgame",
+        "fen": "8/8/2Kp4/3P1B2/2P2k2/5p2/8/8 w - - 0 1",
+        "targets": [
+          "f5c8",
+          "f5d3",
+          "f5h3"
+        ],
+        "bestmove": "f5h3",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 351,
+        "nodes": 468836,
+        "pv": "f5h3 f4g3 h3f1 g3f2 f1h3 f2e1 c6d6 f3f2 c4c5 f2f1q h3f1 e1f1 c5c6",
+        "elapsed_s": 0.145
+      },
+      {
+        "id": "wac200_ra7_deflect",
+        "wac_id": "WAC.200",
+        "category": "quiet_deflection",
+        "fen": "2b2r1k/4q2p/3p2pQ/2pBp3/8/6P1/1PP2P1P/R5K1 w - - 0 1",
+        "targets": [
+          "a1a7"
+        ],
+        "bestmove": "a1a7",
+        "timed_out": false,
+        "last_completed_depth": 9,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 12,
+        "nodes": 329348,
+        "pv": "a1a7 c8b7 a7b7 f8a8 b7e7 a8a1 g1g2 a1g1 g2g1 c5c4 e7h7",
+        "elapsed_s": 0.093
+      },
+      {
+        "id": "wac291_h3_quiet_luft",
+        "wac_id": "WAC.291",
+        "category": "deep_defense",
+        "fen": "5r1k/3b2p1/p6p/1pRpR3/1P1P2q1/P4pP1/5QnP/1B4K1 w - - 0 1",
+        "targets": [
+          "h2h3"
+        ],
+        "bestmove": "h2h3",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 461,
+        "nodes": 6985602,
+        "pv": "h2h3 g4h3 f2f3 g2f4 f3f4 h8g8 b1h7 g8h7 f4f8 h3g3 g1f1 d7h3 f1e2 g3a3 c5d5 a3c3",
+        "elapsed_s": 2.061
+      },
+      {
+        "id": "wac248_qc5_check",
+        "wac_id": "WAC.248",
+        "category": "deep_defense",
+        "fen": "5r1k/1p4pp/3q4/3Pp1R1/8/8/PP4PP/4Q1K1 b - - 0 1",
+        "targets": [
+          "d6c5"
+        ],
+        "bestmove": "d6c5",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 93,
+        "nodes": 43191446,
+        "pv": "d6c5 g1h1 c5c4 h1g1 c4d4 g1h1 h7h6 g5g3 d4b2 g3f3 f8f3 g2f3 b2d4 e1a5 d4c4",
+        "elapsed_s": 12.729
+      },
+      {
+        "id": "wac164_rxc4_exchange_sac",
+        "wac_id": "WAC.164",
+        "category": "long_sacrifice",
+        "fen": "8/6pp/4p3/1p1n4/1NbkN1P1/P4P1P/1PR3K1/r7 w - - 0 1",
+        "targets": [
+          "c2c4"
+        ],
+        "bestmove": "c2c4",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 282,
+        "nodes": 11692437,
+        "pv": "c2c4 d4c4 e4d2 c4d4 d2b3 d4c4 b3a1 d5b4 a3b4 c4b4 a1c2 b4c4 c2a3 c4c5 a3c2 b5b4 c2e3 b4b3",
+        "elapsed_s": 3.439
+      },
+      {
+        "id": "wac142_re8_or_f6",
+        "wac_id": "WAC.142",
+        "category": "long_sacrifice",
+        "fen": "r2q3n/ppp2pk1/3p4/5Pr1/2NP1Qp1/2P2pP1/PP3K2/4R2R w - - 0 1",
+        "targets": [
+          "e1e8",
+          "f5f6"
+        ],
+        "bestmove": "e1e8",
+        "timed_out": false,
+        "last_completed_depth": 13,
+        "solved": true,
+        "score_type": "cp",
+        "score_value": 423,
+        "nodes": 8335289,
+        "pv": "e1e8 h8g6 e8d8 g6f4 d8a8 f4h3 f2f1 g5f5 c4e3 f5b5 e3g4 f7f5 g4h6 g7h6",
+        "elapsed_s": 2.647
+      },
+      {
+        "id": "wac266_rxh2_deep_sac",
+        "wac_id": "WAC.266",
+        "category": "long_sacrifice",
+        "fen": "r3q2r/2p1k1p1/p5p1/1p2Nb2/1P2nB2/P7/2PNQbPP/R2R3K b - - 0 1",
+        "targets": [
+          "h8h2"
+        ],
+        "bestmove": "h8h2",
+        "timed_out": false,
+        "last_completed_depth": 8,
+        "solved": true,
+        "score_type": "mate",
+        "score_value": 12,
+        "nodes": 303652,
+        "pv": "h8h2 f4h2 e4g3 h2g3 e8h8 e2h5 h8h5 g3h2 h5h2 h1h2 a8h8",
+        "elapsed_s": 0.09
+      }
+    ]
+  }
+}
