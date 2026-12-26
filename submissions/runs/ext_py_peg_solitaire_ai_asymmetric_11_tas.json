@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "asymmetric_11_tas",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        1,
+        4
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 1,
+      "from": [
+        1,
+        1
+      ],
+      "over": [
+        1,
+        2
+      ],
+      "to": [
+        1,
+        3
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        1,
+        3
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        4,
+        4
+      ],
+      "over": [
+        4,
+        3
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 4,
+      "from": [
+        5,
+        2
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 6,
+      "from": [
+        3,
+        0
+      ],
+      "over": [
+        3,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 7,
+      "from": [
+        2,
+        2
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 8,
+      "from": [
+        4,
+        1
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 9,
+      "from": [
+        5,
+        3
+      ],
+      "over": [
+        4,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 1010,
+  "frames_or_moves": 10,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3326a01df679290c5e456a43f2c8c994625089e56ab343601b58ace530045610",
+  "agent_id": "tas_upstream_dfs",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "asymmetric_11 (11 pegs, easy_medium) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "easy_medium",
+    "description": "11-peg solvable asymmetric cluster targeting (3, 3)",
+    "policy": "tas",
+    "method": "upstream_state_dfs_with_closed_set",
+    "start_pegs": 11,
+    "pegs_removed": 10,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 523,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:1ece2f96c5fc5657373f0081ce005222018cb7d6f55f66fb24b239b83783e1d1",
+    "state_sha256": "sha256:223f6fd43843483b6ff3cef2e294bba41f7416955b30b02a3c0489661ab2e4e4",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OOO--",
+      "-OOOOO-",
+      "OOOOOOO",
+      "OOO*OOO",
+      "OOOOOOO",
+      "-OOOOO-",
+      "--OOO--"
+    ],
+    "run1_elapsed_ms": 11.054,
+    "run2_elapsed_ms": 10.627,
+    "double_run_elapsed_ms": 21.681,
+    "host": "VM-16-14-ubuntu"
+  }
+}

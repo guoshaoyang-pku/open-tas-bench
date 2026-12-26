@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "diamond_8_tas",
+  "rng_seed": 702,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        2,
+        5
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 2,
+      "from": [
+        1,
+        3
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 4,
+      "from": [
+        4,
+        0
+      ],
+      "over": [
+        4,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 5,
+      "from": [
+        5,
+        2
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 6,
+      "from": [
+        3,
+        1
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "E"
+    }
+  ],
+  "final_score": 1007,
+  "frames_or_moves": 7,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:39c1bb6c3b81d7c0b0534d99f257554292eebde467098826ceca5805469ffd0e",
+  "agent_id": "tas_upstream_dfs",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "diamond_8 (8 pegs, easy) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "description": "8-peg solvable sparse cluster targeting center (3, 3)",
+    "policy": "tas",
+    "method": "upstream_state_dfs_with_closed_set",
+    "start_pegs": 8,
+    "pegs_removed": 7,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 19,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:a0023c034b73b698b59b5c2849db0fa8e6aa83416d258c270e68f4570d2fb38f",
+    "state_sha256": "sha256:a2a7be8801809e7c86c8066ef6c259256c9ae08b899f4860d61b42fef0af73aa",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OOO--",
+      "-OOOOO-",
+      "OOOOOOO",
+      "OOO*OOO",
+      "OOOOOOO",
+      "-OOOOO-",
+      "--OOO--"
+    ],
+    "run1_elapsed_ms": 0.363,
+    "run2_elapsed_ms": 0.344,
+    "double_run_elapsed_ms": 0.707,
+    "host": "VM-16-14-ubuntu"
+  }
+}

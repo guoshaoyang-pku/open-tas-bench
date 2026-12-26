@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "twin_wing_19_baseline",
+  "rng_seed": 707,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        0,
+        4
+      ],
+      "over": [
+        1,
+        4
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        2,
+        2
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        2,
+        4
+      ],
+      "over": [
+        1,
+        4
+      ],
+      "to": [
+        0,
+        4
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 4,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        3,
+        4
+      ],
+      "to": [
+        3,
+        5
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        5
+      ],
+      "over": [
+        4,
+        5
+      ],
+      "to": [
+        5,
+        5
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 6,
+      "from": [
+        4,
+        0
+      ],
+      "over": [
+        3,
+        0
+      ],
+      "to": [
+        2,
+        0
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 7,
+      "from": [
+        5,
+        2
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 8,
+      "from": [
+        5,
+        4
+      ],
+      "over": [
+        4,
+        4
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 9,
+      "from": [
+        6,
+        3
+      ],
+      "over": [
+        5,
+        3
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 10,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:811647a5d62a3ba763f0b904f373d750e57f2e7f2c7d958d74e54925324cd482",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "twin_wing_19 (19 pegs, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "hard",
+    "description": "19-peg solvable wide dual-wing board targeting (1, 3)",
+    "policy": "baseline",
+    "method": "greedy_first_successor",
+    "start_pegs": 19,
+    "pegs_removed": 10,
+    "remaining_pegs": 9,
+    "solved": false,
+    "nodes_expanded": 11,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:ea4c3399cb561ee6f239fd0cd331774d97784a2ac20be642d245de2b2672ab99",
+    "state_sha256": "sha256:1155b678bfc1235641e97e375fe4326e5ecd57dfab513d6f70e82f66fdbabd7f",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OO*--",
+      "-*OOOO-",
+      "*OOOOOO",
+      "OO*O*OO",
+      "OOO*OOO",
+      "-OOOO*-",
+      "--*O*--"
+    ],
+    "run1_elapsed_ms": 0.561,
+    "run2_elapsed_ms": 0.551,
+    "double_run_elapsed_ms": 1.112,
+    "host": "VM-16-14-ubuntu"
+  }
+}

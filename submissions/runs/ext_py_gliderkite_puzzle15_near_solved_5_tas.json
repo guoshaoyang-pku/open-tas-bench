@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gliderkite_puzzle15",
+  "commit_sha": "2598ea09134f06b269a0983fde490f0fbb2ea3a8",
+  "level_id": "near_solved_5_tas",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "tile": 7,
+      "from_idx": 5,
+      "to_idx": 6
+    },
+    {
+      "i": 1,
+      "tile": 6,
+      "from_idx": 9,
+      "to_idx": 5
+    },
+    {
+      "i": 2,
+      "tile": 10,
+      "from_idx": 10,
+      "to_idx": 9
+    },
+    {
+      "i": 3,
+      "tile": 11,
+      "from_idx": 11,
+      "to_idx": 10
+    },
+    {
+      "i": 4,
+      "tile": 12,
+      "from_idx": 15,
+      "to_idx": 11
+    }
+  ],
+  "final_score": 995,
+  "frames_or_moves": 5,
+  "metric_label": "solve_score (1000-moves if solved, else max(0, 100-final_manhattan))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:22d5cc5962508bb3b1ed5c4b90f3ebe439cc4532276e70f75fecf316a1c3eed2",
+  "agent_id": "tas_upstream_solver",
+  "verified_at": "2026-12-26T01:30:29.320324Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "extra": {
+    "puzzle_id": "near_solved_5",
+    "difficulty": "easy",
+    "walk_steps": 5,
+    "policy": "tas",
+    "initial_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      16,
+      8,
+      9,
+      6,
+      10,
+      11,
+      13,
+      14,
+      15,
+      12
+    ],
+    "final_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "initial_manhattan": 5,
+    "final_manhattan": 0,
+    "initial_hamming": 5,
+    "final_hamming": 0,
+    "moves": 5,
+    "solved": true,
+    "expansions": 1,
+    "heuristic_seed_len": 5,
+    "search_exhausted": true,
+    "termination_reason": "optimal_proven",
+    "actions_sha256": "sha256:3b87a7de1d656e653e944dd3b3dcfeb40502ccf2ed35d36d2b5a9a5aca38f084",
+    "state_sha256": "sha256:c8aa3562cf53e860d2bff96611bbd511190e1ba0d75e502cbab10a106f04248e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 0.089,
+    "run2_elapsed_ms": 0.075,
+    "double_run_elapsed_ms": 0.164,
+    "host": "VM-16-14-ubuntu"
+  },
+  "notes": "near_solved_5 (easy, walk=5) tas. Double-run verified on VM-16-14-ubuntu."
+}

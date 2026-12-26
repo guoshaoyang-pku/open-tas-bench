@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "diamond_8_baseline",
+  "rng_seed": 702,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        2,
+        4
+      ],
+      "over": [
+        2,
+        5
+      ],
+      "to": [
+        2,
+        6
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        4,
+        0
+      ],
+      "over": [
+        4,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 3,
+      "from": [
+        4,
+        2
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:5f4368affc326c68e5a2c87aeca0c9244108779aa0d029d858db8a4b3ddc32fb",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "diamond_8 (8 pegs, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "description": "8-peg solvable sparse cluster targeting center (3, 3)",
+    "policy": "baseline",
+    "method": "greedy_first_successor",
+    "start_pegs": 8,
+    "pegs_removed": 4,
+    "remaining_pegs": 4,
+    "solved": false,
+    "nodes_expanded": 5,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:b854bcdee16945419fba8ea5d5baaa7d05246f4167758f74522f00d207bd5f3b",
+    "state_sha256": "sha256:37fb779752672ec3c444a3d906b7b35059a12651fa806b821827e764b8beae8d",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OOO--",
+      "-OO*OO-",
+      "OO*OOO*",
+      "OOOOOOO",
+      "OOOOOOO",
+      "-O*OOO-",
+      "--OOO--"
+    ],
+    "run1_elapsed_ms": 0.15,
+    "run2_elapsed_ms": 0.142,
+    "double_run_elapsed_ms": 0.292,
+    "host": "VM-16-14-ubuntu"
+  }
+}

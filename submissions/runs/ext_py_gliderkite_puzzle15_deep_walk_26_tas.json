@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gliderkite_puzzle15",
+  "commit_sha": "2598ea09134f06b269a0983fde490f0fbb2ea3a8",
+  "level_id": "deep_walk_26_tas",
+  "rng_seed": 606,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "tile": 2,
+      "from_idx": 4,
+      "to_idx": 0
+    },
+    {
+      "i": 1,
+      "tile": 1,
+      "from_idx": 5,
+      "to_idx": 4
+    },
+    {
+      "i": 2,
+      "tile": 5,
+      "from_idx": 1,
+      "to_idx": 5
+    },
+    {
+      "i": 3,
+      "tile": 2,
+      "from_idx": 0,
+      "to_idx": 1
+    },
+    {
+      "i": 4,
+      "tile": 1,
+      "from_idx": 4,
+      "to_idx": 0
+    },
+    {
+      "i": 5,
+      "tile": 9,
+      "from_idx": 8,
+      "to_idx": 4
+    },
+    {
+      "i": 6,
+      "tile": 13,
+      "from_idx": 9,
+      "to_idx": 8
+    },
+    {
+      "i": 7,
+      "tile": 15,
+      "from_idx": 10,
+      "to_idx": 9
+    },
+    {
+      "i": 8,
+      "tile": 8,
+      "from_idx": 6,
+      "to_idx": 10
+    },
+    {
+      "i": 9,
+      "tile": 6,
+      "from_idx": 7,
+      "to_idx": 6
+    },
+    {
+      "i": 10,
+      "tile": 7,
+      "from_idx": 11,
+      "to_idx": 7
+    },
+    {
+      "i": 11,
+      "tile": 8,
+      "from_idx": 10,
+      "to_idx": 11
+    },
+    {
+      "i": 12,
+      "tile": 15,
+      "from_idx": 9,
+      "to_idx": 10
+    },
+    {
+      "i": 13,
+      "tile": 10,
+      "from_idx": 13,
+      "to_idx": 9
+    },
+    {
+      "i": 14,
+      "tile": 14,
+      "from_idx": 12,
+      "to_idx": 13
+    },
+    {
+      "i": 15,
+      "tile": 13,
+      "from_idx": 8,
+      "to_idx": 12
+    },
+    {
+      "i": 16,
+      "tile": 9,
+      "from_idx": 4,
+      "to_idx": 8
+    },
+    {
+      "i": 17,
+      "tile": 5,
+      "from_idx": 5,
+      "to_idx": 4
+    },
+    {
+      "i": 18,
+      "tile": 6,
+      "from_idx": 6,
+      "to_idx": 5
+    },
+    {
+      "i": 19,
+      "tile": 7,
+      "from_idx": 7,
+      "to_idx": 6
+    },
+    {
+      "i": 20,
+      "tile": 8,
+      "from_idx": 11,
+      "to_idx": 7
+    },
+    {
+      "i": 21,
+      "tile": 11,
+      "from_idx": 15,
+      "to_idx": 11
+    },
+    {
+      "i": 22,
+      "tile": 12,
+      "from_idx": 14,
+      "to_idx": 15
+    },
+    {
+      "i": 23,
+      "tile": 15,
+      "from_idx": 10,
+      "to_idx": 14
+    },
+    {
+      "i": 24,
+      "tile": 11,
+      "from_idx": 11,
+      "to_idx": 10
+    },
+    {
+      "i": 25,
+      "tile": 12,
+      "from_idx": 15,
+      "to_idx": 11
+    }
+  ],
+  "final_score": 974,
+  "frames_or_moves": 26,
+  "metric_label": "solve_score (1000-moves if solved, else max(0, 100-final_manhattan))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7bfa0110682458faa725afcb3a3ad098dfc7d020705e91d57b23460a0d554715",
+  "agent_id": "tas_upstream_solver",
+  "verified_at": "2026-12-26T01:30:29.388157Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "extra": {
+    "puzzle_id": "deep_walk_26",
+    "difficulty": "medium_hard",
+    "walk_steps": 26,
+    "policy": "tas",
+    "initial_board": [
+      16,
+      5,
+      3,
+      4,
+      2,
+      1,
+      8,
+      6,
+      9,
+      13,
+      15,
+      7,
+      14,
+      10,
+      12,
+      11
+    ],
+    "final_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "initial_manhattan": 20,
+    "final_manhattan": 0,
+    "initial_hamming": 12,
+    "final_hamming": 0,
+    "moves": 26,
+    "solved": true,
+    "expansions": 2675,
+    "heuristic_seed_len": 44,
+    "search_exhausted": true,
+    "termination_reason": "optimal_proven",
+    "actions_sha256": "sha256:fc196b3db32a575cc96d79190d372504c37f4eca90edd6f84b9f62f6e7ed7f59",
+    "state_sha256": "sha256:c8aa3562cf53e860d2bff96611bbd511190e1ba0d75e502cbab10a106f04248e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 57.712,
+    "run2_elapsed_ms": 57.665,
+    "double_run_elapsed_ms": 115.377,
+    "host": "VM-16-14-ubuntu"
+  },
+  "notes": "deep_walk_26 (medium_hard, walk=26) tas. Double-run verified on VM-16-14-ubuntu."
+}

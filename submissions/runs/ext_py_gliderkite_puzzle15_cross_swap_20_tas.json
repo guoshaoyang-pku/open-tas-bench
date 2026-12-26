@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gliderkite_puzzle15",
+  "commit_sha": "2598ea09134f06b269a0983fde490f0fbb2ea3a8",
+  "level_id": "cross_swap_20_tas",
+  "rng_seed": 505,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "tile": 3,
+      "from_idx": 3,
+      "to_idx": 2
+    },
+    {
+      "i": 1,
+      "tile": 4,
+      "from_idx": 7,
+      "to_idx": 3
+    },
+    {
+      "i": 2,
+      "tile": 8,
+      "from_idx": 11,
+      "to_idx": 7
+    },
+    {
+      "i": 3,
+      "tile": 11,
+      "from_idx": 10,
+      "to_idx": 11
+    },
+    {
+      "i": 4,
+      "tile": 10,
+      "from_idx": 14,
+      "to_idx": 10
+    },
+    {
+      "i": 5,
+      "tile": 15,
+      "from_idx": 13,
+      "to_idx": 14
+    },
+    {
+      "i": 6,
+      "tile": 14,
+      "from_idx": 12,
+      "to_idx": 13
+    },
+    {
+      "i": 7,
+      "tile": 13,
+      "from_idx": 8,
+      "to_idx": 12
+    },
+    {
+      "i": 8,
+      "tile": 9,
+      "from_idx": 9,
+      "to_idx": 8
+    },
+    {
+      "i": 9,
+      "tile": 10,
+      "from_idx": 10,
+      "to_idx": 9
+    },
+    {
+      "i": 10,
+      "tile": 11,
+      "from_idx": 11,
+      "to_idx": 10
+    },
+    {
+      "i": 11,
+      "tile": 12,
+      "from_idx": 15,
+      "to_idx": 11
+    }
+  ],
+  "final_score": 988,
+  "frames_or_moves": 12,
+  "metric_label": "solve_score (1000-moves if solved, else max(0, 100-final_manhattan))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0d700acfa6c534451bb62b9c52f8ebdaf6824332d8128c9f63d3bbced3f20e54",
+  "agent_id": "tas_upstream_solver",
+  "verified_at": "2026-12-26T01:30:29.329559Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "extra": {
+    "puzzle_id": "cross_swap_20",
+    "difficulty": "medium",
+    "walk_steps": 20,
+    "policy": "tas",
+    "initial_board": [
+      1,
+      2,
+      16,
+      3,
+      5,
+      6,
+      7,
+      4,
+      13,
+      9,
+      11,
+      8,
+      14,
+      15,
+      10,
+      12
+    ],
+    "final_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "initial_manhattan": 10,
+    "final_manhattan": 0,
+    "initial_hamming": 9,
+    "final_hamming": 0,
+    "moves": 12,
+    "solved": true,
+    "expansions": 22,
+    "heuristic_seed_len": 14,
+    "search_exhausted": true,
+    "termination_reason": "optimal_proven",
+    "actions_sha256": "sha256:cea192b1a19a307acf9ecf5a14c2cebe38cbfa75da39a070ea78001a9acbe492",
+    "state_sha256": "sha256:c8aa3562cf53e860d2bff96611bbd511190e1ba0d75e502cbab10a106f04248e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 0.195,
+    "run2_elapsed_ms": 0.174,
+    "double_run_elapsed_ms": 0.369,
+    "host": "VM-16-14-ubuntu"
+  },
+  "notes": "cross_swap_20 (medium, walk=20) tas. Double-run verified on VM-16-14-ubuntu."
+}

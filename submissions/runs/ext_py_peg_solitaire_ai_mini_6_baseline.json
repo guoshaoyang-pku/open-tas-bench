@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "mini_6_baseline",
+  "rng_seed": 701,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        2,
+        5
+      ],
+      "over": [
+        3,
+        5
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        5,
+        1
+      ],
+      "over": [
+        5,
+        2
+      ],
+      "to": [
+        5,
+        3
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        5,
+        3
+      ],
+      "over": [
+        5,
+        4
+      ],
+      "to": [
+        5,
+        5
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 3,
+      "from": [
+        5,
+        5
+      ],
+      "over": [
+        4,
+        5
+      ],
+      "to": [
+        3,
+        5
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 4,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        3,
+        5
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "dir": "E"
+    }
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cdd53075f18c3c9d04f54bf1f57d1b138437dde4ece2a5ca141ee20756b83008",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "mini_6 (6 pegs, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "description": "6-peg solvable board targeting center (3, 3)",
+    "policy": "baseline",
+    "method": "greedy_first_successor",
+    "start_pegs": 6,
+    "pegs_removed": 5,
+    "remaining_pegs": 1,
+    "solved": false,
+    "nodes_expanded": 6,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:9f6bcc40ea514c6effaa3746f3c84f3d915b1841485a27f7542604fa389e951b",
+    "state_sha256": "sha256:28ea88143ceda501c53466d6ded643364732954ef69f5bc47f7ebce6611f5f43",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OOO--",
+      "-OOOOO-",
+      "OOOOOOO",
+      "OOOOOO*",
+      "OOOOOOO",
+      "-OOOOO-",
+      "--OOO--"
+    ],
+    "run1_elapsed_ms": 0.192,
+    "run2_elapsed_ms": 0.119,
+    "double_run_elapsed_ms": 0.311,
+    "host": "VM-16-14-ubuntu"
+  }
+}

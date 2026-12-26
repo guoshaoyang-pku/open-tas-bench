@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gliderkite_puzzle15",
+  "commit_sha": "2598ea09134f06b269a0983fde490f0fbb2ea3a8",
+  "level_id": "near_solved_5_baseline",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "tile": 7,
+      "from_idx": 5,
+      "to_idx": 6
+    },
+    {
+      "i": 1,
+      "tile": 6,
+      "from_idx": 9,
+      "to_idx": 5
+    },
+    {
+      "i": 2,
+      "tile": 10,
+      "from_idx": 10,
+      "to_idx": 9
+    },
+    {
+      "i": 3,
+      "tile": 11,
+      "from_idx": 11,
+      "to_idx": 10
+    },
+    {
+      "i": 4,
+      "tile": 12,
+      "from_idx": 15,
+      "to_idx": 11
+    }
+  ],
+  "final_score": 995,
+  "frames_or_moves": 5,
+  "metric_label": "solve_score (1000-moves if solved, else max(0, 100-final_manhattan))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a3cd062cbc3100aa4399e58e37a724820bb555224004a97666f2672de3c91d2e",
+  "agent_id": "baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:30:29.319811Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "extra": {
+    "puzzle_id": "near_solved_5",
+    "difficulty": "easy",
+    "walk_steps": 5,
+    "policy": "baseline",
+    "initial_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      16,
+      8,
+      9,
+      6,
+      10,
+      11,
+      13,
+      14,
+      15,
+      12
+    ],
+    "final_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "initial_manhattan": 5,
+    "final_manhattan": 0,
+    "initial_hamming": 5,
+    "final_hamming": 0,
+    "moves": 5,
+    "solved": true,
+    "expansions": 5,
+    "heuristic_seed_len": null,
+    "search_exhausted": false,
+    "termination_reason": "solved",
+    "actions_sha256": "sha256:3b87a7de1d656e653e944dd3b3dcfeb40502ccf2ed35d36d2b5a9a5aca38f084",
+    "state_sha256": "sha256:c8aa3562cf53e860d2bff96611bbd511190e1ba0d75e502cbab10a106f04248e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 0.092,
+    "run2_elapsed_ms": 0.084,
+    "double_run_elapsed_ms": 0.176,
+    "host": "VM-16-14-ubuntu"
+  },
+  "notes": "near_solved_5 (easy, walk=5) baseline. Double-run verified on VM-16-14-ubuntu."
+}

@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pygammon",
+  "commit_sha": "411c61129821c738ea494e41ceee33de0f584",
+  "level_id": "bearoff_sprint_baseline",
+  "rng_seed": 808,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "player": "FIRST",
+      "dice": [
+        3,
+        4
+      ],
+      "moves": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "turn": 2,
+      "player": "SECOND",
+      "dice": [
+        6,
+        3
+      ],
+      "moves": [
+        [
+          0,
+          21
+        ],
+        [
+          1,
+          21
+        ]
+      ]
+    },
+    {
+      "turn": 3,
+      "player": "FIRST",
+      "dice": [
+        6,
+        2
+      ],
+      "moves": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "turn": 4,
+      "player": "SECOND",
+      "dice": [
+        4,
+        2
+      ],
+      "moves": [
+        [
+          0,
+          22
+        ],
+        [
+          1,
+          22
+        ]
+      ]
+    },
+    {
+      "turn": 5,
+      "player": "FIRST",
+      "dice": [
+        3,
+        4
+      ],
+      "moves": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "turn": 6,
+      "player": "SECOND",
+      "dice": [
+        4,
+        2
+      ],
+      "moves": [
+        [
+          0,
+          23
+        ],
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "turn": 7,
+      "player": "FIRST",
+      "dice": [
+        5,
+        6
+      ],
+      "moves": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "turn": 8,
+      "player": "SECOND",
+      "dice": [
+        2,
+        1
+      ],
+      "moves": [
+        [
+          0,
+          18
+        ],
+        [
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "turn": 9,
+      "player": "FIRST",
+      "dice": [
+        3,
+        1
+      ],
+      "moves": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "turn": 10,
+      "player": "SECOND",
+      "dice": [
+        6,
+        3
+      ],
+      "moves": [
+        [
+          1,
+          19
+        ],
+        [
+          0,
+          22
+        ]
+      ]
+    },
+    {
+      "turn": 11,
+      "player": "FIRST",
+      "dice": [
+        1,
+        5
+      ],
+      "moves": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "turn": 12,
+      "player": "SECOND",
+      "dice": [
+        1,
+        5
+      ],
+      "moves": [
+        [
+          0,
+          20
+        ],
+        [
+          1,
+          21
+        ]
+      ]
+    },
+    {
+      "turn": 13,
+      "player": "FIRST",
+      "dice": [
+        2,
+        5
+      ],
+      "moves": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "final_score": 227,
+  "frames_or_moves": 13,
+  "metric_label": "pygammon_margin_score (win: 200+10*opp_left-turns, loss: -200-10*own_left+turns)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3795b60c9b4e7a4be95c246d7c8d1533730b66251ed81df64e33018079d8d487",
+  "agent_id": "baseline_greedy_pip",
+  "verified_at": "2026-12-26T01:31:08.171088Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Close Home-Board Bearing-Off Sprint (seed=808) | policy=baseline | opp=fixed_opp | outcome=win | left=0v4 | pip=0v18 | turns=13 | score=227 | verified step-by-step via upstream pygammon.core.Game.move.",
+  "extra": {
+    "upstream_repo": "amikrop/pygammon",
+    "upstream_url": "https://github.com/amikrop/pygammon",
+    "license": "MIT",
+    "scenario_id": "bearoff_sprint",
+    "scenario_name": "Close Home-Board Bearing-Off Sprint (seed=808)",
+    "policy": "baseline",
+    "opponent": "fixed_opp",
+    "outcome": "win",
+    "winner": "FIRST",
+    "solved": true,
+    "is_cleared": true,
+    "turns": 13,
+    "max_turns": 260,
+    "agent_turns": 7,
+    "final_checkers_left": {
+      "FIRST": 0,
+      "SECOND": 4
+    },
+    "final_pip_count": {
+      "FIRST": 0,
+      "SECOND": 18
+    },
+    "final_board": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      11
+    ],
+    "states_evaluated": 206,
+    "elapsed_ms": 2.31,
+    "actions_sha256": "sha256:84825ca2d2605715a0223d37e2d3bdfb21db6643928e4c344d509707ea5ac635",
+    "state_sha256": "sha256:222f53c2de49c08af2427d385b0538e9e20223d5081d6ab50a38d4e3ef4dac81"
+  }
+}

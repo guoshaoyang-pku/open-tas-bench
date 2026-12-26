@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_peg_solitaire_ai",
+  "commit_sha": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+  "level_id": "french_t_15_tas",
+  "rng_seed": 705,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        2,
+        2
+      ],
+      "over": [
+        1,
+        2
+      ],
+      "to": [
+        0,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 1,
+      "from": [
+        1,
+        4
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 2,
+      "from": [
+        0,
+        2
+      ],
+      "over": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 4,
+      "from": [
+        1,
+        1
+      ],
+      "over": [
+        2,
+        1
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        2
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 6,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 7,
+      "from": [
+        1,
+        5
+      ],
+      "over": [
+        1,
+        4
+      ],
+      "to": [
+        1,
+        3
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 8,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 9,
+      "from": [
+        1,
+        3
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 10,
+      "from": [
+        5,
+        2
+      ],
+      "over": [
+        5,
+        3
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 11,
+      "from": [
+        5,
+        4
+      ],
+      "over": [
+        4,
+        4
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 12,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 13,
+      "from": [
+        3,
+        1
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "E"
+    }
+  ],
+  "final_score": 1014,
+  "frames_or_moves": 14,
+  "metric_label": "goal_bonus_plus_pegs_removed (goal_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:09e03ea8a4fe1c241956ec780e89c30fee94e6a770174c04902346bbe1ce5d7a",
+  "agent_id": "tas_upstream_dfs",
+  "verified_at": "2026-12-26T01:31:55.044660Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "french_t_15 (15 pegs, medium) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "besford/Peg-Solitaire-AI",
+    "upstream_commit": "45acb0200a56f7ca3c397acc07cc3351b0c425b8",
+    "license": "MIT",
+    "difficulty_tier": "medium",
+    "description": "15-peg T-shaped European board subset targeting center (3, 3)",
+    "policy": "tas",
+    "method": "upstream_state_dfs_with_closed_set",
+    "start_pegs": 15,
+    "pegs_removed": 14,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 61,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:708196f5bd06cc0f6bdddf4e193b0fb8ce86c4fc56104c3e474603d56fd31d51",
+    "state_sha256": "sha256:4023d19a823be4de4469bbd11e5882527b024fa89f07727422f15cf625774727",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "--OOO--",
+      "-OOOOO-",
+      "OOOOOOO",
+      "OOO*OOO",
+      "OOOOOOO",
+      "-OOOOO-",
+      "--OOO--"
+    ],
+    "run1_elapsed_ms": 1.376,
+    "run2_elapsed_ms": 1.357,
+    "double_run_elapsed_ms": 2.733,
+    "host": "VM-16-14-ubuntu"
+  }
+}

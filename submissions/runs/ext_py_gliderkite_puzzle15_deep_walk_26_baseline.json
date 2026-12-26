@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gliderkite_puzzle15",
+  "commit_sha": "2598ea09134f06b269a0983fde490f0fbb2ea3a8",
+  "level_id": "deep_walk_26_baseline",
+  "rng_seed": 606,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "tile": 5,
+      "from_idx": 1,
+      "to_idx": 0
+    },
+    {
+      "i": 1,
+      "tile": 1,
+      "from_idx": 5,
+      "to_idx": 1
+    },
+    {
+      "i": 2,
+      "tile": 2,
+      "from_idx": 4,
+      "to_idx": 5
+    },
+    {
+      "i": 3,
+      "tile": 5,
+      "from_idx": 0,
+      "to_idx": 4
+    },
+    {
+      "i": 4,
+      "tile": 1,
+      "from_idx": 1,
+      "to_idx": 0
+    },
+    {
+      "i": 5,
+      "tile": 2,
+      "from_idx": 5,
+      "to_idx": 1
+    }
+  ],
+  "final_score": 86,
+  "frames_or_moves": 6,
+  "metric_label": "solve_score (1000-moves if solved, else max(0, 100-final_manhattan))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ca18f54868928f8121e54eea5e648466d09afa28b1552d03a7b1801c5e638210",
+  "agent_id": "baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:30:29.330083Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "extra": {
+    "puzzle_id": "deep_walk_26",
+    "difficulty": "medium_hard",
+    "walk_steps": 26,
+    "policy": "baseline",
+    "initial_board": [
+      16,
+      5,
+      3,
+      4,
+      2,
+      1,
+      8,
+      6,
+      9,
+      13,
+      15,
+      7,
+      14,
+      10,
+      12,
+      11
+    ],
+    "final_board": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      16,
+      8,
+      6,
+      9,
+      13,
+      15,
+      7,
+      14,
+      10,
+      12,
+      11
+    ],
+    "initial_manhattan": 20,
+    "final_manhattan": 14,
+    "initial_hamming": 12,
+    "final_hamming": 9,
+    "moves": 6,
+    "solved": false,
+    "expansions": 6,
+    "heuristic_seed_len": null,
+    "search_exhausted": false,
+    "termination_reason": "local_minimum_stuck",
+    "actions_sha256": "sha256:3646b6fa64f8d25ccc402a08af219392c5a6bda09120b50eae4097a0dfa12d0e",
+    "state_sha256": "sha256:c5b1be6406e9126c8cf8477c1bcfca45bf418c0a682a598ca555366996b016a7",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 0.08,
+    "run2_elapsed_ms": 0.077,
+    "double_run_elapsed_ms": 0.157,
+    "host": "VM-16-14-ubuntu"
+  },
+  "notes": "deep_walk_26 (medium_hard, walk=26) baseline. Double-run verified on VM-16-14-ubuntu."
+}
