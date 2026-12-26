@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_esgrove_othello",
+  "commit_sha": "c642317f568c2528e58027864061969601c0e7df",
+  "level_id": "oth_par_wing_tas_solver",
+  "rng_seed": 6716,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "x": 4,
+      "y": 5,
+      "flips": 1,
+      "eval": -18
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "x": 2,
+      "y": 5,
+      "flips": 1,
+      "eval": -24
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "x": 3,
+      "y": 5,
+      "flips": 2,
+      "eval": -12
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "x": 2,
+      "y": 2,
+      "flips": 1,
+      "eval": -32
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "x": 2,
+      "y": 1,
+      "flips": 1,
+      "eval": -23
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "x": 3,
+      "y": 6,
+      "flips": 2,
+      "eval": -26
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "x": 5,
+      "y": 5,
+      "flips": 2,
+      "eval": -20
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "x": 3,
+      "y": 2,
+      "flips": 1,
+      "eval": -20
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "x": 4,
+      "y": 6,
+      "flips": 1,
+      "eval": -24
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "x": 1,
+      "y": 4,
+      "flips": 3,
+      "eval": -8
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "x": 0,
+      "y": 4,
+      "flips": 3,
+      "eval": -28
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "x": 2,
+      "y": 0,
+      "flips": 2,
+      "eval": -1
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "x": 3,
+      "y": 7,
+      "flips": 1,
+      "eval": -29
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "x": 5,
+      "y": 6,
+      "flips": 2,
+      "eval": 11
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "x": 5,
+      "y": 4,
+      "flips": 1,
+      "eval": -30
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "x": 4,
+      "y": 7,
+      "flips": 4,
+      "eval": 6
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "x": 5,
+      "y": 7,
+      "flips": 3,
+      "eval": 12
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "x": 2,
+      "y": 6,
+      "flips": 1,
+      "eval": 4
+    },
+    {
+      "i": 18,
+      "player": "B",
+      "x": 2,
+      "y": 7,
+      "flips": 4,
+      "eval": 32
+    },
+    {
+      "i": 19,
+      "player": "W",
+      "x": 1,
+      "y": 3,
+      "flips": 1,
+      "eval": -31
+    },
+    {
+      "i": 20,
+      "player": "B",
+      "x": 5,
+      "y": 3,
+      "flips": 2,
+      "eval": 46
+    },
+    {
+      "i": 21,
+      "player": "W",
+      "x": 6,
+      "y": 3,
+      "flips": 1,
+      "eval": -69
+    },
+    {
+      "i": 22,
+      "player": "B",
+      "x": 0,
+      "y": 2,
+      "flips": 2,
+      "eval": 52
+    },
+    {
+      "i": 23,
+      "player": "W",
+      "x": 0,
+      "y": 3,
+      "flips": 1,
+      "eval": -72
+    },
+    {
+      "i": 24,
+      "player": "B",
+      "x": 1,
+      "y": 2,
+      "flips": 3,
+      "eval": 67
+    },
+    {
+      "i": 25,
+      "player": "W",
+      "x": 0,
+      "y": 5,
+      "flips": 3,
+      "eval": -63
+    },
+    {
+      "i": 26,
+      "player": "B",
+      "x": 0,
+      "y": 6,
+      "flips": 3,
+      "eval": 123
+    },
+    {
+      "i": 27,
+      "player": "W",
+      "x": 6,
+      "y": 4,
+      "flips": 4,
+      "eval": -123
+    },
+    {
+      "i": 28,
+      "player": "B",
+      "x": 3,
+      "y": 1,
+      "flips": 4,
+      "eval": 124
+    },
+    {
+      "i": 29,
+      "player": "W",
+      "x": 1,
+      "y": 6,
+      "flips": 3,
+      "eval": -123
+    },
+    {
+      "i": 30,
+      "player": "B",
+      "x": 7,
+      "y": 4,
+      "flips": 6,
+      "eval": 271
+    },
+    {
+      "i": 31,
+      "player": "W",
+      "x": 1,
+      "y": 7,
+      "flips": 3,
+      "eval": -310
+    },
+    {
+      "i": 32,
+      "player": "B",
+      "x": 0,
+      "y": 7,
+      "flips": 3,
+      "eval": 280
+    },
+    {
+      "i": 33,
+      "player": "W",
+      "x": 3,
+      "y": 0,
+      "flips": 4,
+      "eval": -290
+    },
+    {
+      "i": 34,
+      "player": "B",
+      "x": 4,
+      "y": 1,
+      "flips": 5,
+      "eval": 273
+    },
+    {
+      "i": 35,
+      "player": "W",
+      "x": 6,
+      "y": 5,
+      "flips": 6,
+      "eval": -288
+    },
+    {
+      "i": 36,
+      "player": "B",
+      "x": 4,
+      "y": 0,
+      "flips": 1,
+      "eval": 302
+    },
+    {
+      "i": 37,
+      "player": "W",
+      "x": 5,
+      "y": 0,
+      "flips": 2,
+      "eval": -287
+    },
+    {
+      "i": 38,
+      "player": "B",
+      "x": 7,
+      "y": 5,
+      "flips": 6,
+      "eval": 423
+    },
+    {
+      "i": 39,
+      "player": "W",
+      "x": 5,
+      "y": 2,
+      "flips": 2,
+      "eval": -264
+    },
+    {
+      "i": 40,
+      "player": "B",
+      "x": 6,
+      "y": 1,
+      "flips": 3,
+      "eval": 432
+    },
+    {
+      "i": 41,
+      "player": "W",
+      "x": 5,
+      "y": 1,
+      "flips": 1,
+      "eval": -481
+    },
+    {
+      "i": 42,
+      "player": "B",
+      "x": 6,
+      "y": 2,
+      "flips": 5,
+      "eval": 320
+    },
+    {
+      "i": 43,
+      "player": "W",
+      "x": 7,
+      "y": 3,
+      "flips": 4,
+      "eval": -510
+    },
+    {
+      "i": 44,
+      "player": "B",
+      "x": 6,
+      "y": 0,
+      "flips": 1,
+      "eval": 303
+    },
+    {
+      "i": 45,
+      "player": "W",
+      "x": 7,
+      "y": 0,
+      "flips": 3,
+      "eval": -342
+    },
+    {
+      "i": 46,
+      "player": "B",
+      "x": 7,
+      "y": 2,
+      "flips": 5,
+      "eval": 62
+    },
+    {
+      "i": 47,
+      "player": "W",
+      "x": 7,
+      "y": 1,
+      "flips": 1,
+      "eval": -209
+    },
+    {
+      "i": 48,
+      "player": "B",
+      "x": 1,
+      "y": 0,
+      "flips": 1,
+      "eval": 6
+    },
+    {
+      "i": 49,
+      "player": "W",
+      "x": 0,
+      "y": 0,
+      "flips": 1,
+      "eval": 75
+    },
+    {
+      "i": 50,
+      "player": "B",
+      "pass": true
+    },
+    {
+      "i": 51,
+      "player": "W",
+      "x": 7,
+      "y": 6,
+      "flips": 6,
+      "eval": 186
+    },
+    {
+      "i": 52,
+      "player": "B",
+      "x": 6,
+      "y": 6,
+      "flips": 1,
+      "eval": 8
+    },
+    {
+      "i": 53,
+      "player": "W",
+      "x": 7,
+      "y": 7,
+      "flips": 3,
+      "eval": 459
+    },
+    {
+      "i": 54,
+      "player": "B",
+      "x": 6,
+      "y": 7,
+      "flips": 1,
+      "eval": 8
+    },
+    {
+      "i": 55,
+      "player": "W",
+      "x": 1,
+      "y": 1,
+      "flips": 6,
+      "eval": -100800
+    },
+    {
+      "i": 56,
+      "player": "B",
+      "x": 0,
+      "y": 1,
+      "flips": 5,
+      "eval": 8
+    }
+  ],
+  "final_score": 1008,
+  "frames_or_moves": 56,
+  "metric_label": "othello_match_score (win=1000+disk_diff, draw=500, loss=max(0,100+disk_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:877d23f7248fba4a2772b90c915b58225bc3acb6fe5de6876190a09d54f565b2",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T02:43:08.574125Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "oth_par_wing (early) tas_solver: win (36-28, diff=+8) in 56 plies (score=1008). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "Esgrove/othellogame",
+    "upstream_commit": "c642317f568c2528e58027864061969601c0e7df",
+    "license": "MIT",
+    "opening_id": "oth_par_wing",
+    "difficulty_tier": "early",
+    "policy": "tas_solver",
+    "agent_player": "B",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "endgame_exact": true,
+    "initial_moves_count": 4,
+    "outcome": "win",
+    "black_disks": 36,
+    "white_disks": 28,
+    "disk_diff": 8,
+    "winner": "BLACK",
+    "solved": true,
+    "nodes_agent": 15205,
+    "nodes_opp": 892,
+    "actions_sha256": "sha256:cb896369d8dfc92d3f9a00ff56e54eafec03d76a17b86970ac9ab4f1d0aeee60",
+    "state_sha256": "sha256:ca269a8edeb583c95fcf5c54c7d3a30f1c25525c09fb70b476bb50646dddd145",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 319.931,
+    "run2_elapsed_ms": 320.199,
+    "double_run_elapsed_ms": 640.13,
+    "host": "VM-16-14-ubuntu"
+  }
+}

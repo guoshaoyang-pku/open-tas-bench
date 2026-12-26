@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_wordlesmith",
+  "commit_sha": "09f86eb9182b59a20d3ac1f2506bd253fabfd35d",
+  "level_id": "word_jazzy_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": "aback",
+      "feedback": "yxxxx",
+      "pattern_code": 1,
+      "candidates_before": 2315,
+      "candidates_after": 288
+    },
+    {
+      "turn": 2,
+      "guess": "daddy",
+      "feedback": "xgxxg",
+      "pattern_code": 168,
+      "candidates_before": 288,
+      "candidates_after": 44
+    },
+    {
+      "turn": 3,
+      "guess": "early",
+      "feedback": "xgxxg",
+      "pattern_code": 168,
+      "candidates_before": 44,
+      "candidates_after": 23
+    },
+    {
+      "turn": 4,
+      "guess": "fanny",
+      "feedback": "xgxxg",
+      "pattern_code": 168,
+      "candidates_before": 23,
+      "candidates_after": 14
+    },
+    {
+      "turn": 5,
+      "guess": "gassy",
+      "feedback": "xgxxg",
+      "pattern_code": 168,
+      "candidates_before": 14,
+      "candidates_after": 5
+    },
+    {
+      "turn": 6,
+      "guess": "happy",
+      "feedback": "xgxxg",
+      "pattern_code": 168,
+      "candidates_before": 5,
+      "candidates_after": 3
+    }
+  ],
+  "final_score": 7,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve (lower is better; 1..6=solved, 7=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:efdc4e6b9e0d3067cc5b97a999f236413e7c2acaaff1365717d0f79a6aa05ecf",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T02:53:12.944635Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Double-Z Rare Letters (JAZZY) (challenge) | policy=baseline | solved=False | turns=7/6 | pool=curated(2315) | double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "adityakmehrotra/wordlesmith",
+    "upstream_commit": "09f86eb9182b59a20d3ac1f2506bd253fabfd35d",
+    "license": "MIT",
+    "scenario_id": "word_jazzy",
+    "target_word": "jazzy",
+    "difficulty_tier": "challenge",
+    "policy": "baseline",
+    "pool_name": "curated",
+    "pool_size": 2315,
+    "max_turns": 6,
+    "failed_score": 7,
+    "solved": false,
+    "turns_taken": 7,
+    "actions_sha256": "sha256:5d077c3fd16a6aa70f9fdb09cbee89a22e72a1f386d4474ad87beee032a31de2",
+    "state_sha256": "sha256:60b93f9a4c58d9c21a75dbbce6fc1ea646b2f957d6f09597ed59af76cb5b8e5f",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 5.48,
+    "run2_elapsed_ms": 5.458,
+    "double_run_elapsed_ms": 10.938,
+    "host": "VM-16-14-ubuntu"
+  }
+}

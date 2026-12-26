@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_wordlesmith",
+  "commit_sha": "09f86eb9182b59a20d3ac1f2506bd253fabfd35d",
+  "level_id": "word_vivid_tas_solver",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": "arise",
+      "feedback": "xxyxx",
+      "pattern_code": 9,
+      "candidates_before": 2315,
+      "candidates_after": 107
+    },
+    {
+      "turn": 2,
+      "guess": "until",
+      "feedback": "xxxgx",
+      "pattern_code": 54,
+      "candidates_before": 107,
+      "candidates_after": 5
+    },
+    {
+      "turn": 3,
+      "guess": "civic",
+      "feedback": "xgggx",
+      "pattern_code": 78,
+      "candidates_before": 5,
+      "candidates_after": 1
+    },
+    {
+      "turn": 4,
+      "guess": "vivid",
+      "feedback": "ggggg",
+      "pattern_code": 242,
+      "candidates_before": 1,
+      "candidates_after": 1
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve (lower is better; 1..6=solved, 7=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:cfcda385dd78ccc409c5eeec431761d91f90870b29f6879a64560e0f1b7f4aeb",
+  "agent_id": "tas_entropy_minimax",
+  "verified_at": "2026-12-26T02:53:12.944635Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Repeated Letters V/I (VIVID) (hard) | policy=tas_solver | solved=True | turns=4/6 | pool=curated(2315) | double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "adityakmehrotra/wordlesmith",
+    "upstream_commit": "09f86eb9182b59a20d3ac1f2506bd253fabfd35d",
+    "license": "MIT",
+    "scenario_id": "word_vivid",
+    "target_word": "vivid",
+    "difficulty_tier": "hard",
+    "policy": "tas_solver",
+    "pool_name": "curated",
+    "pool_size": 2315,
+    "max_turns": 6,
+    "failed_score": 7,
+    "solved": true,
+    "turns_taken": 4,
+    "actions_sha256": "sha256:cc98bfddcd9ad2aea8a8fa985ae7db72dc66d1fcb8ab09b2ce2f48a295a0447b",
+    "state_sha256": "sha256:310c9e637fcfc0e38fc066b1a2af6671909d871469f396596bf24bb1474a9c10",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 31.476,
+    "run2_elapsed_ms": 31.354,
+    "double_run_elapsed_ms": 62.83,
+    "host": "VM-16-14-ubuntu"
+  }
+}

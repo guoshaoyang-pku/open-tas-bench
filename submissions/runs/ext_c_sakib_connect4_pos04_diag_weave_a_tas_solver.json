@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_sakib_connect4",
+  "commit_sha": "2e5b8ac4410b",
+  "level_id": "pos04_diag_weave_a",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    7
+  ],
+  "final_score": 100,
+  "frames_or_moves": 1,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:dcf645e586895f3df679170943ecc0b822419381ae2c331b5084df507bd95c32",
+  "actions_sha256": "sha256:589ffd3acf522ae81192579f297589e93b0c41f748b224d1b4bb5c857a2f70cb",
+  "state_sha256": "sha256:57591e371fd534ef81d9567f856bbb729cd4ade125f19f409aeb6b078dae5d82",
+  "agent_id": "sakib_c4_tas_solver",
+  "verified_at": "2026-12-26T02:53:16Z",
+  "verified_double_run": true,
+  "notes": "pos04_diag_weave_a (Diagonal weave opening A): sakib_c4_tas_solver (O) vs fixed opp_tactical_1ply (X) on 7x6 Sakib62/Connect-Four (opening=433454253264); outcome=win, moves=1, double-run verified on pro5kvrdma2 (gcc 11.4.0, nice -n 10).",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos04_diag_weave_a",
+    "pos_desc": "Diagonal weave opening A",
+    "opening_seq": "433454253264",
+    "opening_plies": 12,
+    "agent_policy": "tas_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./......./...X.../..OX.../.XOXX../.OXOOOO",
+    "total_nodes_agent": 7,
+    "total_nodes_opp": 0,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1
+    ],
+    "move_scores": [
+      100000
+    ],
+    "move_nodes": [
+      7
+    ]
+  }
+}

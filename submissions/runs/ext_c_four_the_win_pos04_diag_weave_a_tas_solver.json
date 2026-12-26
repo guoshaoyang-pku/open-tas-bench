@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_four_the_win",
+  "commit_sha": "cf11cba968a3",
+  "level_id": "pos04_diag_weave_a",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    7
+  ],
+  "final_score": 100,
+  "frames_or_moves": 1,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:d765fc75223396448356d7a00bb141197ae5513c8718cbba3eb6dc0bb8a594cc",
+  "actions_sha256": "sha256:589ffd3acf522ae81192579f297589e93b0c41f748b224d1b4bb5c857a2f70cb",
+  "state_sha256": "sha256:4507095b5efff4e07da0b2efbfdeab8dfa0077d4a4f1c72fa5baee0bd788fb8a",
+  "agent_id": "ftw_tas_solver",
+  "verified_at": "2026-12-26T02:43:21Z",
+  "verified_double_run": true,
+  "notes": "pos04_diag_weave_a (Diagonal weave opening A): ftw_tas_solver (Yellow/X) vs fixed opp_tactical_1ply (Red/O) on 7x6 Four-The-Win Connect Four (opening=433454253264); outcome=win, moves=1, double-run verified on pro5kvrdma2 (gcc 11.4.0, nice -n 10).",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos04_diag_weave_a",
+    "pos_desc": "Diagonal weave opening A",
+    "opening_seq": "433454253264",
+    "opening_plies": 12,
+    "agent_policy": "tas_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./......./...O.../..XO.../.OXOO../.XOXXXX",
+    "total_nodes_agent": 7,
+    "total_nodes_opp": 0,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1
+    ],
+    "move_scores": [
+      100
+    ],
+    "move_nodes": [
+      7
+    ]
+  }
+}
