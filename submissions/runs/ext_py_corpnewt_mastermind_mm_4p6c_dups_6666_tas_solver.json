@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_corpnewt_mastermind",
+  "commit_sha": "dfcebb239febc948819e5540ca64e1a4fd57eea3",
+  "level_id": "mm_4p6c_dups_6666_tas_solver",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 2,
+      "guess": [
+        3,
+        3,
+        4,
+        5
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "black": 4,
+      "white": 0,
+      "feedback": "4B0W"
+    }
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve (lower is better; 1..10=solved, 11=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:ae47a747153e33addf76aa490190eb481e7247a27b78aaab91da3c0132a08f6e",
+  "actions_sha256": "sha256:704db6d94480efd23347b0f0988ae0bb1dc910fdd792bf3786b06caa1ee250d7",
+  "state_sha256": "sha256:ec07f54951d2676422e0a1d67004d10f4b119d153472c630a30aa38b2656a637",
+  "agent_id": "tas_knuth_minimax",
+  "verified_at": "2026-12-26T03:02:42.765948Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4-peg / 6-color Quad All-Same (6666) (standard) | space=1296 | policy=tas_solver | solved=True | guesses=3/10 | evals=1298 | term=solved | verified against unmodified upstream Mastermind.py on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "corpnewt/Mastermind",
+    "upstream_url": "https://github.com/corpnewt/Mastermind",
+    "license": "MIT",
+    "scenario_id": "mm_4p6c_dups_6666",
+    "scenario_title": "4-peg / 6-color Quad All-Same (6666)",
+    "difficulty_tier": "standard",
+    "num_pegs": 4,
+    "num_colors": 6,
+    "max_guesses": 10,
+    "code_space_size": 1296,
+    "secret_code": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "policy": "tas_solver",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 3,
+    "candidates_evaluated": 1298,
+    "termination": "solved",
+    "elapsed_ms": 195.287,
+    "host": "VM-16-14-ubuntu",
+    "python_version": "3.10.12",
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 1296,
+        "remaining_after": 256,
+        "worst_bucket": 256,
+        "entropy_bits": 2.885102
+      },
+      {
+        "turn": 2,
+        "guess": [
+          3,
+          3,
+          4,
+          5
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 256,
+        "remaining_after": 1,
+        "worst_bucket": 46,
+        "entropy_bits": 3.269982
+      },
+      {
+        "turn": 3,
+        "guess": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "feedback": "4B0W",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": 1,
+        "entropy_bits": 0.0
+      }
+    ],
+    "actions_sha256": "sha256:704db6d94480efd23347b0f0988ae0bb1dc910fdd792bf3786b06caa1ee250d7",
+    "state_sha256": "sha256:ec07f54951d2676422e0a1d67004d10f4b119d153472c630a30aa38b2656a637"
+  }
+}

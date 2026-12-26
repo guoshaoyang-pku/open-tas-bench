@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_corpnewt_mastermind",
+  "commit_sha": "dfcebb239febc948819e5540ca64e1a4fd57eea3",
+  "level_id": "mm_4p6c_dups_1656_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "black": 1,
+      "white": 0,
+      "feedback": "1B0W"
+    },
+    {
+      "turn": 2,
+      "guess": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "black": 1,
+      "white": 0,
+      "feedback": "1B0W"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "black": 1,
+      "white": 0,
+      "feedback": "1B0W"
+    },
+    {
+      "turn": 4,
+      "guess": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "black": 1,
+      "white": 0,
+      "feedback": "1B0W"
+    },
+    {
+      "turn": 5,
+      "guess": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "black": 2,
+      "white": 0,
+      "feedback": "2B0W"
+    },
+    {
+      "turn": 6,
+      "guess": [
+        1,
+        5,
+        6,
+        6
+      ],
+      "black": 2,
+      "white": 2,
+      "feedback": "2B2W"
+    },
+    {
+      "turn": 7,
+      "guess": [
+        1,
+        6,
+        5,
+        6
+      ],
+      "black": 4,
+      "white": 0,
+      "feedback": "4B0W"
+    }
+  ],
+  "final_score": 7,
+  "frames_or_moves": 7,
+  "metric_label": "guesses_to_solve (lower is better; 1..10=solved, 11=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:884cabc867dc6f5892bcf2e2ee47e028616929beab12974195df1d1f61565a03",
+  "actions_sha256": "sha256:7e52a769a90da324ea4988261c19bb0fc630025ae15a8be38cfa51c954d18abc",
+  "state_sha256": "sha256:904ac5bba0541328fb73dda7d2cccf294cdc61acef60691aa789c52bb78f8a15",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T03:02:43.415571Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4-peg / 6-color Low-High Split (1656) (standard) | space=1296 | policy=baseline | solved=True | guesses=7/10 | evals=7 | term=solved | verified against unmodified upstream Mastermind.py on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "corpnewt/Mastermind",
+    "upstream_url": "https://github.com/corpnewt/Mastermind",
+    "license": "MIT",
+    "scenario_id": "mm_4p6c_dups_1656",
+    "scenario_title": "4-peg / 6-color Low-High Split (1656)",
+    "difficulty_tier": "standard",
+    "num_pegs": 4,
+    "num_colors": 6,
+    "max_guesses": 10,
+    "code_space_size": 1296,
+    "secret_code": [
+      1,
+      6,
+      5,
+      6
+    ],
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 7,
+    "candidates_evaluated": 7,
+    "termination": "solved",
+    "elapsed_ms": 1.318,
+    "host": "VM-16-14-ubuntu",
+    "python_version": "3.10.12",
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "feedback": "1B0W",
+        "remaining_before": 1296,
+        "remaining_after": 500,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "feedback": "1B0W",
+        "remaining_before": 500,
+        "remaining_after": 64,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "feedback": "1B0W",
+        "remaining_before": 64,
+        "remaining_after": 27,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          1,
+          4,
+          4,
+          4
+        ],
+        "feedback": "1B0W",
+        "remaining_before": 27,
+        "remaining_after": 8,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 5,
+        "guess": [
+          1,
+          5,
+          5,
+          5
+        ],
+        "feedback": "2B0W",
+        "remaining_before": 8,
+        "remaining_after": 3,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 6,
+        "guess": [
+          1,
+          5,
+          6,
+          6
+        ],
+        "feedback": "2B2W",
+        "remaining_before": 3,
+        "remaining_after": 2,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 7,
+        "guess": [
+          1,
+          6,
+          5,
+          6
+        ],
+        "feedback": "4B0W",
+        "remaining_before": 2,
+        "remaining_after": 1,
+        "worst_bucket": null,
+        "entropy_bits": null
+      }
+    ],
+    "actions_sha256": "sha256:7e52a769a90da324ea4988261c19bb0fc630025ae15a8be38cfa51c954d18abc",
+    "state_sha256": "sha256:904ac5bba0541328fb73dda7d2cccf294cdc61acef60691aa789c52bb78f8a15"
+  }
+}

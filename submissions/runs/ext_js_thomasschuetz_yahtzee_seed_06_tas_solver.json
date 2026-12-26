@@ -1,0 +1,847 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_thomasschuetz_yahtzee",
+  "commit_sha": "79c0ac29940e0095431ea667de6b282846fbd5b6",
+  "level_id": "seed_06",
+  "rng_seed": 13370001,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        4,
+        3,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "turn": 1,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "turn": 1,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        1,
+        3,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "turn": 1,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "turn": 1,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        6,
+        2,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "turn": 1,
+      "type": "score",
+      "category": "threeOfAKind",
+      "points": 23
+    },
+    {
+      "turn": 2,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        1,
+        4,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        6,
+        4,
+        3,
+        5,
+        3
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        6,
+        4,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "score",
+      "category": "smallStraight",
+      "points": 30
+    },
+    {
+      "turn": 3,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        6,
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "score",
+      "category": "fullHouse",
+      "points": 25
+    },
+    {
+      "turn": 4,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        1,
+        5,
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        5,
+        5,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        5,
+        5,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "score",
+      "category": "1",
+      "points": 2
+    },
+    {
+      "turn": 5,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        1,
+        4,
+        2,
+        5,
+        2
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        3,
+        4,
+        2,
+        5,
+        1
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "score",
+      "category": "largeStraight",
+      "points": 40
+    },
+    {
+      "turn": 6,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        2,
+        2,
+        1,
+        6,
+        1
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        3
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        2,
+        2,
+        6,
+        6,
+        3
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        6,
+        5,
+        6,
+        6,
+        4
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "score",
+      "category": "chance",
+      "points": 27
+    },
+    {
+      "turn": 7,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        4,
+        5,
+        4,
+        5,
+        3
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        2,
+        5,
+        3,
+        5,
+        1
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        3,
+        5,
+        4,
+        5,
+        5
+      ]
+    },
+    {
+      "turn": 7,
+      "type": "score",
+      "category": "5",
+      "points": 15
+    },
+    {
+      "turn": 8,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        6,
+        4,
+        6,
+        3,
+        1
+      ]
+    },
+    {
+      "turn": 8,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "turn": 8,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        6,
+        4,
+        6,
+        4,
+        3
+      ]
+    },
+    {
+      "turn": 8,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        2
+      ]
+    },
+    {
+      "turn": 8,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        6,
+        5,
+        6,
+        6,
+        2
+      ]
+    },
+    {
+      "turn": 8,
+      "type": "score",
+      "category": "6",
+      "points": 18
+    },
+    {
+      "turn": 9,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        1,
+        4,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "turn": 9,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1
+      ]
+    },
+    {
+      "turn": 9,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        4,
+        4,
+        5,
+        2,
+        5
+      ]
+    },
+    {
+      "turn": 9,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "turn": 9,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        4,
+        4,
+        5,
+        3,
+        5
+      ]
+    },
+    {
+      "turn": 9,
+      "type": "score",
+      "category": "yahtzee",
+      "points": 0
+    },
+    {
+      "turn": 10,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        2,
+        2,
+        2,
+        6,
+        4
+      ]
+    },
+    {
+      "turn": 10,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "turn": 10,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        2,
+        2,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "turn": 10,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "turn": 10,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        2,
+        2,
+        2,
+        4,
+        2
+      ]
+    },
+    {
+      "turn": 10,
+      "type": "score",
+      "category": "2",
+      "points": 8
+    },
+    {
+      "turn": 11,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        1,
+        5,
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "turn": 11,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "turn": 11,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        6,
+        5,
+        5,
+        4,
+        5
+      ]
+    },
+    {
+      "turn": 11,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "turn": 11,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ]
+    },
+    {
+      "turn": 11,
+      "type": "score",
+      "category": "fourOfAKind",
+      "points": 26
+    },
+    {
+      "turn": 12,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        2,
+        3,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "turn": 12,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": [
+        1,
+        4
+      ]
+    },
+    {
+      "turn": 12,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        4,
+        3,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "turn": 12,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "turn": 12,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        1,
+        3,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "turn": 12,
+      "type": "score",
+      "category": "3",
+      "points": 6
+    },
+    {
+      "turn": 13,
+      "type": "roll",
+      "roll": 1,
+      "dice": [
+        6,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "turn": 13,
+      "type": "hold",
+      "after_roll": 1,
+      "fixed_indices": []
+    },
+    {
+      "turn": 13,
+      "type": "roll",
+      "roll": 2,
+      "dice": [
+        1,
+        6,
+        5,
+        3,
+        4
+      ]
+    },
+    {
+      "turn": 13,
+      "type": "hold",
+      "after_roll": 2,
+      "fixed_indices": [
+        4
+      ]
+    },
+    {
+      "turn": 13,
+      "type": "roll",
+      "roll": 3,
+      "dice": [
+        3,
+        6,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "turn": 13,
+      "type": "score",
+      "category": "4",
+      "points": 4
+    }
+  ],
+  "final_score": 224,
+  "frames_or_moves": 39,
+  "metric_label": "Final Yahtzee total score (13 categories + upper bonus)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:8047aaf5629d798b8fa2fd22d8ab3087e19265ff33464c3c97f1a107a2736979",
+  "agent_id": "tas_solver",
+  "verified_at": "2026-12-26T03:02:45.085Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/ThomasSchuetz/Yahtzee (MIT, commit 79c0ac29940e). scenario=seed_06 (seed=13370001), agent=tas_solver, total=224, upper=53+0, lower=171, solved=true (threshold>=200).",
+  "extra": {
+    "upstream_repo": "ThomasSchuetz/Yahtzee",
+    "upstream_url": "https://github.com/ThomasSchuetz/Yahtzee",
+    "license": "MIT",
+    "scenario_name": "PRNG Stream 06",
+    "agent_tier": "exact_2roll_ev_dp",
+    "solve_threshold": 200,
+    "solved": true,
+    "upper_sum": 53,
+    "upper_bonus": 0,
+    "upper_total": 53,
+    "lower_total": 171,
+    "total_score": 224,
+    "scorecard": {
+      "1": 2,
+      "2": 8,
+      "3": 6,
+      "4": 4,
+      "5": 15,
+      "6": 18,
+      "threeOfAKind": 23,
+      "fourOfAKind": 26,
+      "fullHouse": 25,
+      "smallStraight": 30,
+      "largeStraight": 40,
+      "yahtzee": 0,
+      "chance": 27
+    },
+    "turns": 13,
+    "decisions": 39,
+    "elapsed_ms": 735.96,
+    "actions_sha256": "sha256:43c417fc35bd4b498db90a08964c065eef63f15c68f26a409e95d5ad4f98c61c",
+    "state_sha256": "sha256:377001ed2c6fba0dc297cac3aa6aaf35c8c94076e6060a6e0ae111539f970e83",
+    "determinism_hash": "sha256:8047aaf5629d798b8fa2fd22d8ab3087e19265ff33464c3c97f1a107a2736979",
+    "replay_verified": true
+  }
+}

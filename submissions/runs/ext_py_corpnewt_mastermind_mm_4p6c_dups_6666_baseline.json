@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_corpnewt_mastermind",
+  "commit_sha": "dfcebb239febc948819e5540ca64e1a4fd57eea3",
+  "level_id": "mm_4p6c_dups_6666_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 2,
+      "guess": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 4,
+      "guess": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 5,
+      "guess": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "black": 0,
+      "white": 0,
+      "feedback": "0B0W"
+    },
+    {
+      "turn": 6,
+      "guess": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "black": 4,
+      "white": 0,
+      "feedback": "4B0W"
+    }
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve (lower is better; 1..10=solved, 11=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:477bed6eced6160b0646abc801f485f4b78a1154fde9a58f0f4eaad9df9dcf2f",
+  "actions_sha256": "sha256:c968a85357a1b6195e1b5f7d1508d8f0ec9b9984db6db626b84b263d667f91e7",
+  "state_sha256": "sha256:194b414ddcb484f35c0d4aec9921245a3e0bc33f1c78ed6a8c538c1af9505de2",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T03:02:42.568854Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4-peg / 6-color Quad All-Same (6666) (standard) | space=1296 | policy=baseline | solved=True | guesses=6/10 | evals=6 | term=solved | verified against unmodified upstream Mastermind.py on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "corpnewt/Mastermind",
+    "upstream_url": "https://github.com/corpnewt/Mastermind",
+    "license": "MIT",
+    "scenario_id": "mm_4p6c_dups_6666",
+    "scenario_title": "4-peg / 6-color Quad All-Same (6666)",
+    "difficulty_tier": "standard",
+    "num_pegs": 4,
+    "num_colors": 6,
+    "max_guesses": 10,
+    "code_space_size": 1296,
+    "secret_code": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 6,
+    "candidates_evaluated": 6,
+    "termination": "solved",
+    "elapsed_ms": 1.589,
+    "host": "VM-16-14-ubuntu",
+    "python_version": "3.10.12",
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 1296,
+        "remaining_after": 625,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 625,
+        "remaining_after": 256,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 256,
+        "remaining_after": 81,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 81,
+        "remaining_after": 16,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 5,
+        "guess": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "feedback": "0B0W",
+        "remaining_before": 16,
+        "remaining_after": 1,
+        "worst_bucket": null,
+        "entropy_bits": null
+      },
+      {
+        "turn": 6,
+        "guess": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "feedback": "4B0W",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": null,
+        "entropy_bits": null
+      }
+    ],
+    "actions_sha256": "sha256:c968a85357a1b6195e1b5f7d1508d8f0ec9b9984db6db626b84b263d667f91e7",
+    "state_sha256": "sha256:194b414ddcb484f35c0d4aec9921245a3e0bc33f1c78ed6a8c538c1af9505de2"
+  }
+}

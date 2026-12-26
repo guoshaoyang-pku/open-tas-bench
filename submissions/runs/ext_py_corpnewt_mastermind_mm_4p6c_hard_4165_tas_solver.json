@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_corpnewt_mastermind",
+  "commit_sha": "dfcebb239febc948819e5540ca64e1a4fd57eea3",
+  "level_id": "mm_4p6c_hard_4165_tas_solver",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "black": 1,
+      "white": 0,
+      "feedback": "1B0W"
+    },
+    {
+      "turn": 2,
+      "guess": [
+        1,
+        3,
+        4,
+        4
+      ],
+      "black": 0,
+      "white": 2,
+      "feedback": "0B2W"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        5,
+        1,
+        3,
+        6
+      ],
+      "black": 1,
+      "white": 2,
+      "feedback": "1B2W"
+    },
+    {
+      "turn": 4,
+      "guess": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "black": 1,
+      "white": 1,
+      "feedback": "1B1W"
+    },
+    {
+      "turn": 5,
+      "guess": [
+        4,
+        1,
+        6,
+        5
+      ],
+      "black": 4,
+      "white": 0,
+      "feedback": "4B0W"
+    }
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "guesses_to_solve (lower is better; 1..10=solved, 11=failed)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:4489781f1e56544ca74de92dd2f181716afafde64f65fa3601ffad7bb9f1895f",
+  "actions_sha256": "sha256:1d8976d7da4bc07fec04eb72da484ce1054e1a582972c23810925240d69433b5",
+  "state_sha256": "sha256:f0c50e7973ecbae10ad14d6868aa5de820b328d46dd7737e0de08a80d185f66c",
+  "agent_id": "tas_knuth_minimax",
+  "verified_at": "2026-12-26T03:02:44.058542Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4-peg / 6-color Late Unique (4165) (hard) | space=1296 | policy=tas_solver | solved=True | guesses=5/10 | evals=3890 | term=solved | verified against unmodified upstream Mastermind.py on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "corpnewt/Mastermind",
+    "upstream_url": "https://github.com/corpnewt/Mastermind",
+    "license": "MIT",
+    "scenario_id": "mm_4p6c_hard_4165",
+    "scenario_title": "4-peg / 6-color Late Unique (4165)",
+    "difficulty_tier": "hard",
+    "num_pegs": 4,
+    "num_colors": 6,
+    "max_guesses": 10,
+    "code_space_size": 1296,
+    "secret_code": [
+      4,
+      1,
+      6,
+      5
+    ],
+    "policy": "tas_solver",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 5,
+    "candidates_evaluated": 3890,
+    "termination": "solved",
+    "elapsed_ms": 216.865,
+    "host": "VM-16-14-ubuntu",
+    "python_version": "3.10.12",
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "feedback": "1B0W",
+        "remaining_before": 1296,
+        "remaining_after": 256,
+        "worst_bucket": 256,
+        "entropy_bits": 2.885102
+      },
+      {
+        "turn": 2,
+        "guess": [
+          1,
+          3,
+          4,
+          4
+        ],
+        "feedback": "0B2W",
+        "remaining_before": 256,
+        "remaining_after": 41,
+        "worst_bucket": 44,
+        "entropy_bits": 3.224032
+      },
+      {
+        "turn": 3,
+        "guess": [
+          5,
+          1,
+          3,
+          6
+        ],
+        "feedback": "1B2W",
+        "remaining_before": 41,
+        "remaining_after": 5,
+        "worst_bucket": 6,
+        "entropy_bits": 3.314903
+      },
+      {
+        "turn": 4,
+        "guess": [
+          1,
+          3,
+          3,
+          5
+        ],
+        "feedback": "1B1W",
+        "remaining_before": 5,
+        "remaining_after": 1,
+        "worst_bucket": 1,
+        "entropy_bits": 2.321928
+      },
+      {
+        "turn": 5,
+        "guess": [
+          4,
+          1,
+          6,
+          5
+        ],
+        "feedback": "4B0W",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": 1,
+        "entropy_bits": 0.0
+      }
+    ],
+    "actions_sha256": "sha256:1d8976d7da4bc07fec04eb72da484ce1054e1a582972c23810925240d69433b5",
+    "state_sha256": "sha256:f0c50e7973ecbae10ad14d6868aa5de820b328d46dd7737e0de08a80d185f66c"
+  }
+}

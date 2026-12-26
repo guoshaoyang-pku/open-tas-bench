@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ctkano_tictactoe",
+  "commit_sha": "de7237005dc4a0275216df194060d0c41d714098",
+  "level_id": "ttt_x_corner_o_opp_corner_baseline",
+  "rng_seed": 1006,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "row": 0,
+      "col": 0,
+      "cell": 1,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "row": 2,
+      "col": 2,
+      "cell": 9,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "row": 0,
+      "col": 1,
+      "cell": 2,
+      "source": "baseline",
+      "eval": 0.0
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "row": 0,
+      "col": 2,
+      "cell": 3,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "row": 1,
+      "col": 0,
+      "cell": 4,
+      "source": "baseline",
+      "eval": 0.0
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "row": 1,
+      "col": 2,
+      "cell": 6,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    }
+  ],
+  "final_score": 106,
+  "frames_or_moves": 6,
+  "metric_label": "ttt_match_score (win=1000+max(0,9-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a84ab703f13a6d22bec14ffaf7f3e90d47d38e026f18aa78e58a9bf6f9c40feb",
+  "agent_id": "baseline_greedy_1ply",
+  "verified_at": "2026-12-26T03:02:20.930997Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "ttt_x_corner_o_opp_corner (tactical) baseline: loss in 6 plies (score=106, You won!). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "ctkano/TicTacToe",
+    "upstream_commit": "de7237005dc4a0275216df194060d0c41d714098",
+    "license": "MIT",
+    "opening_id": "ttt_x_corner_o_opp_corner",
+    "difficulty_tier": "tactical",
+    "policy": "baseline",
+    "agent_player": "X",
+    "opponent_policy": "fixed_win_block_rowmajor",
+    "initial_moves_count": 2,
+    "outcome": "loss",
+    "winner_message": "You won!",
+    "solved": false,
+    "nodes_agent": 2,
+    "nodes_opp": 2,
+    "actions_sha256": "sha256:34df70081b89b8ae10f78a9a21f6236b4d1a8fb0955ac7b6a9e813d94cbfa26d",
+    "state_sha256": "sha256:18713bb443caacc61acfaea2ec250a5e19b2b415c56ba33de12431de4e056b37",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 0.11,
+    "run2_elapsed_ms": 0.103,
+    "double_run_elapsed_ms": 0.213,
+    "host": "VM-16-14-ubuntu"
+  }
+}

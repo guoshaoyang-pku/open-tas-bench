@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ctkano_tictactoe",
+  "commit_sha": "de7237005dc4a0275216df194060d0c41d714098",
+  "level_id": "ttt_x_edge_o_center_tas_solver",
+  "rng_seed": 1007,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "row": 0,
+      "col": 1,
+      "cell": 2,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "row": 1,
+      "col": 1,
+      "cell": 5,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "row": 0,
+      "col": 0,
+      "cell": 1,
+      "source": "tas_solver",
+      "eval": 0.0
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "row": 0,
+      "col": 2,
+      "cell": 3,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "row": 2,
+      "col": 0,
+      "cell": 7,
+      "source": "tas_solver",
+      "eval": 0.0
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "row": 1,
+      "col": 0,
+      "cell": 4,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 6,
+      "player": "X",
+      "row": 1,
+      "col": 2,
+      "cell": 6,
+      "source": "tas_solver",
+      "eval": 0.0
+    },
+    {
+      "i": 7,
+      "player": "O",
+      "row": 2,
+      "col": 1,
+      "cell": 8,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 8,
+      "player": "X",
+      "row": 2,
+      "col": 2,
+      "cell": 9,
+      "source": "tas_solver",
+      "eval": 0.0
+    }
+  ],
+  "final_score": 500,
+  "frames_or_moves": 9,
+  "metric_label": "ttt_match_score (win=1000+max(0,9-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9de93c291b5af9ac1602aab5c64a75a3847fdd74efd6e0d769d437f7be199a99",
+  "agent_id": "tas_minimax_exact",
+  "verified_at": "2026-12-26T03:02:20.982437Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": true,
+  "notes": "ttt_x_edge_o_center (defensive) tas_solver: draw in 9 plies (score=500, Tie!). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "ctkano/TicTacToe",
+    "upstream_commit": "de7237005dc4a0275216df194060d0c41d714098",
+    "license": "MIT",
+    "opening_id": "ttt_x_edge_o_center",
+    "difficulty_tier": "defensive",
+    "policy": "tas_solver",
+    "agent_player": "X",
+    "opponent_policy": "fixed_win_block_rowmajor",
+    "initial_moves_count": 2,
+    "outcome": "draw",
+    "winner_message": "Tie!",
+    "solved": false,
+    "nodes_agent": 1903,
+    "nodes_opp": 3,
+    "actions_sha256": "sha256:ed5980d3d1465633e95c1e2323e1df3d22385aa9390d04fa3e41cd92203f00ae",
+    "state_sha256": "sha256:5e359fed0c1136f8e204e1e0c0ae862c2036062b850de6a253df1b04a53568a4",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 11.575,
+    "run2_elapsed_ms": 11.487,
+    "double_run_elapsed_ms": 23.062,
+    "host": "VM-16-14-ubuntu"
+  }
+}

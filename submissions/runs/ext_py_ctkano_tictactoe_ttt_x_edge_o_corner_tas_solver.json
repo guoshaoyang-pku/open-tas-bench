@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ctkano_tictactoe",
+  "commit_sha": "de7237005dc4a0275216df194060d0c41d714098",
+  "level_id": "ttt_x_edge_o_corner_tas_solver",
+  "rng_seed": 1008,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "row": 0,
+      "col": 1,
+      "cell": 2,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "row": 0,
+      "col": 0,
+      "cell": 1,
+      "source": "opening_prefix",
+      "eval": 0.0
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "row": 1,
+      "col": 0,
+      "cell": 4,
+      "source": "tas_solver",
+      "eval": 0.0
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "row": 0,
+      "col": 2,
+      "cell": 3,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "row": 1,
+      "col": 1,
+      "cell": 5,
+      "source": "tas_solver",
+      "eval": 7.0
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "row": 1,
+      "col": 2,
+      "cell": 6,
+      "source": "fixed_opponent",
+      "eval": 0.0
+    },
+    {
+      "i": 6,
+      "player": "X",
+      "row": 2,
+      "col": 1,
+      "cell": 8,
+      "source": "tas_solver",
+      "eval": 9.0
+    }
+  ],
+  "final_score": 1002,
+  "frames_or_moves": 7,
+  "metric_label": "ttt_match_score (win=1000+max(0,9-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d61a12455309aa640b37566d84025d93b1e6f3465b856a1d36d6edf6ad5b98df",
+  "agent_id": "tas_minimax_exact",
+  "verified_at": "2026-12-26T03:02:21.018523Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "ttt_x_edge_o_corner (sharp) tas_solver: win in 7 plies (score=1002, I won). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "ctkano/TicTacToe",
+    "upstream_commit": "de7237005dc4a0275216df194060d0c41d714098",
+    "license": "MIT",
+    "opening_id": "ttt_x_edge_o_corner",
+    "difficulty_tier": "sharp",
+    "policy": "tas_solver",
+    "agent_player": "X",
+    "opponent_policy": "fixed_win_block_rowmajor",
+    "initial_moves_count": 2,
+    "outcome": "win",
+    "winner_message": "I won",
+    "solved": true,
+    "nodes_agent": 2909,
+    "nodes_opp": 2,
+    "actions_sha256": "sha256:8da6f137f54067b091af9ae83ecd0f4329db61864c6840fd0737c8b0fb96e3f8",
+    "state_sha256": "sha256:68ce50f8997195038ab93f69e12e8b9af6ffa19b0c484a07ca1afb6096bff212",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 17.746,
+    "run2_elapsed_ms": 17.716,
+    "double_run_elapsed_ms": 35.462,
+    "host": "VM-16-14-ubuntu"
+  }
+}
