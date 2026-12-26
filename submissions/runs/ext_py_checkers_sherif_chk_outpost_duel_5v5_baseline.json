@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers_sherif",
+  "commit_sha": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+  "level_id": "chk_outpost_duel_5v5_baseline",
+  "rng_seed": 1007,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "from": [
+        1,
+        4
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          3
+        ]
+      ],
+      "eval": 102.52
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          2
+        ]
+      ],
+      "eval": 18.0
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "from": [
+        3,
+        4
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          3
+        ]
+      ],
+      "eval": 102.48
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "from": [
+        6,
+        3
+      ],
+      "to": [
+        7,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 18.0
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 3.01
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          1
+        ]
+      ],
+      "eval": -0.2
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 1.51
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        6,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 0.8
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "from": [
+        3,
+        4
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 2.01
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "eval": -30.0
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "from": [
+        5,
+        6
+      ],
+      "to": [
+        6,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 1.01
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "from": [
+        7,
+        4
+      ],
+      "to": [
+        5,
+        6
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          6,
+          5
+        ]
+      ],
+      "eval": -10010.0
+    }
+  ],
+  "final_score": 97,
+  "frames_or_moves": 12,
+  "metric_label": "checkers_match_score (win=1000+piece_diff, draw=500, loss=max(0,100+piece_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cf68af9d669fb737e0cdc34212ef8a9bbbc7e555c2f55cd1dcb68f4e7ecb7708",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T03:02:48.105065Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "chk_outpost_duel_5v5 (middlegame) baseline: loss (W=0m+0k vs B=3m+0k, diff=-3) in 12 plies (score=97, no_moves). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "Sherif-Abdou/Checkers",
+    "upstream_commit": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+    "license": "MIT",
+    "position_id": "chk_outpost_duel_5v5",
+    "difficulty_tier": "middlegame",
+    "policy": "baseline",
+    "agent_player": "W",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "used_numpy_shim": true,
+    "termination": "no_moves",
+    "outcome": "loss",
+    "winner": "BLACK",
+    "white_men": 0,
+    "white_kings": 0,
+    "black_men": 3,
+    "black_kings": 0,
+    "piece_diff": -3,
+    "solved": false,
+    "nodes_agent": 21,
+    "nodes_opp": 62,
+    "actions_sha256": "sha256:0e8c38ed9442d511d3649bcf4a62b0494e13bd5e490d8573c46fa0aef1207114",
+    "state_sha256": "sha256:d5fb72c0659ce20d20b694479aab9e9d29487e0a46144687df4f2cc93966e9e1",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 13.869,
+    "run2_elapsed_ms": 13.938,
+    "double_run_elapsed_ms": 27.807,
+    "host": "VM-16-14-ubuntu"
+  }
+}
