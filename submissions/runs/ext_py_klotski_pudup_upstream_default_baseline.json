@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_klotski_pudup",
+  "commit_sha": "ee065609761e4cfb1ac6b8477847264a4822675a",
+  "level_id": "upstream_default",
+  "rng_seed": 106,
+  "tick_rate_hz": 1,
+  "actions": [
+    "c@4,2:DOWN",
+    "c@4,3:DOWN",
+    "b@3,2:DOWN",
+    "d@1,2:DOWN"
+  ],
+  "final_score": 1024,
+  "frames_or_moves": 4,
+  "metric_label": "moves",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:035b37a60fa71d55080fc9ec5fbbc29769897e03dcdfe85fa2b24d732f725111",
+  "agent_id": "baseline_greedy_dfs",
+  "verified_at": "2026-12-26T02:12:15Z",
+  "extra": {
+    "upstream_repo": "pudup/klotski-solver",
+    "upstream_url": "https://github.com/pudup/klotski-solver",
+    "upstream_commit": "ee065609761e4cfb1ac6b8477847264a4822675a",
+    "license": "MIT",
+    "difficulty": "expert",
+    "source": "boards/default.json",
+    "variant": "baseline",
+    "solved": false,
+    "budget_hit": true,
+    "final_goal_manhattan": 2,
+    "search_metric": 250,
+    "search_metric_name": "expansions",
+    "solve_ms": 37.215,
+    "board_sha256": "sha256:494fe909c0035791bf71871a9ccb5b29c091e4e498d7e4ef184f7198c591d684",
+    "actions_sha256": "sha256:37a0f9277c5e034cc2502d8609b4f227961dc0fc95eed7948919361b2df288aa",
+    "state_sha256": "sha256:8cf8eab704bcc1ee8215ae7f7539860faf9aa27b691b766424deb02b0f51b151",
+    "double_run_hash_match": true,
+    "action_encoding": "piece@row,col:DIR (1-indexed padded 7x6 grid)"
+  }
+}

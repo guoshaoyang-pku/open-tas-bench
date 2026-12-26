@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_riskpy",
+  "commit_sha": "6215030b432d8eccdc6f4f90cac93e1ccc533531",
+  "level_id": "duel_hostile_s1002_tas",
+  "rng_seed": 1002,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "t": 1,
+      "p": 0,
+      "placed": 43,
+      "atk": 1,
+      "cap": 1,
+      "terrs": 22
+    },
+    {
+      "t": 2,
+      "p": 1,
+      "placed": 35,
+      "atk": 6,
+      "cap": 1,
+      "terrs": 21
+    },
+    {
+      "t": 3,
+      "p": 0,
+      "placed": 14,
+      "atk": 20,
+      "cap": 5,
+      "terrs": 26
+    },
+    {
+      "t": 4,
+      "p": 1,
+      "placed": 5,
+      "atk": 3,
+      "cap": 0,
+      "terrs": 16
+    },
+    {
+      "t": 5,
+      "p": 0,
+      "placed": 15,
+      "atk": 15,
+      "cap": 6,
+      "terrs": 32
+    },
+    {
+      "t": 6,
+      "p": 1,
+      "placed": 3,
+      "atk": 4,
+      "cap": 1,
+      "terrs": 11
+    },
+    {
+      "t": 7,
+      "p": 0,
+      "placed": 17,
+      "atk": 20,
+      "cap": 5,
+      "terrs": 36
+    },
+    {
+      "t": 8,
+      "p": 1,
+      "placed": 3,
+      "atk": 8,
+      "cap": 0,
+      "terrs": 6
+    },
+    {
+      "t": 9,
+      "p": 0,
+      "placed": 19,
+      "atk": 20,
+      "cap": 1,
+      "terrs": 37
+    },
+    {
+      "t": 10,
+      "p": 1,
+      "placed": 3,
+      "atk": 0,
+      "cap": 0,
+      "terrs": 5
+    },
+    {
+      "t": 11,
+      "p": 0,
+      "placed": 19,
+      "atk": 16,
+      "cap": 3,
+      "terrs": 40
+    },
+    {
+      "t": 12,
+      "p": 1,
+      "placed": 3,
+      "atk": 1,
+      "cap": 0,
+      "terrs": 2
+    },
+    {
+      "t": 13,
+      "p": 0,
+      "placed": 20,
+      "atk": 1,
+      "cap": 1,
+      "terrs": 41
+    },
+    {
+      "t": 14,
+      "p": 1,
+      "placed": 3,
+      "atk": 2,
+      "cap": 0,
+      "terrs": 1
+    },
+    {
+      "t": 15,
+      "p": 0,
+      "placed": 20,
+      "atk": 2,
+      "cap": 0,
+      "terrs": 41
+    },
+    {
+      "t": 16,
+      "p": 1,
+      "placed": 3,
+      "atk": 1,
+      "cap": 0,
+      "terrs": 1
+    },
+    {
+      "t": 17,
+      "p": 0,
+      "placed": 20,
+      "atk": 14,
+      "cap": 0,
+      "terrs": 41
+    },
+    {
+      "t": 18,
+      "p": 1,
+      "placed": 3,
+      "atk": 3,
+      "cap": 0,
+      "terrs": 1
+    },
+    {
+      "t": 19,
+      "p": 0,
+      "placed": 20,
+      "atk": 20,
+      "cap": 0,
+      "terrs": 41
+    },
+    {
+      "t": 20,
+      "p": 1,
+      "placed": 3,
+      "atk": 1,
+      "cap": 0,
+      "terrs": 1
+    },
+    {
+      "t": 21,
+      "p": 0,
+      "placed": 20,
+      "atk": 9,
+      "cap": 1,
+      "terrs": 42
+    }
+  ],
+  "final_score": 2084,
+  "frames_or_moves": 21,
+  "metric_label": "risk_match_score (win=1000+10*territory_diff+5*army_adv+speed_bonus, loss=max(0,100+5*agent_territories+agent_armies//5))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:80803c9e1fa556d3c52b4f71b83e8215ed1019e4d06da6f861d8fee8a02f04c8",
+  "agent_id": "tas_continent_planner",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "extra": {
+    "upstream_repo": "Mouwrice/RiskPy",
+    "upstream_commit": "6215030b432d8eccdc6f4f90cac93e1ccc533531",
+    "license": "MIT",
+    "scenario_id": "duel_hostile_s1002",
+    "difficulty_tier": "duel_hostile",
+    "num_players": 2,
+    "opp_attack_chances": [
+      0.9
+    ],
+    "max_turns": 160,
+    "policy": "tas",
+    "outcome": "win",
+    "termination_reason": "world_domination",
+    "solved": true,
+    "agent_territories": 42,
+    "opp_territories": 0,
+    "territory_diff": 42,
+    "agent_armies": 105,
+    "opp_armies": 0,
+    "army_adv": 105,
+    "attacks_agent": 138,
+    "captures_agent": 23,
+    "actions_sha256": "sha256:432a7eb9ff2f006b4462e9c17b04ff9991bab81379201b43180f5791c4a88721",
+    "state_sha256": "sha256:35afed86c98cbb136d6c40134595d4535ea30d206fd9f00d0aa8ed6a23962f40",
+    "final_board_snapshot": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        7,
+        0,
+        1
+      ],
+      [
+        8,
+        0,
+        1
+      ],
+      [
+        9,
+        0,
+        1
+      ],
+      [
+        10,
+        0,
+        1
+      ],
+      [
+        11,
+        0,
+        1
+      ],
+      [
+        12,
+        0,
+        1
+      ],
+      [
+        13,
+        0,
+        1
+      ],
+      [
+        14,
+        0,
+        1
+      ],
+      [
+        15,
+        0,
+        7
+      ],
+      [
+        16,
+        0,
+        1
+      ],
+      [
+        17,
+        0,
+        1
+      ],
+      [
+        18,
+        0,
+        1
+      ],
+      [
+        19,
+        0,
+        1
+      ],
+      [
+        20,
+        0,
+        1
+      ],
+      [
+        21,
+        0,
+        1
+      ],
+      [
+        22,
+        0,
+        1
+      ],
+      [
+        23,
+        0,
+        1
+      ],
+      [
+        24,
+        0,
+        1
+      ],
+      [
+        25,
+        0,
+        2
+      ],
+      [
+        26,
+        0,
+        2
+      ],
+      [
+        27,
+        0,
+        10
+      ],
+      [
+        28,
+        0,
+        1
+      ],
+      [
+        29,
+        0,
+        6
+      ],
+      [
+        30,
+        0,
+        1
+      ],
+      [
+        31,
+        0,
+        21
+      ],
+      [
+        32,
+        0,
+        22
+      ],
+      [
+        33,
+        0,
+        1
+      ],
+      [
+        34,
+        0,
+        1
+      ],
+      [
+        35,
+        0,
+        1
+      ],
+      [
+        36,
+        0,
+        1
+      ],
+      [
+        37,
+        0,
+        1
+      ],
+      [
+        38,
+        0,
+        1
+      ],
+      [
+        39,
+        0,
+        1
+      ],
+      [
+        40,
+        0,
+        1
+      ],
+      [
+        41,
+        0,
+        1
+      ],
+      [
+        42,
+        0,
+        1
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 1013.011,
+    "run2_elapsed_ms": 1013.003,
+    "double_run_elapsed_ms": 2026.014
+  },
+  "verified_at": "2026-12-26T02:10:30.187348Z",
+  "notes": "duel_hostile_s1002 (duel_hostile, 2p) tas: win in 21 turns (score=2084, terr=42/42, reason=world_domination). Double-run verified on VM-16-14-ubuntu."
+}

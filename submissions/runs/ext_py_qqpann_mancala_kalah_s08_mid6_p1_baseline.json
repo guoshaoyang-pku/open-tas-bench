@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_qqpann_mancala",
+  "commit_sha": "3e12b8330515f067ae4e758d1ac5c72df5320e99",
+  "level_id": "kalah_s08_mid6_p1_baseline",
+  "rng_seed": 1008,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": 0,
+      "action": 1,
+      "is_skip": false,
+      "p0_score": 3,
+      "p1_score": 1
+    },
+    {
+      "i": 1,
+      "player": 1,
+      "action": null,
+      "is_skip": true,
+      "p0_score": 3,
+      "p1_score": 1
+    },
+    {
+      "i": 2,
+      "player": 0,
+      "action": 5,
+      "is_skip": false,
+      "p0_score": 12,
+      "p1_score": 1
+    },
+    {
+      "i": 3,
+      "player": 1,
+      "action": 8,
+      "is_skip": false,
+      "p0_score": 12,
+      "p1_score": 2
+    },
+    {
+      "i": 4,
+      "player": 0,
+      "action": 4,
+      "is_skip": false,
+      "p0_score": 13,
+      "p1_score": 2
+    },
+    {
+      "i": 5,
+      "player": 1,
+      "action": 11,
+      "is_skip": false,
+      "p0_score": 13,
+      "p1_score": 3
+    },
+    {
+      "i": 6,
+      "player": 0,
+      "action": 3,
+      "is_skip": false,
+      "p0_score": 14,
+      "p1_score": 3
+    },
+    {
+      "i": 7,
+      "player": 1,
+      "action": 10,
+      "is_skip": false,
+      "p0_score": 14,
+      "p1_score": 4
+    },
+    {
+      "i": 8,
+      "player": 0,
+      "action": 4,
+      "is_skip": false,
+      "p0_score": 15,
+      "p1_score": 4
+    },
+    {
+      "i": 9,
+      "player": 1,
+      "action": null,
+      "is_skip": true,
+      "p0_score": 15,
+      "p1_score": 4
+    },
+    {
+      "i": 10,
+      "player": 0,
+      "action": 0,
+      "is_skip": false,
+      "p0_score": 24,
+      "p1_score": 4
+    },
+    {
+      "i": 11,
+      "player": 1,
+      "action": 7,
+      "is_skip": false,
+      "p0_score": 24,
+      "p1_score": 9
+    },
+    {
+      "i": 12,
+      "player": 0,
+      "action": 1,
+      "is_skip": false,
+      "p0_score": 27,
+      "p1_score": 9
+    }
+  ],
+  "final_score": -18,
+  "frames_or_moves": 13,
+  "metric_label": "mancala_score_margin (agent_stones - opp_stones; win>0, draw=0, loss<0)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8487ce84c0b8dc40f92d56b84feb5558be3b5eecadb8175ab6a39d90976cac3f",
+  "agent_id": "baseline_max",
+  "verified_at": "2026-12-26T02:14:33.899509Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "kalah_s08_mid6_p1 (midgame, agent=P1, opening=6) baseline: loss (9-27, margin=-18) in 13 plies vs minimax_depth2. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "qqpann/Mancala",
+    "upstream_commit": "3e12b8330515f067ae4e758d1ac5c72df5320e99",
+    "license": "MIT",
+    "shim_notes": "stdlib shims for optional gym/numpy and package __init__ (no upstream logic modified)",
+    "scenario_id": "kalah_s08_mid6_p1",
+    "difficulty_tier": "midgame",
+    "opening_plies": 6,
+    "opening_trace": [
+      {
+        "i": 0,
+        "player": 0,
+        "action": 4,
+        "opening": true
+      },
+      {
+        "i": 1,
+        "player": 1,
+        "action": 10,
+        "opening": true
+      },
+      {
+        "i": 2,
+        "player": 0,
+        "action": 2,
+        "opening": true
+      },
+      {
+        "i": 3,
+        "player": 1,
+        "action": null,
+        "opening": true
+      },
+      {
+        "i": 4,
+        "player": 0,
+        "action": 0,
+        "opening": true
+      },
+      {
+        "i": 5,
+        "player": 1,
+        "action": 7,
+        "opening": true
+      }
+    ],
+    "policy": "baseline",
+    "agent_kind": "max",
+    "agent_player": 1,
+    "agent_depth": 1,
+    "opp_kind": "minimax",
+    "opp_depth": 2,
+    "agent_final_stones": 9,
+    "opp_final_stones": 27,
+    "p0_final_stones": 27,
+    "p1_final_stones": 9,
+    "final_board": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      4,
+      27,
+      0,
+      0,
+      1,
+      0,
+      2,
+      3,
+      9
+    ],
+    "score_margin": -18,
+    "outcome": "loss",
+    "termination_reason": "game_over",
+    "solved": false,
+    "agent_moves": 6,
+    "opp_moves": 7,
+    "actions_sha256": "sha256:6506c4d24e1d27a7d8cfadc6d84ddb221290ad42f4749cad66fd15f4eda94c5a",
+    "state_sha256": "sha256:57ce0b98953a6968d4ac2d6127c7726fbb2d93dbef6c6577aa4de9b20225eae8",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 4.323,
+    "run2_elapsed_ms": 4.299,
+    "double_run_elapsed_ms": 8.622,
+    "host": "VM-16-14-ubuntu"
+  }
+}
