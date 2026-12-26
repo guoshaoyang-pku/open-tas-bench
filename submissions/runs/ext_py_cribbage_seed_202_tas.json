@@ -1,0 +1,817 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_cribbage",
+  "commit_sha": "da19a3717542a9800fe670ab2690667564f3d9a3",
+  "level_id": "seed_202_tas",
+  "rng_seed": 202,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "type": "discard",
+      "round": 1,
+      "player": "AGENT",
+      "is_dealer": false,
+      "cards": [
+        "4D",
+        "6H"
+      ],
+      "score": 0,
+      "opp_score": 0
+    },
+    {
+      "type": "discard",
+      "round": 1,
+      "player": "OPP",
+      "is_dealer": true,
+      "cards": [
+        "7S",
+        "QH"
+      ],
+      "score": 0,
+      "opp_score": 0
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "AGENT",
+      "card": "6S",
+      "count": 6,
+      "points": 0,
+      "score": 0,
+      "opp_score": 2
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "OPP",
+      "card": "9D",
+      "count": 15,
+      "points": 2,
+      "score": 2,
+      "opp_score": 0
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "AGENT",
+      "card": "QS",
+      "count": 25,
+      "points": 0,
+      "score": 0,
+      "opp_score": 4
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "OPP",
+      "card": "6C",
+      "count": 31,
+      "points": 2,
+      "score": 4,
+      "opp_score": 0
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "AGENT",
+      "card": "JC",
+      "count": 10,
+      "points": 0,
+      "score": 0,
+      "opp_score": 6
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "OPP",
+      "card": "0S",
+      "count": 20,
+      "points": 0,
+      "score": 6,
+      "opp_score": 0
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "AGENT",
+      "card": "KC",
+      "count": 30,
+      "points": 0,
+      "score": 0,
+      "opp_score": 6
+    },
+    {
+      "type": "play",
+      "round": 1,
+      "player": "OPP",
+      "card": "0D",
+      "count": 10,
+      "points": 0,
+      "score": 6,
+      "opp_score": 1
+    },
+    {
+      "type": "discard",
+      "round": 2,
+      "player": "AGENT",
+      "is_dealer": true,
+      "cards": [
+        "9S",
+        "6D"
+      ],
+      "score": 9,
+      "opp_score": 17
+    },
+    {
+      "type": "discard",
+      "round": 2,
+      "player": "OPP",
+      "is_dealer": false,
+      "cards": [
+        "AD",
+        "9C"
+      ],
+      "score": 17,
+      "opp_score": 9
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "OPP",
+      "card": "2H",
+      "count": 2,
+      "points": 0,
+      "score": 17,
+      "opp_score": 11
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "AGENT",
+      "card": "JH",
+      "count": 12,
+      "points": 0,
+      "score": 11,
+      "opp_score": 17
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "OPP",
+      "card": "3D",
+      "count": 15,
+      "points": 2,
+      "score": 17,
+      "opp_score": 11
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "AGENT",
+      "card": "0S",
+      "count": 25,
+      "points": 0,
+      "score": 11,
+      "opp_score": 19
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "AGENT",
+      "card": "AC",
+      "count": 26,
+      "points": 0,
+      "score": 11,
+      "opp_score": 19
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "OPP",
+      "card": "KD",
+      "count": 10,
+      "points": 0,
+      "score": 19,
+      "opp_score": 12
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "AGENT",
+      "card": "QD",
+      "count": 20,
+      "points": 0,
+      "score": 12,
+      "opp_score": 19
+    },
+    {
+      "type": "play",
+      "round": 2,
+      "player": "OPP",
+      "card": "KC",
+      "count": 30,
+      "points": 0,
+      "score": 19,
+      "opp_score": 12
+    },
+    {
+      "type": "discard",
+      "round": 3,
+      "player": "AGENT",
+      "is_dealer": false,
+      "cards": [
+        "7D",
+        "AD"
+      ],
+      "score": 26,
+      "opp_score": 28
+    },
+    {
+      "type": "discard",
+      "round": 3,
+      "player": "OPP",
+      "is_dealer": true,
+      "cards": [
+        "9C",
+        "6C"
+      ],
+      "score": 28,
+      "opp_score": 26
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "AGENT",
+      "card": "0S",
+      "count": 10,
+      "points": 0,
+      "score": 26,
+      "opp_score": 28
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "OPP",
+      "card": "8S",
+      "count": 18,
+      "points": 0,
+      "score": 28,
+      "opp_score": 26
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "AGENT",
+      "card": "5S",
+      "count": 23,
+      "points": 0,
+      "score": 26,
+      "opp_score": 28
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "OPP",
+      "card": "8H",
+      "count": 31,
+      "points": 2,
+      "score": 28,
+      "opp_score": 26
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "AGENT",
+      "card": "JH",
+      "count": 10,
+      "points": 0,
+      "score": 26,
+      "opp_score": 30
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "OPP",
+      "card": "6H",
+      "count": 16,
+      "points": 0,
+      "score": 30,
+      "opp_score": 26
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "AGENT",
+      "card": "5C",
+      "count": 21,
+      "points": 0,
+      "score": 26,
+      "opp_score": 30
+    },
+    {
+      "type": "play",
+      "round": 3,
+      "player": "OPP",
+      "card": "7H",
+      "count": 28,
+      "points": 3,
+      "score": 30,
+      "opp_score": 26
+    },
+    {
+      "type": "discard",
+      "round": 4,
+      "player": "AGENT",
+      "is_dealer": true,
+      "cards": [
+        "AS",
+        "4H"
+      ],
+      "score": 46,
+      "opp_score": 55
+    },
+    {
+      "type": "discard",
+      "round": 4,
+      "player": "OPP",
+      "is_dealer": false,
+      "cards": [
+        "KC",
+        "6S"
+      ],
+      "score": 55,
+      "opp_score": 46
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "OPP",
+      "card": "5S",
+      "count": 5,
+      "points": 0,
+      "score": 55,
+      "opp_score": 46
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "AGENT",
+      "card": "QS",
+      "count": 15,
+      "points": 2,
+      "score": 46,
+      "opp_score": 55
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "OPP",
+      "card": "JS",
+      "count": 25,
+      "points": 0,
+      "score": 55,
+      "opp_score": 48
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "AGENT",
+      "card": "5D",
+      "count": 30,
+      "points": 0,
+      "score": 48,
+      "opp_score": 55
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "OPP",
+      "card": "0H",
+      "count": 10,
+      "points": 0,
+      "score": 55,
+      "opp_score": 49
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "AGENT",
+      "card": "QD",
+      "count": 20,
+      "points": 0,
+      "score": 49,
+      "opp_score": 55
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "OPP",
+      "card": "9C",
+      "count": 29,
+      "points": 0,
+      "score": 55,
+      "opp_score": 49
+    },
+    {
+      "type": "play",
+      "round": 4,
+      "player": "AGENT",
+      "card": "QC",
+      "count": 10,
+      "points": 0,
+      "score": 49,
+      "opp_score": 56
+    },
+    {
+      "type": "discard",
+      "round": 5,
+      "player": "AGENT",
+      "is_dealer": false,
+      "cards": [
+        "QS",
+        "3C"
+      ],
+      "score": 66,
+      "opp_score": 64
+    },
+    {
+      "type": "discard",
+      "round": 5,
+      "player": "OPP",
+      "is_dealer": true,
+      "cards": [
+        "JC",
+        "8H"
+      ],
+      "score": 64,
+      "opp_score": 66
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "AGENT",
+      "card": "4S",
+      "count": 4,
+      "points": 0,
+      "score": 66,
+      "opp_score": 64
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "OPP",
+      "card": "5H",
+      "count": 9,
+      "points": 0,
+      "score": 64,
+      "opp_score": 66
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "AGENT",
+      "card": "8S",
+      "count": 17,
+      "points": 0,
+      "score": 66,
+      "opp_score": 64
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "OPP",
+      "card": "5C",
+      "count": 22,
+      "points": 0,
+      "score": 64,
+      "opp_score": 66
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "AGENT",
+      "card": "9S",
+      "count": 31,
+      "points": 2,
+      "score": 66,
+      "opp_score": 64
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "OPP",
+      "card": "6C",
+      "count": 6,
+      "points": 0,
+      "score": 64,
+      "opp_score": 68
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "AGENT",
+      "card": "7D",
+      "count": 13,
+      "points": 0,
+      "score": 68,
+      "opp_score": 64
+    },
+    {
+      "type": "play",
+      "round": 5,
+      "player": "OPP",
+      "card": "7C",
+      "count": 20,
+      "points": 2,
+      "score": 64,
+      "opp_score": 68
+    },
+    {
+      "type": "discard",
+      "round": 6,
+      "player": "AGENT",
+      "is_dealer": true,
+      "cards": [
+        "5H",
+        "KD"
+      ],
+      "score": 75,
+      "opp_score": 81
+    },
+    {
+      "type": "discard",
+      "round": 6,
+      "player": "OPP",
+      "is_dealer": false,
+      "cards": [
+        "QC",
+        "2H"
+      ],
+      "score": 81,
+      "opp_score": 75
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "OPP",
+      "card": "8H",
+      "count": 8,
+      "points": 0,
+      "score": 81,
+      "opp_score": 75
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "AGENT",
+      "card": "5S",
+      "count": 13,
+      "points": 0,
+      "score": 75,
+      "opp_score": 81
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "OPP",
+      "card": "6D",
+      "count": 19,
+      "points": 0,
+      "score": 81,
+      "opp_score": 75
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "AGENT",
+      "card": "4S",
+      "count": 23,
+      "points": 3,
+      "score": 75,
+      "opp_score": 81
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "OPP",
+      "card": "7D",
+      "count": 30,
+      "points": 5,
+      "score": 81,
+      "opp_score": 78
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "AGENT",
+      "card": "AS",
+      "count": 31,
+      "points": 2,
+      "score": 78,
+      "opp_score": 86
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "OPP",
+      "card": "AC",
+      "count": 1,
+      "points": 0,
+      "score": 86,
+      "opp_score": 80
+    },
+    {
+      "type": "play",
+      "round": 6,
+      "player": "AGENT",
+      "card": "9S",
+      "count": 10,
+      "points": 0,
+      "score": 80,
+      "opp_score": 86
+    },
+    {
+      "type": "discard",
+      "round": 7,
+      "player": "AGENT",
+      "is_dealer": false,
+      "cards": [
+        "AH",
+        "6H"
+      ],
+      "score": 93,
+      "opp_score": 102
+    },
+    {
+      "type": "discard",
+      "round": 7,
+      "player": "OPP",
+      "is_dealer": true,
+      "cards": [
+        "JH",
+        "9D"
+      ],
+      "score": 102,
+      "opp_score": 93
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "AGENT",
+      "card": "2C",
+      "count": 2,
+      "points": 0,
+      "score": 93,
+      "opp_score": 102
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "OPP",
+      "card": "7H",
+      "count": 9,
+      "points": 0,
+      "score": 102,
+      "opp_score": 93
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "AGENT",
+      "card": "3C",
+      "count": 12,
+      "points": 0,
+      "score": 93,
+      "opp_score": 102
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "OPP",
+      "card": "8H",
+      "count": 20,
+      "points": 0,
+      "score": 102,
+      "opp_score": 93
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "AGENT",
+      "card": "5H",
+      "count": 25,
+      "points": 0,
+      "score": 93,
+      "opp_score": 102
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "AGENT",
+      "card": "5C",
+      "count": 30,
+      "points": 2,
+      "score": 93,
+      "opp_score": 102
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "OPP",
+      "card": "7D",
+      "count": 7,
+      "points": 0,
+      "score": 102,
+      "opp_score": 96
+    },
+    {
+      "type": "play",
+      "round": 7,
+      "player": "OPP",
+      "card": "8D",
+      "count": 15,
+      "points": 2,
+      "score": 102,
+      "opp_score": 96
+    }
+  ],
+  "final_score": -16,
+  "frames_or_moves": 70,
+  "metric_label": "cribbage_margin_score (final_own_score - final_opp_score; first to 121 wins)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0172465d1de431e8aaea602bff20fa5656c2cbcd2d4616f69ba946ce8dde3d37",
+  "agent_id": "tas_exact_ev_greedy2",
+  "verified_at": "2026-12-26T01:35:05.723756Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Standard 121-pt Cribbage (seed=202) | policy=tas | opp=fixed_opp | outcome=loss | score=106v122 (margin=-16) | rounds=7 | actions=70 | verified via upstream wroberts/cribbage.",
+  "extra": {
+    "upstream_repo": "wroberts/cribbage",
+    "upstream_url": "https://github.com/wroberts/cribbage",
+    "license": "MIT",
+    "scenario_id": "seed_202",
+    "scenario_name": "Standard 121-pt Cribbage (seed=202)",
+    "policy": "tas",
+    "opponent": "fixed_opp",
+    "outcome": "loss",
+    "winner": "OPP",
+    "solved": false,
+    "is_cleared": false,
+    "own_score": 106,
+    "opp_score": 122,
+    "margin": -16,
+    "target_score": 121,
+    "rounds_played": 7,
+    "states_evaluated": 6940,
+    "elapsed_ms": 42.58,
+    "actions_sha256": "sha256:a7001f7d06801f57258960a747cf40619aead3fc70cfeffe12cd559902c396af",
+    "state_sha256": "sha256:7a4098e5639dec6172485d26bb1f1b15e18f0dc48cbe39ff40cdfbaedbfc1a69",
+    "final_state": {
+      "scores": {
+        "AGENT": 106,
+        "OPP": 122
+      },
+      "winner": "OPP",
+      "rounds_played": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "dealer": "OPP",
+          "starter": "JH"
+        },
+        {
+          "round": 2,
+          "dealer": "AGENT",
+          "starter": "JS"
+        },
+        {
+          "round": 3,
+          "dealer": "OPP",
+          "starter": "5D"
+        },
+        {
+          "round": 4,
+          "dealer": "AGENT",
+          "starter": "8C"
+        },
+        {
+          "round": 5,
+          "dealer": "OPP",
+          "starter": "3S"
+        },
+        {
+          "round": 6,
+          "dealer": "AGENT",
+          "starter": "8D"
+        },
+        {
+          "round": 7,
+          "dealer": "OPP",
+          "starter": "0C"
+        }
+      ],
+      "total_actions": 70
+    }
+  }
+}
