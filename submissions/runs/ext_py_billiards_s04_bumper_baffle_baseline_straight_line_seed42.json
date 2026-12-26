@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s04_bumper_baffle",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": 0.0,
+      "speed": 2.0
+    }
+  ],
+  "final_score": 76.2977,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:fec8b9ced810115a41703f8cb5f8ff5bd09c75dc6ad1616c3143bf9d0d8c0b29",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.924Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s04_bumper_baffle (medium), agent=baseline_straight_line, potted=0/1, scratched=False, solved=False, score=76.2977, events=192, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "medium",
+    "description": "Vertical baffle blocks direct center shot; requires rail bank or high clearance.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.4,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 0,
+    "target_count": 1,
+    "potted_ids": [],
+    "scratched": false,
+    "collision_events": 192,
+    "cue_final": [
+      0.465,
+      0.28
+    ],
+    "remaining_targets": [
+      [
+        1,
+        1.55,
+        0.28
+      ]
+    ],
+    "solved": false,
+    "search_evals": 1,
+    "actions_sha256": "sha256:7dfd5f5bfaa96cd22f85afd2f4a2a64d0521fb2b27cb1d3b3892c7fb2223af6e",
+    "state_sha256": "sha256:d9aa36245adf0164cd78e80e48fc85f47e8d12d168b53688826b19c9782be99e",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.002546
+  }
+}

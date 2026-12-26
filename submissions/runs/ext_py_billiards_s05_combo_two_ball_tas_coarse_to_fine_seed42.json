@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s05_combo_two_ball",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.211851,
+      "speed": 3.38
+    }
+  ],
+  "final_score": 1800.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:5688cb6c9901a48e1aa375f19de9c00b05aa2c42ba0446675e273cae9dca924a",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:28.535Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s05_combo_two_ball (medium), agent=tas_coarse_to_fine, potted=2/2, scratched=True, solved=False, score=1800.0, events=142, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "medium",
+    "description": "Two-ball combination setup near the right corner pocket in a single shot.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.2,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 2,
+    "target_count": 2,
+    "potted_ids": [
+      1,
+      2
+    ],
+    "scratched": true,
+    "collision_events": 142,
+    "cue_final": [
+      0.35,
+      0.5
+    ],
+    "remaining_targets": [],
+    "solved": false,
+    "search_evals": 248,
+    "actions_sha256": "sha256:20f6d26f71d8c7c6d7c304881926b9a044d6b387f605fc9337204c43bd16364a",
+    "state_sha256": "sha256:b761fc1c6b6916beba30273cc6d318433f22c7ef2506bbe9e5bae0e0a9dd5713",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.604586
+  }
+}

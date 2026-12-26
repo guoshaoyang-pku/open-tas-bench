@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mastermind",
+  "commit_sha": "c1d12035f8064dd5ef4438e5526e32577b7d4969",
+  "level_id": "hard_5p_6c_unique_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "feedback": ".wwww"
+    },
+    {
+      "turn": 2,
+      "guess": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "feedback": "wbwww"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        4,
+        3,
+        5,
+        6,
+        2
+      ],
+      "feedback": "wbbww"
+    },
+    {
+      "turn": 4,
+      "guess": [
+        6,
+        3,
+        5,
+        2,
+        4
+      ],
+      "feedback": "bbbbb"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve (minimize guesses; exact secret match = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:884ac1f1fd222adbfc40537df875fe8e86025d8a8f419a7a8d1693916046acf4",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T00:38:41.789301Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hard 5-peg / 6-color (No Duplicates) (hard) | space=720 | policy=baseline | solved=True | guesses=4/10 | evals=4 | term=solved | verified against unmodified upstream mastermind.py.",
+  "extra": {
+    "upstream_repo": "kweimann/mastermind",
+    "upstream_url": "https://github.com/kweimann/mastermind",
+    "license": "MIT",
+    "scenario_id": "hard_5p_6c_unique",
+    "scenario_title": "Hard 5-peg / 6-color (No Duplicates)",
+    "difficulty_tier": "hard",
+    "n_positions": 5,
+    "n_colors": 6,
+    "duplicates_allowed": false,
+    "code_space_size": 720,
+    "secret_code": [
+      6,
+      3,
+      5,
+      2,
+      4
+    ],
+    "max_guesses": 10,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 4,
+    "minimax_evals": 4,
+    "termination": "solved",
+    "elapsed_ms": 0.356,
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "feedback": ".wwww",
+        "remaining_before": 720,
+        "remaining_after": 53,
+        "worst_bucket": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "feedback": "wbwww",
+        "remaining_before": 53,
+        "remaining_after": 4,
+        "worst_bucket": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          4,
+          3,
+          5,
+          6,
+          2
+        ],
+        "feedback": "wbbww",
+        "remaining_before": 4,
+        "remaining_after": 1,
+        "worst_bucket": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          6,
+          3,
+          5,
+          2,
+          4
+        ],
+        "feedback": "bbbbb",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": null
+      }
+    ],
+    "actions_sha256": "sha256:399c48dab949154891b9cd30a86a45643196f060665cd5d1fcd776298c6aa771",
+    "state_sha256": "sha256:80d28b85701f93a0b5de4688e741ec4b3a9d0cb39955a32c24ff54ece4bbc662"
+  }
+}

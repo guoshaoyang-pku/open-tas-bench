@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s08_six_ball_spread",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.610726,
+      "speed": 2.0
+    },
+    {
+      "angle_rad": 1.482471,
+      "speed": 2.0
+    }
+  ],
+  "final_score": 766.5564,
+  "frames_or_moves": 2,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:bb55b774d61842c992058fcf1253f2a8293c862724387eaad51a07bf24686023",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.943Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s08_six_ball_spread (hard), agent=baseline_straight_line, potted=1/6, scratched=True, solved=False, score=766.5564, events=320, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "hard",
+    "description": "Six-ball table with central bumper disk; 2-shot sequence maximizing pots without scratch.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 2,
+    "shot_duration_sec": 2.0,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 6,
+    "potted_ids": [
+      1
+    ],
+    "scratched": true,
+    "collision_events": 320,
+    "cue_final": [
+      0.28,
+      0.5
+    ],
+    "remaining_targets": [
+      [
+        2,
+        0.824415,
+        0.358734
+      ],
+      [
+        3,
+        1.32,
+        0.22
+      ],
+      [
+        4,
+        1.32,
+        0.78
+      ],
+      [
+        5,
+        1.62,
+        0.38
+      ],
+      [
+        6,
+        1.62,
+        0.62
+      ]
+    ],
+    "solved": false,
+    "search_evals": 2,
+    "actions_sha256": "sha256:27dea21780f072495959a861c05c875ee0fb374589354afc1d237399a93e61a4",
+    "state_sha256": "sha256:9e6fce4c0f96e145c75f276e873c6c9562888bbc615ca25cc852ad114eea1b15",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.009103
+  }
+}

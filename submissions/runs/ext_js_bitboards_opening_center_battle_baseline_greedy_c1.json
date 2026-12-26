@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bitboards",
+  "commit_sha": "fe88c5c448b2642f42575a77176c4b331ad1db25",
+  "level_id": "opening_center_battle",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "p1",
+      "col": 3,
+      "row": 2,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 2,
+      "side": "p2",
+      "col": 1,
+      "row": 0,
+      "score_est": -24,
+      "depth": 4,
+      "nodes": 395
+    },
+    {
+      "ply": 3,
+      "side": "p1",
+      "col": 3,
+      "row": 3,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 4,
+      "side": "p2",
+      "col": 3,
+      "row": 4,
+      "score_est": -24,
+      "depth": 4,
+      "nodes": 135
+    },
+    {
+      "ply": 5,
+      "side": "p1",
+      "col": 3,
+      "row": 5,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 6,
+      "side": "p2",
+      "col": 4,
+      "row": 1,
+      "score_est": -19,
+      "depth": 4,
+      "nodes": 276
+    },
+    {
+      "ply": 7,
+      "side": "p1",
+      "col": 2,
+      "row": 1,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 12
+    },
+    {
+      "ply": 8,
+      "side": "p2",
+      "col": 2,
+      "row": 2,
+      "score_est": -19,
+      "depth": 4,
+      "nodes": 130
+    },
+    {
+      "ply": 9,
+      "side": "p1",
+      "col": 2,
+      "row": 3,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 12
+    },
+    {
+      "ply": 10,
+      "side": "p2",
+      "col": 2,
+      "row": 4,
+      "score_est": -19,
+      "depth": 4,
+      "nodes": 173
+    },
+    {
+      "ply": 11,
+      "side": "p1",
+      "col": 2,
+      "row": 5,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 12
+    },
+    {
+      "ply": 12,
+      "side": "p2",
+      "col": 6,
+      "row": 0,
+      "score_est": -11,
+      "depth": 4,
+      "nodes": 161
+    },
+    {
+      "ply": 13,
+      "side": "p1",
+      "col": 4,
+      "row": 2,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 10
+    },
+    {
+      "ply": 14,
+      "side": "p2",
+      "col": 4,
+      "row": 3,
+      "score_est": -6,
+      "depth": 4,
+      "nodes": 94
+    },
+    {
+      "ply": 15,
+      "side": "p1",
+      "col": 4,
+      "row": 4,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 10
+    },
+    {
+      "ply": 16,
+      "side": "p2",
+      "col": 6,
+      "row": 1,
+      "score_est": 100019,
+      "depth": 4,
+      "nodes": 165
+    },
+    {
+      "ply": 17,
+      "side": "p1",
+      "col": 4,
+      "row": 5,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 10
+    },
+    {
+      "ply": 18,
+      "side": "p2",
+      "col": 5,
+      "row": 0,
+      "score_est": 100019,
+      "depth": 4,
+      "nodes": 46
+    },
+    {
+      "ply": 19,
+      "side": "p1",
+      "col": 5,
+      "row": 1,
+      "score_est": -100,
+      "depth": 1,
+      "nodes": 6
+    },
+    {
+      "ply": 20,
+      "side": "p2",
+      "col": 5,
+      "row": 2,
+      "score_est": 100019,
+      "depth": 1,
+      "nodes": 1
+    }
+  ],
+  "final_score": -80,
+  "frames_or_moves": 20,
+  "metric_label": "Outcome score (win=100-plies, draw=0, loss=-(100-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:d2b5e482cdad5d7c4c6bdbb8cc83f9dd1936c6a17f44d61e0e8a00f7225186a2",
+  "agent_id": "baseline_greedy_c1",
+  "verified_at": "2026-12-26T00:40:25.538Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/cdag22/BitBoards (MIT, commit fe88c5c448b2). scenario=opening_center_battle (opening), agent=baseline_greedy_c1, opp=opp_tactical_d4, outcome=loss (connect4_p2), plies=20, max_depth=1, nodes=114, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "cdag22/BitBoards",
+    "upstream_url": "https://github.com/cdag22/BitBoards",
+    "license": "MIT",
+    "category": "opening",
+    "scenario_name": "Contested Center Opening",
+    "setup_moves": [
+      3,
+      3,
+      2,
+      4
+    ],
+    "initial_board": "......./......./......./......./...O.../..XXO..",
+    "final_board": "..XXX../..OOX../..XXO../..OXXO./..XOOXO/.OXXOOO",
+    "p1_bitboard": "0000000000000000000000000001001101000101101010101100000000000000",
+    "p2_bitboard": "0000000000000000000011000010100010110010010001010000000010000000",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "max_depth_reached": 1,
+    "opponent": "opp_tactical_d4",
+    "outcome": "loss",
+    "end_reason": "connect4_p2",
+    "solved": false,
+    "plies": 20,
+    "max_plies": 38,
+    "stones_total": 24,
+    "search_nodes": 114,
+    "tt_hits": 0,
+    "elapsed_ms": 2.46,
+    "actions_sha256": "sha256:3cfe6b52d530c342edc72083479d06272c5b157b00ed5bdcad8985b56683efa1",
+    "state_sha256": "sha256:f404ff506c288867953b8209f81ab06a368ef49f3b9ace3d8f2ad06a9326c943",
+    "replay_verified": true
+  }
+}

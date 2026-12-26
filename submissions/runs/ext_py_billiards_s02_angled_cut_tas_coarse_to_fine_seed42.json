@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s02_angled_cut",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -3.010693,
+      "speed": 2.2
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:3634f2f8d2302a4bbefe8b66267bcf09b4841ae80a2e4d9d302009d99a92df48",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:28.265Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s02_angled_cut (medium), agent=tas_coarse_to_fine, potted=1/1, scratched=False, solved=True, score=1100.0, events=126, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "medium",
+    "description": "Off-center angled cut toward bottom-right corner; direct aim misses wide.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 1.8,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 126,
+    "cue_final": [
+      1.464044,
+      0.651943
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 226,
+    "actions_sha256": "sha256:c306671d0dd521f5ba1a7636e8869d8001962051def5eb4c355ac9b3ca9165d7",
+    "state_sha256": "sha256:87b1974a86bbd50f63526bc1c223b31e95a6de6db5e1e833851231b1a93ec8e6",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.340124
+  }
+}

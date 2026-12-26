@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s08_six_ball_spread",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.282995,
+      "speed": 3.2
+    },
+    {
+      "angle_rad": -3.082748,
+      "speed": 2.2
+    }
+  ],
+  "final_score": 4027.3506,
+  "frames_or_moves": 2,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:d5bd7ac249965f8305fcc45af422939a7695e334c93fdbaf33c1d76a4e5634e2",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:30.552Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s08_six_ball_spread (hard), agent=tas_coarse_to_fine, potted=4/6, scratched=False, solved=False, score=4027.3506, events=320, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "hard",
+    "description": "Six-ball table with central bumper disk; 2-shot sequence maximizing pots without scratch.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 2,
+    "shot_duration_sec": 2.0,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 4,
+    "target_count": 6,
+    "potted_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "scratched": false,
+    "collision_events": 320,
+    "cue_final": [
+      0.641018,
+      0.680229
+    ],
+    "remaining_targets": [
+      [
+        1,
+        0.68,
+        0.22
+      ],
+      [
+        5,
+        1.345124,
+        0.770731
+      ]
+    ],
+    "solved": false,
+    "search_evals": 628,
+    "actions_sha256": "sha256:d3c1ecff99396b1f8fe8ba69526a26d910216bb51bde6d18d5b2019dd19986b0",
+    "state_sha256": "sha256:d765ba06695cabffa2a4bfdf9c6aeaa595d65124e1595f7dab0a199e4ea5ead9",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 2.590251
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s01_straight_cut",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.463648,
+      "speed": 2.0
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:ca1cdab9c60a2dcacd0b120133bda51b20f6289100690337d63aba5d5bde6552",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.920Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s01_straight_cut (easy), agent=baseline_straight_line, potted=1/1, scratched=False, solved=True, score=1100.0, events=58, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "easy",
+    "description": "Aligned single-ball shot straight toward the bottom-right corner pocket.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 1.8,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 58,
+    "cue_final": [
+      1.249016,
+      0.375487
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 1,
+    "actions_sha256": "sha256:02daecc7f404acc2ac0433ac979079447aec5cf5804843f709963dcd949b91a6",
+    "state_sha256": "sha256:e1c1e1c70ae48cd73e05d8931c51863f74ca26de60c8416413462b3d4975b2af",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.001274
+  }
+}

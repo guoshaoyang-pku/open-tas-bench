@@ -1,0 +1,72 @@
+// 8 curated, strictly legal, non-terminal Connect Four positions (all with P1 to move).
+// Move sequences alternate P1, P2, P1, P2, ... starting from an empty 7x6 board.
+export const SCENARIOS = [
+  {
+    id: "opening_empty",
+    name: "Empty Opening Board",
+    category: "opening",
+    description: "Standard empty 6x7 Connect Four board, P1 to move first.",
+    setupMoves: [],
+    maxPlies: 42,
+  },
+  {
+    id: "opening_center_battle",
+    name: "Contested Center Opening",
+    category: "opening",
+    description: "Symmetric center column contest after 4 plies (3-3-2-4).",
+    setupMoves: [3, 3, 2, 4],
+    maxPlies: 38,
+  },
+  {
+    id: "tactical_immediate_win",
+    name: "Tactical Immediate Threat",
+    category: "tactical",
+    description: "P1 has three in a row horizontally on bottom row (2,3,4) with both flanks open after 6 plies.",
+    setupMoves: [2, 2, 3, 3, 4, 4],
+    maxPlies: 36,
+  },
+  {
+    id: "tactical_block_and_fork",
+    name: "Forced Block & Counter-Threat",
+    category: "tactical",
+    description: "P2 has stacked center/adjacent threats (8 stones) requiring precise blocking and tempo control.",
+    setupMoves: [3, 4, 3, 4, 2, 4, 4, 2],
+    maxPlies: 34,
+  },
+  {
+    id: "double_threat_setup",
+    name: "Double-Threat Setup",
+    category: "double_threat",
+    description: "Midgame position (10 stones) rich in 7-trap / double-threat horizontal and diagonal forks.",
+    setupMoves: [3, 2, 4, 3, 2, 4, 3, 5, 1, 2],
+    maxPlies: 32,
+  },
+  {
+    id: "midgame_diagonal_pressure",
+    name: "Diagonal Pressure Midgame",
+    category: "midgame",
+    description: "Asymmetric midgame (12 stones) with overlapping diagonal and center-column threats.",
+    setupMoves: [3, 3, 2, 4, 4, 2, 2, 3, 5, 1, 3, 4],
+    maxPlies: 30,
+  },
+  {
+    id: "endgame_parity_battle",
+    name: "Late Midgame Parity Battle",
+    category: "endgame",
+    description: "Crowded board (20 stones played, 22 empty) requiring odd-even parity planning.",
+    setupMoves: [3, 2, 4, 3, 2, 4, 4, 2, 1, 5, 5, 1, 0, 6, 6, 0, 3, 3, 2, 4],
+    maxPlies: 22,
+  },
+  {
+    id: "endgame_tight_12_left",
+    name: "Tight Endgame (12 Empty)",
+    category: "endgame",
+    description: "Deep endgame (30 stones played, 12 empty) where exact tactical calculation decides win/draw/loss.",
+    setupMoves: [
+      3, 2, 4, 3, 2, 4, 4, 2, 1, 5,
+      5, 1, 0, 6, 6, 0, 3, 3, 3, 3,
+      1, 5, 0, 6, 2, 4, 6, 0, 5, 1,
+    ],
+    maxPlies: 12,
+  },
+];

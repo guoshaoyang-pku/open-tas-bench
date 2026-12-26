@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bitboards",
+  "commit_sha": "fe88c5c448b2642f42575a77176c4b331ad1db25",
+  "level_id": "tactical_block_and_fork",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "p1",
+      "col": 3,
+      "row": 2,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 2,
+      "side": "p2",
+      "col": 3,
+      "row": 3,
+      "score_est": -38,
+      "depth": 4,
+      "nodes": 175
+    },
+    {
+      "ply": 3,
+      "side": "p1",
+      "col": 3,
+      "row": 4,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 4,
+      "side": "p2",
+      "col": 0,
+      "row": 0,
+      "score_est": -25,
+      "depth": 4,
+      "nodes": 438
+    },
+    {
+      "ply": 5,
+      "side": "p1",
+      "col": 3,
+      "row": 5,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 14
+    },
+    {
+      "ply": 6,
+      "side": "p2",
+      "col": 2,
+      "row": 2,
+      "score_est": -20,
+      "depth": 4,
+      "nodes": 148
+    },
+    {
+      "ply": 7,
+      "side": "p1",
+      "col": 2,
+      "row": 3,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 12
+    },
+    {
+      "ply": 8,
+      "side": "p2",
+      "col": 2,
+      "row": 4,
+      "score_est": -11,
+      "depth": 4,
+      "nodes": 135
+    },
+    {
+      "ply": 9,
+      "side": "p1",
+      "col": 2,
+      "row": 5,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 12
+    },
+    {
+      "ply": 10,
+      "side": "p2",
+      "col": 0,
+      "row": 1,
+      "score_est": -11,
+      "depth": 4,
+      "nodes": 144
+    },
+    {
+      "ply": 11,
+      "side": "p1",
+      "col": 4,
+      "row": 4,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 10
+    },
+    {
+      "ply": 12,
+      "side": "p2",
+      "col": 4,
+      "row": 5,
+      "score_est": -6,
+      "depth": 4,
+      "nodes": 98
+    },
+    {
+      "ply": 13,
+      "side": "p1",
+      "col": 1,
+      "row": 0,
+      "score_est": 0,
+      "depth": 1,
+      "nodes": 8
+    },
+    {
+      "ply": 14,
+      "side": "p2",
+      "col": 1,
+      "row": 1,
+      "score_est": 100021,
+      "depth": 1,
+      "nodes": 1
+    }
+  ],
+  "final_score": -86,
+  "frames_or_moves": 14,
+  "metric_label": "Outcome score (win=100-plies, draw=0, loss=-(100-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:f376d63e830b665d30e8f5cc5454f8f17e29cdf8ef9ee62b50d66c1da9a7b04b",
+  "agent_id": "baseline_greedy_c1",
+  "verified_at": "2026-12-26T00:40:25.678Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/cdag22/BitBoards (MIT, commit fe88c5c448b2). scenario=tactical_block_and_fork (tactical), agent=baseline_greedy_c1, opp=opp_tactical_d4, outcome=loss (connect4_p2), plies=14, max_depth=1, nodes=84, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "cdag22/BitBoards",
+    "upstream_url": "https://github.com/cdag22/BitBoards",
+    "license": "MIT",
+    "category": "tactical",
+    "scenario_name": "Forced Block & Counter-Threat",
+    "setup_moves": [
+      3,
+      4,
+      3,
+      4,
+      2,
+      4,
+      4,
+      2
+    ],
+    "initial_board": "......./......./....X../....O../..OXO../..XXO..",
+    "final_board": "..XXO../..OXX../..XOX../..OXO../OOOXO../OXXXO..",
+    "p1_bitboard": "0000000000000000000000000000000110000110111010100100000010000000",
+    "p2_bitboard": "0000000000000000000000000000001001110001000001011000000100000011",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "max_depth_reached": 1,
+    "opponent": "opp_tactical_d4",
+    "outcome": "loss",
+    "end_reason": "connect4_p2",
+    "solved": false,
+    "plies": 14,
+    "max_plies": 34,
+    "stones_total": 22,
+    "search_nodes": 84,
+    "tt_hits": 0,
+    "elapsed_ms": 1.67,
+    "actions_sha256": "sha256:4311a7cdc9c1d2cc5ae91e0a699cd309e3ce712b1353c85d3a0cbdc2c3638fcd",
+    "state_sha256": "sha256:e302887bb80f2dc3c820a55af6ee8af78cfa6d03d1d51349f40e42ae8b3b8ecf",
+    "replay_verified": true
+  }
+}

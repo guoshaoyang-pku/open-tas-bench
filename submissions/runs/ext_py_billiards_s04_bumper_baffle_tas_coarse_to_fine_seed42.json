@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s04_bumper_baffle",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -2.748894,
+      "speed": 3.4
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:5d6eff7a3104c9749766fdca9d1f594c9f15e5ec1d99a7a6131732a27bc684a7",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:28.416Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s04_bumper_baffle (medium), agent=tas_coarse_to_fine, potted=1/1, scratched=False, solved=True, score=1100.0, events=154, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "medium",
+    "description": "Vertical baffle blocks direct center shot; requires rail bank or high clearance.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.4,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 154,
+    "cue_final": [
+      1.253092,
+      0.607428
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 226,
+    "actions_sha256": "sha256:45b1ed36fb748d94bbd8650196662bd4cbfe8235f82c571ca6291db470b2722a",
+    "state_sha256": "sha256:fc871219c074e92664e54bdeaac3981219fab264c7337fae0b8415466b0553ec",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.487189
+  }
+}

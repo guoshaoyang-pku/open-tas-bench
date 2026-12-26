@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s06_cluster_multi_pot",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": 0.0,
+      "speed": 2.0
+    },
+    {
+      "angle_rad": 0.0,
+      "speed": 2.0
+    }
+  ],
+  "final_score": 72.9492,
+  "frames_or_moves": 2,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:e31517d0fdfb5f1dd500f9c2f57d7f81bde75c12e38269bc3ac7d1f18fc8f2aa",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.939Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s06_cluster_multi_pot (hard), agent=baseline_straight_line, potted=0/4, scratched=False, solved=False, score=72.9492, events=320, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "hard",
+    "description": "Four-ball diamond cluster near the right half; 2-shot sequence maximizing pots.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 2,
+    "shot_duration_sec": 2.0,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 0,
+    "target_count": 4,
+    "potted_ids": [],
+    "scratched": false,
+    "collision_events": 320,
+    "cue_final": [
+      1.034,
+      0.5
+    ],
+    "remaining_targets": [
+      [
+        1,
+        1.32,
+        0.5
+      ],
+      [
+        2,
+        1.5,
+        0.36
+      ],
+      [
+        3,
+        1.5,
+        0.64
+      ],
+      [
+        4,
+        1.68,
+        0.5
+      ]
+    ],
+    "solved": false,
+    "search_evals": 2,
+    "actions_sha256": "sha256:0dfff2b9584cfbcf6894edcde7370fa5e869c999f4c08c88c37ce1f81ae96a21",
+    "state_sha256": "sha256:ec407b8a420575f02d93490ce85a529de54404d0b78da9df939f68c7397f8928",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.007771
+  }
+}

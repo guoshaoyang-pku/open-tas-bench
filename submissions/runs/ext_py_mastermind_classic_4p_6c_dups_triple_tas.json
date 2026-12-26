@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mastermind",
+  "commit_sha": "c1d12035f8064dd5ef4438e5526e32577b7d4969",
+  "level_id": "classic_4p_6c_dups_triple_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "feedback": "..b."
+    },
+    {
+      "turn": 2,
+      "guess": [
+        3,
+        5,
+        3,
+        5
+      ],
+      "feedback": "wbbb"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        5,
+        5,
+        3,
+        5
+      ],
+      "feedback": "bbbb"
+    }
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve (minimize guesses; exact secret match = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:7498e6ae6a2a41206c245b92bfac28e5c03fb9303bd3666d524e5d7014ec6030",
+  "agent_id": "tas_knuth_minimax",
+  "verified_at": "2026-12-26T00:38:41.635888Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Classic 4-peg / 6-color (Duplicates, Triple) (standard) | space=1296 | policy=tas | solved=True | guesses=3/10 | evals=2607 | term=solved | verified against unmodified upstream mastermind.py.",
+  "extra": {
+    "upstream_repo": "kweimann/mastermind",
+    "upstream_url": "https://github.com/kweimann/mastermind",
+    "license": "MIT",
+    "scenario_id": "classic_4p_6c_dups_triple",
+    "scenario_title": "Classic 4-peg / 6-color (Duplicates, Triple)",
+    "difficulty_tier": "standard",
+    "n_positions": 4,
+    "n_colors": 6,
+    "duplicates_allowed": true,
+    "code_space_size": 1296,
+    "secret_code": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "max_guesses": 10,
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 3,
+    "minimax_evals": 2607,
+    "termination": "solved",
+    "elapsed_ms": 18.974,
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "feedback": "..b.",
+        "remaining_before": 1296,
+        "remaining_after": 27,
+        "worst_bucket": 52
+      },
+      {
+        "turn": 2,
+        "guess": [
+          3,
+          5,
+          3,
+          5
+        ],
+        "feedback": "wbbb",
+        "remaining_before": 27,
+        "remaining_after": 2,
+        "worst_bucket": 4
+      },
+      {
+        "turn": 3,
+        "guess": [
+          5,
+          5,
+          3,
+          5
+        ],
+        "feedback": "bbbb",
+        "remaining_before": 2,
+        "remaining_after": 1,
+        "worst_bucket": 1
+      }
+    ],
+    "actions_sha256": "sha256:86b0e2e192fe4b9438fc10b338c927efcb1cb9872e714dd5f2875ba941b00755",
+    "state_sha256": "sha256:c8b8b30fc3c0ea157f39321dfa0bb685878277b07b6671238419db3440f9f118"
+  }
+}

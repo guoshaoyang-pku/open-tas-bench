@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s06_cluster_multi_pot",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.996298,
+      "speed": 3.4
+    },
+    {
+      "angle_rad": -1.021526,
+      "speed": 2.2
+    }
+  ],
+  "final_score": 3023.4887,
+  "frames_or_moves": 2,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:5676fd9c071edc0e8e8a44260f9e13148f7147e9448768f8e822043f3792f9a9",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:29.515Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s06_cluster_multi_pot (hard), agent=tas_coarse_to_fine, potted=3/4, scratched=False, solved=False, score=3023.4887, events=320, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "hard",
+    "description": "Four-ball diamond cluster near the right half; 2-shot sequence maximizing pots.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 2,
+    "shot_duration_sec": 2.0,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 3,
+    "target_count": 4,
+    "potted_ids": [
+      1,
+      3,
+      4
+    ],
+    "scratched": false,
+    "collision_events": 320,
+    "cue_final": [
+      0.810827,
+      0.556203
+    ],
+    "remaining_targets": [
+      [
+        2,
+        1.092223,
+        0.098829
+      ]
+    ],
+    "solved": false,
+    "search_evals": 540,
+    "actions_sha256": "sha256:a8d61c326d527cf0c28b60320a52b21620bb9a3ae0b16a03d149a61330e1c2b3",
+    "state_sha256": "sha256:26f7a5a8f8f70ad94540d396c2de33d1fc99075172f7d34cb1ddcc921f9cc0e2",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 1.563237
+  }
+}

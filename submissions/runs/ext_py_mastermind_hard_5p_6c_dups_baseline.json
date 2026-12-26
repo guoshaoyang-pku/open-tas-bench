@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mastermind",
+  "commit_sha": "c1d12035f8064dd5ef4438e5526e32577b7d4969",
+  "level_id": "hard_5p_6c_dups_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "feedback": "....."
+    },
+    {
+      "turn": 2,
+      "guess": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "feedback": "wbwww"
+    },
+    {
+      "turn": 3,
+      "guess": [
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      "feedback": ".b..."
+    },
+    {
+      "turn": 4,
+      "guess": [
+        4,
+        2,
+        4,
+        4,
+        4
+      ],
+      "feedback": "wbwwb"
+    },
+    {
+      "turn": 5,
+      "guess": [
+        5,
+        2,
+        5,
+        5,
+        4
+      ],
+      "feedback": "bbwbb"
+    },
+    {
+      "turn": 6,
+      "guess": [
+        5,
+        2,
+        6,
+        5,
+        4
+      ],
+      "feedback": "bbbbb"
+    }
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve (minimize guesses; exact secret match = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:86d3dac9f50e1b9942cd5f4cdcfcbb8ce3df43131aa76c2fab01d19ba2577540",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T00:38:41.837323Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Hard 5-peg / 6-color (Duplicates Allowed) (challenge) | space=7776 | policy=baseline | solved=True | guesses=6/10 | evals=6 | term=solved | verified against unmodified upstream mastermind.py.",
+  "extra": {
+    "upstream_repo": "kweimann/mastermind",
+    "upstream_url": "https://github.com/kweimann/mastermind",
+    "license": "MIT",
+    "scenario_id": "hard_5p_6c_dups",
+    "scenario_title": "Hard 5-peg / 6-color (Duplicates Allowed)",
+    "difficulty_tier": "challenge",
+    "n_positions": 5,
+    "n_colors": 6,
+    "duplicates_allowed": true,
+    "code_space_size": 7776,
+    "secret_code": [
+      5,
+      2,
+      6,
+      5,
+      4
+    ],
+    "max_guesses": 10,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 6,
+    "minimax_evals": 6,
+    "termination": "solved",
+    "elapsed_ms": 4.461,
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "feedback": ".....",
+        "remaining_before": 7776,
+        "remaining_after": 3125,
+        "worst_bucket": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "feedback": "wbwww",
+        "remaining_before": 3125,
+        "remaining_after": 256,
+        "worst_bucket": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          3,
+          2,
+          3,
+          3,
+          3
+        ],
+        "feedback": ".b...",
+        "remaining_before": 256,
+        "remaining_after": 81,
+        "worst_bucket": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          4,
+          2,
+          4,
+          4,
+          4
+        ],
+        "feedback": "wbwwb",
+        "remaining_before": 81,
+        "remaining_after": 8,
+        "worst_bucket": null
+      },
+      {
+        "turn": 5,
+        "guess": [
+          5,
+          2,
+          5,
+          5,
+          4
+        ],
+        "feedback": "bbwbb",
+        "remaining_before": 8,
+        "remaining_after": 1,
+        "worst_bucket": null
+      },
+      {
+        "turn": 6,
+        "guess": [
+          5,
+          2,
+          6,
+          5,
+          4
+        ],
+        "feedback": "bbbbb",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": null
+      }
+    ],
+    "actions_sha256": "sha256:96d562d82dad8ed54f697a932d218bfb4df6a520e8f9567f5778040d2395d2de",
+    "state_sha256": "sha256:f4da0578503386b343b76dcea03b3810a569e84cec9a3d0148f7ae32d73b5fd5"
+  }
+}

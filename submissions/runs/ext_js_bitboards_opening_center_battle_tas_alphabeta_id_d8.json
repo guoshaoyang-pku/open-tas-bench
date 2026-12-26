@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bitboards",
+  "commit_sha": "fe88c5c448b2642f42575a77176c4b331ad1db25",
+  "level_id": "opening_center_battle",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "p1",
+      "col": 3,
+      "row": 2,
+      "score_est": 0,
+      "depth": 8,
+      "nodes": 14807
+    },
+    {
+      "ply": 2,
+      "side": "p2",
+      "col": 1,
+      "row": 0,
+      "score_est": -24,
+      "depth": 4,
+      "nodes": 395
+    },
+    {
+      "ply": 3,
+      "side": "p1",
+      "col": 4,
+      "row": 1,
+      "score_est": 5,
+      "depth": 8,
+      "nodes": 14617
+    },
+    {
+      "ply": 4,
+      "side": "p2",
+      "col": 5,
+      "row": 0,
+      "score_est": -29,
+      "depth": 4,
+      "nodes": 493
+    },
+    {
+      "ply": 5,
+      "side": "p1",
+      "col": 3,
+      "row": 3,
+      "score_est": 29,
+      "depth": 8,
+      "nodes": 12378
+    },
+    {
+      "ply": 6,
+      "side": "p2",
+      "col": 1,
+      "row": 1,
+      "score_est": -44,
+      "depth": 4,
+      "nodes": 416
+    },
+    {
+      "ply": 7,
+      "side": "p1",
+      "col": 4,
+      "row": 2,
+      "score_est": 67,
+      "depth": 8,
+      "nodes": 9083
+    },
+    {
+      "ply": 8,
+      "side": "p2",
+      "col": 1,
+      "row": 2,
+      "score_est": -101,
+      "depth": 4,
+      "nodes": 266
+    },
+    {
+      "ply": 9,
+      "side": "p1",
+      "col": 1,
+      "row": 3,
+      "score_est": 100022,
+      "depth": 8,
+      "nodes": 4175
+    },
+    {
+      "ply": 10,
+      "side": "p2",
+      "col": 4,
+      "row": 3,
+      "score_est": -126,
+      "depth": 4,
+      "nodes": 441
+    },
+    {
+      "ply": 11,
+      "side": "p1",
+      "col": 2,
+      "row": 1,
+      "score_est": 100022,
+      "depth": 6,
+      "nodes": 1305
+    },
+    {
+      "ply": 12,
+      "side": "p2",
+      "col": 3,
+      "row": 4,
+      "score_est": -4000,
+      "depth": 4,
+      "nodes": 230
+    },
+    {
+      "ply": 13,
+      "side": "p1",
+      "col": 5,
+      "row": 1,
+      "score_est": 100022,
+      "depth": 4,
+      "nodes": 218
+    },
+    {
+      "ply": 14,
+      "side": "p2",
+      "col": 6,
+      "row": 0,
+      "score_est": -100022,
+      "depth": 4,
+      "nodes": 75
+    },
+    {
+      "ply": 15,
+      "side": "p1",
+      "col": 2,
+      "row": 2,
+      "score_est": 100022,
+      "depth": 2,
+      "nodes": 27
+    },
+    {
+      "ply": 16,
+      "side": "p2",
+      "col": 3,
+      "row": 5,
+      "score_est": -100022,
+      "depth": 4,
+      "nodes": 7
+    },
+    {
+      "ply": 17,
+      "side": "p1",
+      "col": 2,
+      "row": 3,
+      "score_est": 100022,
+      "depth": 1,
+      "nodes": 1
+    }
+  ],
+  "final_score": 83,
+  "frames_or_moves": 17,
+  "metric_label": "Outcome score (win=100-plies, draw=0, loss=-(100-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:bc4fb828ec2b87964a4164cc5951e4a1146cf02395ee18b5aa5a1c532eb24307",
+  "agent_id": "tas_alphabeta_id_d8",
+  "verified_at": "2026-12-26T00:40:25.674Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/cdag22/BitBoards (MIT, commit fe88c5c448b2). scenario=opening_center_battle (opening), agent=tas_alphabeta_id_d8, opp=opp_tactical_d4, outcome=win (connect4_p1), plies=17, max_depth=8, nodes=56611, tt_hits=3235.",
+  "extra": {
+    "upstream_repo": "cdag22/BitBoards",
+    "upstream_url": "https://github.com/cdag22/BitBoards",
+    "license": "MIT",
+    "category": "opening",
+    "scenario_name": "Contested Center Opening",
+    "setup_moves": [
+      3,
+      3,
+      2,
+      4
+    ],
+    "initial_board": "......./......./......./......./...O.../..XXO..",
+    "final_board": "...O.../...O.../.XXXO../.OXXX../.OXOXX./.OXXOOO",
+    "p1_bitboard": "0000000000000000000000000001000001100001101000111100010000000000",
+    "p2_bitboard": "0000000000000000000001000000100010010110010000000000001110000000",
+    "agent_tier": "tas",
+    "search_depth": 8,
+    "max_depth_reached": 8,
+    "opponent": "opp_tactical_d4",
+    "outcome": "win",
+    "end_reason": "connect4_p1",
+    "solved": true,
+    "plies": 17,
+    "max_plies": 38,
+    "stones_total": 21,
+    "search_nodes": 56611,
+    "tt_hits": 3235,
+    "elapsed_ms": 69.89,
+    "actions_sha256": "sha256:714d15384852cb838622a9e8fe0d01e41006cd5a4ef231c71b98afcfe4e4cfcf",
+    "state_sha256": "sha256:f19ce2cb84b5a6aa785786dcb3048b1a16bdf3d056292bcfaef24f8f5026cd52",
+    "replay_verified": true
+  }
+}

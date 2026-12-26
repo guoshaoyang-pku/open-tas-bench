@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s01_straight_cut",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.916298,
+      "speed": 2.2
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:9a208a79038aa46cbf4e3a37b2c3b9cfe177994b62a72c512018166480427f2d",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:28.270Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s01_straight_cut (easy), agent=tas_coarse_to_fine, potted=1/1, scratched=False, solved=True, score=1100.0, events=90, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "easy",
+    "description": "Aligned single-ball shot straight toward the bottom-right corner pocket.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 1.8,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 90,
+    "cue_final": [
+      1.590805,
+      0.715287
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 226,
+    "actions_sha256": "sha256:5845ef02c75a2f310db1c5b8092217793827b89a4e746fc085970e677295f9ff",
+    "state_sha256": "sha256:fb41d32821ba65b1df17d269e6b7591a34ac2bf72315859d2564120204244918",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.346972
+  }
+}

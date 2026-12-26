@@ -1,0 +1,4 @@
+billiards
+=========
+
+.. automodule:: billiards

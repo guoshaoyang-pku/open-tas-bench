@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s03_bank_one_cushion",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -2.487094,
+      "speed": 3.4
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:67857769954d26d4b8fe1b9831685e6483d415214dbc185195d720c98b32b4c6",
+  "agent_id": "tas_coarse_to_fine",
+  "verified_at": "2026-12-26T00:34:28.357Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s03_bank_one_cushion (medium), agent=tas_coarse_to_fine, potted=1/1, scratched=False, solved=True, score=1100.0, events=130, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty": "medium",
+    "description": "Central disk bumper blocks direct line; requires bank or curve off cushion.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.2,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 130,
+    "cue_final": [
+      1.732662,
+      0.152728
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 226,
+    "actions_sha256": "sha256:2396a4fecc291381a0b2aabbed27bf3e7dfb3f33bd5d4037a860d94ece9c6ce2",
+    "state_sha256": "sha256:f68c8a4948ccc11505162746a8e40da5b6dd9b1e14d90cf417a276d56c020178",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.43055
+  }
+}

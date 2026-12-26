@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s02_angled_cut",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.207496,
+      "speed": 2.0
+    }
+  ],
+  "final_score": 1100.0,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:89258857c7ba4fa1c7c5c5dea23255ee380127197fef2d96b6d6384f15f5a82e",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.921Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s02_angled_cut (medium), agent=baseline_straight_line, potted=1/1, scratched=False, solved=True, score=1100.0, events=96, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "medium",
+    "description": "Off-center angled cut toward bottom-right corner; direct aim misses wide.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 1.8,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 1,
+    "target_count": 1,
+    "potted_ids": [
+      1
+    ],
+    "scratched": false,
+    "collision_events": 96,
+    "cue_final": [
+      1.394224,
+      0.311748
+    ],
+    "remaining_targets": [],
+    "solved": true,
+    "search_evals": 1,
+    "actions_sha256": "sha256:7b3cd91bc1166af8950cd9033f1d3de04210b9781f50e4c1f135a6a9a7288e17",
+    "state_sha256": "sha256:015589b47359b2ea6c80faf1709eba2b4ec162d85b453c230acc086276c1ba2e",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.001618
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mastermind",
+  "commit_sha": "c1d12035f8064dd5ef4438e5526e32577b7d4969",
+  "level_id": "classic_4p_6c_dups_triple_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 2,
+      "guess": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 3,
+      "guess": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "feedback": "wwbw"
+    },
+    {
+      "turn": 4,
+      "guess": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "feedback": "..b."
+    },
+    {
+      "turn": 5,
+      "guess": [
+        5,
+        5,
+        3,
+        5
+      ],
+      "feedback": "bbbb"
+    }
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "guesses_to_solve (minimize guesses; exact secret match = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:e9c573b79a63d52931cc1d276bd288eb6216f17e248e3a78e9d304b8c956921e",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T00:38:41.615847Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Classic 4-peg / 6-color (Duplicates, Triple) (standard) | space=1296 | policy=baseline | solved=True | guesses=5/10 | evals=5 | term=solved | verified against unmodified upstream mastermind.py.",
+  "extra": {
+    "upstream_repo": "kweimann/mastermind",
+    "upstream_url": "https://github.com/kweimann/mastermind",
+    "license": "MIT",
+    "scenario_id": "classic_4p_6c_dups_triple",
+    "scenario_title": "Classic 4-peg / 6-color (Duplicates, Triple)",
+    "difficulty_tier": "standard",
+    "n_positions": 4,
+    "n_colors": 6,
+    "duplicates_allowed": true,
+    "code_space_size": 1296,
+    "secret_code": [
+      5,
+      5,
+      3,
+      5
+    ],
+    "max_guesses": 10,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 5,
+    "minimax_evals": 5,
+    "termination": "solved",
+    "elapsed_ms": 0.79,
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "feedback": "....",
+        "remaining_before": 1296,
+        "remaining_after": 625,
+        "worst_bucket": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "feedback": "....",
+        "remaining_before": 625,
+        "remaining_after": 256,
+        "worst_bucket": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "feedback": "wwbw",
+        "remaining_before": 256,
+        "remaining_after": 27,
+        "worst_bucket": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          4,
+          4,
+          3,
+          4
+        ],
+        "feedback": "..b.",
+        "remaining_before": 27,
+        "remaining_after": 8,
+        "worst_bucket": null
+      },
+      {
+        "turn": 5,
+        "guess": [
+          5,
+          5,
+          3,
+          5
+        ],
+        "feedback": "bbbb",
+        "remaining_before": 8,
+        "remaining_after": 1,
+        "worst_bucket": null
+      }
+    ],
+    "actions_sha256": "sha256:4d070cd2dd9dfa127206acd4eee7c29cfa1a89643e861fe5314e0fa3d0e1dc7f",
+    "state_sha256": "sha256:4a9618b71a5a90f65b92d3992de134fab201ece2ad8e47d4f3a0094c66347333"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mastermind",
+  "commit_sha": "c1d12035f8064dd5ef4438e5526e32577b7d4969",
+  "level_id": "classic_4p_6c_dups_quad_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "turn": 1,
+      "guess": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 2,
+      "guess": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 3,
+      "guess": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 4,
+      "guess": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 5,
+      "guess": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "feedback": "...."
+    },
+    {
+      "turn": 6,
+      "guess": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "feedback": "bbbb"
+    }
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve (minimize guesses; exact secret match = solved)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:2613a1c848894ecceef4fcbf241b98237d5f8176217216ecb6896826efbf3814",
+  "agent_id": "baseline_first_consistent",
+  "verified_at": "2026-12-26T00:38:41.655961Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Classic 4-peg / 6-color (Duplicates, All Same) (standard) | space=1296 | policy=baseline | solved=True | guesses=6/10 | evals=6 | term=solved | verified against unmodified upstream mastermind.py.",
+  "extra": {
+    "upstream_repo": "kweimann/mastermind",
+    "upstream_url": "https://github.com/kweimann/mastermind",
+    "license": "MIT",
+    "scenario_id": "classic_4p_6c_dups_quad",
+    "scenario_title": "Classic 4-peg / 6-color (Duplicates, All Same)",
+    "difficulty_tier": "standard",
+    "n_positions": 4,
+    "n_colors": 6,
+    "duplicates_allowed": true,
+    "code_space_size": 1296,
+    "secret_code": [
+      6,
+      6,
+      6,
+      6
+    ],
+    "max_guesses": 10,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "guesses_used": 6,
+    "minimax_evals": 6,
+    "termination": "solved",
+    "elapsed_ms": 0.804,
+    "trace": [
+      {
+        "turn": 1,
+        "guess": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "feedback": "....",
+        "remaining_before": 1296,
+        "remaining_after": 625,
+        "worst_bucket": null
+      },
+      {
+        "turn": 2,
+        "guess": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "feedback": "....",
+        "remaining_before": 625,
+        "remaining_after": 256,
+        "worst_bucket": null
+      },
+      {
+        "turn": 3,
+        "guess": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "feedback": "....",
+        "remaining_before": 256,
+        "remaining_after": 81,
+        "worst_bucket": null
+      },
+      {
+        "turn": 4,
+        "guess": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "feedback": "....",
+        "remaining_before": 81,
+        "remaining_after": 16,
+        "worst_bucket": null
+      },
+      {
+        "turn": 5,
+        "guess": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "feedback": "....",
+        "remaining_before": 16,
+        "remaining_after": 1,
+        "worst_bucket": null
+      },
+      {
+        "turn": 6,
+        "guess": [
+          6,
+          6,
+          6,
+          6
+        ],
+        "feedback": "bbbb",
+        "remaining_before": 1,
+        "remaining_after": 1,
+        "worst_bucket": null
+      }
+    ],
+    "actions_sha256": "sha256:7d6d087ae6d8c0287ebb1e9cd72a00410c873912103d761df82bd0264300fa06",
+    "state_sha256": "sha256:bc84f30235c42868c9607f8fed0f7f2039b58d4c1d05db0c5a61900aafa4759d"
+  }
+}

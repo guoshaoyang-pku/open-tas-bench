@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s07_double_baffle_gauntlet",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": 0.398522,
+      "speed": 2.0
+    }
+  ],
+  "final_score": -217.3666,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:44e8ec738768fee11d6a2348c7864f7ac4260225e9602538a331ad9654cdb370",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.926Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s07_double_baffle_gauntlet (hard), agent=baseline_straight_line, potted=0/1, scratched=True, solved=False, score=-217.3666, events=208, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "hard",
+    "description": "Tight double-baffle chicane blocking direct line; requires multi-bank trick shot.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.6,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 0,
+    "target_count": 1,
+    "potted_ids": [],
+    "scratched": true,
+    "collision_events": 208,
+    "cue_final": [
+      0.35,
+      0.22
+    ],
+    "remaining_targets": [
+      [
+        1,
+        1.68,
+        0.78
+      ]
+    ],
+    "solved": false,
+    "search_evals": 1,
+    "actions_sha256": "sha256:1b342cac2b381d87ef5c57f026d8a99cd9e9852343ffd5283c981c6544d1bf24",
+    "state_sha256": "sha256:e2e1b859f1995117077d6de783e075827b7cbe690295c600032c615e76211b0d",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.003423
+  }
+}

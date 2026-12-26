@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_billiards",
+  "commit_sha": "c2569e3acc50e91649a0c308ffc32f56b4a391ef",
+  "level_id": "s03_bank_one_cushion",
+  "rng_seed": 42,
+  "tick_rate_hz": 40,
+  "actions": [
+    {
+      "angle_rad": -0.14073,
+      "speed": 2.0
+    }
+  ],
+  "final_score": -221.095,
+  "frames_or_moves": 1,
+  "metric_label": "Billiards score (1000 per target ball potted + pocket proximity bonus [0..100] - 300 scratch penalty; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:98f811a3b6752198d8728de1bfc5915c83c473ad63b926277f81ffa96b84b894",
+  "agent_id": "baseline_straight_line",
+  "verified_at": "2026-12-26T00:34:27.923Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/markus-ebke/python-billiards (MIT, commit c2569e3acc50). Scenario=s03_bank_one_cushion (medium), agent=baseline_straight_line, potted=0/1, scratched=True, solved=False, score=-221.095, events=176, backend=numpy_shim (pure-stdlib).",
+  "extra": {
+    "upstream_repo": "https://github.com/markus-ebke/python-billiards",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty": "medium",
+    "description": "Central disk bumper blocks direct line; requires bank or curve off cushion.",
+    "numpy_backend": "numpy_shim (pure-stdlib)",
+    "max_shots": 1,
+    "shot_duration_sec": 2.2,
+    "table_size": [
+      2.0,
+      1.0
+    ],
+    "ball_radius": 0.0285,
+    "pocket_radius": 0.078,
+    "potted_count": 0,
+    "target_count": 1,
+    "potted_ids": [],
+    "scratched": true,
+    "collision_events": 176,
+    "cue_final": [
+      0.4,
+      0.42
+    ],
+    "remaining_targets": [
+      [
+        1,
+        1.6,
+        0.25
+      ]
+    ],
+    "solved": false,
+    "search_evals": 1,
+    "actions_sha256": "sha256:0d39c446ea15d2d36aee070cf127a8ff52823a90980a587a37fca29bbd582226",
+    "state_sha256": "sha256:3d0bf96b93ecb4924685163cb1e5920b5d5c69c428aec73dfb3a276e481a0228",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.002109
+  }
+}

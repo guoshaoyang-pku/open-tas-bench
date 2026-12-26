@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_bitboards",
+  "commit_sha": "fe88c5c448b2642f42575a77176c4b331ad1db25",
+  "level_id": "endgame_parity_battle",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "p1",
+      "col": 4,
+      "row": 4,
+      "score_est": -2,
+      "depth": 8,
+      "nodes": 5521
+    },
+    {
+      "ply": 2,
+      "side": "p2",
+      "col": 3,
+      "row": 4,
+      "score_est": -60,
+      "depth": 4,
+      "nodes": 369
+    },
+    {
+      "ply": 3,
+      "side": "p1",
+      "col": 5,
+      "row": 2,
+      "score_est": 0,
+      "depth": 8,
+      "nodes": 8401
+    },
+    {
+      "ply": 4,
+      "side": "p2",
+      "col": 6,
+      "row": 2,
+      "score_est": -11,
+      "depth": 4,
+      "nodes": 213
+    },
+    {
+      "ply": 5,
+      "side": "p1",
+      "col": 5,
+      "row": 3,
+      "score_est": 0,
+      "depth": 8,
+      "nodes": 5759
+    },
+    {
+      "ply": 6,
+      "side": "p2",
+      "col": 5,
+      "row": 4,
+      "score_est": -34,
+      "depth": 4,
+      "nodes": 129
+    },
+    {
+      "ply": 7,
+      "side": "p1",
+      "col": 3,
+      "row": 5,
+      "score_est": 0,
+      "depth": 8,
+      "nodes": 9248
+    },
+    {
+      "ply": 8,
+      "side": "p2",
+      "col": 0,
+      "row": 2,
+      "score_est": -10,
+      "depth": 4,
+      "nodes": 310
+    },
+    {
+      "ply": 9,
+      "side": "p1",
+      "col": 1,
+      "row": 2,
+      "score_est": 10,
+      "depth": 8,
+      "nodes": 4483
+    },
+    {
+      "ply": 10,
+      "side": "p2",
+      "col": 0,
+      "row": 3,
+      "score_est": -10,
+      "depth": 4,
+      "nodes": 41
+    },
+    {
+      "ply": 11,
+      "side": "p1",
+      "col": 0,
+      "row": 4,
+      "score_est": 10,
+      "depth": 8,
+      "nodes": 1464
+    },
+    {
+      "ply": 12,
+      "side": "p2",
+      "col": 0,
+      "row": 5,
+      "score_est": -15,
+      "depth": 4,
+      "nodes": 337
+    },
+    {
+      "ply": 13,
+      "side": "p1",
+      "col": 4,
+      "row": 5,
+      "score_est": 10,
+      "depth": 8,
+      "nodes": 1142
+    },
+    {
+      "ply": 14,
+      "side": "p2",
+      "col": 5,
+      "row": 5,
+      "score_est": -28,
+      "depth": 4,
+      "nodes": 91
+    },
+    {
+      "ply": 15,
+      "side": "p1",
+      "col": 1,
+      "row": 3,
+      "score_est": 0,
+      "depth": 8,
+      "nodes": 449
+    },
+    {
+      "ply": 16,
+      "side": "p2",
+      "col": 6,
+      "row": 3,
+      "score_est": -28,
+      "depth": 4,
+      "nodes": 54
+    },
+    {
+      "ply": 17,
+      "side": "p1",
+      "col": 6,
+      "row": 4,
+      "score_est": 0,
+      "depth": 6,
+      "nodes": 156
+    },
+    {
+      "ply": 18,
+      "side": "p2",
+      "col": 2,
+      "row": 4,
+      "score_est": -73,
+      "depth": 4,
+      "nodes": 31
+    },
+    {
+      "ply": 19,
+      "side": "p1",
+      "col": 2,
+      "row": 5,
+      "score_est": 0,
+      "depth": 4,
+      "nodes": 38
+    },
+    {
+      "ply": 20,
+      "side": "p2",
+      "col": 1,
+      "row": 4,
+      "score_est": -1000000,
+      "depth": 0,
+      "nodes": 0
+    },
+    {
+      "ply": 21,
+      "side": "p1",
+      "col": 1,
+      "row": 5,
+      "score_est": 100002,
+      "depth": 1,
+      "nodes": 1
+    }
+  ],
+  "final_score": 79,
+  "frames_or_moves": 21,
+  "metric_label": "Outcome score (win=100-plies, draw=0, loss=-(100-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:93930971f3b91a117c9327b30b43d403fb1be389de7cf0e56200fa1b10e92df4",
+  "agent_id": "tas_alphabeta_id_d8",
+  "verified_at": "2026-12-26T00:40:26.085Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/cdag22/BitBoards (MIT, commit fe88c5c448b2). scenario=endgame_parity_battle (endgame), agent=tas_alphabeta_id_d8, opp=opp_tactical_d4, outcome=win (connect4_p1), plies=21, max_depth=8, nodes=36662, tt_hits=2398.",
+  "extra": {
+    "upstream_repo": "cdag22/BitBoards",
+    "upstream_url": "https://github.com/cdag22/BitBoards",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Late Midgame Parity Battle",
+    "setup_moves": [
+      3,
+      2,
+      4,
+      3,
+      2,
+      4,
+      4,
+      2,
+      1,
+      5,
+      5,
+      1,
+      0,
+      6,
+      6,
+      0,
+      3,
+      3,
+      2,
+      4
+    ],
+    "initial_board": "......./......./..XOO../..OXX../OOXOOXX/XXOXXOO",
+    "final_board": "OXXXXO./XOOOXOX/OXXOOXO/OXOXXXO/OOXOOXX/XXOXXOO",
+    "p1_bitboard": "0000000000000000010010000111001101010100101010101001011010010001",
+    "p2_bitboard": "0000000000000000001101011000100010100011010001010100100100101110",
+    "agent_tier": "tas",
+    "search_depth": 8,
+    "max_depth_reached": 8,
+    "opponent": "opp_tactical_d4",
+    "outcome": "win",
+    "end_reason": "connect4_p1",
+    "solved": true,
+    "plies": 21,
+    "max_plies": 22,
+    "stones_total": 41,
+    "search_nodes": 36662,
+    "tt_hits": 2398,
+    "elapsed_ms": 44.08,
+    "actions_sha256": "sha256:ad6465e5d47a9cf4da6f4b02dbb96ac1da93d1f9a81429dc7dffbb0eebf803e2",
+    "state_sha256": "sha256:e03fa7fdede7d1a502b36c17fea15f12b7d86165c2f3b8f0b9b10e81bf24ded3",
+    "replay_verified": true
+  }
+}
