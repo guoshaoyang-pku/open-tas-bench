@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s06_classic_8x8_m12",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(3,3)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:83f4f38963ad03f73af0f2783cc2aab57e93ea3aef1f46da51cf7e4198674d2b",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:52.547Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s06_classic_8x8_m12 (8x8, 12 mines), agent=baseline_single_cell, state=DEAD, revealed=1/52, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "medium",
+    "scenario_name": "Classic 8x8 (12 mines, center)",
+    "width": 8,
+    "height": 8,
+    "num_mines": 12,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 52,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 58.08,
+    "actions_sha256": "sha256:96b86435a8b458d3c8482b433de79fac792aa4a86580fbf9f6a9f8525d5756c5",
+    "state_sha256": "sha256:bb89a242f57cb19f8544eedf099bfafba1743fa8fdfe4b1222efc95b0d612149",
+    "replay_verified": true
+  }
+}

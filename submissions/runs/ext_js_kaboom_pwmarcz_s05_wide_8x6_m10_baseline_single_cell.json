@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s05_wide_8x6_m10",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(0,0)",
+    "R(1,0)",
+    "R(2,0)",
+    "R(6,0)"
+  ],
+  "final_score": 11,
+  "frames_or_moves": 4,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:fbaa1499d174e78eccff6c26ceed5b76792c5eb296442acc1d5c165715564337",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:52.173Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s05_wide_8x6_m10 (8x6, 10 mines), agent=baseline_single_cell, state=DEAD, revealed=11/38, moves=4, safe_deductions=0, guesses=3.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "corner_open",
+    "scenario_name": "Wide 8x6 (10 mines, corner)",
+    "width": 8,
+    "height": 6,
+    "num_mines": 10,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 11,
+    "total_safe_cells": 38,
+    "moves": 4,
+    "safe_deductions": 0,
+    "guesses": 3,
+    "death_coord": [
+      6,
+      0
+    ],
+    "elapsed_ms": 34.99,
+    "actions_sha256": "sha256:8bf61074119cfe63f26c9b1ba4fad3435be861aded26b4d1a9592201f6770770",
+    "state_sha256": "sha256:33446ab0465e3e340164593192c89ba3c6eb29eb3445450b1d237072d422ad07",
+    "replay_verified": true
+  }
+}

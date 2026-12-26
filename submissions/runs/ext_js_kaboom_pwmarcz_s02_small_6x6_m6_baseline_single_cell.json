@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s02_small_6x6_m6",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(1,1)",
+    "R(0,0)",
+    "R(1,0)"
+  ],
+  "final_score": 2,
+  "frames_or_moves": 3,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:eae09851ad3cca1182197af15cfd7d9c60796761fb158cb9b2cf07de4648a9a8",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:50.974Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s02_small_6x6_m6 (6x6, 6 mines), agent=baseline_single_cell, state=DEAD, revealed=2/30, moves=3, safe_deductions=0, guesses=2.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "small",
+    "scenario_name": "Small 6x6 (6 mines, off-center)",
+    "width": 6,
+    "height": 6,
+    "num_mines": 6,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 2,
+    "total_safe_cells": 30,
+    "moves": 3,
+    "safe_deductions": 0,
+    "guesses": 2,
+    "death_coord": [
+      1,
+      0
+    ],
+    "elapsed_ms": 40.48,
+    "actions_sha256": "sha256:77692d72d346d7dce3ce2b11b85a36ebe41ac4eb2074c5c129b3b97e173f3be5",
+    "state_sha256": "sha256:f79780e0fade31e3ccf755e19059bc732377347b2ba4790118caf53ced3c0beb",
+    "replay_verified": true
+  }
+}

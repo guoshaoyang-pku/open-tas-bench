@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_minesweeper_cash",
+  "commit_sha": "804d49abecf5f9797b65344578fa9087fcaecc76",
+  "level_id": "classic_8x8_m10_s303_baseline",
+  "rng_seed": 303,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "x": 4,
+      "y": 4
+    },
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 0,
+      "y": 3
+    }
+  ],
+  "final_score": 10,
+  "frames_or_moves": 3,
+  "metric_label": "safe_cells_revealed (clear_bonus=+1000, +1_per_safe_cell)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:10523b5cc47fae80a34e22c7e7c722eb8bf3ea01feb28a4bef3339bf11184224",
+  "agent_id": "baseline_single_cell_inference",
+  "verified_at": "2026-12-26T01:49:38.567476Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "classic_8x8_m10_s303 (8x8, 10 mines, classic_8x8) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "cash/minesweeper",
+    "upstream_commit": "804d49abecf5f9797b65344578fa9087fcaecc76",
+    "license": "MIT",
+    "difficulty_tier": "classic_8x8",
+    "policy": "baseline",
+    "width": 8,
+    "height": 8,
+    "num_mines": 10,
+    "safe_total": 54,
+    "safe_revealed": 10,
+    "solved": false,
+    "flags_placed": 0,
+    "termination_reason": "mine_hit",
+    "move_stats": {
+      "guess_lex": 2,
+      "opening": 1
+    },
+    "actions_sha256": "sha256:0ce4eb20e9d82c7d66cf5b7815b60d45963de8112f6e2c847c404befb7b5d28e",
+    "state_sha256": "sha256:1f9ba38dbcaaa3e80706201356fcd19a36418b7aef5910b602cc3ab583d4462d",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "001#####",
+      "001#####",
+      "111#####",
+      "*#######",
+      "####1###",
+      "########",
+      "########",
+      "########"
+    ],
+    "run1_elapsed_ms": 0.223,
+    "run2_elapsed_ms": 0.212,
+    "double_run_elapsed_ms": 0.435,
+    "host": "VM-16-14-ubuntu"
+  }
+}

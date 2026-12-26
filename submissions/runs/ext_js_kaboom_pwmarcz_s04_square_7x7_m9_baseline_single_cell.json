@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s04_square_7x7_m9",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(3,3)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:20862fd015ec810f383a01ae86cbfc03b8a5f80e4b1111a146f4f0a4e1124f16",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:51.674Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s04_square_7x7_m9 (7x7, 9 mines), agent=baseline_single_cell, state=DEAD, revealed=1/40, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "medium",
+    "scenario_name": "Square 7x7 (9 mines, center)",
+    "width": 7,
+    "height": 7,
+    "num_mines": 9,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 40,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 55.66,
+    "actions_sha256": "sha256:96b86435a8b458d3c8482b433de79fac792aa4a86580fbf9f6a9f8525d5756c5",
+    "state_sha256": "sha256:2d9a3ea4130be04ea348b9543e3d6fce9f391950c2a65c9098a114b7cb137fc8",
+    "replay_verified": true
+  }
+}

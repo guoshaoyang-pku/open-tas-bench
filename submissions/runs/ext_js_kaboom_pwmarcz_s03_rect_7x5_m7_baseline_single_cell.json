@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s03_rect_7x5_m7",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(3,2)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:e08ac7146d42e17682e83a517f1a245435a7c6b667b73dea6d5ff90d86d3521f",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:51.188Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s03_rect_7x5_m7 (7x5, 7 mines), agent=baseline_single_cell, state=DEAD, revealed=1/28, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "rectangular",
+    "scenario_name": "Rect 7x5 (7 mines, center)",
+    "width": 7,
+    "height": 5,
+    "num_mines": 7,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 28,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 44.64,
+    "actions_sha256": "sha256:e4fb6ab30c156947ad3fcd8ee61030cc5f35b6aa66c386902aed9d6765071d9e",
+    "state_sha256": "sha256:dd7b46c224f73c1d42b971a06ec4b44bab83bb0d2de399dbbb31e16310ebbe73",
+    "replay_verified": true
+  }
+}

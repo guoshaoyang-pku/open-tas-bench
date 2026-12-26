@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s01_tiny_5x5_m4",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(2,2)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:c9afe62e175a3f5dd1f5ef335155c4e864907a099deaf3595d3f2e737bdd9109",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:50.628Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s01_tiny_5x5_m4 (5x5, 4 mines), agent=baseline_single_cell, state=DEAD, revealed=1/21, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "tiny",
+    "scenario_name": "Tiny 5x5 (4 mines, center)",
+    "width": 5,
+    "height": 5,
+    "num_mines": 4,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 21,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 76.43,
+    "actions_sha256": "sha256:e068322bc9a360d115e76a3c17d3dfc70bf447830d84a57fa33140f3d017f6c8",
+    "state_sha256": "sha256:9ed6761d05fca30cbcc3004f4ecc898b01cc2029007a941a9c3a8b0632b2f2fb",
+    "replay_verified": true
+  }
+}

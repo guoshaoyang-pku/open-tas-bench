@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s07_dense_6x6_m9",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(2,2)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:d9798adc700e2254bedd8e6a6ec533d958b80cfad89b0da92a9189f9d1363493",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:53.041Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s07_dense_6x6_m9 (6x6, 9 mines), agent=baseline_single_cell, state=DEAD, revealed=1/27, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "dense",
+    "scenario_name": "Dense 6x6 (9 mines, 25% density)",
+    "width": 6,
+    "height": 6,
+    "num_mines": 9,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 27,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 58.1,
+    "actions_sha256": "sha256:e068322bc9a360d115e76a3c17d3dfc70bf447830d84a57fa33140f3d017f6c8",
+    "state_sha256": "sha256:28af9f3fede807d133db9d335da7a43b9498d06323b6acd60549cb297f3bc408",
+    "replay_verified": true
+  }
+}

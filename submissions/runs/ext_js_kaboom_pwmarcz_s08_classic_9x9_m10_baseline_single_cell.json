@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_kaboom_pwmarcz",
+  "commit_sha": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+  "level_id": "s08_classic_9x9_m10",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    "R(4,4)",
+    "R(0,0)"
+  ],
+  "final_score": 1,
+  "frames_or_moves": 2,
+  "metric_label": "Safe cells revealed before win or mine hit",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:9703a73b2dd0a1a7d903debc0a87c2adcad57042c62c3ed2e47b5905b71bdb38",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T01:49:53.504Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/pwmarcz/kaboom (MIT, commit 2c5cc170ae7a). scenario=s08_classic_9x9_m10 (9x9, 10 mines), agent=baseline_single_cell, state=DEAD, revealed=1/71, moves=2, safe_deductions=0, guesses=1.",
+  "extra": {
+    "upstream_repo": "pwmarcz/kaboom",
+    "upstream_url": "https://github.com/pwmarcz/kaboom",
+    "license": "MIT",
+    "category": "beginner",
+    "scenario_name": "Classic 9x9 Beginner (10 mines)",
+    "width": 9,
+    "height": 9,
+    "num_mines": 10,
+    "agent_tier": "baseline",
+    "state": "DEAD",
+    "solved": false,
+    "revealed_safe_cells": 1,
+    "total_safe_cells": 71,
+    "moves": 2,
+    "safe_deductions": 0,
+    "guesses": 1,
+    "death_coord": [
+      0,
+      0
+    ],
+    "elapsed_ms": 42.93,
+    "actions_sha256": "sha256:368b69a0d68396d84a6c20ef5821ae4fb770894d88c040409aa1972e8d837de9",
+    "state_sha256": "sha256:a0de1499e5d6409cef7049fdad209ea4128cf0bef87935aee03b2273ce9f0a20",
+    "replay_verified": true
+  }
+}

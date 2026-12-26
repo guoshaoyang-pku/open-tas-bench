@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_minesweeper_cash",
+  "commit_sha": "804d49abecf5f9797b65344578fa9087fcaecc76",
+  "level_id": "rect_12x8_m16_s707_tas",
+  "rng_seed": 707,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "x": 6,
+      "y": 4
+    },
+    {
+      "x": 0,
+      "y": 0
+    },
+    {
+      "x": 0,
+      "y": 4
+    },
+    {
+      "x": 1,
+      "y": 5
+    },
+    {
+      "x": 5,
+      "y": 5
+    },
+    {
+      "x": 7,
+      "y": 2
+    },
+    {
+      "x": 6,
+      "y": 5
+    },
+    {
+      "x": 5,
+      "y": 6
+    },
+    {
+      "x": 2,
+      "y": 6
+    },
+    {
+      "x": 6,
+      "y": 6
+    },
+    {
+      "x": 0,
+      "y": 6
+    },
+    {
+      "x": 3,
+      "y": 6
+    },
+    {
+      "x": 7,
+      "y": 4
+    },
+    {
+      "x": 7,
+      "y": 1
+    },
+    {
+      "x": 7,
+      "y": 5
+    },
+    {
+      "x": 7,
+      "y": 6
+    },
+    {
+      "x": 8,
+      "y": 0
+    },
+    {
+      "x": 8,
+      "y": 1
+    },
+    {
+      "x": 8,
+      "y": 2
+    },
+    {
+      "x": 8,
+      "y": 3
+    },
+    {
+      "x": 9,
+      "y": 0
+    },
+    {
+      "x": 9,
+      "y": 1
+    },
+    {
+      "x": 9,
+      "y": 2
+    },
+    {
+      "x": 9,
+      "y": 3
+    },
+    {
+      "x": 10,
+      "y": 2
+    },
+    {
+      "x": 10,
+      "y": 3
+    },
+    {
+      "x": 8,
+      "y": 5
+    },
+    {
+      "x": 9,
+      "y": 7
+    },
+    {
+      "x": 5,
+      "y": 7
+    },
+    {
+      "x": 11,
+      "y": 1
+    },
+    {
+      "x": 11,
+      "y": 0
+    },
+    {
+      "x": 11,
+      "y": 7
+    },
+    {
+      "x": 1,
+      "y": 7
+    }
+  ],
+  "final_score": 76,
+  "frames_or_moves": 33,
+  "metric_label": "safe_cells_revealed (clear_bonus=+1000, +1_per_safe_cell)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c72c6ba73a7116fce7f3757fa810d64abcc618bb3ea7b38e0b651d08dca89545",
+  "agent_id": "tas_subset_csp_prob_solver",
+  "verified_at": "2026-12-26T01:49:38.567476Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "rect_12x8_m16_s707 (12x8, 16 mines, rectangular) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "cash/minesweeper",
+    "upstream_commit": "804d49abecf5f9797b65344578fa9087fcaecc76",
+    "license": "MIT",
+    "difficulty_tier": "rectangular",
+    "policy": "tas",
+    "width": 12,
+    "height": 8,
+    "num_mines": 16,
+    "safe_total": 80,
+    "safe_revealed": 76,
+    "solved": false,
+    "flags_placed": 13,
+    "termination_reason": "mine_hit",
+    "move_stats": {
+      "csp_prob_guess": 1,
+      "interior_prob_guess": 1,
+      "opening": 1,
+      "single_cell_safe": 11,
+      "subset_safe": 19
+    },
+    "actions_sha256": "sha256:460c7eb5998bdecab2f52a645fc1d9ab86d28d1ef3846d21fbbb54bef36b9dcc",
+    "state_sha256": "sha256:b3084687dd4d737251f95eee9f3541d10d5984c6230e33cd906136e3b725de50",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "0000001#12#2",
+      "0000001112#2",
+      "000000111111",
+      "1110112#2100",
+      "2#101#22#100",
+      "#32122122200",
+      "3#22#213#311",
+      "#*###2###3#1"
+    ],
+    "run1_elapsed_ms": 5.1,
+    "run2_elapsed_ms": 5.065,
+    "double_run_elapsed_ms": 10.165,
+    "host": "VM-16-14-ubuntu"
+  }
+}
