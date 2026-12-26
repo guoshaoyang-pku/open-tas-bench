@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "endgame_horse_rook_attack",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "8h3c",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": "P"
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "3b3c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": "+B"
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "5g5f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "B*3g",
+      "drop": true,
+      "promote": false,
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "5h4h",
+      "drop": false,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "3g4h+",
+      "drop": false,
+      "promote": true,
+      "piece": "B",
+      "capture": "R"
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "5i4h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": "+B"
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "R*6h",
+      "drop": true,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "4h3g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "6h6g+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "3g2f",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "6g5f",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "P"
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "2f1e",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "3c2d",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    }
+  ],
+  "final_score": -186,
+  "frames_or_moves": 14,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:724382ed3fe58d94e3eb0c9e8fed01e9af63c8380726727ada88a59935b85546",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=endgame_horse_rook_attack (endgame), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=loss (checkmate), plies=14, mat_diff=-2120, nodes=399, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Endgame Horse & Rook vs Camp",
+    "initial_sfen": "6nkl/5gg2/5sppp/6p2/9/9/4P4/1+B2R4/4K4 b GL 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "loss",
+    "end_reason": "checkmate",
+    "solved": false,
+    "plies": 14,
+    "max_plies": 20,
+    "final_sfen": "6nkl/5gg2/5sppp/6p2/9/9/4P4/1+B2R4/4K4 b GL 1 moves 8h3c 3b3c 5g5f B*3g 5h4h 3g4h+ 5i4h R*6h 4h3g 6h6g+ 3g2f 6g5f 2f1e 3c2d",
+    "final_material_diff": -2120,
+    "search_nodes": 399,
+    "tt_hits": 0,
+    "elapsed_ms": 5.79,
+    "actions_sha256": "sha256:98a9d27ebf13834fa95cd0418cf47c8bdcec3a8163da10004dacde083e01b8b2",
+    "state_sha256": "sha256:e2bb7ca921a105c6110ebcdb61be52cca0cce70d99e8d5fe90143e5569ef9776",
+    "replay_verified": true
+  }
+}

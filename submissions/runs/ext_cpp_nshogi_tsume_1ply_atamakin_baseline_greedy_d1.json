@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "tsume_1ply_atamakin",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "G*5b",
+      "drop": true,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    }
+  ],
+  "final_score": 199,
+  "frames_or_moves": 1,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:589d0dd2be8ad6545c9f644c706a3201afbcb9ac793783dd5b62336b95a6e31f",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=tsume_1ply_atamakin (tsume), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=win (checkmate), plies=1, mat_diff=1200, nodes=89, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "tsume",
+    "scenario_name": "1-Ply Head Gold Mate (Atamakin)",
+    "initial_sfen": "4k4/9/4G4/9/9/9/9/9/4K4 b G 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "checkmate",
+    "solved": true,
+    "plies": 1,
+    "max_plies": 12,
+    "final_sfen": "4k4/9/4G4/9/9/9/9/9/4K4 b G 1 moves G*5b",
+    "final_material_diff": 1200,
+    "search_nodes": 89,
+    "tt_hits": 0,
+    "elapsed_ms": 0.07,
+    "actions_sha256": "sha256:8e16ee969316d93e8d091cd996a5ad682663291b9811cd62617e8bbb2b604fc0",
+    "state_sha256": "sha256:ad90217e7f38a1a56cb097aaae54f4947b5c29a0d2de021826f86cc7eb837840",
+    "replay_verified": true
+  }
+}

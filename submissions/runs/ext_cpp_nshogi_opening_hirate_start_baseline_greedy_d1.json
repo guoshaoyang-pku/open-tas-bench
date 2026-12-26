@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "opening_hirate_start",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "1g1f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "5c5d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "1f1e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "5d5e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "1e1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "1c1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": "P"
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "1i1d",
+      "drop": false,
+      "promote": false,
+      "piece": "L",
+      "capture": "P"
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "1a1d",
+      "drop": false,
+      "promote": false,
+      "piece": "L",
+      "capture": "L"
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "2g2f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "1d1i+",
+      "drop": false,
+      "promote": true,
+      "piece": "L",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "2f2e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "P*1f",
+      "drop": true,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "2e2d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "2c2d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": "P"
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "2h2d",
+      "drop": false,
+      "promote": false,
+      "piece": "R",
+      "capture": "P"
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "P*2c",
+      "drop": true,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "2d2c+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": "P"
+    },
+    {
+      "ply": 18,
+      "side": "white",
+      "usi": "L*5h",
+      "drop": true,
+      "promote": false,
+      "piece": "L",
+      "capture": null
+    },
+    {
+      "ply": 19,
+      "side": "black",
+      "usi": "4i5h",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": "L"
+    },
+    {
+      "ply": 20,
+      "side": "white",
+      "usi": "2b1a",
+      "drop": false,
+      "promote": false,
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 21,
+      "side": "black",
+      "usi": "2c2a",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "N"
+    },
+    {
+      "ply": 22,
+      "side": "white",
+      "usi": "1i2i",
+      "drop": false,
+      "promote": false,
+      "piece": "+L",
+      "capture": "N"
+    },
+    {
+      "ply": 23,
+      "side": "black",
+      "usi": "2a1a",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "B"
+    },
+    {
+      "ply": 24,
+      "side": "white",
+      "usi": "2i3i",
+      "drop": false,
+      "promote": false,
+      "piece": "+L",
+      "capture": "S"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 24,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:7ad230992f3a4209c0bfd4cea988d1cf5131864a28f0e7156bdaad83307e6c5d",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=opening_hirate_start (opening), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (max_plies), plies=24, mat_diff=945, nodes=555, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "opening",
+    "scenario_name": "Standard Hirate Opening",
+    "initial_sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "max_plies",
+    "solved": false,
+    "plies": 24,
+    "max_plies": 24,
+    "final_sfen": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1 moves 1g1f 5c5d 1f1e 5d5e 1e1d 1c1d 1i1d 1a1d 2g2f 1d1i+ 2f2e P*1f 2e2d 2c2d 2h2d P*2c 2d2c+ L*5h 4i5h 2b1a 2c2a 1i2i 2a1a 2i3i",
+    "final_material_diff": 945,
+    "search_nodes": 555,
+    "tt_hits": 0,
+    "elapsed_ms": 3.22,
+    "actions_sha256": "sha256:97dd236c6aeb50e44215bd2ab95c0450b259a86be988e89267e76bc69ed54123",
+    "state_sha256": "sha256:6cfd56f16482b482a9175c07cc6bb141d23ef59c6f5e50653198e4990d0712a1",
+    "replay_verified": true
+  }
+}

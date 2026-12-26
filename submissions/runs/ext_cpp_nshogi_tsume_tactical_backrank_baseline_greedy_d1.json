@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "tsume_tactical_backrank",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "5c4b+",
+      "drop": false,
+      "promote": true,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "5a4b",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": "+S"
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "5h1h",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "S*3i",
+      "drop": true,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "1h1a",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "3i4h",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "5i4h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": "S"
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "4a3b",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "1a6a",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "G"
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "4b3c",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "4h3g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "3c2d",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "3g2f",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "3b2c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "2f1f",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "2c1d",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "1f1g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 18,
+      "side": "white",
+      "usi": "1d1e",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 18,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:6f0a568c353aa7a43da428d6f9e452250d904877829c902c90b7a8964a978613",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=tsume_tactical_backrank (tsume), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (max_plies), plies=18, mat_diff=2625, nodes=1191, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "tsume",
+    "scenario_name": "Tactical Back-Rank Dragon & Silver",
+    "initial_sfen": "3gkg3/9/4S4/9/9/9/9/4+R4/4K4 b G 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "max_plies",
+    "solved": false,
+    "plies": 18,
+    "max_plies": 18,
+    "final_sfen": "3gkg3/9/4S4/9/9/9/9/4+R4/4K4 b G 1 moves 5c4b+ 5a4b 5h1h S*3i 1h1a 3i4h 5i4h 4a3b 1a6a 4b3c 4h3g 3c2d 3g2f 3b2c 2f1f 2c1d 1f1g 1d1e",
+    "final_material_diff": 2625,
+    "search_nodes": 1191,
+    "tt_hits": 0,
+    "elapsed_ms": 2.5,
+    "actions_sha256": "sha256:3c3b015ae118d082117688a24e4bbb672fa05ae89acd40d7b74e66ef8a2a14fa",
+    "state_sha256": "sha256:0904e549c7d35893d3ce7b6f68fbf5eba3567ed7e33c57057a715ff7f08b4ecf",
+    "replay_verified": true
+  }
+}

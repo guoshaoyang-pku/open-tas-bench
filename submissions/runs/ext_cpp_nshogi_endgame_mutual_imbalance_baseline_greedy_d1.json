@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "endgame_mutual_imbalance",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "2c5c+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": "P"
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "5b5c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": "+R"
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "5g5f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "R*8i",
+      "drop": true,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "6i6h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "8i8h+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "6h5g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "7g7h+",
+      "drop": false,
+      "promote": true,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "5f5e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "8h7g",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "5g4f",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "7g6f",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "4f3e",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "6f5e",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "P"
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "3e2d",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "P*2e",
+      "drop": true,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "2d1c",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 18,
+      "side": "white",
+      "usi": "6a5b",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 19,
+      "side": "black",
+      "usi": "1c1b",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 20,
+      "side": "white",
+      "usi": "5e4f",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 20,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:b27e9f298acccfaf44f6a4a06ef8171a84d5480413627d67d7dd675f57a73359",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=endgame_mutual_imbalance (endgame), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (max_plies), plies=20, mat_diff=-2330, nodes=705, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Mutual Attack Exposed Kings",
+    "initial_sfen": "3sk4/4g4/4p2R1/9/9/9/2p1P4/4G4/3KS4 b rG 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "max_plies",
+    "solved": false,
+    "plies": 20,
+    "max_plies": 20,
+    "final_sfen": "3sk4/4g4/4p2R1/9/9/9/2p1P4/4G4/3KS4 b Gr 1 moves 2c5c+ 5b5c 5g5f R*8i 6i6h 8i8h+ 6h5g 7g7h+ 5f5e 8h7g 5g4f 7g6f 4f3e 6f5e 3e2d P*2e 2d1c 6a5b 1c1b 5e4f",
+    "final_material_diff": -2330,
+    "search_nodes": 705,
+    "tt_hits": 0,
+    "elapsed_ms": 9.87,
+    "actions_sha256": "sha256:0b5bf707ef3296b9682aa514ad66ce9f92dd7f6f7c62a6b9e3b54b9ac346a9d9",
+    "state_sha256": "sha256:6e2f1028a36ae0c70e1a90e5056c62a955fb519e6eeb6b99be47932b95ef0e65",
+    "replay_verified": true
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "opening_bishop_exchange",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "8h3c+",
+      "drop": false,
+      "promote": true,
+      "piece": "B",
+      "capture": "P"
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "2b3c",
+      "drop": false,
+      "promote": false,
+      "piece": "B",
+      "capture": "+B"
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "1g1f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "3c9i+",
+      "drop": false,
+      "promote": true,
+      "piece": "B",
+      "capture": "L"
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "1f1e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "9i8i",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": "N"
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "1e1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": "P"
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "B*7g",
+      "drop": true,
+      "promote": false,
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "2h6h",
+      "drop": false,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "7g6h+",
+      "drop": false,
+      "promote": true,
+      "piece": "B",
+      "capture": "R"
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "5i6h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": "+B"
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "R*9h",
+      "drop": true,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "6h5i",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "9h9g+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": "P"
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "1d1c+",
+      "drop": false,
+      "promote": true,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "9g8g",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "P"
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "1c2c",
+      "drop": false,
+      "promote": false,
+      "piece": "+P",
+      "capture": "P"
+    },
+    {
+      "ply": 18,
+      "side": "white",
+      "usi": "1a1i+",
+      "drop": false,
+      "promote": true,
+      "piece": "L",
+      "capture": "L"
+    },
+    {
+      "ply": 19,
+      "side": "black",
+      "usi": "2c1b",
+      "drop": false,
+      "promote": false,
+      "piece": "+P",
+      "capture": null
+    },
+    {
+      "ply": 20,
+      "side": "white",
+      "usi": "8b1b",
+      "drop": false,
+      "promote": false,
+      "piece": "R",
+      "capture": "+P"
+    },
+    {
+      "ply": 21,
+      "side": "black",
+      "usi": "2f2e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 22,
+      "side": "white",
+      "usi": "1i2i",
+      "drop": false,
+      "promote": false,
+      "piece": "+L",
+      "capture": "N"
+    },
+    {
+      "ply": 23,
+      "side": "black",
+      "usi": "2e2d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 24,
+      "side": "white",
+      "usi": "2i3i",
+      "drop": false,
+      "promote": false,
+      "piece": "+L",
+      "capture": "S"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 24,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:78ad2277ab232bad43db451814c14d12487034df9d559e4d1815b83cea1c6a9f",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=opening_bishop_exchange (opening), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (max_plies), plies=24, mat_diff=-7070, nodes=616, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "opening",
+    "scenario_name": "Bishop Exchange Tension",
+    "initial_sfen": "lnsgkgsnl/1r5b1/p1pppppp1/1p6p/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL b - 5",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "max_plies",
+    "solved": false,
+    "plies": 24,
+    "max_plies": 24,
+    "final_sfen": "lnsgkgsnl/1r5b1/p1pppppp1/1p6p/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL b - 5 moves 8h3c+ 2b3c 1g1f 3c9i+ 1f1e 9i8i 1e1d B*7g 2h6h 7g6h+ 5i6h R*9h 6h5i 9h9g+ 1d1c+ 9g8g 1c2c 1a1i+ 2c1b 8b1b 2f2e 1i2i 2e2d 2i3i",
+    "final_material_diff": -7070,
+    "search_nodes": 616,
+    "tt_hits": 0,
+    "elapsed_ms": 7.24,
+    "actions_sha256": "sha256:42e10f7ce2b358cec0775af91a298e39de4e1c058e6819ef7717fa366bcc3ff5",
+    "state_sha256": "sha256:ce90fa1d1e74e26fcfee6748588f789debfbaaf8b5d731b32641640705070d32",
+    "replay_verified": true
+  }
+}

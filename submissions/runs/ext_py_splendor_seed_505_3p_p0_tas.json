@@ -1,0 +1,1187 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_splendor",
+  "commit_sha": "0157ce7027880912219a688c665dd63632a1f42f",
+  "level_id": "seed_505_3p_p0_tas",
+  "rng_seed": 505,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "P0",
+      "role": "agent",
+      "type": "RESERVE_CARD",
+      "card_index": 12,
+      "source": "open",
+      "card_id": 98,
+      "card_points": 5,
+      "card_tier": 3,
+      "card_color": "E",
+      "move": "RESERVE_CARD:id98(T3,5vp,E)"
+    },
+    {
+      "ply": 2,
+      "player": "P1",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 11,
+      "source": "open",
+      "card_id": 94,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "D",
+      "move": "RESERVE_CARD:id94(T3,4vp,D)"
+    },
+    {
+      "ply": 3,
+      "player": "P2",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 11,
+      "source": "open",
+      "card_id": 99,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "R",
+      "move": "RESERVE_CARD:id99(T3,4vp,R)"
+    },
+    {
+      "ply": 4,
+      "player": "P0",
+      "role": "agent",
+      "type": "RESERVE_CARD",
+      "card_index": 14,
+      "source": "open",
+      "card_id": 87,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "E",
+      "move": "RESERVE_CARD:id87(T3,4vp,E)"
+    },
+    {
+      "ply": 5,
+      "player": "P1",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 14,
+      "source": "open",
+      "card_id": 82,
+      "card_points": 5,
+      "card_tier": 3,
+      "card_color": "D",
+      "move": "RESERVE_CARD:id82(T3,5vp,D)"
+    },
+    {
+      "ply": 6,
+      "player": "P2",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 12,
+      "source": "open",
+      "card_id": 90,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "E",
+      "move": "RESERVE_CARD:id90(T3,4vp,E)"
+    },
+    {
+      "ply": 7,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_TWO",
+      "tokens": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "move": "TAKE_TWO:DD"
+    },
+    {
+      "ply": 8,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RSO"
+    },
+    {
+      "ply": 9,
+      "player": "P2",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 13,
+      "source": "open",
+      "card_id": 88,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "O",
+      "move": "RESERVE_CARD:id88(T3,4vp,O)"
+    },
+    {
+      "ply": 10,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 38,
+      "card_points": 1,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id38(T1,1vp,R)"
+    },
+    {
+      "ply": 11,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 41,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id41(T1,0vp,R)"
+    },
+    {
+      "ply": 12,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RSO"
+    },
+    {
+      "ply": 13,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:REO"
+    },
+    {
+      "ply": 14,
+      "player": "P1",
+      "role": "opponent",
+      "type": "RESERVE_CARD",
+      "card_index": 13,
+      "source": "open",
+      "card_id": 85,
+      "card_points": 5,
+      "card_tier": 3,
+      "card_color": "O",
+      "move": "RESERVE_CARD:id85(T3,5vp,O)"
+    },
+    {
+      "ply": 15,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RSO"
+    },
+    {
+      "ply": 16,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RSO"
+    },
+    {
+      "ply": 17,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESD"
+    },
+    {
+      "ply": 18,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESD"
+    },
+    {
+      "ply": 19,
+      "player": "P0",
+      "role": "agent",
+      "type": "RESERVE_CARD",
+      "card_index": 13,
+      "source": "open",
+      "card_id": 86,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "S",
+      "move": "RESERVE_CARD:id86(T3,4vp,S)"
+    },
+    {
+      "ply": 20,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:ED"
+    },
+    {
+      "ply": 21,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 25,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id25(T1,0vp,D)"
+    },
+    {
+      "ply": 22,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:EDO"
+    },
+    {
+      "ply": 23,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 34,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id34(T1,0vp,S)"
+    },
+    {
+      "ply": 24,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESO"
+    },
+    {
+      "ply": 25,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 43,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id43(T1,0vp,R)"
+    },
+    {
+      "ply": 26,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESO"
+    },
+    {
+      "ply": 27,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 30,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id30(T1,0vp,D)"
+    },
+    {
+      "ply": 28,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:RED"
+    },
+    {
+      "ply": 29,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 33,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id33(T1,0vp,O)"
+    },
+    {
+      "ply": 30,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESO"
+    },
+    {
+      "ply": 31,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 6,
+      "source": "open",
+      "card_id": 77,
+      "card_points": 3,
+      "card_tier": 2,
+      "card_color": "R",
+      "move": "BUY_CARD:id77(T2,3vp,R)"
+    },
+    {
+      "ply": 32,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:RSD"
+    },
+    {
+      "ply": 33,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 21,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id21(T1,0vp,R)"
+    },
+    {
+      "ply": 34,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:REO"
+    },
+    {
+      "ply": 35,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RDO"
+    },
+    {
+      "ply": 36,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:DO"
+    },
+    {
+      "ply": 37,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 48,
+      "card_points": 1,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id48(T1,1vp,S)"
+    },
+    {
+      "ply": 38,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 47,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id47(T1,0vp,S)"
+    },
+    {
+      "ply": 39,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 31,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id31(T1,0vp,D)"
+    },
+    {
+      "ply": 40,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:RDO"
+    },
+    {
+      "ply": 41,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 13,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id13(T1,0vp,E)"
+    },
+    {
+      "ply": 42,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 42,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id42(T1,0vp,R)"
+    },
+    {
+      "ply": 43,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 49,
+      "card_points": 1,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id49(T1,1vp,D)"
+    },
+    {
+      "ply": 44,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 29,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id29(T1,0vp,S)"
+    },
+    {
+      "ply": 45,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:RES"
+    },
+    {
+      "ply": 46,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:RED"
+    },
+    {
+      "ply": 47,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 44,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id44(T1,0vp,O)"
+    },
+    {
+      "ply": 48,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:EDO"
+    },
+    {
+      "ply": 49,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 6,
+      "source": "open",
+      "card_id": 80,
+      "card_points": 2,
+      "card_tier": 2,
+      "card_color": "D",
+      "move": "BUY_CARD:id80(T2,2vp,D)"
+    },
+    {
+      "ply": 50,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:REO"
+    },
+    {
+      "ply": 51,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 28,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id28(T1,0vp,S)"
+    },
+    {
+      "ply": 52,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:REO"
+    },
+    {
+      "ply": 53,
+      "player": "P1",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:E"
+    },
+    {
+      "ply": 54,
+      "player": "P2",
+      "role": "opponent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "move": "TAKE_THREE_UNIQUE:E"
+    },
+    {
+      "ply": 55,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 12,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id12(T1,0vp,R)"
+    },
+    {
+      "ply": 56,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 6,
+      "source": "open",
+      "card_id": 68,
+      "card_points": 1,
+      "card_tier": 2,
+      "card_color": "D",
+      "move": "BUY_CARD:id68(T2,1vp,D)"
+    },
+    {
+      "ply": 57,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 39,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id39(T1,0vp,E)"
+    },
+    {
+      "ply": 58,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:ESO"
+    },
+    {
+      "ply": 59,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 23,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id23(T1,0vp,E)"
+    },
+    {
+      "ply": 60,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 24,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id24(T1,0vp,E)"
+    },
+    {
+      "ply": 61,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 35,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id35(T1,0vp,E)"
+    },
+    {
+      "ply": 62,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 50,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id50(T1,0vp,D)"
+    },
+    {
+      "ply": 63,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 46,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id46(T1,0vp,S)"
+    },
+    {
+      "ply": 64,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 15,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id15(T1,0vp,O)"
+    },
+    {
+      "ply": 65,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 19,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id19(T1,0vp,O)"
+    },
+    {
+      "ply": 66,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 16,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id16(T1,0vp,S)"
+    },
+    {
+      "ply": 67,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 11,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id11(T1,0vp,R)"
+    },
+    {
+      "ply": 68,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 20,
+      "card_points": 1,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id20(T1,1vp,O)"
+    },
+    {
+      "ply": 69,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 18,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id18(T1,0vp,O)"
+    },
+    {
+      "ply": 70,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_TWO",
+      "tokens": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "move": "TAKE_TWO:EE"
+    },
+    {
+      "ply": 71,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 4,
+      "source": "open",
+      "card_id": 22,
+      "card_points": 1,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id22(T1,1vp,E)"
+    },
+    {
+      "ply": 72,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 40,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id40(T1,0vp,E)"
+    },
+    {
+      "ply": 73,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 26,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id26(T1,0vp,D)"
+    },
+    {
+      "ply": 74,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 27,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "S",
+      "move": "BUY_CARD:id27(T1,0vp,S)"
+    },
+    {
+      "ply": 75,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 36,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "E",
+      "move": "BUY_CARD:id36(T1,0vp,E)"
+    },
+    {
+      "ply": 76,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 12,
+      "source": "open",
+      "card_id": 95,
+      "card_points": 3,
+      "card_tier": 3,
+      "card_color": "D",
+      "move": "BUY_CARD:id95(T3,3vp,D)"
+    },
+    {
+      "ply": 77,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 3,
+      "source": "open",
+      "card_id": 17,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id17(T1,0vp,D)"
+    },
+    {
+      "ply": 78,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 2,
+      "source": "open",
+      "card_id": 37,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "R",
+      "move": "BUY_CARD:id37(T1,0vp,R)"
+    },
+    {
+      "ply": 79,
+      "player": "P0",
+      "role": "agent",
+      "type": "TAKE_THREE_UNIQUE",
+      "tokens": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "move": "TAKE_THREE_UNIQUE:EDO"
+    },
+    {
+      "ply": 80,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 4,
+      "source": "open",
+      "card_id": 32,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "D",
+      "move": "BUY_CARD:id32(T1,0vp,D)"
+    },
+    {
+      "ply": 81,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 1,
+      "source": "open",
+      "card_id": 45,
+      "card_points": 0,
+      "card_tier": 1,
+      "card_color": "O",
+      "move": "BUY_CARD:id45(T1,0vp,O)"
+    },
+    {
+      "ply": 82,
+      "player": "P0",
+      "role": "agent",
+      "type": "BUY_CARD",
+      "card_index": 17,
+      "source": "reserved",
+      "card_id": 86,
+      "card_points": 4,
+      "card_tier": 3,
+      "card_color": "S",
+      "move": "BUY_CARD:id86(T3,4vp,S)"
+    },
+    {
+      "ply": 83,
+      "player": "P1",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 9,
+      "source": "open",
+      "card_id": 65,
+      "card_points": 2,
+      "card_tier": 2,
+      "card_color": "R",
+      "move": "BUY_CARD:id65(T2,2vp,R)"
+    },
+    {
+      "ply": 84,
+      "player": "P2",
+      "role": "opponent",
+      "type": "BUY_CARD",
+      "card_index": 8,
+      "source": "open",
+      "card_id": 72,
+      "card_points": 1,
+      "card_tier": 2,
+      "card_color": "O",
+      "move": "BUY_CARD:id72(T2,1vp,O)"
+    }
+  ],
+  "final_score": 277,
+  "frames_or_moves": 84,
+  "metric_label": "win_margin_score (win: 200+15*vp_margin-rounds, draw: 15*vp_margin, loss: -200+15*vp_margin+rounds)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:04cf084c11871c56d00d9bb27847da9a8a01fb2a3fe6dca8fd6a0bbe77277fa9",
+  "agent_id": "tas_lookahead_beam",
+  "verified_at": "2026-12-26T00:20:25.833731Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "Standard 3P Seed 505 (Agent=P0 vs 2 Opps) | policy=tas | opp=opp_fixed_balanced | outcome=win | vps=P0:15(13c)/P1:8(17c)/P2:7(16c) | margin=7 | plies=84 (28r) | score=277 | verified step-by-step against unmodified upstream game_model.game.Game.",
+  "extra": {
+    "upstream_repo": "dsmiller95/SplendorSimulator",
+    "upstream_url": "https://github.com/dsmiller95/SplendorSimulator",
+    "license": "MIT",
+    "scenario_id": "seed_505_3p_p0",
+    "scenario_name": "Standard 3P Seed 505 (Agent=P0 vs 2 Opps)",
+    "scenario_kind": "multiplayer",
+    "difficulty_tier": "hard",
+    "player_count": 3,
+    "agent_seat": 0,
+    "warmup_plies": 0,
+    "policy": "tas",
+    "opponent": "opp_fixed_balanced",
+    "outcome": "win",
+    "winner": "P0",
+    "is_draw": false,
+    "solved": true,
+    "is_cleared": true,
+    "plies": 84,
+    "rounds": 28,
+    "max_plies": 150,
+    "agent_moves": 28,
+    "final_vps": {
+      "P0": 15,
+      "P1": 8,
+      "P2": 7
+    },
+    "final_cards_bought": {
+      "P0": 13,
+      "P1": 17,
+      "P2": 16
+    },
+    "final_nobles": {
+      "P0": 0,
+      "P1": 1,
+      "P2": 2
+    },
+    "vp_margin": 7,
+    "search_nodes": 15045,
+    "max_depth_reached": 3,
+    "elapsed_ms": 3616.99,
+    "start_state_hash": "sha256:22a993d541d22fdf33db01082191335a27bce8636e39f63fe9b3f823bc016e8c",
+    "actions_sha256": "sha256:1abea8139381be22241ded9a96dc8a958360addc4dde2824f89d552dc90c34d1",
+    "state_sha256": "sha256:31ea1272be5777cd1ddd56618008e36fbdef5b4ff540c2c4b93e0efcb8063eeb"
+  }
+}

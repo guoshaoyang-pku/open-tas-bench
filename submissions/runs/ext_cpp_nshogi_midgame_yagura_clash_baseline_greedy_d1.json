@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "midgame_yagura_clash",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "1g1f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "3c5e",
+      "drop": false,
+      "promote": false,
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "1f1e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "5e4f",
+      "drop": false,
+      "promote": false,
+      "piece": "B",
+      "capture": "P"
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "1e1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": "P"
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "4f3g+",
+      "drop": false,
+      "promote": true,
+      "piece": "B",
+      "capture": "N"
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "2h4h",
+      "drop": false,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "3g1i",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": "L"
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "4h4c+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": "P"
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "5b4c",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": "+R"
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "1d1c+",
+      "drop": false,
+      "promote": true,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "2b1c",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": "+P"
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "2e2d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "1c2d",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": "P"
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "3f3e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "2d3e",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": "P"
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "4i3h",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 18,
+      "side": "white",
+      "usi": "1a1h+",
+      "drop": false,
+      "promote": true,
+      "piece": "L",
+      "capture": null
+    },
+    {
+      "ply": 19,
+      "side": "black",
+      "usi": "3h2g",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 20,
+      "side": "white",
+      "usi": "R*3i",
+      "drop": true,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 21,
+      "side": "black",
+      "usi": "5h4i",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 22,
+      "side": "white",
+      "usi": "3i2i+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 23,
+      "side": "black",
+      "usi": "2g1f",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 24,
+      "side": "white",
+      "usi": "1i3g",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 24,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:cd671887bf4f45af0d74f5e3c3bced31271971dd4074c12c1a1d0fc107a091fa",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=midgame_yagura_clash (midgame), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (max_plies), plies=24, mat_diff=-5295, nodes=419, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "midgame",
+    "scenario_name": "Yagura Midgame Clash",
+    "initial_sfen": "lnsg1g1nl/1r2k2s1/p2pppbp1/2p3p1p/7P1/2PP1PP2/PPB1P1N1P/2G1S2R1/LN2KG2L b Pp 25",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "max_plies",
+    "solved": false,
+    "plies": 24,
+    "max_plies": 24,
+    "final_sfen": "lnsg1g1nl/1r2k2s1/p2pppbp1/2p3p1p/7P1/2PP1PP2/PPB1P1N1P/2G1S2R1/LN2KG2L b Pp 25 moves 1g1f 3c5e 1f1e 5e4f 1e1d 4f3g+ 2h4h 3g1i 4h4c+ 5b4c 1d1c+ 2b1c 2e2d 1c2d 3f3e 2d3e 4i3h 1a1h+ 3h2g R*3i 5h4i 3i2i+ 2g1f 1i3g",
+    "final_material_diff": -5295,
+    "search_nodes": 419,
+    "tt_hits": 0,
+    "elapsed_ms": 4.48,
+    "actions_sha256": "sha256:06ae1b9010484ed50bd4ca76f9330256d5b5f40767cd8f322b0b0a383c21352a",
+    "state_sha256": "sha256:755e1e70a62c1a5a770f4a1d48e63be609204cf38e73a110e7468bf3b067bcc2",
+    "replay_verified": true
+  }
+}

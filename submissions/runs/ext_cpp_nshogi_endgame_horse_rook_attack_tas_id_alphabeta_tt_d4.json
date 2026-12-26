@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "endgame_horse_rook_attack",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "L*4e",
+      "drop": true,
+      "promote": false,
+      "piece": "L",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "4c4d",
+      "drop": false,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "4e4d",
+      "drop": false,
+      "promote": false,
+      "piece": "L",
+      "capture": "S"
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "4b5c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "8h8g",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "5c4d",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": "L"
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "S*4a",
+      "drop": true,
+      "promote": false,
+      "piece": "S",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "3b4c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "G*3b",
+      "drop": true,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "2a1b",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "8g4c",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": "G"
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "1c1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "black",
+      "usi": "4c3c",
+      "drop": false,
+      "promote": false,
+      "piece": "+B",
+      "capture": "P"
+    },
+    {
+      "ply": 14,
+      "side": "white",
+      "usi": "1b1c",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 15,
+      "side": "black",
+      "usi": "G*2d",
+      "drop": true,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 16,
+      "side": "white",
+      "usi": "1c1b",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 17,
+      "side": "black",
+      "usi": "3b2b",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    }
+  ],
+  "final_score": 183,
+  "frames_or_moves": 17,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:1ead0a3f11a48bbf6068fc249e31563428e1c127fe4a21fb256c18590ddbc959",
+  "agent_id": "tas_id_alphabeta_tt_d4",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=endgame_horse_rook_attack (endgame), agent=tas_id_alphabeta_tt_d4, opp=opp_alphabeta_d2, outcome=win (checkmate), plies=17, mat_diff=2075, nodes=496582, tt_hits=15709.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Endgame Horse & Rook vs Camp",
+    "initial_sfen": "6nkl/5gg2/5sppp/6p2/9/9/4P4/1+B2R4/4K4 b GL 1",
+    "agent_tier": "tas",
+    "search_depth": 4,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "checkmate",
+    "solved": true,
+    "plies": 17,
+    "max_plies": 20,
+    "final_sfen": "6nkl/5gg2/5sppp/6p2/9/9/4P4/1+B2R4/4K4 b GL 1 moves L*4e 4c4d 4e4d 4b5c 8h8g 5c4d S*4a 3b4c G*3b 2a1b 8g4c 1c1d 4c3c 1b1c G*2d 1c1b 3b2b",
+    "final_material_diff": 2075,
+    "search_nodes": 496582,
+    "tt_hits": 15709,
+    "elapsed_ms": 185.36,
+    "actions_sha256": "sha256:21ec9233a9911c0754d79859a87283a2ca8b8552393ff7d52b97bb9b0c4bd2bd",
+    "state_sha256": "sha256:d6a3c54207f132927b6ec4202e396c20c7dcbec8119c7ed0bd2a1c0ef49030a3",
+    "replay_verified": true
+  }
+}

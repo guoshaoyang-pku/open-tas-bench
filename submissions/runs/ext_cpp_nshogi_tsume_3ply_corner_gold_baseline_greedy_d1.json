@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "tsume_3ply_corner_gold",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "5i4h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "1c1d",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "4h3g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "1d1e",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "3g2f",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "2b3c",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "2f1g",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "white",
+      "usi": "1e1f",
+      "drop": false,
+      "promote": false,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "black",
+      "usi": "1g1h",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "white",
+      "usi": "1f1g+",
+      "drop": false,
+      "promote": true,
+      "piece": "P",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "black",
+      "usi": "1h1i",
+      "drop": false,
+      "promote": false,
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "white",
+      "usi": "1g1h",
+      "drop": false,
+      "promote": false,
+      "piece": "+P",
+      "capture": null
+    }
+  ],
+  "final_score": -188,
+  "frames_or_moves": 12,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:71ee20297a704e915f2708835dfeb9bc1af4305c7187ceac5ba9fe574030c4ea",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=tsume_3ply_corner_gold (tsume), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=loss (checkmate), plies=12, mat_diff=-290, nodes=625, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "tsume",
+    "scenario_name": "3-Ply Corner King Gold/Rook Net",
+    "initial_sfen": "6nkl/7g1/7pp/9/9/9/9/9/4K4 b RG 1",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "loss",
+    "end_reason": "checkmate",
+    "solved": false,
+    "plies": 12,
+    "max_plies": 16,
+    "final_sfen": "6nkl/7g1/7pp/9/9/9/9/9/4K4 b RG 1 moves 5i4h 1c1d 4h3g 1d1e 3g2f 2b3c 2f1g 1e1f 1g1h 1f1g+ 1h1i 1g1h",
+    "final_material_diff": -290,
+    "search_nodes": 625,
+    "tt_hits": 0,
+    "elapsed_ms": 1.69,
+    "actions_sha256": "sha256:cfb5a440fa12b920c1c8084159be9c57949d8a0118ef29b1a77c11509b60c30c",
+    "state_sha256": "sha256:162ff9495b422bb7c6357683b3229925952db25c7e1f755a29ddab10579c5b30",
+    "replay_verified": true
+  }
+}

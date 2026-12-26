@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_nshogi",
+  "commit_sha": "8907f01f5c01c7cb31cf995dac4e829b17f0a584",
+  "level_id": "tsume_3ply_corner_gold",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "black",
+      "usi": "R*4b",
+      "drop": true,
+      "promote": false,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "white",
+      "usi": "2b3b",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "black",
+      "usi": "4b5b+",
+      "drop": false,
+      "promote": true,
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "white",
+      "usi": "3b4b",
+      "drop": false,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "black",
+      "usi": "5b4b",
+      "drop": false,
+      "promote": false,
+      "piece": "+R",
+      "capture": "G"
+    },
+    {
+      "ply": 6,
+      "side": "white",
+      "usi": "1a1b",
+      "drop": false,
+      "promote": false,
+      "piece": "L",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "black",
+      "usi": "G*2b",
+      "drop": true,
+      "promote": false,
+      "piece": "G",
+      "capture": null
+    }
+  ],
+  "final_score": 193,
+  "frames_or_moves": 7,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:a4d8db62ec97b10851597c0250b5a6b58d4e04fa4da2b80d8c44e006e3944859",
+  "agent_id": "tas_id_alphabeta_tt_d4",
+  "verified_at": "2026-12-26T00:20:40.614Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/nyashiki/nshogi (MIT, commit 8907f01f5c01). scenario=tsume_3ply_corner_gold (tsume), agent=tas_id_alphabeta_tt_d4, opp=opp_alphabeta_d2, outcome=win (checkmate), plies=7, mat_diff=1610, nodes=100341, tt_hits=7274.",
+  "extra": {
+    "upstream_repo": "nyashiki/nshogi",
+    "upstream_url": "https://github.com/nyashiki/nshogi",
+    "license": "MIT",
+    "category": "tsume",
+    "scenario_name": "3-Ply Corner King Gold/Rook Net",
+    "initial_sfen": "6nkl/7g1/7pp/9/9/9/9/9/4K4 b RG 1",
+    "agent_tier": "tas",
+    "search_depth": 4,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "checkmate",
+    "solved": true,
+    "plies": 7,
+    "max_plies": 16,
+    "final_sfen": "6nkl/7g1/7pp/9/9/9/9/9/4K4 b RG 1 moves R*4b 2b3b 4b5b+ 3b4b 5b4b 1a1b G*2b",
+    "final_material_diff": 1610,
+    "search_nodes": 100341,
+    "tt_hits": 7274,
+    "elapsed_ms": 22.97,
+    "actions_sha256": "sha256:f1079ae13562a55d0f76360b0a517df7762599a7d35feed92582fafa23c9a90e",
+    "state_sha256": "sha256:49424ae2a58e199e872bb17d33a25735142cda52c3ec65ab1ba3a1938b1f0bd9",
+    "replay_verified": true
+  }
+}

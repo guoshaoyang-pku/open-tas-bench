@@ -1,0 +1,470 @@
+{
+  "game_id": "ext_py_splendor",
+  "upstream_repo": "dsmiller95/SplendorSimulator",
+  "upstream_url": "https://github.com/dsmiller95/SplendorSimulator",
+  "upstream_commit": "0157ce7027880912219a688c665dd63632a1f42f",
+  "license": "MIT",
+  "scenario_count": 8,
+  "total_runs": 16,
+  "double_run_verified": "16/16",
+  "baseline_wins": 5,
+  "tas_wins": 7,
+  "baseline_avg_score": 60.62,
+  "tas_avg_score": 258.0,
+  "metric_label": "win_margin_score (win: 200+15*vp_margin-rounds, draw: 15*vp_margin, loss: -200+15*vp_margin+rounds)",
+  "generated_at": "2026-12-26T00:20:41.640694Z",
+  "results": [
+    {
+      "filename": "ext_py_splendor_seed_101_2p_p0_baseline.json",
+      "scenario_id": "seed_101_2p_p0",
+      "scenario_name": "Standard 2P Seed 101 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 324,
+      "vp_margin": 10,
+      "final_vps": {
+        "P0": 17,
+        "P1": 7
+      },
+      "final_cards_bought": {
+        "P0": 18,
+        "P1": 12
+      },
+      "plies": 52,
+      "rounds": 26,
+      "search_nodes": 306,
+      "elapsed_ms": 14.21,
+      "determinism_hash": "sha256:c89131b66d861d1ddf3d6126e3ac9136b75081d9004121d59b341d3457275f2b",
+      "actions_sha256": "sha256:f702ee3f06bbe0688b2b79327495235347e2d8f2138a19ed1ca19046ec772b53",
+      "state_sha256": "sha256:11258bb5a9f1f7a6e1bf386ebf29788673656c029e043f3f3bf0def48c082c4a",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_101_2p_p0_tas.json",
+      "scenario_id": "seed_101_2p_p0",
+      "scenario_name": "Standard 2P Seed 101 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 381,
+      "vp_margin": 14,
+      "final_vps": {
+        "P0": 17,
+        "P1": 3
+      },
+      "final_cards_bought": {
+        "P0": 10,
+        "P1": 19
+      },
+      "plies": 58,
+      "rounds": 29,
+      "search_nodes": 19446,
+      "elapsed_ms": 3989.94,
+      "determinism_hash": "sha256:1f99a9129510126d611337b7cfbfde5336f2628036ee3026dc61e1de69666829",
+      "actions_sha256": "sha256:df9426608ba730ca568398ace3360338dfddd958067d68710aa285a68bf90355",
+      "state_sha256": "sha256:8941caeb9bcb74c3106402834e0bd64ae7c2e0f2339f7f9e4b124539c3506b6f",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_101_2p_p1_baseline.json",
+      "scenario_id": "seed_101_2p_p1",
+      "scenario_name": "Standard 2P Seed 101 (Agent=P1)",
+      "player_count": 2,
+      "agent_seat": 1,
+      "policy": "baseline",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 339,
+      "vp_margin": 11,
+      "final_vps": {
+        "P0": 5,
+        "P1": 16
+      },
+      "final_cards_bought": {
+        "P0": 15,
+        "P1": 18
+      },
+      "plies": 52,
+      "rounds": 26,
+      "search_nodes": 362,
+      "elapsed_ms": 15.33,
+      "determinism_hash": "sha256:7b9f80a57ba6e27c97b104a11780cd66a21a390f8e7eff129fe09b72f4ed1ca6",
+      "actions_sha256": "sha256:c3f75ffa29e979e6fd4c9796f964c99cda702f40679ef08e345be43d79b1e5ea",
+      "state_sha256": "sha256:ddbe6456baf658b45755f04e53e2bfe2fd64309138cc3264d7e5eb093df655a8",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_101_2p_p1_tas.json",
+      "scenario_id": "seed_101_2p_p1",
+      "scenario_name": "Standard 2P Seed 101 (Agent=P1)",
+      "player_count": 2,
+      "agent_seat": 1,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 354,
+      "vp_margin": 12,
+      "final_vps": {
+        "P0": 3,
+        "P1": 15
+      },
+      "final_cards_bought": {
+        "P0": 16,
+        "P1": 11
+      },
+      "plies": 52,
+      "rounds": 26,
+      "search_nodes": 23884,
+      "elapsed_ms": 4939.98,
+      "determinism_hash": "sha256:c39d6fc3047d2a2af21e219445a09e6c495e5d53127e1ffc7fe91856d3b466e2",
+      "actions_sha256": "sha256:75e1250e158f4161df421e7c2521a11f0f78b75c24a573b0deb630423c2da5bd",
+      "state_sha256": "sha256:7c66b88dfadf739ecc1a94d8d6d26bf8a945393dea265cb290d723f368c3542d",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_202_2p_p0_baseline.json",
+      "scenario_id": "seed_202_2p_p0",
+      "scenario_name": "Standard 2P Seed 202 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "loss",
+      "solved": false,
+      "final_score": -276,
+      "vp_margin": -7,
+      "final_vps": {
+        "P0": 8,
+        "P1": 15
+      },
+      "final_cards_bought": {
+        "P0": 21,
+        "P1": 21
+      },
+      "plies": 58,
+      "rounds": 29,
+      "search_nodes": 400,
+      "elapsed_ms": 16.19,
+      "determinism_hash": "sha256:95786b19d18453959014140cc46107cee591ddd81c49d31bb75b10a868e4b60b",
+      "actions_sha256": "sha256:d75b868a127ce8ec0818118550f9c34f056686af25889ebee1a691b4193d737b",
+      "state_sha256": "sha256:8fa8ea65b135dc0c8034d9fcc1d33b3647e031feb5e5902ef61a2581bcf01960",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_202_2p_p0_tas.json",
+      "scenario_id": "seed_202_2p_p0",
+      "scenario_name": "Standard 2P Seed 202 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 200,
+      "vp_margin": 4,
+      "final_vps": {
+        "P0": 4,
+        "P1": 0
+      },
+      "final_cards_bought": {
+        "P0": 3,
+        "P1": 3
+      },
+      "plies": 120,
+      "rounds": 60,
+      "search_nodes": 7892,
+      "elapsed_ms": 1714.41,
+      "determinism_hash": "sha256:51fd3ead3d3ae5a747029322d9f9fae880442c1f854a157617089f746ad16eda",
+      "actions_sha256": "sha256:701cf98dfb389ed888c5150e40dee018bfe66bccba97ebd2316c4c4b819794f4",
+      "state_sha256": "sha256:22cd5cbf9dfd1f728b90676bb9c2206d98125bcdba703008ab5ee4ea3ebd40d2",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_303_2p_p0_baseline.json",
+      "scenario_id": "seed_303_2p_p0",
+      "scenario_name": "Standard 2P Seed 303 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 185,
+      "vp_margin": 1,
+      "final_vps": {
+        "P0": 16,
+        "P1": 15
+      },
+      "final_cards_bought": {
+        "P0": 19,
+        "P1": 20
+      },
+      "plies": 60,
+      "rounds": 30,
+      "search_nodes": 336,
+      "elapsed_ms": 14.81,
+      "determinism_hash": "sha256:d9aa96ca2f589e1097b9f10a6f43bc37864276a7d1f9f21713f4adcf55bb65ae",
+      "actions_sha256": "sha256:dc714428fbe37b305fb894a01cda174d607dee22344f235be2147c481439044f",
+      "state_sha256": "sha256:b0e359703ce0f77e142dcb2d4832504587dc5665ce032f918f6c8b3712a73a3d",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_303_2p_p0_tas.json",
+      "scenario_id": "seed_303_2p_p0",
+      "scenario_name": "Standard 2P Seed 303 (Agent=P0)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 368,
+      "vp_margin": 13,
+      "final_vps": {
+        "P0": 16,
+        "P1": 3
+      },
+      "final_cards_bought": {
+        "P0": 9,
+        "P1": 13
+      },
+      "plies": 54,
+      "rounds": 27,
+      "search_nodes": 17272,
+      "elapsed_ms": 3270.23,
+      "determinism_hash": "sha256:7a5c42c9b608c7ce9e5b205f4f43ce1af703f9ce3a42ccca687fd5ee84f447d6",
+      "actions_sha256": "sha256:a8f16da1fc995bce739bf6ab0efce8339bf1a679ad5281c8acce458aac81112e",
+      "state_sha256": "sha256:2ebb9458bdb433e66970781ecb3b62dd2a28acd2fed5fe568e6b1c5b79f9e995",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_404_2p_p1_baseline.json",
+      "scenario_id": "seed_404_2p_p1",
+      "scenario_name": "Standard 2P Seed 404 (Agent=P1)",
+      "player_count": 2,
+      "agent_seat": 1,
+      "policy": "baseline",
+      "outcome": "loss",
+      "solved": false,
+      "final_score": -275,
+      "vp_margin": -7,
+      "final_vps": {
+        "P0": 17,
+        "P1": 10
+      },
+      "final_cards_bought": {
+        "P0": 22,
+        "P1": 20
+      },
+      "plies": 60,
+      "rounds": 30,
+      "search_nodes": 456,
+      "elapsed_ms": 17.82,
+      "determinism_hash": "sha256:d4d4016795a49a54ad31df872ca5b8bdfb966a369c7d08e1acc3a2b3d288ef4b",
+      "actions_sha256": "sha256:ab4a865e68fcf688d6dca05d651aaf7d18ddf25fdf1a3d8f650dde620c558bea",
+      "state_sha256": "sha256:33c531ef12692c29e5ea4e644eadfab7de21f2420de032008de40271bbc36e38",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_404_2p_p1_tas.json",
+      "scenario_id": "seed_404_2p_p1",
+      "scenario_name": "Standard 2P Seed 404 (Agent=P1)",
+      "player_count": 2,
+      "agent_seat": 1,
+      "policy": "tas",
+      "outcome": "loss",
+      "solved": false,
+      "final_score": -199,
+      "vp_margin": -2,
+      "final_vps": {
+        "P0": 17,
+        "P1": 15
+      },
+      "final_cards_bought": {
+        "P0": 22,
+        "P1": 10
+      },
+      "plies": 62,
+      "rounds": 31,
+      "search_nodes": 25589,
+      "elapsed_ms": 5429.3,
+      "determinism_hash": "sha256:f38c7e31746e163c3cc69b465f40eb0a64a2451259f41948d8dd6e26be400883",
+      "actions_sha256": "sha256:39ff3273d67d069025aed46b78b7d8b6f22f16b8595c83e165c3e840ae383e6a",
+      "state_sha256": "sha256:2d0a54b864fc59bd7cb6c6404a4e10e532a499696f94bc18c756bc633ce04189",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_505_3p_p0_baseline.json",
+      "scenario_id": "seed_505_3p_p0",
+      "scenario_name": "Standard 3P Seed 505 (Agent=P0 vs 2 Opps)",
+      "player_count": 3,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "loss",
+      "solved": false,
+      "final_score": -277,
+      "vp_margin": -7,
+      "final_vps": {
+        "P0": 9,
+        "P1": 16,
+        "P2": 13
+      },
+      "final_cards_bought": {
+        "P0": 18,
+        "P1": 17,
+        "P2": 18
+      },
+      "plies": 84,
+      "rounds": 28,
+      "search_nodes": 339,
+      "elapsed_ms": 23.48,
+      "determinism_hash": "sha256:f9527fe2e86c6bb6316dee2771b4cdf8b37b41da340b51d9f4e2578cff3cf2bd",
+      "actions_sha256": "sha256:3df285321dd600b386c26c51825fef88e47fef88def1f99f1fdac469fa57e2db",
+      "state_sha256": "sha256:b7a394edb9058f980807465b152b0b4ae3e65361b02c7e540002f0fb15f33746",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_seed_505_3p_p0_tas.json",
+      "scenario_id": "seed_505_3p_p0",
+      "scenario_name": "Standard 3P Seed 505 (Agent=P0 vs 2 Opps)",
+      "player_count": 3,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 277,
+      "vp_margin": 7,
+      "final_vps": {
+        "P0": 15,
+        "P1": 8,
+        "P2": 7
+      },
+      "final_cards_bought": {
+        "P0": 13,
+        "P1": 17,
+        "P2": 16
+      },
+      "plies": 84,
+      "rounds": 28,
+      "search_nodes": 15045,
+      "elapsed_ms": 3616.99,
+      "determinism_hash": "sha256:04cf084c11871c56d00d9bb27847da9a8a01fb2a3fe6dca8fd6a0bbe77277fa9",
+      "actions_sha256": "sha256:1abea8139381be22241ded9a96dc8a958360addc4dde2824f89d552dc90c34d1",
+      "state_sha256": "sha256:31ea1272be5777cd1ddd56618008e36fbdef5b4ff540c2c4b93e0efcb8063eeb",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_midgame_race_2p_p0_baseline.json",
+      "scenario_id": "midgame_race_2p_p0",
+      "scenario_name": "Midgame Engine Race 2P Seed 606 (14-ply warmup)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 208,
+      "vp_margin": 2,
+      "final_vps": {
+        "P0": 15,
+        "P1": 13
+      },
+      "final_cards_bought": {
+        "P0": 17,
+        "P1": 17
+      },
+      "plies": 44,
+      "rounds": 22,
+      "search_nodes": 265,
+      "elapsed_ms": 18.62,
+      "determinism_hash": "sha256:e35be7b618426bd062864b6ec4fa60b50e609ff69a039508049e967aae8649fe",
+      "actions_sha256": "sha256:85c7cf9c01dac508d5d7f6d18b17caea9d7ba3aa5d445644088209503aa11138",
+      "state_sha256": "sha256:7d79c025789a35d78814dc739f794933923faa09534a9df45f479174313b28d0",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_midgame_race_2p_p0_tas.json",
+      "scenario_id": "midgame_race_2p_p0",
+      "scenario_name": "Midgame Engine Race 2P Seed 606 (14-ply warmup)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 332,
+      "vp_margin": 10,
+      "final_vps": {
+        "P0": 16,
+        "P1": 6
+      },
+      "final_cards_bought": {
+        "P0": 9,
+        "P1": 14
+      },
+      "plies": 36,
+      "rounds": 18,
+      "search_nodes": 15118,
+      "elapsed_ms": 3080.5,
+      "determinism_hash": "sha256:1b77f9f3258183f1ec3a184fbb408a6831294fd42803d79155c65e9db14c5d8d",
+      "actions_sha256": "sha256:3c539ebea056fe587cf4b5828f6fa111dc9b520a1d64bf546d6626166a407cc0",
+      "state_sha256": "sha256:3c67bea12a8953a162d279dfeea4968448f0d83ddef5559a04be8de46d85ed7e",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_endgame_sprint_2p_p0_baseline.json",
+      "scenario_id": "endgame_sprint_2p_p0",
+      "scenario_name": "Endgame Noble Sprint 2P Seed 707 (28-ply warmup)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "baseline",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 257,
+      "vp_margin": 5,
+      "final_vps": {
+        "P0": 20,
+        "P1": 15
+      },
+      "final_cards_bought": {
+        "P0": 20,
+        "P1": 22
+      },
+      "plies": 36,
+      "rounds": 18,
+      "search_nodes": 248,
+      "elapsed_ms": 22.42,
+      "determinism_hash": "sha256:08c1f8551fee6bb13703affa7f4b5b98d33b10d764b82d278857e5d428f350da",
+      "actions_sha256": "sha256:9c4431b329e6461b3ee411841f189148df17b418f9def139f3c8ebffdf1a02e8",
+      "state_sha256": "sha256:4bf4357e45c667025ef8800f1181eed2e2621acfef13bcb2f393fabf16c25b36",
+      "verified_double_run": true
+    },
+    {
+      "filename": "ext_py_splendor_endgame_sprint_2p_p0_tas.json",
+      "scenario_id": "endgame_sprint_2p_p0",
+      "scenario_name": "Endgame Noble Sprint 2P Seed 707 (28-ply warmup)",
+      "player_count": 2,
+      "agent_seat": 0,
+      "policy": "tas",
+      "outcome": "win",
+      "solved": true,
+      "final_score": 351,
+      "vp_margin": 11,
+      "final_vps": {
+        "P0": 19,
+        "P1": 8
+      },
+      "final_cards_bought": {
+        "P0": 11,
+        "P1": 18
+      },
+      "plies": 28,
+      "rounds": 14,
+      "search_nodes": 13274,
+      "elapsed_ms": 2975.7,
+      "determinism_hash": "sha256:1aa49d5ab2be6e8125f5a9d23d3c4e0c7b48c4629b1c1f87536e9335fc201a3f",
+      "actions_sha256": "sha256:a86ca961500671db47cff28f785b715b55bae1f30209f11e43e01e50095f3566",
+      "state_sha256": "sha256:94266b0222c26885b74bc27f15337f3a9888a178ecec97a0bf9d36b8e170ce46",
+      "verified_double_run": true
+    }
+  ]
+}
