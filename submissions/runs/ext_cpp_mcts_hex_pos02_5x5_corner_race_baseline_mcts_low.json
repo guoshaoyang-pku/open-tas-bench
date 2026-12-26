@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_mcts_hex",
+  "commit_sha": "d92ffadc73440b352d68553ee83caa933655fd1f",
+  "level_id": "pos02_5x5_corner_race__baseline_mcts_low",
+  "rng_seed": 202,
+  "tick_rate_hz": 0,
+  "final_score": -4.0,
+  "frames_or_moves": 4,
+  "metric_label": "win_efficiency_score (win: 1000 - blue_moves, loss: -blue_moves)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:820757c950fa2d59b64ea189494e27fc51707b8b80a6bc6a448b9a0c2ee7b100",
+  "agent_id": "baseline_mcts_low",
+  "verified_at": "2026-12-26T01:19:27Z",
+  "verified_double_run": true,
+  "notes": "patrikasvanagas/MCTS-Hex-CPP14 pos02_5x5_corner_race (5x5, seed=202, presets=2, opponent=red_dijkstra_blocker). Policy=baseline_mcts_low (iters=20, C=1.4142); winner=R; solved=False; blue_moves=4; red_moves=4; total_plies=8; final_score=-4.",
+  "actions": [
+    {
+      "ply": 1,
+      "player": "B",
+      "row": 4,
+      "col": 2,
+      "move": "c5"
+    },
+    {
+      "ply": 2,
+      "player": "R",
+      "row": 2,
+      "col": 1,
+      "move": "b3"
+    },
+    {
+      "ply": 3,
+      "player": "B",
+      "row": 0,
+      "col": 4,
+      "move": "e1"
+    },
+    {
+      "ply": 4,
+      "player": "R",
+      "row": 2,
+      "col": 3,
+      "move": "d3"
+    },
+    {
+      "ply": 5,
+      "player": "B",
+      "row": 2,
+      "col": 0,
+      "move": "a3"
+    },
+    {
+      "ply": 6,
+      "player": "R",
+      "row": 2,
+      "col": 4,
+      "move": "e3"
+    },
+    {
+      "ply": 7,
+      "player": "B",
+      "row": 3,
+      "col": 4,
+      "move": "e4"
+    },
+    {
+      "ply": 8,
+      "player": "R",
+      "row": 3,
+      "col": 0,
+      "move": "a4"
+    }
+  ],
+  "extra": {
+    "solved": false,
+    "scenario_id": "pos02_5x5_corner_race",
+    "board_size": 5,
+    "policy": "baseline_mcts_low",
+    "opponent": "red_dijkstra_blocker",
+    "iterations_per_move": 20,
+    "c_uct": 1.4142,
+    "winner": "R",
+    "blue_moves": 4,
+    "red_moves": 4,
+    "total_plies": 8,
+    "final_score": -4,
+    "presets": [
+      {
+        "row": 1,
+        "col": 1,
+        "player": "B"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "player": "R"
+      }
+    ],
+    "final_board": [
+      "....B",
+      ".B...",
+      "BRRRR",
+      "R...B",
+      "..B.."
+    ],
+    "elapsed_us_run1": 178,
+    "elapsed_us_run2": 178,
+    "actions_sha256": "sha256:5adcdb9b7a3a71edfe0e9b47a53e469fae076420af095413130303ceae32da52",
+    "state_sha256": "sha256:266cc89ee4ef366827f4110c8254f1c45d3c89c560de813220c1d9c29c7ce55b"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_mcts_hex",
+  "commit_sha": "d92ffadc73440b352d68553ee83caa933655fd1f",
+  "level_id": "pos01_5x5_empty__baseline_mcts_low",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "final_score": -5.0,
+  "frames_or_moves": 5,
+  "metric_label": "win_efficiency_score (win: 1000 - blue_moves, loss: -blue_moves)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:7cc5dac4f0a6d58a1369627212a9878da60917d3260233919194f588a236dab8",
+  "agent_id": "baseline_mcts_low",
+  "verified_at": "2026-12-26T01:19:27Z",
+  "verified_double_run": true,
+  "notes": "patrikasvanagas/MCTS-Hex-CPP14 pos01_5x5_empty (5x5, seed=101, presets=0, opponent=red_dijkstra_blocker). Policy=baseline_mcts_low (iters=20, C=1.4142); winner=R; solved=False; blue_moves=5; red_moves=5; total_plies=10; final_score=-5.",
+  "actions": [
+    {
+      "ply": 1,
+      "player": "B",
+      "row": 3,
+      "col": 2,
+      "move": "c4"
+    },
+    {
+      "ply": 2,
+      "player": "R",
+      "row": 2,
+      "col": 2,
+      "move": "c3"
+    },
+    {
+      "ply": 3,
+      "player": "B",
+      "row": 0,
+      "col": 4,
+      "move": "e1"
+    },
+    {
+      "ply": 4,
+      "player": "R",
+      "row": 2,
+      "col": 3,
+      "move": "d3"
+    },
+    {
+      "ply": 5,
+      "player": "B",
+      "row": 3,
+      "col": 3,
+      "move": "d4"
+    },
+    {
+      "ply": 6,
+      "player": "R",
+      "row": 2,
+      "col": 4,
+      "move": "e3"
+    },
+    {
+      "ply": 7,
+      "player": "B",
+      "row": 3,
+      "col": 1,
+      "move": "b4"
+    },
+    {
+      "ply": 8,
+      "player": "R",
+      "row": 2,
+      "col": 1,
+      "move": "b3"
+    },
+    {
+      "ply": 9,
+      "player": "B",
+      "row": 3,
+      "col": 0,
+      "move": "a4"
+    },
+    {
+      "ply": 10,
+      "player": "R",
+      "row": 2,
+      "col": 0,
+      "move": "a3"
+    }
+  ],
+  "extra": {
+    "solved": false,
+    "scenario_id": "pos01_5x5_empty",
+    "board_size": 5,
+    "policy": "baseline_mcts_low",
+    "opponent": "red_dijkstra_blocker",
+    "iterations_per_move": 20,
+    "c_uct": 1.4142,
+    "winner": "R",
+    "blue_moves": 5,
+    "red_moves": 5,
+    "total_plies": 10,
+    "final_score": -5,
+    "presets": [],
+    "final_board": [
+      "....B",
+      ".....",
+      "RRRRR",
+      "BBBB.",
+      "....."
+    ],
+    "elapsed_us_run1": 219,
+    "elapsed_us_run2": 222,
+    "actions_sha256": "sha256:bdc08af786d10a06b031c3ce689414ac575aa6262db201f3955c4818bbd275b4",
+    "state_sha256": "sha256:ce5219c9ab839e9cc024f044f5bd42ee8e5263f570ca29ee68b5d64f649efe52"
+  }
+}

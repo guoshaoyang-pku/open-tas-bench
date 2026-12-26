@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nonograms_bbukaty",
+  "commit_sha": "7b4f5ef2ebd84ec187f9290867e23b675b636822",
+  "level_id": "heart_5x5_tas",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "r": 0,
+      "c": 0,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 1,
+      "r": 0,
+      "c": 1,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 2,
+      "r": 0,
+      "c": 2,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 3,
+      "r": 0,
+      "c": 3,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 4,
+      "r": 0,
+      "c": 4,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 5,
+      "r": 1,
+      "c": 0,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 6,
+      "r": 1,
+      "c": 1,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 7,
+      "r": 1,
+      "c": 2,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 8,
+      "r": 1,
+      "c": 3,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 9,
+      "r": 1,
+      "c": 4,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 10,
+      "r": 2,
+      "c": 0,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 11,
+      "r": 2,
+      "c": 1,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 12,
+      "r": 2,
+      "c": 2,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 13,
+      "r": 2,
+      "c": 3,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 14,
+      "r": 2,
+      "c": 4,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 15,
+      "r": 3,
+      "c": 0,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 16,
+      "r": 3,
+      "c": 1,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 17,
+      "r": 3,
+      "c": 2,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 18,
+      "r": 3,
+      "c": 3,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 19,
+      "r": 3,
+      "c": 4,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 20,
+      "r": 4,
+      "c": 0,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 21,
+      "r": 4,
+      "c": 1,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 22,
+      "r": 4,
+      "c": 2,
+      "value": "O",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 23,
+      "r": 4,
+      "c": 3,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    },
+    {
+      "i": 24,
+      "r": 4,
+      "c": 4,
+      "value": "X",
+      "phase": "upstream_line_solve"
+    }
+  ],
+  "final_score": 1025,
+  "frames_or_moves": 25,
+  "metric_label": "cells_resolved_of_total (clear_bonus=+1000, +1_per_resolved_cell)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:5d0f2777c1d89c9688f9c831fa8769bc57fa3339ef2252c31620053a4096d54b",
+  "agent_id": "tas_upstream_line_prop_plus_backtrack",
+  "verified_at": "2026-12-26T01:25:00.064811Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "heart_5x5 (5x5, easy) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "bbukaty/nonograms",
+    "upstream_commit": "7b4f5ef2ebd84ec187f9290867e23b675b636822",
+    "license": "MIT",
+    "difficulty_tier": "easy",
+    "policy": "tas",
+    "rows": 5,
+    "cols": 5,
+    "total_cells": 25,
+    "cells_resolved": 25,
+    "cells_remaining": 0,
+    "solved": true,
+    "clues_valid": true,
+    "iterations": 4,
+    "backtracks": 0,
+    "termination_reason": "solved_upstream_fixed_point",
+    "actions_sha256": "sha256:e3a8f712dc4787d7a19aefd0a30955fe61e0eb98a1b0aa15d47cde7bfef9ff0f",
+    "state_sha256": "sha256:51914ae0359c10e0728d56d76f12ab61879904e40420983a588e90c518110669",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "XOOXO",
+      "OOOOO",
+      "OOOOO",
+      "XOOOX",
+      "XXOXX"
+    ],
+    "run1_elapsed_ms": 0.447,
+    "run2_elapsed_ms": 0.434,
+    "double_run_elapsed_ms": 0.881,
+    "host": "VM-16-14-ubuntu"
+  }
+}
