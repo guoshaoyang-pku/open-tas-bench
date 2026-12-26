@@ -1,0 +1,632 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ultimate_tictactoe",
+  "commit_sha": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+  "level_id": "uttt_cross_corners_tas_solver",
+  "rng_seed": 6706,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "R": 0,
+      "C": 2,
+      "r": 0,
+      "c": 2,
+      "eval": 263.97,
+      "next_constraint": [
+        null,
+        null
+      ]
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 0,
+      "eval": -282.72,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 0,
+      "c": 0,
+      "eval": 261.33,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 0,
+      "c": 0,
+      "eval": -282.72,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 0,
+      "c": 1,
+      "eval": 259.07,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "R": 0,
+      "C": 1,
+      "r": 2,
+      "c": 2,
+      "eval": -280.09,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 6,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 0,
+      "eval": 256.43,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 7,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 1,
+      "c": 0,
+      "eval": -279.34,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 8,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 1,
+      "c": 2,
+      "eval": 256.43,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 9,
+      "player": "O",
+      "R": 1,
+      "C": 2,
+      "r": 1,
+      "c": 2,
+      "eval": -279.34,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 10,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 1,
+      "c": 0,
+      "eval": 257.99,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 11,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": -279.01,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 12,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 2,
+      "c": 2,
+      "eval": 254.99,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 13,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 1,
+      "eval": -281.28,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 14,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": 250.21,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 15,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": -281.28,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 16,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 2,
+      "eval": 246.46,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 17,
+      "player": "O",
+      "R": 1,
+      "C": 2,
+      "r": 2,
+      "c": 2,
+      "eval": -280.94,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 18,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 236.62,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 19,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 1,
+      "c": 0,
+      "eval": -280.99,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 20,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 2,
+      "c": 2,
+      "eval": 234.11,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 21,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 2,
+      "c": 1,
+      "eval": -282.72,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 22,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": 233.53,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 23,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 0,
+      "c": 0,
+      "eval": -266.51,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 24,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": 217.47,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 25,
+      "player": "O",
+      "R": 2,
+      "C": 0,
+      "r": 1,
+      "c": 1,
+      "eval": -253.4,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 26,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 0,
+      "c": 1,
+      "eval": 202.07,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 27,
+      "player": "O",
+      "R": 0,
+      "C": 1,
+      "r": 1,
+      "c": 2,
+      "eval": -248.53,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 28,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 203.3,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 29,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 1,
+      "c": 1,
+      "eval": -256.47,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 30,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": 21.88,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 31,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 0,
+      "c": 1,
+      "eval": -251.26,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 32,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 0,
+      "c": 1,
+      "eval": 203.3,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 33,
+      "player": "O",
+      "R": 0,
+      "C": 1,
+      "r": 0,
+      "c": 0,
+      "eval": -265.93,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 34,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 1,
+      "eval": 182.3,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 35,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 2,
+      "c": 0,
+      "eval": -277.56,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 36,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 1,
+      "c": 0,
+      "eval": 239.98,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 37,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 2,
+      "c": 1,
+      "eval": -489.95,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 38,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 0,
+      "eval": 549.46,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 39,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 0,
+      "c": 0,
+      "eval": -874.21,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 40,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 2,
+      "eval": 638.73,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 41,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 2,
+      "eval": -1410.71,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 42,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 2,
+      "c": 0,
+      "eval": 1000001,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 43,
+      "player": "O",
+      "R": 2,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": -1000000,
+      "next_constraint": [
+        null,
+        null
+      ]
+    },
+    {
+      "i": 44,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": 1000003,
+      "next_constraint": [
+        1,
+        1
+      ]
+    }
+  ],
+  "final_score": 1036,
+  "frames_or_moves": 45,
+  "metric_label": "uttt_match_score (win=1000+max(0,81-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ea8c67e21ffae58eea32b37c39e02d704a6a3cc71f93ecfb203014b9231f748f",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T02:33:29.561012Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "uttt_cross_corners (early_mid) tas_solver: win in 45 plies (score=1036, Winner: Player 1.). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "jbradberry/ultimate_tictactoe",
+    "upstream_commit": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+    "license": "MIT",
+    "opening_id": "uttt_cross_corners",
+    "difficulty_tier": "early_mid",
+    "policy": "tas_solver",
+    "agent_player": "X",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "initial_moves_count": 4,
+    "outcome": "win",
+    "winner_message": "Winner: Player 1.",
+    "solved": true,
+    "nodes_agent": 12070,
+    "nodes_opp": 823,
+    "actions_sha256": "sha256:f872ca8af027f792dc620f191e110c1815fea63bc7001e0ed67b828de7ee8e4c",
+    "state_sha256": "sha256:a0e6d57bc98b937681b9b45cb5c04d4afd7becfd8de54e9918a3b7c4aaa1154e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 142.394,
+    "run2_elapsed_ms": 142.348,
+    "double_run_elapsed_ms": 284.742,
+    "host": "VM-16-14-ubuntu"
+  }
+}

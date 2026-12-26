@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_marwan_connect4",
+  "commit_sha": "decbfa013554f2d550cca43a2e13919d43612275",
+  "level_id": "pos03_right_defense",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    7
+  ],
+  "final_score": 100,
+  "frames_or_moves": 1,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:1d4bd1bce9b977c32c2b7ecfd82d8e7b88b0d1eb345ffcb5cd04fea49ae01e37",
+  "actions_sha256": "sha256:589ffd3acf522ae81192579f297589e93b0c41f748b224d1b4bb5c857a2f70cb",
+  "state_sha256": "sha256:d7248b9c1b36a34e6734746eb19279b656cf153f548af19912914af62da4d042",
+  "agent_id": "marwan_c4_baseline_d1",
+  "verified_at": "2026-12-26T02:42:02Z",
+  "verified_double_run": true,
+  "notes": "pos03_right_defense (Right-wing pressure with staggered center heights): marwan_c4_baseline_d1 (O) vs fixed opp_tactical_1ply (X) on 7x6 Connect 4 (opening=4455664356473); outcome=win, moves=1, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos03_right_defense",
+    "pos_desc": "Right-wing pressure with staggered center heights",
+    "opening_seq": "4455664356473",
+    "opening_plies": 13,
+    "agent_policy": "baseline",
+    "opp_policy": "opp_tactical_1ply",
+    "tas_depth": 6,
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./......./...X.../...XXO./..XOOOO/..OXXXO",
+    "memo_entries_end": 0,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1
+    ],
+    "move_scores": [
+      1000000
+    ],
+    "move_memo_delta": [
+      0
+    ],
+    "move_depths": [
+      1
+    ]
+  }
+}

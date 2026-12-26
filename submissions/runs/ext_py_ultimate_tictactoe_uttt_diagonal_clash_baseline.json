@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ultimate_tictactoe",
+  "commit_sha": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+  "level_id": "uttt_diagonal_clash_baseline",
+  "rng_seed": 6704,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": 10.0,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 2,
+      "eval": -5.67,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 1.0,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 0,
+      "c": 2,
+      "eval": 6.31,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "R": 0,
+      "C": 2,
+      "r": 1,
+      "c": 1,
+      "eval": -6.0,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 0,
+      "eval": 20.97,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 6,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 1,
+      "c": 1,
+      "eval": -13.0,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 7,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": 382.34,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 8,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": -101.0,
+      "next_constraint": [
+        null,
+        null
+      ]
+    },
+    {
+      "i": 9,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": 932.24,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 10,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 0,
+      "c": 2,
+      "eval": -178.0,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 11,
+      "player": "O",
+      "R": 0,
+      "C": 2,
+      "r": 0,
+      "c": 1,
+      "eval": 929.61,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 12,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": -176.0,
+      "next_constraint": [
+        null,
+        null
+      ]
+    },
+    {
+      "i": 13,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 0,
+      "eval": 939.33,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 14,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 1,
+      "c": 1,
+      "eval": -182.0,
+      "next_constraint": [
+        null,
+        null
+      ]
+    },
+    {
+      "i": 15,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 2,
+      "eval": 1000001,
+      "next_constraint": [
+        1,
+        2
+      ]
+    }
+  ],
+  "final_score": 116,
+  "frames_or_moves": 16,
+  "metric_label": "uttt_match_score (win=1000+max(0,81-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f29e835318621cf927426b68e002005138fc1f23043370df6c366405401fe0c5",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:33:28.774516Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "uttt_diagonal_clash (early_mid) baseline: loss in 16 plies (score=116, Winner: Player 2.). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "jbradberry/ultimate_tictactoe",
+    "upstream_commit": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+    "license": "MIT",
+    "opening_id": "uttt_diagonal_clash",
+    "difficulty_tier": "early_mid",
+    "policy": "baseline",
+    "agent_player": "X",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "initial_moves_count": 4,
+    "outcome": "loss",
+    "winner_message": "Winner: Player 2.",
+    "solved": false,
+    "nodes_agent": 69,
+    "nodes_opp": 500,
+    "actions_sha256": "sha256:804dff6f5c8af701ba991baa8df4ec8dba3ae171445ee04165ef3364fe0c510d",
+    "state_sha256": "sha256:4fae803977a1dbb980b959181517631d46258cd71057d32b53dc9da496881569",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 6.988,
+    "run2_elapsed_ms": 6.853,
+    "double_run_elapsed_ms": 13.841,
+    "host": "VM-16-14-ubuntu"
+  }
+}

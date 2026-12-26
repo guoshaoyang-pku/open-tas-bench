@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_marwan_connect4",
+  "commit_sha": "decbfa013554f2d550cca43a2e13919d43612275",
+  "level_id": "pos02_wing_attack",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    5,
+    4,
+    5,
+    5
+  ],
+  "final_score": -100,
+  "frames_or_moves": 4,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:bb733786e0bf2fe63a3822b9e3f0ccf6b9bd1bc11ee007e386dcca214d49f686",
+  "actions_sha256": "sha256:fa747dbc0ce117910bb7178c3e2c3f2991bd41eaea650c5601a99a94b7c46532",
+  "state_sha256": "sha256:af7573743201d0e431cf414f0e756a3ce5542d2d965a816711c2a78464556358",
+  "agent_id": "marwan_c4_baseline_d1",
+  "verified_at": "2026-12-26T02:42:02Z",
+  "verified_double_run": true,
+  "notes": "pos02_wing_attack (Center-column attack with open wings): marwan_c4_baseline_d1 (O) vs fixed opp_tactical_1ply (X) on 7x6 Connect 4 (opening=4433554226613); outcome=loss, moves=4, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": false,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos02_wing_attack",
+    "pos_desc": "Center-column attack with open wings",
+    "opening_seq": "4433554226613",
+    "opening_plies": 13,
+    "agent_policy": "baseline",
+    "opp_policy": "opp_tactical_1ply",
+    "tas_depth": 6,
+    "winner": 2,
+    "outcome": "loss",
+    "final_board": "......./....X../...XO../..XXO../.XOOOX./OOXXXO.",
+    "memo_entries_end": 2,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "move_scores": [
+      400,
+      0,
+      100,
+      0
+    ],
+    "move_memo_delta": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "move_depths": [
+      1,
+      0,
+      1,
+      0
+    ]
+  }
+}

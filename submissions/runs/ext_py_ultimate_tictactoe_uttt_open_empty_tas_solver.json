@@ -1,0 +1,736 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_ultimate_tictactoe",
+  "commit_sha": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+  "level_id": "uttt_open_empty_tas_solver",
+  "rng_seed": 6701,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": 19.13,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 1,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 0,
+      "c": 0,
+      "eval": -19.13,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 2,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": 0.37,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 3,
+      "player": "O",
+      "R": 2,
+      "C": 0,
+      "r": 0,
+      "c": 2,
+      "eval": -19.13,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 4,
+      "player": "X",
+      "R": 0,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 0.37,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 5,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 2,
+      "c": 2,
+      "eval": -19.13,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 6,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 2,
+      "eval": 0.37,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 7,
+      "player": "O",
+      "R": 0,
+      "C": 2,
+      "r": 2,
+      "c": 0,
+      "eval": -19.13,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 8,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 2,
+      "c": 2,
+      "eval": 1.12,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 9,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 1,
+      "eval": -21.39,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 10,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 0,
+      "c": 1,
+      "eval": 1.12,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 11,
+      "player": "O",
+      "R": 0,
+      "C": 1,
+      "r": 1,
+      "c": 0,
+      "eval": -21.39,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 12,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 1,
+      "c": 0,
+      "eval": 1.12,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 13,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 1,
+      "c": 2,
+      "eval": -21.39,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 14,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 1,
+      "c": 2,
+      "eval": 1.12,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 15,
+      "player": "O",
+      "R": 1,
+      "C": 2,
+      "r": 2,
+      "c": 1,
+      "eval": -21.39,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 16,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": 1.45,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 17,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 1,
+      "eval": -30.77,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 18,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 1,
+      "c": 0,
+      "eval": 3.42,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 19,
+      "player": "O",
+      "R": 1,
+      "C": 0,
+      "r": 0,
+      "c": 2,
+      "eval": -33.08,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 20,
+      "player": "X",
+      "R": 0,
+      "C": 2,
+      "r": 0,
+      "c": 1,
+      "eval": 2.35,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 21,
+      "player": "O",
+      "R": 0,
+      "C": 1,
+      "r": 0,
+      "c": 0,
+      "eval": -32.0,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 22,
+      "player": "X",
+      "R": 0,
+      "C": 0,
+      "r": 0,
+      "c": 2,
+      "eval": -1.41,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 23,
+      "player": "O",
+      "R": 0,
+      "C": 2,
+      "r": 2,
+      "c": 1,
+      "eval": -29.33,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 24,
+      "player": "X",
+      "R": 2,
+      "C": 1,
+      "r": 2,
+      "c": 2,
+      "eval": 15.4,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 25,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 2,
+      "c": 0,
+      "eval": -48.81,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 26,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 0,
+      "c": 0,
+      "eval": 25.63,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 27,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 1,
+      "c": 0,
+      "eval": -64.59,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 28,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 2,
+      "c": 0,
+      "eval": 55.41,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 29,
+      "player": "O",
+      "R": 2,
+      "C": 0,
+      "r": 0,
+      "c": 1,
+      "eval": -85.07,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 30,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 2,
+      "c": 1,
+      "eval": 55.41,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 31,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 1,
+      "c": 2,
+      "eval": -85.07,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 32,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 59.51,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 33,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 1,
+      "c": 2,
+      "eval": -89.17,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 34,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 1,
+      "c": 1,
+      "eval": 48.98,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 35,
+      "player": "O",
+      "R": 1,
+      "C": 1,
+      "r": 2,
+      "c": 2,
+      "eval": -107.11,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 36,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 0,
+      "c": 0,
+      "eval": 94.27,
+      "next_constraint": [
+        0,
+        0
+      ]
+    },
+    {
+      "i": 37,
+      "player": "O",
+      "R": 0,
+      "C": 0,
+      "r": 1,
+      "c": 1,
+      "eval": -135.47,
+      "next_constraint": [
+        1,
+        1
+      ]
+    },
+    {
+      "i": 38,
+      "player": "X",
+      "R": 1,
+      "C": 1,
+      "r": 1,
+      "c": 2,
+      "eval": 110.72,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 39,
+      "player": "O",
+      "R": 1,
+      "C": 2,
+      "r": 2,
+      "c": 2,
+      "eval": -136.98,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 40,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 2,
+      "c": 2,
+      "eval": 128.87,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 41,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 2,
+      "eval": -643.93,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 42,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 2,
+      "c": 0,
+      "eval": 28.45,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 43,
+      "player": "O",
+      "R": 2,
+      "C": 0,
+      "r": 1,
+      "c": 2,
+      "eval": -639.45,
+      "next_constraint": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 44,
+      "player": "X",
+      "R": 1,
+      "C": 2,
+      "r": 0,
+      "c": 2,
+      "eval": -217.69,
+      "next_constraint": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 45,
+      "player": "O",
+      "R": 0,
+      "C": 2,
+      "r": 2,
+      "c": 2,
+      "eval": -214.27,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 46,
+      "player": "X",
+      "R": 2,
+      "C": 2,
+      "r": 2,
+      "c": 1,
+      "eval": -7.55,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 47,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 2,
+      "c": 0,
+      "eval": -221.7,
+      "next_constraint": [
+        2,
+        0
+      ]
+    },
+    {
+      "i": 48,
+      "player": "X",
+      "R": 2,
+      "C": 0,
+      "r": 2,
+      "c": 1,
+      "eval": 15.03,
+      "next_constraint": [
+        2,
+        1
+      ]
+    },
+    {
+      "i": 49,
+      "player": "O",
+      "R": 2,
+      "C": 1,
+      "r": 0,
+      "c": 1,
+      "eval": -865.31,
+      "next_constraint": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 50,
+      "player": "X",
+      "R": 0,
+      "C": 1,
+      "r": 2,
+      "c": 2,
+      "eval": 1000001,
+      "next_constraint": [
+        2,
+        2
+      ]
+    },
+    {
+      "i": 51,
+      "player": "O",
+      "R": 2,
+      "C": 2,
+      "r": 1,
+      "c": 0,
+      "eval": -1000000,
+      "next_constraint": [
+        1,
+        0
+      ]
+    },
+    {
+      "i": 52,
+      "player": "X",
+      "R": 1,
+      "C": 0,
+      "r": 0,
+      "c": 0,
+      "eval": 1000003,
+      "next_constraint": [
+        null,
+        null
+      ]
+    }
+  ],
+  "final_score": 1028,
+  "frames_or_moves": 53,
+  "metric_label": "uttt_match_score (win=1000+max(0,81-moves), draw=500, loss=max(0,100+moves))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:33c6cb9b49dd2e665fcd92e911897944bc9fb417528302977ce6098685bb7f7e",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T02:33:28.189109Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "uttt_open_empty (opening) tas_solver: win in 53 plies (score=1028, Winner: Player 1.). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "jbradberry/ultimate_tictactoe",
+    "upstream_commit": "af1146f55a55f57d7f0f0f052f5e42edf3e1c46c",
+    "license": "MIT",
+    "opening_id": "uttt_open_empty",
+    "difficulty_tier": "opening",
+    "policy": "tas_solver",
+    "agent_player": "X",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "initial_moves_count": 0,
+    "outcome": "win",
+    "winner_message": "Winner: Player 1.",
+    "solved": true,
+    "nodes_agent": 14382,
+    "nodes_opp": 658,
+    "actions_sha256": "sha256:10e76f896817e40ce3984aa5e7eacbf040423058107c46baba9a630b9e2116de",
+    "state_sha256": "sha256:49633eff4cb318533e5f92117de03d8512801b17d8ff9b005d063b5fa86781f3",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 131.108,
+    "run2_elapsed_ms": 126.583,
+    "double_run_elapsed_ms": 257.691,
+    "host": "VM-16-14-ubuntu"
+  }
+}

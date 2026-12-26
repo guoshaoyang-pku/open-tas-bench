@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_marwan_connect4",
+  "commit_sha": "decbfa013554f2d550cca43a2e13919d43612275",
+  "level_id": "pos04_diag_weave_a",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    3,
+    6,
+    3,
+    7
+  ],
+  "final_score": -100,
+  "frames_or_moves": 4,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:f3c5246333e01eefc6ed46429c34b740b96efd54449ace892a11ad3f6c430284",
+  "actions_sha256": "sha256:b37f6d9950f83e8e41fc94e2d71c1c3160488c2ca82d9b5f1ceab79510c712fe",
+  "state_sha256": "sha256:710e8078cfa738de17406dfa0ead22254c7dae61a742a81c968fb368607b6ed5",
+  "agent_id": "marwan_c4_baseline_d1",
+  "verified_at": "2026-12-26T02:42:02Z",
+  "verified_double_run": true,
+  "notes": "pos04_diag_weave_a (Low-profile diagonal threat weaving across columns 2-6): marwan_c4_baseline_d1 (O) vs fixed opp_tactical_1ply (X) on 7x6 Connect 4 (opening=3454352463524); outcome=loss, moves=4, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": false,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos04_diag_weave_a",
+    "pos_desc": "Low-profile diagonal threat weaving across columns 2-6",
+    "opening_seq": "3454352463524",
+    "opening_plies": 13,
+    "agent_policy": "baseline",
+    "opp_policy": "opp_tactical_1ply",
+    "tas_depth": 6,
+    "winner": 2,
+    "outcome": "loss",
+    "final_board": "......./..O..../..OX.../..OOX../.OXOOX./.XXOXXX",
+    "memo_entries_end": 1,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "move_scores": [
+      1200,
+      0,
+      0,
+      0
+    ],
+    "move_memo_delta": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "move_depths": [
+      1,
+      0,
+      1,
+      0
+    ]
+  }
+}

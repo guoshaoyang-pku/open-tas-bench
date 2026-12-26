@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_marwan_connect4",
+  "commit_sha": "decbfa013554f2d550cca43a2e13919d43612275",
+  "level_id": "pos05_diag_weave_b",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    4
+  ],
+  "final_score": 100,
+  "frames_or_moves": 1,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:d2bbfe100f1a6d60b6fbe9b6a13b1ce534bfe7c6df1a9211599722795e090027",
+  "actions_sha256": "sha256:46b1884167c4edd308bcf0c04163dd02d05c9742b35e86b57b5f7ed1b82f3850",
+  "state_sha256": "sha256:1366f94d71aaaff00f11512fb4b51958cd4c64fb55df45328bb4c3aa5d917bf8",
+  "agent_id": "marwan_c4_tas_solver_d6",
+  "verified_at": "2026-12-26T02:42:02Z",
+  "verified_double_run": true,
+  "notes": "pos05_diag_weave_b (Mirror-shifted diagonal weave with edge tension): marwan_c4_tas_solver_d6 (O) vs fixed opp_tactical_1ply (X) on 7x6 Connect 4 (opening=3454352463521); outcome=win, moves=1, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos05_diag_weave_b",
+    "pos_desc": "Mirror-shifted diagonal weave with edge tension",
+    "opening_seq": "3454352463521",
+    "opening_plies": 13,
+    "agent_policy": "tas_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "tas_depth": 6,
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./......./...O.../..OOX../.OXOO../XXXOXX.",
+    "memo_entries_end": 0,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1
+    ],
+    "move_scores": [
+      1000007
+    ],
+    "move_memo_delta": [
+      0
+    ],
+    "move_depths": [
+      7
+    ]
+  }
+}

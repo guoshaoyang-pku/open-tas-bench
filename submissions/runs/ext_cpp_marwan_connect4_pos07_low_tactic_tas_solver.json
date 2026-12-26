@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_marwan_connect4",
+  "commit_sha": "decbfa013554f2d550cca43a2e13919d43612275",
+  "level_id": "pos07_low_tactic",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    4,
+    4,
+    3,
+    4,
+    2,
+    5,
+    1
+  ],
+  "final_score": 100,
+  "frames_or_moves": 7,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:83bb20ddffbecc8954ae188b70ba42431f6fcd52be515ff2201b0693c3091a50",
+  "actions_sha256": "sha256:16971ebd88157ff826182101f9713478abbe5ac303e9eb0079ac79ef256bb602",
+  "state_sha256": "sha256:30662a916e2d208f855a1c858e49648d855709b6ba24471215b6be2a6f6223ca",
+  "agent_id": "marwan_c4_tas_solver_d6",
+  "verified_at": "2026-12-26T02:42:02Z",
+  "verified_double_run": true,
+  "notes": "pos07_low_tactic (Alternating-column low tactical structure): marwan_c4_tas_solver_d6 (O) vs fixed opp_tactical_1ply (X) on 7x6 Connect 4 (opening=1357246135724); outcome=win, moves=7, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos07_low_tactic",
+    "pos_desc": "Alternating-column low tactical structure",
+    "opening_seq": "1357246135724",
+    "opening_plies": 13,
+    "agent_policy": "tas_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "tas_depth": 6,
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./...X.../...X.../OOOOX../OOXXO.X/XXOOXXO",
+    "memo_entries_end": 1167,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "move_scores": [
+      460,
+      0,
+      610,
+      0,
+      1000003,
+      0,
+      1000007
+    ],
+    "move_memo_delta": [
+      433,
+      0,
+      484,
+      0,
+      250,
+      0,
+      0
+    ],
+    "move_depths": [
+      6,
+      0,
+      6,
+      0,
+      6,
+      0,
+      7
+    ]
+  }
+}
