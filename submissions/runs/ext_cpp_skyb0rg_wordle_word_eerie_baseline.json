@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_eerie",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AAHED",
+    "BEBOP",
+    "CECUM",
+    "EEJIT",
+    "EERIE"
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:a02c7b6a1972bb9577c12c7b1ddb30fc1e7f697d5b00d2ceb7f7a0ae598ceafb",
+  "actions_sha256": "sha256:69e0384d30ab273cc52c4613aa00b69c1389f45ba4f8dff753d30c976f4abf0e",
+  "state_sha256": "sha256:86a5c0ed35f5cc2508521c9ef1852453ab806cbc3ad6863e8bd2dac4b1f7eb2d",
+  "agent_id": "baseline_first_consistent_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=EERIE (triple E (strict multiplicity stress test)), policy=baseline, solved=True, guesses=5/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "EERIE",
+    "difficulty_category": "triple E (strict multiplicity stress test)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 5,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "___Y_",
+      "_G___",
+      "_G___",
+      "GG_G_",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 1635
+      },
+      {
+        "turn": 2,
+        "before": 1635,
+        "after": 426
+      },
+      {
+        "turn": 3,
+        "before": 426,
+        "after": 295
+      },
+      {
+        "turn": 4,
+        "before": 295,
+        "after": 1
+      },
+      {
+        "turn": 5,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_state_hex": "fcfcfcfc430000fc01fc0000fc00fcfc000100fcfc00000000000404110804",
+    "solve_ms_run1": 2.615,
+    "solve_ms_run2": 2.446,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

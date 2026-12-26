@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok13_midgame_web_tas",
+  "rng_seed": 6428,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 5,
+      "col": 8,
+      "eval": -842,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 7,
+      "col": 4,
+      "eval": -3747,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 4,
+      "col": 7,
+      "eval": -2206,
+      "status_after": 20
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "row": 5,
+      "col": 4,
+      "eval": -41,
+      "status_after": 10
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "row": 5,
+      "col": 3,
+      "eval": -14002,
+      "status_after": 20
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "row": 6,
+      "col": 4,
+      "eval": 7665,
+      "status_after": 10
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "row": 7,
+      "col": 6,
+      "eval": -20915,
+      "status_after": 20
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "row": 8,
+      "col": 5,
+      "eval": 819,
+      "status_after": 10
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "row": 7,
+      "col": 8,
+      "eval": -1547,
+      "status_after": 20
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "row": 7,
+      "col": 9,
+      "eval": -6694,
+      "status_after": 10
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "row": 9,
+      "col": 6,
+      "eval": -2171,
+      "status_after": 20
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "row": 10,
+      "col": 6,
+      "eval": -5824,
+      "status_after": 10
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "row": 4,
+      "col": 9,
+      "eval": -3381,
+      "status_after": 20
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "row": 3,
+      "col": 10,
+      "eval": -4448,
+      "status_after": 10
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "row": 6,
+      "col": 8,
+      "eval": -10294,
+      "status_after": 20
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "row": 8,
+      "col": 4,
+      "eval": -21844,
+      "status_after": 10
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "row": 4,
+      "col": 4,
+      "eval": -1002000,
+      "status_after": 20
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "row": 9,
+      "col": 4,
+      "eval": 1002000,
+      "status_after": 21
+    }
+  ],
+  "final_score": 118,
+  "frames_or_moves": 18,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1b62ea23f807966b999c2c8bc94ab268e74d8b10f9d1e2579386258d9668055e",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:10:09.110947Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "omok13_midgame_web (13x13, middlegame) tas: loss in 18 plies (score=118, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 13,
+    "difficulty_tier": "middlegame",
+    "policy": "tas",
+    "agent_color": "B",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "initial_moves_count": 10,
+    "outcome": "loss",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": false,
+    "nodes_agent": 300,
+    "nodes_opp": 73,
+    "final_status": 21,
+    "actions_sha256": "sha256:6982e9a5db344013ecd2cf744d40a94f21c3d8babb8b502ddd93bf4f87d5e1f7",
+    "state_sha256": "sha256:7db3c22e5d12be34d3e4781a72b2202c2087d280acf24402ade49e3dc4313d8a",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 231.754,
+    "run2_elapsed_ms": 231.712,
+    "double_run_elapsed_ms": 463.466,
+    "host": "VM-16-14-ubuntu"
+  }
+}

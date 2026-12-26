@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_vivid",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "COLIN",
+    "BIFID",
+    "VIVID"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:ba5b7780143f1f9afaad63ed329ce1d3932b0664315dc7ec24375ccc6c7309bf",
+  "actions_sha256": "sha256:abe0077643609397424e807b223de81facafbb16640375b2babe0d72d2c18689",
+  "state_sha256": "sha256:cb982e8d25f5b5a23ac743e6a68641b29cf50d49c4866561e41f87bc538963f3",
+  "agent_id": "tas_shannon_entropy_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=VIVID (double V and double I (duplicate trap)), policy=tas_opt, solved=True, guesses=4/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "VIVID",
+    "difficulty_category": "double V and double I (duplicate trap)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "tas_opt",
+    "solved": true,
+    "guesses_used": 4,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_____",
+      "___G_",
+      "_G_GG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 858
+      },
+      {
+        "turn": 2,
+        "before": 858,
+        "after": 6
+      },
+      {
+        "turn": 3,
+        "before": 6,
+        "after": 1
+      },
+      {
+        "turn": 4,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.194053,
+      5.928369,
+      2.251629,
+      0.0
+    ],
+    "final_state_hex": "fcfcfc01fcfc0000020000fc00fcfc0000fcfcfc0002000000001508150803",
+    "solve_ms_run1": 65.202,
+    "solve_ms_run2": 64.979,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_tucil3_rush",
+  "commit_sha": "90afb1731177b5174379bec48cd4ac72399b33d1",
+  "level_id": "p03_medium_shift__tas_upstream_astar",
+  "rng_seed": 2026,
+  "tick_rate_hz": 0,
+  "final_score": 96.0,
+  "frames_or_moves": 4,
+  "metric_label": "clear_efficiency_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:e332d8d6ac3e505dcbfbb02de2f96046444994bf18ccc08d0842794733805635",
+  "agent_id": "tas_upstream_astar",
+  "verified_at": "2026-12-26T02:01:01Z",
+  "verified_double_run": true,
+  "notes": "fathurwithyou/Tucil3_13523105 p03_medium_shift (6 cars, medium). Mode=tas_upstream_astar; status=SOLVED; moves=4; nodes_expanded=44.",
+  "actions": [
+    "B-bawah3",
+    "A-kanan2",
+    "C-atas1",
+    "P-kanan5"
+  ],
+  "extra": {
+    "solved": true,
+    "verified_solution": true,
+    "puzzle_id": "p03_medium_shift",
+    "tier": "medium",
+    "description": "Three-car chain requiring vertical clearance before horizontal slide",
+    "num_cars": 6,
+    "solver_mode": "tas_upstream_astar",
+    "status": "SOLVED",
+    "moves": 4,
+    "clear_efficiency_score": 96.0,
+    "nodes_expanded": 44,
+    "elapsed_us_run1": 2435,
+    "elapsed_us_run2": 2448,
+    "actions_sha256": "sha256:d30553494afeb06073ba6371d6d06d504a39247444ef24cafef058e5fbf048aa",
+    "state_sha256": "sha256:fb6475827e9e9045574787c70e8d3772a6df0e62aa0fd6539b226b21c14c983c",
+    "initial_board": "########\n#..AA.B#\n#...C.B#\n#PP.C.BK\n#...D..#\n#...D..#\n#..EE..#\n########",
+    "final_board": "########\n#...CAA#\n#...C..#\n#.....PP\n#...D.B#\n#...D.B#\n#..EE.B#\n########"
+  }
+}

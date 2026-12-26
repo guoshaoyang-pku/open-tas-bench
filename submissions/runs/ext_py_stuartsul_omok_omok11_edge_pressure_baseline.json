@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok11_edge_pressure_baseline",
+  "rng_seed": 6425,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 2,
+      "col": 5,
+      "eval": 117969,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 2,
+      "col": 6,
+      "eval": -1001000,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 2,
+      "col": 1,
+      "eval": 1001000,
+      "status_after": 11
+    }
+  ],
+  "final_score": 1077,
+  "frames_or_moves": 3,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8c21aeccca1968ad8b26296a2cd6fb7241b9dab0f860119d7e260c4092525064",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:10:06.466823Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "omok11_edge_pressure (11x11, tactical) baseline: win in 3 plies (score=1077, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 11,
+    "difficulty_tier": "tactical",
+    "policy": "baseline",
+    "agent_color": "B",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "initial_moves_count": 8,
+    "outcome": "win",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": true,
+    "nodes_agent": 2,
+    "nodes_opp": 9,
+    "final_status": 11,
+    "actions_sha256": "sha256:a9d17c391ef6f8d9193d07a13dac44fdd3e6338c1f7bd2dabdc4d9696e1e147a",
+    "state_sha256": "sha256:9c8260592336422e9ab4258a94dce0e9d8ea787192fec6f99fa9a0b72e36aec3",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 3.77,
+    "run2_elapsed_ms": 3.735,
+    "double_run_elapsed_ms": 7.505,
+    "host": "VM-16-14-ubuntu"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok11_fork_race_baseline",
+  "rng_seed": 6426,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 4,
+      "col": 3,
+      "eval": 12187,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 7,
+      "col": 6,
+      "eval": -28654,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 5,
+      "col": 6,
+      "eval": 24165,
+      "status_after": 20
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "row": 4,
+      "col": 7,
+      "eval": -124900,
+      "status_after": 10
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "row": 5,
+      "col": 3,
+      "eval": 103123,
+      "status_after": 20
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "row": 4,
+      "col": 8,
+      "eval": 1002000,
+      "status_after": 21
+    }
+  ],
+  "final_score": 106,
+  "frames_or_moves": 6,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d0b1b26acfe4d1e791463dc1fc6d1b669bf8969ee53ead2637e5fb34df7a00d0",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:10:06.513096Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "omok11_fork_race (11x11, endgame) baseline: loss in 6 plies (score=106, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 11,
+    "difficulty_tier": "endgame",
+    "policy": "baseline",
+    "agent_color": "B",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "initial_moves_count": 10,
+    "outcome": "loss",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": false,
+    "nodes_agent": 3,
+    "nodes_opp": 19,
+    "final_status": 21,
+    "actions_sha256": "sha256:5269ce278b9a7ad8febcaebbe45185c521d4993e12e3d71931fafe56091bd1c3",
+    "state_sha256": "sha256:a234d9a846897dcce6ac3a167d66ee559ec85f6adf6cb52bc6efbd26ea5ba20b",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 11.694,
+    "run2_elapsed_ms": 11.668,
+    "double_run_elapsed_ms": 23.362,
+    "host": "VM-16-14-ubuntu"
+  }
+}

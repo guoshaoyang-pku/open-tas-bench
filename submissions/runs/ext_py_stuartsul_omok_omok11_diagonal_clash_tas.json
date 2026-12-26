@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok11_diagonal_clash_tas",
+  "rng_seed": 6424,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 3,
+      "col": 3,
+      "eval": 1001000,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 7,
+      "col": 7,
+      "eval": -1001000,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 2,
+      "col": 2,
+      "eval": 1003000,
+      "status_after": 11
+    }
+  ],
+  "final_score": 1077,
+  "frames_or_moves": 3,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1b4b53f2d8594a7438a1297b8db4fc06c2582d87d755c9f71f3e4847da1fd8db",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:10:06.447916Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "omok11_diagonal_clash (11x11, middlegame) tas: win in 3 plies (score=1077, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 11,
+    "difficulty_tier": "middlegame",
+    "policy": "tas",
+    "agent_color": "B",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "initial_moves_count": 6,
+    "outcome": "win",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": true,
+    "nodes_agent": 31,
+    "nodes_opp": 9,
+    "final_status": 11,
+    "actions_sha256": "sha256:d9c9b866be3c0c91f1f508e7d426318b41ebc4e58159950ae1a3edb0bfdf8ec8",
+    "state_sha256": "sha256:ae024e7fc12586d8cc2d110716d6e17cb7c3398f624f1862125cc8e59c485a53",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 15.095,
+    "run2_elapsed_ms": 15.046,
+    "double_run_elapsed_ms": 30.141,
+    "host": "VM-16-14-ubuntu"
+  }
+}

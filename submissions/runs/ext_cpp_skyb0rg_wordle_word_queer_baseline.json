@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_queer",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AAHED",
+    "BEGEM",
+    "CLEEK",
+    "EPEES",
+    "FREER",
+    "QUEER"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:5f1fe25da007d8c6e7e036cc4188c30cfc64a7f2d889c2a1c4f67d7561f796ea",
+  "actions_sha256": "sha256:7db18ba225b9d5d20f17c76246ec56d9082e58d1fc848a47ea12c2278b260402",
+  "state_sha256": "sha256:d73a685c07b2d38998ae4c9d7eb7c1eab4706ec0b70be238ec600c177056c50b",
+  "agent_id": "baseline_first_consistent_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=QUEER (Q + double E + R (rare prefix + duplicate)), policy=baseline, solved=True, guesses=6/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "QUEER",
+    "difficulty_category": "Q + double E + R (rare prefix + duplicate)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 6,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "___G_",
+      "_Y_G_",
+      "__GG_",
+      "__GG_",
+      "__GGG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 1052
+      },
+      {
+        "turn": 2,
+        "before": 1052,
+        "after": 91
+      },
+      {
+        "turn": 3,
+        "before": 91,
+        "after": 25
+      },
+      {
+        "turn": 4,
+        "before": 25,
+        "after": 8
+      },
+      {
+        "turn": 5,
+        "before": 8,
+        "after": 2
+      },
+      {
+        "turn": 6,
+        "before": 2,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_state_hex": "fcfcfcfc16fcfcfc0000fcfcfc0000fc017dfc000100000000001014040411",
+    "solve_ms_run1": 2.439,
+    "solve_ms_run2": 2.276,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

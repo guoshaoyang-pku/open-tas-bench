@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_crypt",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "FRUIT",
+    "CRYPT"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:471fbf7e909c6f43122a5b102275e03ebdb5099962148c427289030f7d9b06af",
+  "actions_sha256": "sha256:5728e2ce7f992ab4fef2f84db1135b333ed4c696c7de71a7b8c16ca79887ccb4",
+  "state_sha256": "sha256:fb46579a965da432bfb3f8888ecd6478a20c2549bac5a13ac0c6db21ac6cff7c",
+  "agent_id": "tas_shannon_entropy_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=CRYPT (no AEIOU vowels, Y-only (vowel-free)), policy=tas_opt, solved=True, guesses=3/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "CRYPT",
+    "difficulty_category": "no AEIOU vowels, Y-only (vowel-free)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "tas_opt",
+    "solved": true,
+    "guesses_used": 3,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "Y_Y__",
+      "_G__G",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 64
+      },
+      {
+        "turn": 2,
+        "before": 64,
+        "after": 4
+      },
+      {
+        "turn": 3,
+        "before": 4,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.194053,
+      4.517687,
+      2.0
+    ],
+    "final_state_hex": "fc000100fcfc0000fc000000000000010021fc09fc00000001000211180f13",
+    "solve_ms_run1": 55.324,
+    "solve_ms_run2": 55.645,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

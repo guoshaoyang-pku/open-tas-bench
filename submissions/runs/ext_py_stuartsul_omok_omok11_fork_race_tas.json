@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok11_fork_race_tas",
+  "rng_seed": 6426,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 4,
+      "col": 3,
+      "eval": 24165,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 7,
+      "col": 6,
+      "eval": -28654,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 5,
+      "col": 6,
+      "eval": 103123,
+      "status_after": 20
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "row": 4,
+      "col": 7,
+      "eval": -124900,
+      "status_after": 10
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "row": 4,
+      "col": 8,
+      "eval": -4366,
+      "status_after": 20
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "row": 5,
+      "col": 7,
+      "eval": -2834,
+      "status_after": 10
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "row": 5,
+      "col": 3,
+      "eval": 536,
+      "status_after": 20
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "row": 5,
+      "col": 2,
+      "eval": -8479,
+      "status_after": 10
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "row": 8,
+      "col": 4,
+      "eval": -674,
+      "status_after": 20
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "row": 9,
+      "col": 4,
+      "eval": -7103,
+      "status_after": 10
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "row": 8,
+      "col": 3,
+      "eval": -1313,
+      "status_after": 20
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "row": 9,
+      "col": 2,
+      "eval": -6380,
+      "status_after": 10
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "row": 6,
+      "col": 3,
+      "eval": 95861,
+      "status_after": 20
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "row": 7,
+      "col": 3,
+      "eval": -118128,
+      "status_after": 10
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "row": 6,
+      "col": 2,
+      "eval": 1001000,
+      "status_after": 20
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "row": 6,
+      "col": 6,
+      "eval": -1001000,
+      "status_after": 10
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "row": 6,
+      "col": 1,
+      "eval": 1003000,
+      "status_after": 11
+    }
+  ],
+  "final_score": 1063,
+  "frames_or_moves": 17,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4bd3b2b7a7fd4c33af28d727140330fa9527b3a6a28d89ef0fdead0ee656c3dc",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:10:06.718597Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "omok11_fork_race (11x11, endgame) tas: win in 17 plies (score=1063, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 11,
+    "difficulty_tier": "endgame",
+    "policy": "tas",
+    "agent_color": "B",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "initial_moves_count": 10,
+    "outcome": "win",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": true,
+    "nodes_agent": 288,
+    "nodes_opp": 72,
+    "final_status": 11,
+    "actions_sha256": "sha256:29a1ff6ee33c166f3a82227e0fe6270debe62eb2b3c7f8922ed9d30b591e6de0",
+    "state_sha256": "sha256:f5d3d9bcd5ec80d8e7f57eda89a3dd2530c920d8dc5811a33f4723d71edf0877",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 193.741,
+    "run2_elapsed_ms": 193.526,
+    "double_run_elapsed_ms": 387.267,
+    "host": "VM-16-14-ubuntu"
+  }
+}

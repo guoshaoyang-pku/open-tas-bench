@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "ita_endgame_kings_baseline",
+  "rng_seed": 6408,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "14x5",
+      "captures": 1,
+      "eval": 496
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "12-15",
+      "captures": 0,
+      "eval": -496
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "23-19",
+      "captures": 0,
+      "eval": 496
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "15x22",
+      "captures": 1,
+      "eval": -391
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "27-23",
+      "captures": 0,
+      "eval": 391
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "18-21",
+      "captures": 0,
+      "eval": -390
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "23-19",
+      "captures": 0,
+      "eval": 390
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "move": "21-26",
+      "captures": 0,
+      "eval": -389
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "move": "19-14",
+      "captures": 0,
+      "eval": 389
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "move": "26-29",
+      "captures": 0,
+      "eval": -195
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "move": "14-10",
+      "captures": 0,
+      "eval": 195
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "move": "22-26",
+      "captures": 0,
+      "eval": -194
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "move": "10-13",
+      "captures": 0,
+      "eval": 194
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "move": "26-30",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "move": "13-10",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "move": "29-25",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "move": "10-13",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "move": "25-21",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "move": "13-10",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "move": "21-17",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "move": "10-13",
+      "captures": 0,
+      "eval": 0
+    }
+  ],
+  "final_score": 100,
+  "frames_or_moves": 21,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a6c95474805e660bd38d7ee1376f1d6c8c2ae31cde0c3bcedef532cb86a16d00",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:04:55.385572Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "ita_endgame_kings (italian, endgame) baseline: loss in 21 plies (score=100, mat_diff=0). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "italian",
+    "difficulty_tier": "endgame",
+    "policy": "baseline",
+    "agent_color": "W",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "outcome": "loss",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": false,
+    "agent_men": 0,
+    "agent_kings": 2,
+    "opp_men": 0,
+    "opp_kings": 2,
+    "mat_diff": 0,
+    "nodes_agent": 74,
+    "nodes_opp": 140,
+    "final_fen": "B:WK13,K5:BK17,K30",
+    "actions_sha256": "sha256:417c5a2c177281bc83743f0dbff5d0ea725f095ebde3b6ad8946e560542cb77d",
+    "state_sha256": "sha256:0a64cca757c4f2fe5ecb1825188ea8bfaf0996e83e44df82fb35d0887310ba56",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 128.479,
+    "run2_elapsed_ms": 127.223,
+    "double_run_elapsed_ms": 255.702,
+    "host": "VM-16-14-ubuntu"
+  }
+}

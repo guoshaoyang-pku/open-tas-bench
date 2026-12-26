@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_slate",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AAHED",
+    "BAELS",
+    "LEASE",
+    "SLAKE",
+    "SLANE",
+    "SLATE"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:6d099a540d7b122d9894f7927b64c2617c1a59c682fbb1329007dc37a86da26d",
+  "actions_sha256": "sha256:762cd6d8cba6458e831f4a6331693cb2fcdde19e5615a8e4252afc715cca94ac",
+  "state_sha256": "sha256:27ab4c8aa8f9badfe9b77a7228e198a12241cc41052ddba5c83b37921ea52e01",
+  "agent_id": "baseline_first_consistent_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=SLATE (high-frequency opener letters (standard)), policy=baseline, solved=True, guesses=6/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "SLATE",
+    "difficulty_category": "high-frequency opener letters (standard)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 6,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "Y__Y_",
+      "_YYYY",
+      "Y_GYG",
+      "GGG_G",
+      "GGG_G",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 688
+      },
+      {
+        "turn": 2,
+        "before": 688,
+        "after": 12
+      },
+      {
+        "turn": 3,
+        "before": 12,
+        "after": 4
+      },
+      {
+        "turn": 4,
+        "before": 4,
+        "after": 3
+      },
+      {
+        "turn": 5,
+        "before": 3,
+        "after": 2
+      },
+      {
+        "turn": 6,
+        "before": 2,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "final_state_hex": "ddfc00fc7d0000fc0000fc4900fc00000000c101000000000000120b001304",
+    "solve_ms_run1": 2.888,
+    "solve_ms_run2": 2.966,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

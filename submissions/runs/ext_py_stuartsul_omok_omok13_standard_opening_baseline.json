@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok13_standard_opening_baseline",
+  "rng_seed": 6427,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 5,
+      "col": 6,
+      "eval": 12006,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 4,
+      "col": 6,
+      "eval": -20160,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 8,
+      "col": 6,
+      "eval": 17341,
+      "status_after": 20
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "row": 9,
+      "col": 6,
+      "eval": -1447,
+      "status_after": 10
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "row": 7,
+      "col": 5,
+      "eval": 1056,
+      "status_after": 20
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "row": 6,
+      "col": 4,
+      "eval": -3303,
+      "status_after": 10
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "row": 3,
+      "col": 7,
+      "eval": -144,
+      "status_after": 20
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "row": 7,
+      "col": 3,
+      "eval": -1481,
+      "status_after": 10
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "row": 8,
+      "col": 2,
+      "eval": 1232,
+      "status_after": 20
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "row": 7,
+      "col": 4,
+      "eval": -13870,
+      "status_after": 10
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "row": 8,
+      "col": 4,
+      "eval": 11963,
+      "status_after": 20
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "row": 5,
+      "col": 7,
+      "eval": -20297,
+      "status_after": 10
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "row": 9,
+      "col": 3,
+      "eval": 17222,
+      "status_after": 20
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "row": 10,
+      "col": 2,
+      "eval": -14100,
+      "status_after": 10
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "row": 8,
+      "col": 5,
+      "eval": 11827,
+      "status_after": 20
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "row": 8,
+      "col": 3,
+      "eval": -21013,
+      "status_after": 10
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "row": 8,
+      "col": 7,
+      "eval": 17655,
+      "status_after": 20
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "row": 8,
+      "col": 8,
+      "eval": -14680,
+      "status_after": 10
+    },
+    {
+      "i": 18,
+      "player": "B",
+      "row": 6,
+      "col": 5,
+      "eval": 12287,
+      "status_after": 20
+    },
+    {
+      "i": 19,
+      "player": "W",
+      "row": 5,
+      "col": 4,
+      "eval": -21142,
+      "status_after": 10
+    },
+    {
+      "i": 20,
+      "player": "B",
+      "row": 9,
+      "col": 5,
+      "eval": 17569,
+      "status_after": 20
+    },
+    {
+      "i": 21,
+      "player": "W",
+      "row": 10,
+      "col": 5,
+      "eval": -26585,
+      "status_after": 10
+    },
+    {
+      "i": 22,
+      "player": "B",
+      "row": 10,
+      "col": 4,
+      "eval": 22274,
+      "status_after": 20
+    },
+    {
+      "i": 23,
+      "player": "W",
+      "row": 4,
+      "col": 4,
+      "eval": -135769,
+      "status_after": 10
+    },
+    {
+      "i": 24,
+      "player": "B",
+      "row": 7,
+      "col": 7,
+      "eval": 112625,
+      "status_after": 20
+    },
+    {
+      "i": 25,
+      "player": "W",
+      "row": 3,
+      "col": 4,
+      "eval": 1002000,
+      "status_after": 21
+    }
+  ],
+  "final_score": 126,
+  "frames_or_moves": 26,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:acd52c6e80e1b18d898f507629e3a6fabe2e9e86fe57f911b44ad2a6d9fd553d",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:10:06.985485Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "omok13_standard_opening (13x13, opening) baseline: loss in 26 plies (score=126, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 13,
+    "difficulty_tier": "opening",
+    "policy": "baseline",
+    "agent_color": "B",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "initial_moves_count": 4,
+    "outcome": "loss",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": false,
+    "nodes_agent": 13,
+    "nodes_opp": 109,
+    "final_status": 21,
+    "actions_sha256": "sha256:2f0d35645398136040758b105a14389d56b2e0a07e362f47c5331e1e9c5651fa",
+    "state_sha256": "sha256:f5561799df19a8d4d094be76fffbbfd6b917d0d17a5f18f529c894d7981d5fdf",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 73.217,
+    "run2_elapsed_ms": 73.294,
+    "double_run_elapsed_ms": 146.511,
+    "host": "VM-16-14-ubuntu"
+  }
+}

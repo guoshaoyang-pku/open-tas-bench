@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok13_midgame_web_baseline",
+  "rng_seed": 6428,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 7,
+      "col": 6,
+      "eval": -747,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 7,
+      "col": 4,
+      "eval": -3747,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 5,
+      "col": 8,
+      "eval": -842,
+      "status_after": 20
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "row": 8,
+      "col": 5,
+      "eval": -10594,
+      "status_after": 10
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "row": 9,
+      "col": 6,
+      "eval": 5090,
+      "status_after": 20
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "row": 10,
+      "col": 6,
+      "eval": -9289,
+      "status_after": 10
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "row": 7,
+      "col": 8,
+      "eval": 3942,
+      "status_after": 20
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "row": 7,
+      "col": 9,
+      "eval": -17236,
+      "status_after": 10
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "row": 6,
+      "col": 8,
+      "eval": 10989,
+      "status_after": 20
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "row": 4,
+      "col": 7,
+      "eval": -34078,
+      "status_after": 10
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "row": 3,
+      "col": 8,
+      "eval": 3360,
+      "status_after": 20
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "row": 8,
+      "col": 3,
+      "eval": 1002000,
+      "status_after": 21
+    }
+  ],
+  "final_score": 112,
+  "frames_or_moves": 12,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:797de295436ca48788f39adb4af3ccbb4850f2a593d85ee2306084aaf25c1807",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:10:08.848076Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "omok13_midgame_web (13x13, middlegame) baseline: loss in 12 plies (score=112, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 13,
+    "difficulty_tier": "middlegame",
+    "policy": "baseline",
+    "agent_color": "B",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "initial_moves_count": 10,
+    "outcome": "loss",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": false,
+    "nodes_agent": 6,
+    "nodes_opp": 46,
+    "final_status": 21,
+    "actions_sha256": "sha256:205261e88ecc06fce391d0955aa811754e0e157ce5e6c43fcefdc91139e7c308",
+    "state_sha256": "sha256:6070f2d341a4a5a496dece5d0725e5835f04b5ca3bdd79931b983251c209c77b",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 32.298,
+    "run2_elapsed_ms": 30.973,
+    "double_run_elapsed_ms": 63.271,
+    "host": "VM-16-14-ubuntu"
+  }
+}

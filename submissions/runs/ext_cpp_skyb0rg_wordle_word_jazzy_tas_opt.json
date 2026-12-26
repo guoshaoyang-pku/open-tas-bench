@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_jazzy",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "MANIA",
+    "BADLY",
+    "GAWCY",
+    "ZAPPY",
+    "JAZZY"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:7ace1dd1721a4d883ce5dcc154726f3145fb8f95eeca21809819ea205182a5e1",
+  "actions_sha256": "sha256:f9e6371fbcd8c62b9d6767367d0fb7853c2d9ba744e445819e8d3466c770580a",
+  "state_sha256": "sha256:c89e79a95ef0a928c331a59d118b8388484c0d23d090961e262d354570205bac",
+  "agent_id": "tas_shannon_entropy_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=JAZZY (rare J, double Z, Y (low-frequency hard)), policy=tas_opt, solved=True, guesses=6/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "JAZZY",
+    "difficulty_category": "rare J, double Z, Y (low-frequency hard)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "tas_opt",
+    "solved": true,
+    "guesses_used": 6,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_G___",
+      "_G___",
+      "_G__G",
+      "_G__G",
+      "YG__G",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 402
+      },
+      {
+        "turn": 2,
+        "before": 402,
+        "after": 101
+      },
+      {
+        "turn": 3,
+        "before": 101,
+        "after": 17
+      },
+      {
+        "turn": 4,
+        "before": 17,
+        "after": 6
+      },
+      {
+        "turn": 5,
+        "before": 6,
+        "after": 1
+      },
+      {
+        "turn": 6,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.194053,
+      4.350626,
+      4.322248,
+      2.822182,
+      1.792481,
+      0.0
+    ],
+    "final_state_hex": "05fcfcfcfc00fc00fc0100fcfcfc00fc00fcfcfc0000fc00010a0900191918",
+    "solve_ms_run1": 58.417,
+    "solve_ms_run2": 58.191,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

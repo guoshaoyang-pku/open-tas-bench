@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "ita_endgame_kings_tas",
+  "rng_seed": 6408,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "14x5",
+      "captures": 1,
+      "eval": 553
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "12-15",
+      "captures": 0,
+      "eval": -496
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "5-10",
+      "captures": 0,
+      "eval": 569
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "18-21",
+      "captures": 0,
+      "eval": -495
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "23-19",
+      "captures": 0,
+      "eval": 1000100
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "15x22",
+      "captures": 1,
+      "eval": -1000000
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "27x25",
+      "captures": 2,
+      "eval": 1000300
+    }
+  ],
+  "final_score": 1133,
+  "frames_or_moves": 7,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:36f9ff6bdda7a6215197aef3517324b229d4a187aea6ddaca404445710a1194e",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T02:04:55.859554Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "ita_endgame_kings (italian, endgame) tas: win in 7 plies (score=1133, mat_diff=6). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "italian",
+    "difficulty_tier": "endgame",
+    "policy": "tas",
+    "agent_color": "W",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "outcome": "win",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": true,
+    "agent_men": 0,
+    "agent_kings": 2,
+    "opp_men": 0,
+    "opp_kings": 0,
+    "mat_diff": 6,
+    "nodes_agent": 568,
+    "nodes_opp": 34,
+    "final_fen": "B:WK10,K25:B",
+    "actions_sha256": "sha256:3e510b129f6a0357f10680a429a74edc8c22afbebc1d7ab25d4c4984ad9bfeb8",
+    "state_sha256": "sha256:602368963493db9bde4855d695de977b5cf492c3ee521232ae5680846ec00f6f",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 373.611,
+    "run2_elapsed_ms": 374.129,
+    "double_run_elapsed_ms": 747.74,
+    "host": "VM-16-14-ubuntu"
+  }
+}

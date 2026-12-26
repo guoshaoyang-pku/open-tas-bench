@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "std_midgame_center_tas",
+  "rng_seed": 6403,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "43-39",
+      "captures": 0,
+      "eval": 15
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "14-20",
+      "captures": 0,
+      "eval": -3
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "28-22",
+      "captures": 0,
+      "eval": 9
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "17x28",
+      "captures": 1,
+      "eval": -3
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "33x22",
+      "captures": 1,
+      "eval": 133
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "18x27",
+      "captures": 1,
+      "eval": -106
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "29x9",
+      "captures": 2,
+      "eval": 250
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "move": "12-18",
+      "captures": 0,
+      "eval": -212
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "move": "32x21",
+      "captures": 1,
+      "eval": 432
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "move": "18-22",
+      "captures": 0,
+      "eval": -403
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "move": "9-3",
+      "captures": 0,
+      "eval": 562
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "move": "22-27",
+      "captures": 0,
+      "eval": -505
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "move": "21x32",
+      "captures": 1,
+      "eval": 682
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "move": "20-24",
+      "captures": 0,
+      "eval": -605
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "move": "3x12",
+      "captures": 1,
+      "eval": 800
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "move": "24-30",
+      "captures": 0,
+      "eval": -711
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "move": "34x25",
+      "captures": 1,
+      "eval": 807
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "move": "19-24",
+      "captures": 0,
+      "eval": -711
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "move": "12-1",
+      "captures": 0,
+      "eval": 1000000
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "move": "24-29",
+      "captures": 0,
+      "eval": -1000000
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "move": "1x34",
+      "captures": 1,
+      "eval": 1000200
+    }
+  ],
+  "final_score": 1179,
+  "frames_or_moves": 21,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:dbae7776f35d34c3da8ab2e4280dc60bb1d9a515479f17f3a4ce4f316d67e4a7",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:04:54.690057Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "std_midgame_center (standard, middlegame) tas: win in 21 plies (score=1179, mat_diff=8). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "standard",
+    "difficulty_tier": "middlegame",
+    "policy": "tas",
+    "agent_color": "W",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "outcome": "win",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": true,
+    "agent_men": 5,
+    "agent_kings": 1,
+    "opp_men": 0,
+    "opp_kings": 0,
+    "mat_diff": 8,
+    "nodes_agent": 921,
+    "nodes_opp": 204,
+    "final_fen": "B:W25,32,37,38,39,K34:B",
+    "actions_sha256": "sha256:8864bd3d3f0116df4760407dfed505aa6a41fe7bf87517586f5535987f7cc9f7",
+    "state_sha256": "sha256:44dace1fa30a9b0ee1b711fafe7917865fa4013e74a104dfe0bb605939b4a675",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 1387.077,
+    "run2_elapsed_ms": 1388.176,
+    "double_run_elapsed_ms": 2775.253,
+    "host": "VM-16-14-ubuntu"
+  }
+}

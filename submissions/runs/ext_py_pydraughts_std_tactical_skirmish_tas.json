@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "std_tactical_skirmish_tas",
+  "rng_seed": 6402,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "28x8",
+      "captures": 2,
+      "eval": 309
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "22x31",
+      "captures": 1,
+      "eval": -293
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "8-2",
+      "captures": 0,
+      "eval": 436
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "17-21",
+      "captures": 0,
+      "eval": -396
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "2x30",
+      "captures": 1,
+      "eval": 458
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "18-22",
+      "captures": 0,
+      "eval": -396
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "42-37",
+      "captures": 0,
+      "eval": 466
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "move": "31x42",
+      "captures": 1,
+      "eval": -398
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "move": "38x47",
+      "captures": 1,
+      "eval": 472
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "move": "21-26",
+      "captures": 0,
+      "eval": -398
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "move": "30-13",
+      "captures": 0,
+      "eval": 587
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "move": "22-27",
+      "captures": 0,
+      "eval": -503
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "move": "13x36",
+      "captures": 1,
+      "eval": 1000000
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "move": "26-31",
+      "captures": 0,
+      "eval": -1000000
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "move": "36x13",
+      "captures": 1,
+      "eval": 1000200
+    }
+  ],
+  "final_score": 1145,
+  "frames_or_moves": 15,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:18cb6a46b5649321aac1ed8f1ca60c06c288610cc3fbb5db3ad2509f42df1065",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:04:54.118716Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "std_tactical_skirmish (standard, tactical) tas: win in 15 plies (score=1145, mat_diff=6). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "standard",
+    "difficulty_tier": "tactical",
+    "policy": "tas",
+    "agent_color": "W",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "outcome": "win",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": true,
+    "agent_men": 3,
+    "agent_kings": 1,
+    "opp_men": 0,
+    "opp_kings": 0,
+    "mat_diff": 6,
+    "nodes_agent": 744,
+    "nodes_opp": 137,
+    "final_fen": "B:W32,33,47,K13:B",
+    "actions_sha256": "sha256:d15f6ff4e9235c0f93163742a32c5cc4f5a1e192866b8425f5c4ab085340549a",
+    "state_sha256": "sha256:1fd3e66356f95f1b11b25c44d0f43512780a12e0f41bd979ef5a14bd60c82e47",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 815.838,
+    "run2_elapsed_ms": 815.595,
+    "double_run_elapsed_ms": 1631.433,
+    "host": "VM-16-14-ubuntu"
+  }
+}

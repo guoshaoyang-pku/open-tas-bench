@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_skyb0rg_wordle",
+  "commit_sha": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+  "level_id": "word_eerie",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "RORIE",
+    "EYRIE",
+    "EERIE"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:9c535e52b4d67ec116aa37443a59d1936b89934d8875e795feac5e13ca0b34fd",
+  "actions_sha256": "sha256:ea1172ec3eb50f00becb8611f87272504c9699fa6f420f6f7d491569a7479261",
+  "state_sha256": "sha256:01b95409e78434cfd66fc2db273bb4449d39bfa3bcddac456ce25cbb8dfd550f",
+  "agent_id": "tas_shannon_entropy_cpp20",
+  "verified_at": "2026-12-26T02:10:09Z",
+  "verified_double_run": true,
+  "notes": "Skyb0rg007/wordle (3510d42a85bc, MIT); target=EERIE (triple E (strict multiplicity stress test)), policy=tas_opt, solved=True, guesses=4/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/Skyb0rg007/wordle",
+    "upstream_commit": "3510d42a85bcd8b697b4a332e25c438f8cc68b12",
+    "target_word": "EERIE",
+    "difficulty_category": "triple E (strict multiplicity stress test)",
+    "dict_size": 12972,
+    "max_guesses": 6,
+    "policy": "tas_opt",
+    "solved": true,
+    "guesses_used": 4,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "__GY_",
+      "__GGG",
+      "G_GGG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 12972,
+        "after": 100
+      },
+      {
+        "turn": 2,
+        "before": 100,
+        "after": 5
+      },
+      {
+        "turn": 3,
+        "before": 5,
+        "after": 1
+      },
+      {
+        "turn": 4,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.194053,
+      3.420874,
+      1.921928,
+      0.0
+    ],
+    "final_state_hex": "fc00000043000000010000000000fc000005fcfc00000000fc000404110804",
+    "solve_ms_run1": 55.369,
+    "solve_ms_run2": 55.468,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses"
+  }
+}

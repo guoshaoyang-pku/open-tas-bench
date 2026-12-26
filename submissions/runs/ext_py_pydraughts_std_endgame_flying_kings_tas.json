@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "std_endgame_flying_kings_tas",
+  "rng_seed": 6404,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "28x19",
+      "captures": 1,
+      "eval": -4
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "43x16",
+      "captures": 1,
+      "eval": -4
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "10-14",
+      "captures": 0,
+      "eval": 1
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "17-21",
+      "captures": 0,
+      "eval": -3
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "37-32",
+      "captures": 0,
+      "eval": 12
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "12-17",
+      "captures": 0,
+      "eval": -3
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "35-24",
+      "captures": 0,
+      "eval": 15
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "move": "17-22",
+      "captures": 0,
+      "eval": -2
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "move": "14-25",
+      "captures": 0,
+      "eval": 15
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "move": "21-26",
+      "captures": 0,
+      "eval": -1
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "move": "24-38",
+      "captures": 0,
+      "eval": 9
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "move": "26-31",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "move": "38-49",
+      "captures": 0,
+      "eval": 328
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "move": "16x38",
+      "captures": 1,
+      "eval": -302
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "move": "49x36",
+      "captures": 2,
+      "eval": 492
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "move": "18-1",
+      "captures": 0,
+      "eval": -406
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "move": "36x13",
+      "captures": 1,
+      "eval": 478
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "move": "1-12",
+      "captures": 0,
+      "eval": -407
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "move": "19-14",
+      "captures": 0,
+      "eval": 481
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "move": "12-1",
+      "captures": 0,
+      "eval": -408
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "move": "14-9",
+      "captures": 0,
+      "eval": 642
+    },
+    {
+      "i": 21,
+      "player": "B",
+      "move": "1-12",
+      "captures": 0,
+      "eval": -600
+    },
+    {
+      "i": 22,
+      "player": "W",
+      "move": "13-8",
+      "captures": 0,
+      "eval": 1000000
+    },
+    {
+      "i": 23,
+      "player": "B",
+      "move": "12x14",
+      "captures": 2,
+      "eval": -1000000
+    },
+    {
+      "i": 24,
+      "player": "W",
+      "move": "25x3",
+      "captures": 1,
+      "eval": 1000200
+    }
+  ],
+  "final_score": 1105,
+  "frames_or_moves": 25,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:60cb218452e382249d0a7bb7b068d0f2ad6c6503072be28f81ef34e970355662",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:05:17.280513Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "std_endgame_flying_kings (standard, endgame) tas: win in 25 plies (score=1105, mat_diff=3). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "standard",
+    "difficulty_tier": "endgame",
+    "policy": "tas",
+    "agent_color": "W",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "outcome": "win",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": true,
+    "agent_men": 0,
+    "agent_kings": 1,
+    "opp_men": 0,
+    "opp_kings": 0,
+    "mat_diff": 3,
+    "nodes_agent": 7720,
+    "nodes_opp": 880,
+    "final_fen": "B:WK3:B",
+    "actions_sha256": "sha256:681a105e756cdae2b70d855a251cd5c9de50a2133a1c19a3543a28121be21df6",
+    "state_sha256": "sha256:a461af791ee27b0a2083626f2a52786eed34bbff0a3425b868ce907661108e45",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 23977.554,
+    "run2_elapsed_ms": 24209.349,
+    "double_run_elapsed_ms": 48186.903,
+    "host": "VM-16-14-ubuntu"
+  }
+}

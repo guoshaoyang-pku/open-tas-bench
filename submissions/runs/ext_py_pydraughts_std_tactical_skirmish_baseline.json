@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_pydraughts",
+  "commit_sha": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+  "level_id": "std_tactical_skirmish_baseline",
+  "rng_seed": 6402,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "move": "28x8",
+      "captures": 2,
+      "eval": 207
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "move": "22x31",
+      "captures": 1,
+      "eval": -293
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "move": "8-2",
+      "captures": 0,
+      "eval": 293
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "move": "17-21",
+      "captures": 0,
+      "eval": -396
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "move": "2x30",
+      "captures": 1,
+      "eval": 396
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "move": "18-22",
+      "captures": 0,
+      "eval": -396
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "move": "32-27",
+      "captures": 0,
+      "eval": 396
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "move": "21x43",
+      "captures": 2,
+      "eval": -294
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "move": "30x48",
+      "captures": 1,
+      "eval": 294
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "move": "22-27",
+      "captures": 0,
+      "eval": -294
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "move": "33-28",
+      "captures": 0,
+      "eval": 294
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "move": "31-36",
+      "captures": 0,
+      "eval": -294
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "move": "28-22",
+      "captures": 0,
+      "eval": 294
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "move": "27x18",
+      "captures": 1,
+      "eval": -192
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "move": "42-37",
+      "captures": 0,
+      "eval": 192
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "move": "18-22",
+      "captures": 0,
+      "eval": -192
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "move": "37-31",
+      "captures": 0,
+      "eval": 192
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "move": "36x27",
+      "captures": 1,
+      "eval": -91
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "move": "48-25",
+      "captures": 0,
+      "eval": 91
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "move": "22-28",
+      "captures": 0,
+      "eval": -90
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "move": "25-14",
+      "captures": 0,
+      "eval": 90
+    },
+    {
+      "i": 21,
+      "player": "B",
+      "move": "27-32",
+      "captures": 0,
+      "eval": -89
+    },
+    {
+      "i": 22,
+      "player": "W",
+      "move": "14-10",
+      "captures": 0,
+      "eval": 89
+    },
+    {
+      "i": 23,
+      "player": "B",
+      "move": "28-33",
+      "captures": 0,
+      "eval": -194
+    },
+    {
+      "i": 24,
+      "player": "W",
+      "move": "10x37",
+      "captures": 1,
+      "eval": 194
+    },
+    {
+      "i": 25,
+      "player": "B",
+      "move": "33-38",
+      "captures": 0,
+      "eval": -193
+    },
+    {
+      "i": 26,
+      "player": "W",
+      "move": "37-10",
+      "captures": 0,
+      "eval": 193
+    },
+    {
+      "i": 27,
+      "player": "B",
+      "move": "38-42",
+      "captures": 0,
+      "eval": -192
+    },
+    {
+      "i": 28,
+      "player": "W",
+      "move": "10-14",
+      "captures": 0,
+      "eval": 192
+    },
+    {
+      "i": 29,
+      "player": "B",
+      "move": "42-47",
+      "captures": 0,
+      "eval": 0
+    },
+    {
+      "i": 30,
+      "player": "W",
+      "move": "14-10",
+      "captures": 0,
+      "eval": 0
+    }
+  ],
+  "final_score": 100,
+  "frames_or_moves": 31,
+  "metric_label": "draughts_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1aa788e7c3cb53310f648859f05ce131be66152bbe46d2a835b4e61927d35a2d",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T02:04:53.582023Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "std_tactical_skirmish (standard, tactical) baseline: loss in 31 plies (score=100, mat_diff=0). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "AttackingOrDefending/pydraughts",
+    "upstream_commit": "3277325ccc17cca75e46da454dc7fb8c0c32150b",
+    "license": "MIT",
+    "variant": "standard",
+    "difficulty_tier": "tactical",
+    "policy": "baseline",
+    "agent_color": "W",
+    "agent_depth": 1,
+    "opp_depth": 2,
+    "outcome": "loss",
+    "termination_reason": "elimination_or_stalemate",
+    "solved": false,
+    "agent_men": 0,
+    "agent_kings": 1,
+    "opp_men": 0,
+    "opp_kings": 1,
+    "mat_diff": 0,
+    "nodes_agent": 127,
+    "nodes_opp": 231,
+    "final_fen": "B:WK10:BK47",
+    "actions_sha256": "sha256:662e3811057c8bb9eb6edcc196ddf432539ba24f411c54a4e1986ce1cd76f0e5",
+    "state_sha256": "sha256:ffa29e2f39356591acfc273159fe5fc89ae65ced559a26985d553170d3b31a04",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 279.238,
+    "run2_elapsed_ms": 276.754,
+    "double_run_elapsed_ms": 555.992,
+    "host": "VM-16-14-ubuntu"
+  }
+}

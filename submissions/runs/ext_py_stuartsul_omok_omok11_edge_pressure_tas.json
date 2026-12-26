@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_stuartsul_omok",
+  "commit_sha": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+  "level_id": "omok11_edge_pressure_tas",
+  "rng_seed": 6425,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "row": 2,
+      "col": 5,
+      "eval": 1001000,
+      "status_after": 20
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "row": 2,
+      "col": 6,
+      "eval": -1001000,
+      "status_after": 10
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "row": 2,
+      "col": 1,
+      "eval": 1003000,
+      "status_after": 11
+    }
+  ],
+  "final_score": 1077,
+  "frames_or_moves": 3,
+  "metric_label": "omok_match_score (win=1000+max(0,max_plies-plies), draw=500, loss=max(0,100+plies))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7e1ed0cec22114851064e64c353a7c38cf51d61128e49745e95a6d30b64aeed1",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T02:10:06.485973Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "omok11_edge_pressure (11x11, tactical) tas: win in 3 plies (score=1077, reason=exact_five_in_a_row). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "StuartSul/five-in-a-row",
+    "upstream_commit": "bf6c1bb35f1e9947383f75af05a0828a32299e3c",
+    "license": "MIT",
+    "board_size": 11,
+    "difficulty_tier": "tactical",
+    "policy": "tas",
+    "agent_color": "B",
+    "agent_depth": 3,
+    "opp_depth": 2,
+    "initial_moves_count": 8,
+    "outcome": "win",
+    "termination_reason": "exact_five_in_a_row",
+    "solved": true,
+    "nodes_agent": 31,
+    "nodes_opp": 9,
+    "final_status": 11,
+    "actions_sha256": "sha256:403de473180ef9a7956299f60d6e2eeca0ef3ddb299862a45789ec12773c0a19",
+    "state_sha256": "sha256:9c8260592336422e9ab4258a94dce0e9d8ea787192fec6f99fa9a0b72e36aec3",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 15.333,
+    "run2_elapsed_ms": 15.347,
+    "double_run_elapsed_ms": 30.68,
+    "host": "VM-16-14-ubuntu"
+  }
+}
