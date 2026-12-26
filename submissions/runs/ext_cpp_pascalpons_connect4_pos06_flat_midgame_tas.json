@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_pascalpons_connect4",
+  "commit_sha": "d6ba50d8aaf2308c769d9bf2abd42d90f34baf41",
+  "level_id": "pos06_flat_midgame",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    2,
+    3,
+    2
+  ],
+  "final_score": 100,
+  "frames_or_moves": 3,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:e0b4efa3e1df59fc23742e4a7747148ede0fadd5416574d1734f173f1948b9a0",
+  "actions_sha256": "sha256:10afd67923f79e592efe89234515b65132183ea49865387664e80b0707d6d317",
+  "state_sha256": "sha256:f70a6f02959f47c0a3542e6f02630d62cc170a3191bcc2702f809b441b90f0be",
+  "agent_id": "c4_tas_exact_solver",
+  "verified_at": "2026-12-26T01:54:46Z",
+  "verified_double_run": true,
+  "notes": "pos06_flat_midgame (Broad flat base spanning all 7 columns): c4_tas_exact_solver (X) vs fixed opp_tactical_1ply (O) on 7x6 Connect 4 (opening=1234567123456726); outcome=win, moves=3, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos06_flat_midgame",
+    "pos_desc": "Broad flat base spanning all 7 columns",
+    "opening_seq": "1234567123456726",
+    "opening_plies": 16,
+    "agent_policy": "exact_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./.X...../.X...../.XO..O./OXOXOXO/XOXOXOX",
+    "total_nodes_agent": 16499,
+    "total_nodes_opp": 8,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1
+    ],
+    "move_scores": [
+      12,
+      0,
+      12
+    ],
+    "move_nodes": [
+      594,
+      8,
+      15905
+    ]
+  }
+}

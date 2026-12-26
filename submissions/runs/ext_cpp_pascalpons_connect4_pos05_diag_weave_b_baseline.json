@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_pascalpons_connect4",
+  "commit_sha": "d6ba50d8aaf2308c769d9bf2abd42d90f34baf41",
+  "level_id": "pos05_diag_weave_b",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    2,
+    3,
+    2,
+    4,
+    1,
+    1
+  ],
+  "final_score": -100,
+  "frames_or_moves": 6,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:10eee7b7b5e03b4405c3926d2d7354837e0de51ff7969584f8ae74ecc7273c0b",
+  "actions_sha256": "sha256:ad7d349a9b7caa1d4df64b1ba4bf22c130d0b069ad93b22af1879c877b0d061d",
+  "state_sha256": "sha256:32a2191f1587dad9d88bbb033c96bd4524f9962c4443f0561766b06fe58d827b",
+  "agent_id": "c4_baseline_greedy_1ply",
+  "verified_at": "2026-12-26T01:54:46Z",
+  "verified_double_run": true,
+  "notes": "pos05_diag_weave_b (Mirror-shifted diagonal weave with edge tension): c4_baseline_greedy_1ply (X) vs fixed opp_tactical_1ply (O) on 7x6 Connect 4 (opening=3454352463521742); outcome=loss, moves=6, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": false,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos05_diag_weave_b",
+    "pos_desc": "Mirror-shifted diagonal weave with edge tension",
+    "opening_seq": "3454352463521742",
+    "opening_plies": 16,
+    "agent_policy": "baseline_greedy_1ply",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 2,
+    "outcome": "loss",
+    "final_board": "......./.X.O.../.XOX.../OOOOX../XOXOO../XXXOXXO",
+    "total_nodes_agent": 10,
+    "total_nodes_opp": 17,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "move_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "move_nodes": [
+      7,
+      8,
+      2,
+      8,
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_pascalpons_connect4",
+  "commit_sha": "d6ba50d8aaf2308c769d9bf2abd42d90f34baf41",
+  "level_id": "pos06_flat_midgame",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    1,
+    7,
+    7,
+    4,
+    1,
+    5
+  ],
+  "final_score": -100,
+  "frames_or_moves": 6,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:847b096c6f51a8e8d2057271404f4e87e59c4cb957e7b64201cfa0bb5a96083b",
+  "actions_sha256": "sha256:c60c0645aa2218402399e9cea36fd4360c23530274172794f260f9ab5d412415",
+  "state_sha256": "sha256:5b3a5ffc139822df127e97181e38bbde65485cc39dec281bcb8dba33257f8da1",
+  "agent_id": "c4_baseline_greedy_1ply",
+  "verified_at": "2026-12-26T01:54:46Z",
+  "verified_double_run": true,
+  "notes": "pos06_flat_midgame (Broad flat base spanning all 7 columns): c4_baseline_greedy_1ply (X) vs fixed opp_tactical_1ply (O) on 7x6 Connect 4 (opening=1234567123456726); outcome=loss, moves=6, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": false,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos06_flat_midgame",
+    "pos_desc": "Broad flat base spanning all 7 columns",
+    "opening_seq": "1234567123456726",
+    "opening_plies": 16,
+    "agent_policy": "baseline_greedy_1ply",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 2,
+    "outcome": "loss",
+    "final_board": "......./......./X.....X/XX.OOOO/OXOXOXO/XOXOXOX",
+    "total_nodes_agent": 10,
+    "total_nodes_opp": 17,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "move_scores": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "move_nodes": [
+      7,
+      8,
+      2,
+      8,
+      1,
+      1
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_pascalpons_connect4",
+  "commit_sha": "d6ba50d8aaf2308c769d9bf2abd42d90f34baf41",
+  "level_id": "pos07_low_tactic",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    5,
+    5,
+    3,
+    2,
+    6
+  ],
+  "final_score": 100,
+  "frames_or_moves": 5,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:21fab0aef9bb153d34eab5aa123b214fbe5d440ee1eedca910b14677bedbd374",
+  "actions_sha256": "sha256:648094fe1f682c6e7ae77995bde75c04c34860fb6447557da7d58b655cd2db07",
+  "state_sha256": "sha256:37083c13e7a08aef949db88930bc2d850c8d823172f796c54278bda6eef8e8d5",
+  "agent_id": "c4_tas_exact_solver",
+  "verified_at": "2026-12-26T01:54:46Z",
+  "verified_double_run": true,
+  "notes": "pos07_low_tactic (Alternating-column low tactical structure): c4_tas_exact_solver (X) vs fixed opp_tactical_1ply (O) on 7x6 Connect 4 (opening=1357246135724642); outcome=win, moves=5, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_width": 7,
+    "board_height": 6,
+    "pos_id": "pos07_low_tactic",
+    "pos_desc": "Alternating-column low tactical structure",
+    "opening_seq": "1357246135724642",
+    "opening_plies": 16,
+    "agent_policy": "exact_solver",
+    "opp_policy": "opp_tactical_1ply",
+    "winner": 1,
+    "outcome": "win",
+    "final_board": "......./......./.O..O../.OXXXX./OOXXOOX/XXOOXXO",
+    "total_nodes_agent": 95828,
+    "total_nodes_opp": 16,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "move_scores": [
+      11,
+      0,
+      11,
+      0,
+      11
+    ],
+    "move_nodes": [
+      55131,
+      8,
+      38034,
+      8,
+      2663
+    ]
+  }
+}

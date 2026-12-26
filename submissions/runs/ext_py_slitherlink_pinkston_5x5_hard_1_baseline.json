@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_slitherlink_pinkston",
+  "commit_sha": "18395840a60da984cac13d70ad21af1989e5951a",
+  "level_id": "5x5_hard_1_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "final_score": 98,
+  "frames_or_moves": 4,
+  "metric_label": "slitherlink_score (solved_bonus=+100000, +100*satisfied_clues, +10*links_placed, -min(attempts,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:60b4521f2c9e9ffac0c7ddbff59bf86fd68293a5656ff881f98ab43461dec160",
+  "agent_id": "baseline_local_rules",
+  "verified_at": "2026-12-26T01:59:53.563063Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "5x5_hard_1 (5x5, 10 clues, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "r": 7,
+      "c": 6,
+      "val": "x"
+    },
+    {
+      "i": 1,
+      "r": 8,
+      "c": 5,
+      "val": "x"
+    },
+    {
+      "i": 2,
+      "r": 8,
+      "c": 7,
+      "val": "x"
+    },
+    {
+      "i": 3,
+      "r": 9,
+      "c": 6,
+      "val": "x"
+    }
+  ],
+  "extra": {
+    "upstream_repo": "pinkston3/slitherlink",
+    "upstream_url": "https://github.com/pinkston3/slitherlink",
+    "upstream_commit": "18395840a60da984cac13d70ad21af1989e5951a",
+    "license": "GPL-3.0",
+    "puzzle_id": "5x5_hard_1",
+    "puzzle_file": "5x5_hard_1.txt",
+    "puzzle_source": "upstream",
+    "difficulty_tier": "hard",
+    "description": "5x5 hard upstream puzzle",
+    "rows": 5,
+    "cols": 5,
+    "policy": "baseline",
+    "method": "bounded_local_rules_3_iters",
+    "total_clues": 10,
+    "satisfied_clues": 1,
+    "clue_mismatch": 9,
+    "bad_degree_dots": 0,
+    "link_edges": 0,
+    "loop_components": 0,
+    "xes_placed": 4,
+    "solved": false,
+    "search_attempts": 2,
+    "termination_reason": "local_rules_capped_2_iters",
+    "actions_sha256": "sha256:0de3ed9532a7d3a323b503e482477adf81f950cf6c325327808e299eacc5b10e",
+    "state_sha256": "sha256:f809161ccf130d0db6217ebf07e36f23b53207e9af2bddb48a09f69417594b99",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_board": [
+      ". . . . . .",
+      "           ",
+      ". . . . . .",
+      " 2     3   ",
+      ". . . . . .",
+      " 3     2 1 ",
+      ". . .x. . .",
+      "   2x0x2   ",
+      ". . .x. . .",
+      "   3     3 ",
+      ". . . . . ."
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.506,
+    "run1_elapsed_ms": 0.506,
+    "run2_elapsed_ms": 0.483,
+    "double_run_elapsed_ms": 0.989
+  }
+}
