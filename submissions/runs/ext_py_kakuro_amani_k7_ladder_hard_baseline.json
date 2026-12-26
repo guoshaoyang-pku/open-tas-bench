@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_amani",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "k7_ladder_hard_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [],
+  "final_score": 25000,
+  "frames_or_moves": 25000,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:1db8a449993514dbd77ab5f7a5641f5c6097fe48e82880a2b0eac28601f464a3",
+  "agent_id": "baseline_naive_bt",
+  "verified_at": "2026-12-26T01:25:11.655938Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "7x7 Diagonal Ladder (24 white cells) | policy=baseline | status=budget_exceeded | nodes=25000 | backtracks=2781 | propagations=0 | cells=26 | runs=12 | parsed via upstream Board/Config/Node.find.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "upstream_url": "https://github.com/MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "instance_id": "k7_ladder_hard",
+    "instance_name": "7x7 Diagonal Ladder (24 white cells)",
+    "difficulty_tier": "hard",
+    "rows": 7,
+    "cols": 7,
+    "white_cells": 26,
+    "runs": 12,
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "status": "budget_exceeded",
+    "node_budget": 25000,
+    "nodes_expanded": 25000,
+    "backtracks": 2781,
+    "propagations": 0,
+    "solution_verified": false,
+    "final_board": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        0,
+        "#"
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        "#",
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        0,
+        0,
+        "#"
+      ]
+    ],
+    "elapsed_ms": 15.203,
+    "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state_sha256": "sha256:348308ee8c46329fcfed8f5bb6a5714165a4df74e75df6f1201928646d91c114"
+  }
+}

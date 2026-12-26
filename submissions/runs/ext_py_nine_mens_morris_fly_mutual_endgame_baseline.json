@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "fly_mutual_endgame_baseline",
+  "rng_seed": 6108,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        23,
+        4
+      ],
+      "remove": null,
+      "eval": 163
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        2,
+        7
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        1,
+        9
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        7,
+        11
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        9,
+        1
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        11,
+        7
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        1,
+        9
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        7,
+        11
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        9,
+        1
+      ],
+      "remove": null,
+      "eval": 162
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        11,
+        7
+      ],
+      "remove": null,
+      "eval": 162
+    }
+  ],
+  "final_score": 500,
+  "frames_or_moves": 10,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2764456c445325d6a52ea66656d1715c94115d9991a6cd4176ab3041fd9fb246",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "fly_mutual_endgame (endgame_hard) baseline: draw in 10 plies (B:3 vs W:3). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "endgame_hard",
+    "policy": "baseline",
+    "black_depth": 1,
+    "white_depth": 2,
+    "outcome": "draw",
+    "termination_reason": "threefold_repetition",
+    "solved": false,
+    "pieces_b": 3,
+    "pieces_w": 3,
+    "mat_diff": 0,
+    "mills_b": 0,
+    "mills_w": 0,
+    "nodes_b": 270,
+    "nodes_w": 2863,
+    "final_board_compact": ".B..B..W..B..W....W.....",
+    "actions_sha256": "sha256:778eba81568f41a25f6f8024159e4e8eb2b3fd2403b463ea744dd582bf7d198e",
+    "state_sha256": "sha256:f21bb03caf1d998d490af8535e7946f9688b0ef2b08a0b990915e9c9f7689b1f",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 173.815,
+    "run2_elapsed_ms": 174.208,
+    "double_run_elapsed_ms": 348.023,
+    "host": "VM-16-14-ubuntu"
+  }
+}

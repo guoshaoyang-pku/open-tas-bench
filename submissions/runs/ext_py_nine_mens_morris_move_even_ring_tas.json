@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "move_even_ring_tas",
+  "rng_seed": 6104,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        4,
+        5
+      ],
+      "remove": null,
+      "eval": 2
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        13,
+        14
+      ],
+      "remove": null,
+      "eval": 2
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        12,
+        13
+      ],
+      "remove": null,
+      "eval": 583
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        3,
+        10
+      ],
+      "remove": null,
+      "eval": 583
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        1,
+        4
+      ],
+      "remove": null,
+      "eval": 783
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        0,
+        1
+      ],
+      "remove": null,
+      "eval": 783
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        19,
+        20
+      ],
+      "remove": 14,
+      "eval": 743
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        23,
+        14
+      ],
+      "remove": null,
+      "eval": 743
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        20,
+        19
+      ],
+      "remove": null,
+      "eval": 896
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        10,
+        11
+      ],
+      "remove": null,
+      "eval": 896
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        9,
+        10
+      ],
+      "remove": null,
+      "eval": 898
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        1,
+        0
+      ],
+      "remove": null,
+      "eval": 898
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        10,
+        9
+      ],
+      "remove": null,
+      "eval": 896
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        0,
+        1
+      ],
+      "remove": null,
+      "eval": 896
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        9,
+        10
+      ],
+      "remove": null,
+      "eval": 898
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        1,
+        0
+      ],
+      "remove": null,
+      "eval": 898
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        10,
+        9
+      ],
+      "remove": null,
+      "eval": 896
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        0,
+        1
+      ],
+      "remove": null,
+      "eval": 896
+    }
+  ],
+  "final_score": 510,
+  "frames_or_moves": 18,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2334f14d1cf639a011e06b030a607e216d47e6415f4e6e1cfbe3c8b815ec5156",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "move_even_ring (midgame) tas: draw in 18 plies (B:6 vs W:5). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "midgame",
+    "policy": "tas",
+    "black_depth": 3,
+    "white_depth": 2,
+    "outcome": "draw",
+    "termination_reason": "threefold_repetition",
+    "solved": false,
+    "pieces_b": 6,
+    "pieces_w": 5,
+    "mat_diff": 1,
+    "mills_b": 1,
+    "mills_w": 0,
+    "nodes_b": 4320,
+    "nodes_w": 724,
+    "final_board_compact": ".W..BB.W.B.W.BW.W..B..B.",
+    "actions_sha256": "sha256:ff1deb62519c17e12f8b345ac41778975197b1d03c0520b7ef1b142de55e8caf",
+    "state_sha256": "sha256:e6dee14ce81192efc9356679875ba02cc68946a860cd06cb1aa82484e98eccc3",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 210.223,
+    "run2_elapsed_ms": 209.114,
+    "double_run_elapsed_ms": 419.337,
+    "host": "VM-16-14-ubuntu"
+  }
+}

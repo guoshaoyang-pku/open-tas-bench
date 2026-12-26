@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_libroguelike",
+  "commit_sha": "5e9c0cf5c5efcb984dcf53d71585ade9f6c17ba6",
+  "level_id": "bsp_small_s101",
+  "rng_seed": 101,
+  "tick_rate_hz": 0,
+  "actions": [
+    "E",
+    "S",
+    "S"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 3,
+  "metric_label": "nav_efficiency_score (max_steps - steps if solved, else 0)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:d4d8c2bfbdd2808e39913cb3f057d2cb2d5863f1a0f5155ef6ae2a2f114656b0",
+  "actions_sha256": "sha256:9fc4e084e2d2b640a42d19a195d02df7374cff200c9cdcffbd5459a01ffae9bd",
+  "state_sha256": "sha256:5fc4c6c53af56fbe6dbfdb3c5b779d60fac392abd4906019a14524348cf74780",
+  "agent_id": "ext_c_libroguelike_baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:28:33Z",
+  "verified_double_run": true,
+  "notes": "48x24 BSP dungeon (max_splits=3, no doors); baseline_greedy_manhattan (Local greedy cardinal navigation minimizing Manhattan distance) -> steps=3/92 (opt), rem_dijk=91, stop=local_minimum, solved=False",
+  "extra": {
+    "upstream_repo": "MichaelMackus/libroguelike",
+    "upstream_url": "https://github.com/MichaelMackus/libroguelike",
+    "upstream_license": "MIT",
+    "policy": "baseline_greedy_manhattan",
+    "policy_description": "Local greedy cardinal navigation minimizing Manhattan distance",
+    "scenario_description": "48x24 BSP dungeon (max_splits=3, no doors)",
+    "gen_type": "bsp",
+    "map_width": 48,
+    "map_height": 24,
+    "passable_cells": 166,
+    "map_fnv1a64": "1c78c242e5e4fb6a",
+    "start": [
+      3,
+      6
+    ],
+    "goal": [
+      4,
+      21
+    ],
+    "end": [
+      4,
+      8
+    ],
+    "optimal_steps": 92,
+    "steps": 3,
+    "max_steps": 500,
+    "remaining_manhattan": 13,
+    "remaining_dijkstra": 91,
+    "stop_reason": "local_minimum",
+    "solved": false,
+    "actions_sha256": "sha256:9fc4e084e2d2b640a42d19a195d02df7374cff200c9cdcffbd5459a01ffae9bd",
+    "state_sha256": "sha256:5fc4c6c53af56fbe6dbfdb3c5b779d60fac392abd4906019a14524348cf74780",
+    "elapsed_ms_run1": 2.11,
+    "elapsed_ms_run2": 2.33,
+    "double_run_verified": true
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_amani",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "k4_cross_3x3_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "step": 1,
+      "cell": [
+        1,
+        2
+      ],
+      "val": 9
+    },
+    {
+      "step": 2,
+      "cell": [
+        1,
+        3
+      ],
+      "val": 8
+    },
+    {
+      "step": 3,
+      "cell": [
+        2,
+        1
+      ],
+      "val": 4
+    },
+    {
+      "step": 4,
+      "cell": [
+        2,
+        2
+      ],
+      "val": 8
+    },
+    {
+      "step": 5,
+      "cell": [
+        2,
+        3
+      ],
+      "val": 1
+    },
+    {
+      "step": 6,
+      "cell": [
+        3,
+        1
+      ],
+      "val": 3
+    },
+    {
+      "step": 7,
+      "cell": [
+        3,
+        2
+      ],
+      "val": 4
+    }
+  ],
+  "final_score": 379,
+  "frames_or_moves": 379,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:d25d00ced539d1d93f5fc5b2e8fc85a20050fe26b1c84a5937a652bec2b9e1ce",
+  "agent_id": "baseline_naive_bt",
+  "verified_at": "2026-12-26T01:25:11.655938Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "4x4 Cross (7 white cells) | policy=baseline | status=solved | nodes=379 | backtracks=38 | propagations=0 | cells=7 | runs=6 | parsed via upstream Board/Config/Node.find.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "upstream_url": "https://github.com/MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "instance_id": "k4_cross_3x3",
+    "instance_name": "4x4 Cross (7 white cells)",
+    "difficulty_tier": "easy",
+    "rows": 4,
+    "cols": 4,
+    "white_cells": 7,
+    "runs": 6,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "node_budget": 25000,
+    "nodes_expanded": 379,
+    "backtracks": 38,
+    "propagations": 0,
+    "solution_verified": true,
+    "final_board": [
+      [
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        9,
+        8
+      ],
+      [
+        "#",
+        4,
+        8,
+        1
+      ],
+      [
+        "#",
+        3,
+        4,
+        "#"
+      ]
+    ],
+    "elapsed_ms": 0.155,
+    "actions_sha256": "sha256:eb0ecf773f07b3941584d999419b81cb12b9e109429268a210add0dd6698e779",
+    "state_sha256": "sha256:74006a64afde2dd98c291daaacf0410bffe5e443a72813fc40b46d04eb575961"
+  }
+}

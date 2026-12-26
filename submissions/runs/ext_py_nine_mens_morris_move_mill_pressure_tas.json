@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "move_mill_pressure_tas",
+  "rng_seed": 6105,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        10,
+        11
+      ],
+      "remove": null,
+      "eval": -640
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        22,
+        23
+      ],
+      "remove": 0,
+      "eval": -640
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        1,
+        0
+      ],
+      "remove": null,
+      "eval": -642
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        9,
+        10
+      ],
+      "remove": null,
+      "eval": -642
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        13,
+        12
+      ],
+      "remove": null,
+      "eval": -1085
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        4,
+        3
+      ],
+      "remove": 19,
+      "eval": -1085
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        11,
+        6
+      ],
+      "remove": null,
+      "eval": 26
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        18,
+        19
+      ],
+      "remove": null,
+      "eval": 26
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        12,
+        8
+      ],
+      "remove": 10,
+      "eval": -212
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        19,
+        22
+      ],
+      "remove": null,
+      "eval": -212
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        6,
+        11
+      ],
+      "remove": null,
+      "eval": 138
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        3,
+        10
+      ],
+      "remove": null,
+      "eval": 138
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        0,
+        9
+      ],
+      "remove": null,
+      "eval": 139
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        22,
+        19
+      ],
+      "remove": null,
+      "eval": 139
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        9,
+        0
+      ],
+      "remove": null,
+      "eval": 138
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        19,
+        22
+      ],
+      "remove": null,
+      "eval": 138
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        0,
+        9
+      ],
+      "remove": null,
+      "eval": 139
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        22,
+        19
+      ],
+      "remove": null,
+      "eval": 139
+    },
+    {
+      "i": 18,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        9,
+        0
+      ],
+      "remove": null,
+      "eval": 138
+    },
+    {
+      "i": 19,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        19,
+        22
+      ],
+      "remove": null,
+      "eval": 138
+    }
+  ],
+  "final_score": 490,
+  "frames_or_moves": 20,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:bf0518506c8926c2bec4fc30d8cb56eb0b5ad7319c795b579fb750e3aacf0317",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "move_mill_pressure (tactical) tas: draw in 20 plies (B:4 vs W:5). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "tactical",
+    "policy": "tas",
+    "black_depth": 3,
+    "white_depth": 2,
+    "outcome": "draw",
+    "termination_reason": "threefold_repetition",
+    "solved": false,
+    "pieces_b": 4,
+    "pieces_w": 5,
+    "mat_diff": -1,
+    "mills_b": 1,
+    "mills_w": 2,
+    "nodes_b": 1830,
+    "nodes_w": 506,
+    "final_board_compact": "B.W....BB.WB..W.......WW",
+    "actions_sha256": "sha256:2c3f66aa5114c9580e8279cc551088be75416a72509ca4b9f95cec1c41366bda",
+    "state_sha256": "sha256:529a77aa54abb38171d5640e9a7283298b15315b905061ea5fd8ddf79954db69",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 101.788,
+    "run2_elapsed_ms": 101.333,
+    "double_run_elapsed_ms": 203.121,
+    "host": "VM-16-14-ubuntu"
+  }
+}

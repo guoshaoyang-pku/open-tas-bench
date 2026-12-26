@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "fly_mutual_endgame_tas",
+  "rng_seed": 6108,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        1,
+        21
+      ],
+      "remove": null,
+      "eval": 420
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        2,
+        22
+      ],
+      "remove": null,
+      "eval": 420
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        23,
+        9
+      ],
+      "remove": null,
+      "eval": 10000000000
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        13,
+        19
+      ],
+      "remove": null,
+      "eval": 10000000000
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        10,
+        0
+      ],
+      "remove": 19,
+      "eval": 10000000002
+    }
+  ],
+  "final_score": 1125,
+  "frames_or_moves": 5,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2ba65a11331b152b2ccbc8d42bf452d3cb9abe54913b0658d5b74623afc8b507",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "fly_mutual_endgame (endgame_hard) tas: win in 5 plies (B:3 vs W:2). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "endgame_hard",
+    "policy": "tas",
+    "black_depth": 3,
+    "white_depth": 2,
+    "outcome": "win",
+    "termination_reason": "black_win",
+    "solved": true,
+    "pieces_b": 3,
+    "pieces_w": 2,
+    "mat_diff": 1,
+    "mills_b": 1,
+    "mills_w": 0,
+    "nodes_b": 12373,
+    "nodes_w": 2351,
+    "final_board_compact": "B........B........W..BW.",
+    "actions_sha256": "sha256:d28194513af97e706127aa71d2b4cbaa15cf5079933699200a2adab99dc0b32a",
+    "state_sha256": "sha256:77b717e2361550cc77c636204daf307bc87324ef5262d50284915b14a511fa8b",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 725.948,
+    "run2_elapsed_ms": 725.296,
+    "double_run_elapsed_ms": 1451.244,
+    "host": "VM-16-14-ubuntu"
+  }
+}

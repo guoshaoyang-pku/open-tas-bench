@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_libroguelike",
+  "commit_sha": "5e9c0cf5c5efcb984dcf53d71585ade9f6c17ba6",
+  "level_id": "bsp_medium_s202",
+  "rng_seed": 202,
+  "tick_rate_hz": 0,
+  "actions": [
+    "E",
+    "E",
+    "E",
+    "E"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 4,
+  "metric_label": "nav_efficiency_score (max_steps - steps if solved, else 0)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:27e7d94ca23ce2941fbb9c4e3ab9ec1685cd6b271e96a6b25e989d9c4dec048a",
+  "actions_sha256": "sha256:4d72a51d2eec206455f6b72dc7c281a5722fa6f9d1e2f2e7b331b4020def1194",
+  "state_sha256": "sha256:28409e92ee567f76d1332a4dbeafd3e32337e0c12174064b742789ecb61c5a73",
+  "agent_id": "ext_c_libroguelike_baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:28:33Z",
+  "verified_double_run": true,
+  "notes": "64x28 BSP dungeon (max_splits=4, no doors); baseline_greedy_manhattan (Local greedy cardinal navigation minimizing Manhattan distance) -> steps=4/120 (opt), rem_dijk=116, stop=local_minimum, solved=False",
+  "extra": {
+    "upstream_repo": "MichaelMackus/libroguelike",
+    "upstream_url": "https://github.com/MichaelMackus/libroguelike",
+    "upstream_license": "MIT",
+    "policy": "baseline_greedy_manhattan",
+    "policy_description": "Local greedy cardinal navigation minimizing Manhattan distance",
+    "scenario_description": "64x28 BSP dungeon (max_splits=4, no doors)",
+    "gen_type": "bsp",
+    "map_width": 64,
+    "map_height": 28,
+    "passable_cells": 238,
+    "map_fnv1a64": "ef639f775104c368",
+    "start": [
+      3,
+      8
+    ],
+    "goal": [
+      11,
+      20
+    ],
+    "end": [
+      7,
+      8
+    ],
+    "optimal_steps": 120,
+    "steps": 4,
+    "max_steps": 600,
+    "remaining_manhattan": 16,
+    "remaining_dijkstra": 116,
+    "stop_reason": "local_minimum",
+    "solved": false,
+    "actions_sha256": "sha256:4d72a51d2eec206455f6b72dc7c281a5722fa6f9d1e2f2e7b331b4020def1194",
+    "state_sha256": "sha256:28409e92ee567f76d1332a4dbeafd3e32337e0c12174064b742789ecb61c5a73",
+    "elapsed_ms_run1": 2.94,
+    "elapsed_ms_run2": 2.84,
+    "double_run_verified": true
+  }
+}

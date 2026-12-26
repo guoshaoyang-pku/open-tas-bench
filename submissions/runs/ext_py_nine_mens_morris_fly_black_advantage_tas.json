@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "fly_black_advantage_tas",
+  "rng_seed": 6107,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        0,
+        20
+      ],
+      "remove": null,
+      "eval": 9
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        7,
+        4
+      ],
+      "remove": null,
+      "eval": 9
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        22,
+        5
+      ],
+      "remove": 4,
+      "eval": 159
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        3,
+        4
+      ],
+      "remove": null,
+      "eval": 159
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        5,
+        10
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        12,
+        5
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        13,
+        3
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        5,
+        18
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        10,
+        13
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        18,
+        5
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        13,
+        10
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        5,
+        18
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        10,
+        13
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "phase": "FLY",
+      "move": [
+        18,
+        5
+      ],
+      "remove": null,
+      "eval": 160
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        13,
+        10
+      ],
+      "remove": null,
+      "eval": 160
+    }
+  ],
+  "final_score": 500,
+  "frames_or_moves": 15,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:bb97bac269e3de4db9d68826d9aaeea4a1196adca54914abd296e9c25eb22400",
+  "agent_id": "tas_alphabeta_depth3",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "fly_black_advantage (endgame) tas: draw in 15 plies (B:3 vs W:3). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "endgame",
+    "policy": "tas",
+    "black_depth": 3,
+    "white_depth": 2,
+    "outcome": "draw",
+    "termination_reason": "threefold_repetition",
+    "solved": false,
+    "pieces_b": 3,
+    "pieces_w": 3,
+    "mat_diff": 0,
+    "mills_b": 1,
+    "mills_w": 0,
+    "nodes_b": 38814,
+    "nodes_w": 4822,
+    "final_board_compact": "...BWW....B........WB...",
+    "actions_sha256": "sha256:43730de815a327393cca93a8b76f048b51062bf1e6e8699eabadbce66158e035",
+    "state_sha256": "sha256:f14c93cc44cbab2ac8fce27d6b4f5f3bcc88bd358efae6d055cbfd6810b7c2b6",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 2110.771,
+    "run2_elapsed_ms": 2109.263,
+    "double_run_elapsed_ms": 4220.035,
+    "host": "VM-16-14-ubuntu"
+  }
+}

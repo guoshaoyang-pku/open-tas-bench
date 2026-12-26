@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_libroguelike",
+  "commit_sha": "5e9c0cf5c5efcb984dcf53d71585ade9f6c17ba6",
+  "level_id": "cave_dense_s606",
+  "rng_seed": 606,
+  "tick_rate_hz": 0,
+  "actions": [
+    "W"
+  ],
+  "final_score": 0,
+  "frames_or_moves": 1,
+  "metric_label": "nav_efficiency_score (max_steps - steps if solved, else 0)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:34436c79b8c033755ac876a152f7f205806c9131927a98eafdda299c54ebe7db",
+  "actions_sha256": "sha256:2d44b4657ba9a5fb5ea744d5b38af83e681322f66778743080de4e1fdc1ff26b",
+  "state_sha256": "sha256:a1a40e2b0cfc4ee3efdb5d3b087d7f000efe35a1667df929f5fe76446bd97761",
+  "agent_id": "ext_c_libroguelike_baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:28:33Z",
+  "verified_double_run": true,
+  "notes": "80x30 dense cellular automata cave (chance=50, iter=4); baseline_greedy_manhattan (Local greedy cardinal navigation minimizing Manhattan distance) -> steps=1/119 (opt), rem_dijk=118, stop=local_minimum, solved=False",
+  "extra": {
+    "upstream_repo": "MichaelMackus/libroguelike",
+    "upstream_url": "https://github.com/MichaelMackus/libroguelike",
+    "upstream_license": "MIT",
+    "policy": "baseline_greedy_manhattan",
+    "policy_description": "Local greedy cardinal navigation minimizing Manhattan distance",
+    "scenario_description": "80x30 dense cellular automata cave (chance=50, iter=4)",
+    "gen_type": "automata",
+    "map_width": 80,
+    "map_height": 30,
+    "passable_cells": 659,
+    "map_fnv1a64": "911d5817dc1f8e0b",
+    "start": [
+      78,
+      19
+    ],
+    "goal": [
+      23,
+      27
+    ],
+    "end": [
+      77,
+      19
+    ],
+    "optimal_steps": 119,
+    "steps": 1,
+    "max_steps": 800,
+    "remaining_manhattan": 62,
+    "remaining_dijkstra": 118,
+    "stop_reason": "local_minimum",
+    "solved": false,
+    "actions_sha256": "sha256:2d44b4657ba9a5fb5ea744d5b38af83e681322f66778743080de4e1fdc1ff26b",
+    "state_sha256": "sha256:a1a40e2b0cfc4ee3efdb5d3b087d7f000efe35a1667df929f5fe76446bd97761",
+    "elapsed_ms_run1": 6.29,
+    "elapsed_ms_run2": 6.29,
+    "double_run_verified": true
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_nine_mens_morris",
+  "commit_sha": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+  "level_id": "init_late_placement_baseline",
+  "rng_seed": 6103,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "B",
+      "phase": "INIT",
+      "move": [
+        1
+      ],
+      "remove": 13,
+      "eval": 632
+    },
+    {
+      "i": 1,
+      "player": "W",
+      "phase": "INIT",
+      "move": [
+        17
+      ],
+      "remove": null,
+      "eval": 452
+    },
+    {
+      "i": 2,
+      "player": "B",
+      "phase": "INIT",
+      "move": [
+        8
+      ],
+      "remove": null,
+      "eval": 452
+    },
+    {
+      "i": 3,
+      "player": "W",
+      "phase": "INIT",
+      "move": [
+        15
+      ],
+      "remove": 0,
+      "eval": -93
+    },
+    {
+      "i": 4,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        22,
+        23
+      ],
+      "remove": null,
+      "eval": -93
+    },
+    {
+      "i": 5,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        5,
+        13
+      ],
+      "remove": null,
+      "eval": 3
+    },
+    {
+      "i": 6,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        10,
+        18
+      ],
+      "remove": null,
+      "eval": 3
+    },
+    {
+      "i": 7,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        13,
+        14
+      ],
+      "remove": null,
+      "eval": -97
+    },
+    {
+      "i": 8,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        19,
+        22
+      ],
+      "remove": null,
+      "eval": -97
+    },
+    {
+      "i": 9,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        3,
+        10
+      ],
+      "remove": null,
+      "eval": -97
+    },
+    {
+      "i": 10,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        18,
+        19
+      ],
+      "remove": null,
+      "eval": -97
+    },
+    {
+      "i": 11,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        15,
+        11
+      ],
+      "remove": 22,
+      "eval": -212
+    },
+    {
+      "i": 12,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        19,
+        22
+      ],
+      "remove": null,
+      "eval": -212
+    },
+    {
+      "i": 13,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        11,
+        15
+      ],
+      "remove": 12,
+      "eval": -423
+    },
+    {
+      "i": 14,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        8,
+        12
+      ],
+      "remove": null,
+      "eval": -423
+    },
+    {
+      "i": 15,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        15,
+        11
+      ],
+      "remove": 23,
+      "eval": -535
+    },
+    {
+      "i": 16,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        12,
+        13
+      ],
+      "remove": null,
+      "eval": -535
+    },
+    {
+      "i": 17,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        11,
+        15
+      ],
+      "remove": 13,
+      "eval": -549
+    },
+    {
+      "i": 18,
+      "player": "B",
+      "phase": "MOVE",
+      "move": [
+        22,
+        23
+      ],
+      "remove": null,
+      "eval": -549
+    },
+    {
+      "i": 19,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        15,
+        11
+      ],
+      "remove": 23,
+      "eval": -893
+    },
+    {
+      "i": 20,
+      "player": "B",
+      "phase": "FLY",
+      "move": [
+        1,
+        3
+      ],
+      "remove": null,
+      "eval": -893
+    },
+    {
+      "i": 21,
+      "player": "W",
+      "phase": "MOVE",
+      "move": [
+        11,
+        15
+      ],
+      "remove": 4,
+      "eval": -10000000001
+    }
+  ],
+  "final_score": 40,
+  "frames_or_moves": 22,
+  "metric_label": "morris_match_score (win=1000+10*mat_diff+speed_bonus, draw=500+10*mat_diff, loss=max(0,100+10*mat_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4fb54c6f26f5739e3fff50991297fdbd23207518e96f0365bf1c8e2194361a7e",
+  "agent_id": "baseline_greedy_depth1",
+  "verified_at": "2026-12-26T01:27:20.311158Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "init_late_placement (midgame) baseline: loss in 22 plies (B:2 vs W:8). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "rajko-z/nine-mens-morris-python",
+    "upstream_commit": "2ffa20b9baf4d2aed985552d03910ace299a121e",
+    "license": "MIT",
+    "difficulty_tier": "midgame",
+    "policy": "baseline",
+    "black_depth": 1,
+    "white_depth": 2,
+    "outcome": "loss",
+    "termination_reason": "white_win",
+    "solved": false,
+    "pieces_b": 2,
+    "pieces_w": 8,
+    "mat_diff": -6,
+    "mills_b": 1,
+    "mills_w": 7,
+    "nodes_b": 128,
+    "nodes_w": 504,
+    "final_board_compact": "..WB...B.WW...WWWW...W..",
+    "actions_sha256": "sha256:e2c56a4d06447c154d0cdc3003148bee28f761f216c6cbe5d84fb99f0ce203fd",
+    "state_sha256": "sha256:98a2ac9ec35d18b5a8fa07ada39c2152f33e7e37cfd3bdab207ce89269b86a34",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 30.914,
+    "run2_elapsed_ms": 30.972,
+    "double_run_elapsed_ms": 61.887,
+    "host": "VM-16-14-ubuntu"
+  }
+}

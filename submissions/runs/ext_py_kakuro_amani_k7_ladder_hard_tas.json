@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_amani",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "k7_ladder_hard_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "step": 1,
+      "cell": [
+        1,
+        1
+      ],
+      "val": 9
+    },
+    {
+      "step": 2,
+      "cell": [
+        1,
+        2
+      ],
+      "val": 7
+    },
+    {
+      "step": 3,
+      "cell": [
+        1,
+        3
+      ],
+      "val": 1
+    },
+    {
+      "step": 4,
+      "cell": [
+        1,
+        4
+      ],
+      "val": 3
+    },
+    {
+      "step": 5,
+      "cell": [
+        2,
+        1
+      ],
+      "val": 8
+    },
+    {
+      "step": 6,
+      "cell": [
+        2,
+        2
+      ],
+      "val": 5
+    },
+    {
+      "step": 7,
+      "cell": [
+        2,
+        3
+      ],
+      "val": 7
+    },
+    {
+      "step": 8,
+      "cell": [
+        2,
+        4
+      ],
+      "val": 2
+    },
+    {
+      "step": 9,
+      "cell": [
+        2,
+        5
+      ],
+      "val": 3
+    },
+    {
+      "step": 10,
+      "cell": [
+        3,
+        1
+      ],
+      "val": 6
+    },
+    {
+      "step": 11,
+      "cell": [
+        3,
+        2
+      ],
+      "val": 2
+    },
+    {
+      "step": 12,
+      "cell": [
+        3,
+        3
+      ],
+      "val": 4
+    },
+    {
+      "step": 13,
+      "cell": [
+        3,
+        4
+      ],
+      "val": 1
+    },
+    {
+      "step": 14,
+      "cell": [
+        3,
+        5
+      ],
+      "val": 8
+    },
+    {
+      "step": 15,
+      "cell": [
+        3,
+        6
+      ],
+      "val": 9
+    },
+    {
+      "step": 16,
+      "cell": [
+        4,
+        2
+      ],
+      "val": 4
+    },
+    {
+      "step": 17,
+      "cell": [
+        4,
+        3
+      ],
+      "val": 8
+    },
+    {
+      "step": 18,
+      "cell": [
+        4,
+        4
+      ],
+      "val": 5
+    },
+    {
+      "step": 19,
+      "cell": [
+        4,
+        5
+      ],
+      "val": 6
+    },
+    {
+      "step": 20,
+      "cell": [
+        4,
+        6
+      ],
+      "val": 1
+    },
+    {
+      "step": 21,
+      "cell": [
+        5,
+        3
+      ],
+      "val": 2
+    },
+    {
+      "step": 22,
+      "cell": [
+        5,
+        4
+      ],
+      "val": 7
+    },
+    {
+      "step": 23,
+      "cell": [
+        5,
+        5
+      ],
+      "val": 4
+    },
+    {
+      "step": 24,
+      "cell": [
+        5,
+        6
+      ],
+      "val": 3
+    },
+    {
+      "step": 25,
+      "cell": [
+        6,
+        4
+      ],
+      "val": 8
+    },
+    {
+      "step": 26,
+      "cell": [
+        6,
+        5
+      ],
+      "val": 1
+    }
+  ],
+  "final_score": 11,
+  "frames_or_moves": 11,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:9553e95d322afd93ce72d8bc1ff12c42242949fe6cbab2dc895a79a2191659c3",
+  "agent_id": "tas_csp_mrv_ac",
+  "verified_at": "2026-12-26T01:25:11.655938Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "7x7 Diagonal Ladder (24 white cells) | policy=tas | status=solved | nodes=11 | backtracks=0 | propagations=171 | cells=26 | runs=12 | parsed via upstream Board/Config/Node.find.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "upstream_url": "https://github.com/MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "instance_id": "k7_ladder_hard",
+    "instance_name": "7x7 Diagonal Ladder (24 white cells)",
+    "difficulty_tier": "hard",
+    "rows": 7,
+    "cols": 7,
+    "white_cells": 26,
+    "runs": 12,
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "node_budget": 25000,
+    "nodes_expanded": 11,
+    "backtracks": 0,
+    "propagations": 171,
+    "solution_verified": true,
+    "final_board": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        9,
+        7,
+        1,
+        3,
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        8,
+        5,
+        7,
+        2,
+        3,
+        "#"
+      ],
+      [
+        "#",
+        6,
+        2,
+        4,
+        1,
+        8,
+        9
+      ],
+      [
+        "#",
+        "#",
+        4,
+        8,
+        5,
+        6,
+        1
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        2,
+        7,
+        4,
+        3
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        8,
+        1,
+        "#"
+      ]
+    ],
+    "elapsed_ms": 44.468,
+    "actions_sha256": "sha256:66ca069c546ffc9d7856c7f6da1b44c7e7adcf2a119d06aa046b9f737cc7bd94",
+    "state_sha256": "sha256:ab89630f99032281789f8a3d15d275f63c51d4d4667fd4bbb04c430bf3af3942"
+  }
+}

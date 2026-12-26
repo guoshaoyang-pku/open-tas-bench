@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_libroguelike",
+  "commit_sha": "5e9c0cf5c5efcb984dcf53d71585ade9f6c17ba6",
+  "level_id": "maze_medium_s707",
+  "rng_seed": 707,
+  "tick_rate_hz": 0,
+  "actions": [],
+  "final_score": 0,
+  "frames_or_moves": 0,
+  "metric_label": "nav_efficiency_score (max_steps - steps if solved, else 0)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:81e58bea38376c1b55efd193be4c7afd654ab7a00b6dd3aaee4ca426537e09a8",
+  "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "state_sha256": "sha256:813ca5e6c5f03e460b92da1b3cc90e6208e840e5759171a4ae3399bf59bc1199",
+  "agent_id": "ext_c_libroguelike_baseline_greedy_manhattan",
+  "verified_at": "2026-12-26T01:28:33Z",
+  "verified_double_run": true,
+  "notes": "49x25 perfect BFS maze (rl_mapgen_maze); baseline_greedy_manhattan (Local greedy cardinal navigation minimizing Manhattan distance) -> steps=0/140 (opt), rem_dijk=140, stop=local_minimum, solved=False",
+  "extra": {
+    "upstream_repo": "MichaelMackus/libroguelike",
+    "upstream_url": "https://github.com/MichaelMackus/libroguelike",
+    "upstream_license": "MIT",
+    "policy": "baseline_greedy_manhattan",
+    "policy_description": "Local greedy cardinal navigation minimizing Manhattan distance",
+    "scenario_description": "49x25 perfect BFS maze (rl_mapgen_maze)",
+    "gen_type": "maze",
+    "map_width": 49,
+    "map_height": 25,
+    "passable_cells": 527,
+    "map_fnv1a64": "a3520c5889aa93aa",
+    "start": [
+      39,
+      8
+    ],
+    "goal": [
+      29,
+      6
+    ],
+    "end": [
+      39,
+      8
+    ],
+    "optimal_steps": 140,
+    "steps": 0,
+    "max_steps": 1000,
+    "remaining_manhattan": 12,
+    "remaining_dijkstra": 140,
+    "stop_reason": "local_minimum",
+    "solved": false,
+    "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state_sha256": "sha256:813ca5e6c5f03e460b92da1b3cc90e6208e840e5759171a4ae3399bf59bc1199",
+    "elapsed_ms_run1": 1.05,
+    "elapsed_ms_run2": 1.06,
+    "double_run_verified": true
+  }
+}

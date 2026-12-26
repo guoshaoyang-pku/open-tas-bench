@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_amani",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "k3_mini_2x2_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "step": 1,
+      "cell": [
+        1,
+        1
+      ],
+      "val": 9
+    },
+    {
+      "step": 2,
+      "cell": [
+        1,
+        2
+      ],
+      "val": 8
+    },
+    {
+      "step": 3,
+      "cell": [
+        2,
+        1
+      ],
+      "val": 7
+    },
+    {
+      "step": 4,
+      "cell": [
+        2,
+        2
+      ],
+      "val": 2
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 0,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:e0fb36e45bbaeef7ff7c2fb517e0972c7c11fb2e75e37249919fe7a3608c130f",
+  "agent_id": "tas_csp_mrv_ac",
+  "verified_at": "2026-12-26T01:25:11.655938Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "3x3 Mini (2x2 playable, upstream Game.test clues) | policy=tas | status=solved | nodes=0 | backtracks=0 | propagations=32 | cells=4 | runs=4 | parsed via upstream Board/Config/Node.find.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "upstream_url": "https://github.com/MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "instance_id": "k3_mini_2x2",
+    "instance_name": "3x3 Mini (2x2 playable, upstream Game.test clues)",
+    "difficulty_tier": "easy",
+    "rows": 3,
+    "cols": 3,
+    "white_cells": 4,
+    "runs": 4,
+    "policy": "tas",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "node_budget": 25000,
+    "nodes_expanded": 0,
+    "backtracks": 0,
+    "propagations": 32,
+    "solution_verified": true,
+    "final_board": [
+      [
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        9,
+        8
+      ],
+      [
+        "#",
+        7,
+        2
+      ]
+    ],
+    "elapsed_ms": 0.041,
+    "actions_sha256": "sha256:98f91fac15125d15e9753760780ff2ceed7a9b55a8b4202ee447d7c06548eb2c",
+    "state_sha256": "sha256:5a429c2b03f2077537a6e99e18dd61869aa131b51b39c624aaa5cc58a6e2d002"
+  }
+}

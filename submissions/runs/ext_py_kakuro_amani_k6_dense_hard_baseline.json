@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_amani",
+  "commit_sha": "30953fd32aaf41cb681072752f2e3d568c05313d",
+  "level_id": "k6_dense_hard_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [],
+  "final_score": 25000,
+  "frames_or_moves": 25000,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:2803cd2115af2dbd5f946cbe16b9d8b7b5101ae0827aebd7fd14306b8ff3be4b",
+  "agent_id": "baseline_naive_bt",
+  "verified_at": "2026-12-26T01:25:11.655938Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "6x6 Dense Grid (20 white cells) | policy=baseline | status=budget_exceeded | nodes=25000 | backtracks=2780 | propagations=0 | cells=21 | runs=10 | parsed via upstream Board/Config/Node.find.",
+  "extra": {
+    "upstream_repo": "MohammadrezaAmani/Kakuro",
+    "upstream_url": "https://github.com/MohammadrezaAmani/Kakuro",
+    "license": "MIT",
+    "instance_id": "k6_dense_hard",
+    "instance_name": "6x6 Dense Grid (20 white cells)",
+    "difficulty_tier": "hard",
+    "rows": 6,
+    "cols": 6,
+    "white_cells": 21,
+    "runs": 10,
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "status": "budget_exceeded",
+    "node_budget": 25000,
+    "nodes_expanded": 25000,
+    "backtracks": 2780,
+    "propagations": 0,
+    "solution_verified": false,
+    "final_board": [
+      [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        "#"
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        "#",
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        0,
+        0,
+        0
+      ]
+    ],
+    "elapsed_ms": 15.525,
+    "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state_sha256": "sha256:d7ca09f6021dda77a5194d77344ab05e28386a7ab546670fab96088445582967"
+  }
+}
