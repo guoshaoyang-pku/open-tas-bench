@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_sokoban_cli",
+  "commit_sha": "53e31ddcb6df111c5998f56a71fcd8653982e180",
+  "level_id": "level_1_5",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    "L",
+    "L",
+    "L",
+    "U",
+    "L",
+    "L",
+    "D",
+    "U",
+    "R",
+    "R",
+    "D",
+    "L",
+    "L",
+    "R",
+    "R",
+    "R",
+    "R",
+    "D",
+    "D",
+    "L",
+    "L",
+    "L",
+    "U",
+    "L",
+    "U",
+    "L",
+    "R",
+    "U",
+    "L",
+    "R",
+    "R",
+    "R",
+    "D",
+    "L",
+    "R",
+    "R",
+    "R",
+    "U",
+    "L",
+    "L",
+    "L",
+    "L",
+    "R",
+    "D",
+    "L"
+  ],
+  "final_score": 45,
+  "frames_or_moves": 45,
+  "metric_label": "moves (lower is better; unsolved penalized)",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:8f5f33437e039b6482a34159bb3862dd1a29b32acbc14817312587bd865140a6",
+  "actions_sha256": "sha256:56d7bf86d919ac77dc3b42e19ff399a20807799433fda138b8cd70e357d30736",
+  "state_sha256": "sha256:f841b9b901639846eced4ccf2147af906bb0e434503070cffcd4ec425699e021",
+  "agent_id": "astar_deadlock_tas",
+  "verified_at": "2026-12-26T00:50:16Z",
+  "verified_double_run": true,
+  "notes": "danroxha/sokoban-cli (world/level_1/level_1_5.map) verified via headless C shim over unmodified src/move.h + src/logic.h",
+  "extra": {
+    "solved": true,
+    "budget_exceeded": false,
+    "moves": 45,
+    "pushes": 16,
+    "noop_moves": 0,
+    "boxes_on_goal": 5,
+    "total_boxes": 5,
+    "expanded_nodes": 344,
+    "search_budget": 500000,
+    "upstream_map": "world/level_1/level_1_5.map",
+    "repo_url": "https://github.com/danroxha/sokoban-cli",
+    "license": "MIT",
+    "double_run_match": true,
+    "actions_sha256": "sha256:56d7bf86d919ac77dc3b42e19ff399a20807799433fda138b8cd70e357d30736",
+    "state_sha256": "sha256:f841b9b901639846eced4ccf2147af906bb0e434503070cffcd4ec425699e021",
+    "final_player": [
+      4,
+      8
+    ],
+    "final_boxes": [
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  }
+}

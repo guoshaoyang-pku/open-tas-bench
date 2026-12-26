@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_rhdzmota_minesweeper",
+  "commit_sha": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+  "level_id": "easy_01_6x6_4m",
+  "rng_seed": 101,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "R",
+      2,
+      2
+    ],
+    [
+      "F",
+      2,
+      5
+    ],
+    [
+      "R",
+      3,
+      5
+    ],
+    [
+      "R",
+      4,
+      4
+    ],
+    [
+      "R",
+      4,
+      5
+    ],
+    [
+      "F",
+      4,
+      2
+    ],
+    [
+      "F",
+      4,
+      3
+    ],
+    [
+      "R",
+      2,
+      0
+    ],
+    [
+      "R",
+      3,
+      0
+    ],
+    [
+      "R",
+      5,
+      3
+    ],
+    [
+      "F",
+      1,
+      0
+    ],
+    [
+      "R",
+      5,
+      2
+    ],
+    [
+      "R",
+      0,
+      0
+    ]
+  ],
+  "final_score": 32,
+  "frames_or_moves": 13,
+  "metric_label": "safe_cells_revealed",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:ac2d1c29ea6350d88194a3b2b70a3afaee4a192bac0456e65818c4f265166ef1",
+  "actions_sha256": "sha256:6cee4fe545dc2385d384e6bb90e766fc867a5983bfd1f8e89ccd28af75523f3f",
+  "state_sha256": "sha256:cbaba8c9372aede6d4ee9dc4bea8fac09da1dccd349204d18aa9eed904a03604",
+  "agent_id": "tas_csp_subset_prob",
+  "verified_at": "2026-12-26T00:59:26Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "RHDZMOTA/minesweeper (fe00ab19a0c2, MIT); board=6x6 mines=4 (11.1%), variant=tas_opt, solved=True, safe=32/32, moves=13, guesses=0, mine_hit=False.",
+  "extra": {
+    "upstream_repo": "RHDZMOTA/minesweeper",
+    "upstream_url": "https://github.com/RHDZMOTA/minesweeper",
+    "upstream_commit": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+    "license": "MIT",
+    "difficulty": "easy",
+    "variant": "tas_opt",
+    "agent_id": "tas_csp_subset_prob",
+    "rows": 6,
+    "cols": 6,
+    "mines": 4,
+    "density": 0.1111,
+    "start_coord": [
+      2,
+      2
+    ],
+    "board_sha256": "sha256:802e63bceb84906bdf655cbe0990f894deea8d32ba06611a200bad5876621a14",
+    "actions_sha256": "sha256:6cee4fe545dc2385d384e6bb90e766fc867a5983bfd1f8e89ccd28af75523f3f",
+    "state_sha256": "sha256:cbaba8c9372aede6d4ee9dc4bea8fac09da1dccd349204d18aa9eed904a03604",
+    "solved": true,
+    "mine_hit": false,
+    "hit_coord": null,
+    "safe_cells_revealed": 32,
+    "total_safe_cells": 32,
+    "clear_ratio": 1.0,
+    "flags_placed": 4,
+    "moves": 13,
+    "invalid_actions": 0,
+    "guesses_made": 0,
+    "single_cell_deductions": 12,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "solve_ms": 0.402,
+    "double_run_hash_match": true,
+    "action_encoding": "[\"R\"|\"F\", row, col]"
+  }
+}

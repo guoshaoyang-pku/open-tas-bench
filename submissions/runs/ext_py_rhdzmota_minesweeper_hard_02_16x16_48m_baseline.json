@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_rhdzmota_minesweeper",
+  "commit_sha": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+  "level_id": "hard_02_16x16_48m",
+  "rng_seed": 808,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "R",
+      7,
+      7
+    ],
+    [
+      "R",
+      0,
+      0
+    ],
+    [
+      "R",
+      0,
+      1
+    ],
+    [
+      "R",
+      0,
+      2
+    ]
+  ],
+  "final_score": 22,
+  "frames_or_moves": 4,
+  "metric_label": "safe_cells_revealed",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:549fe818ed07ad32a9705edac4944e5fa8b1b17e642820aa1734a25b8fca2138",
+  "actions_sha256": "sha256:b6c25ecf7249d4256bd7f774b422eac7f48cbab097b90e543f4c26f34ec8fa57",
+  "state_sha256": "sha256:419328144077faf47400378a323735a32c85b97f41eac46eb9b5871fb29517d9",
+  "agent_id": "baseline_single_cell_rule",
+  "verified_at": "2026-12-26T00:59:26Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "RHDZMOTA/minesweeper (fe00ab19a0c2, MIT); board=16x16 mines=48 (18.8%), variant=baseline, solved=False, safe=22/208, moves=4, guesses=3, mine_hit=True.",
+  "extra": {
+    "upstream_repo": "RHDZMOTA/minesweeper",
+    "upstream_url": "https://github.com/RHDZMOTA/minesweeper",
+    "upstream_commit": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+    "license": "MIT",
+    "difficulty": "hard",
+    "variant": "baseline",
+    "agent_id": "baseline_single_cell_rule",
+    "rows": 16,
+    "cols": 16,
+    "mines": 48,
+    "density": 0.1875,
+    "start_coord": [
+      7,
+      7
+    ],
+    "board_sha256": "sha256:66dee6f17bed4834fcb0d3d7932aaff949b4abd999b2949f9cf62e1a031b5e4d",
+    "actions_sha256": "sha256:b6c25ecf7249d4256bd7f774b422eac7f48cbab097b90e543f4c26f34ec8fa57",
+    "state_sha256": "sha256:419328144077faf47400378a323735a32c85b97f41eac46eb9b5871fb29517d9",
+    "solved": false,
+    "mine_hit": true,
+    "hit_coord": [
+      0,
+      2
+    ],
+    "safe_cells_revealed": 22,
+    "total_safe_cells": 208,
+    "clear_ratio": 0.1058,
+    "flags_placed": 0,
+    "moves": 4,
+    "invalid_actions": 0,
+    "guesses_made": 3,
+    "single_cell_deductions": 0,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "solve_ms": 0.796,
+    "double_run_hash_match": true,
+    "action_encoding": "[\"R\"|\"F\", row, col]"
+  }
+}

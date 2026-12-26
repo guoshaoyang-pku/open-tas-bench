@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_rhdzmota_minesweeper",
+  "commit_sha": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+  "level_id": "easy_03_8x8_9m",
+  "rng_seed": 303,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "R",
+      3,
+      3
+    ],
+    [
+      "F",
+      1,
+      4
+    ],
+    [
+      "F",
+      2,
+      0
+    ],
+    [
+      "F",
+      5,
+      5
+    ],
+    [
+      "F",
+      6,
+      0
+    ],
+    [
+      "F",
+      7,
+      2
+    ],
+    [
+      "R",
+      1,
+      0
+    ],
+    [
+      "R",
+      1,
+      5
+    ],
+    [
+      "R",
+      1,
+      6
+    ],
+    [
+      "R",
+      7,
+      1
+    ],
+    [
+      "F",
+      1,
+      7
+    ],
+    [
+      "F",
+      7,
+      0
+    ],
+    [
+      "R",
+      0,
+      0
+    ],
+    [
+      "F",
+      0,
+      2
+    ],
+    [
+      "R",
+      0,
+      3
+    ],
+    [
+      "R",
+      0,
+      4
+    ],
+    [
+      "F",
+      0,
+      5
+    ],
+    [
+      "R",
+      0,
+      6
+    ],
+    [
+      "R",
+      0,
+      7
+    ]
+  ],
+  "final_score": 55,
+  "frames_or_moves": 19,
+  "metric_label": "safe_cells_revealed",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f32bd5a6b7a5c718f7c6524214d5db15e2c0a7e147c83993c30cc41c4c1fa3a4",
+  "actions_sha256": "sha256:dc21ba4372e5fc8513e48af9573fe53bddaf19124f589920ea5b7f3373fc17dc",
+  "state_sha256": "sha256:8629d11098dc91fe206b5185452d4eef51fea2046fec44d1940f7908d84e295e",
+  "agent_id": "tas_csp_subset_prob",
+  "verified_at": "2026-12-26T00:59:26Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "RHDZMOTA/minesweeper (fe00ab19a0c2, MIT); board=8x8 mines=9 (14.1%), variant=tas_opt, solved=True, safe=55/55, moves=19, guesses=0, mine_hit=False.",
+  "extra": {
+    "upstream_repo": "RHDZMOTA/minesweeper",
+    "upstream_url": "https://github.com/RHDZMOTA/minesweeper",
+    "upstream_commit": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+    "license": "MIT",
+    "difficulty": "easy",
+    "variant": "tas_opt",
+    "agent_id": "tas_csp_subset_prob",
+    "rows": 8,
+    "cols": 8,
+    "mines": 9,
+    "density": 0.1406,
+    "start_coord": [
+      3,
+      3
+    ],
+    "board_sha256": "sha256:61fe8a83717efd563b6d2f9b79f49745c04ee38e6ed257ceb38d680ef3e0ea0e",
+    "actions_sha256": "sha256:dc21ba4372e5fc8513e48af9573fe53bddaf19124f589920ea5b7f3373fc17dc",
+    "state_sha256": "sha256:8629d11098dc91fe206b5185452d4eef51fea2046fec44d1940f7908d84e295e",
+    "solved": true,
+    "mine_hit": false,
+    "hit_coord": null,
+    "safe_cells_revealed": 55,
+    "total_safe_cells": 55,
+    "clear_ratio": 1.0,
+    "flags_placed": 9,
+    "moves": 19,
+    "invalid_actions": 0,
+    "guesses_made": 0,
+    "single_cell_deductions": 18,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "solve_ms": 0.65,
+    "double_run_hash_match": true,
+    "action_encoding": "[\"R\"|\"F\", row, col]"
+  }
+}

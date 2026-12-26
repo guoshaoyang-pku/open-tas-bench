@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_rhdzmota_minesweeper",
+  "commit_sha": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+  "level_id": "easy_02_7x7_6m",
+  "rng_seed": 202,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "R",
+      3,
+      3
+    ],
+    [
+      "F",
+      5,
+      0
+    ],
+    [
+      "F",
+      5,
+      4
+    ],
+    [
+      "R",
+      6,
+      0
+    ],
+    [
+      "R",
+      6,
+      1
+    ],
+    [
+      "R",
+      6,
+      2
+    ],
+    [
+      "F",
+      6,
+      3
+    ],
+    [
+      "R",
+      6,
+      4
+    ],
+    [
+      "R",
+      5,
+      5
+    ],
+    [
+      "R",
+      6,
+      5
+    ],
+    [
+      "R",
+      5,
+      6
+    ],
+    [
+      "R",
+      6,
+      6
+    ],
+    [
+      "F",
+      4,
+      5
+    ],
+    [
+      "F",
+      4,
+      6
+    ],
+    [
+      "R",
+      2,
+      5
+    ],
+    [
+      "R",
+      3,
+      5
+    ],
+    [
+      "F",
+      1,
+      5
+    ],
+    [
+      "R",
+      0,
+      5
+    ],
+    [
+      "R",
+      1,
+      6
+    ],
+    [
+      "R",
+      2,
+      6
+    ],
+    [
+      "R",
+      3,
+      6
+    ],
+    [
+      "R",
+      0,
+      6
+    ]
+  ],
+  "final_score": 43,
+  "frames_or_moves": 22,
+  "metric_label": "safe_cells_revealed",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:75e9ba8f38d564bc87a02a028e518db6c40477057112bc85908adfd40d17fce8",
+  "actions_sha256": "sha256:b528f921b9cb1d5ebd764fa0bdaa550ddef20343feaafb9320c941147936f0eb",
+  "state_sha256": "sha256:345a6e8c93f74b47872acfffe3cadb730d69d0499ed68598440f877e94edb2c7",
+  "agent_id": "baseline_single_cell_rule",
+  "verified_at": "2026-12-26T00:59:26Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "RHDZMOTA/minesweeper (fe00ab19a0c2, MIT); board=7x7 mines=6 (12.2%), variant=baseline, solved=True, safe=43/43, moves=22, guesses=0, mine_hit=False.",
+  "extra": {
+    "upstream_repo": "RHDZMOTA/minesweeper",
+    "upstream_url": "https://github.com/RHDZMOTA/minesweeper",
+    "upstream_commit": "fe00ab19a0c26c4ba770dd22145814d9b71f1eb4",
+    "license": "MIT",
+    "difficulty": "easy",
+    "variant": "baseline",
+    "agent_id": "baseline_single_cell_rule",
+    "rows": 7,
+    "cols": 7,
+    "mines": 6,
+    "density": 0.1224,
+    "start_coord": [
+      3,
+      3
+    ],
+    "board_sha256": "sha256:04abf9e638892e087667725723394f7c8bce67eaf4a37998a65bc8ac03458a02",
+    "actions_sha256": "sha256:b528f921b9cb1d5ebd764fa0bdaa550ddef20343feaafb9320c941147936f0eb",
+    "state_sha256": "sha256:345a6e8c93f74b47872acfffe3cadb730d69d0499ed68598440f877e94edb2c7",
+    "solved": true,
+    "mine_hit": false,
+    "hit_coord": null,
+    "safe_cells_revealed": 43,
+    "total_safe_cells": 43,
+    "clear_ratio": 1.0,
+    "flags_placed": 6,
+    "moves": 22,
+    "invalid_actions": 0,
+    "guesses_made": 0,
+    "single_cell_deductions": 21,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "solve_ms": 0.615,
+    "double_run_hash_match": true,
+    "action_encoding": "[\"R\"|\"F\", row, col]"
+  }
+}
