@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "plus_9_tas_solver",
+  "rng_seed": 802,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        5,
+        3
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 2,
+      "from": [
+        3,
+        5
+      ],
+      "over": [
+        3,
+        4
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 3,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        4,
+        3
+      ],
+      "to": [
+        5,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 4,
+      "from": [
+        6,
+        3
+      ],
+      "over": [
+        5,
+        3
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        1
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 6,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 7,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 1008,
+  "frames_or_moves": 8,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:2ae61c4bb4ee69f8cb7dc94ca205004343deb8348bbdb2eccaddd3a0ba4e771e",
+  "agent_id": "tas_upstream_exact_dfs",
+  "verified_at": "2026-12-26T02:19:45.639944Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "plus_9 (9 pegs, easy) tas_solver. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "easy",
+    "description": "9-peg symmetric plus formation on 7x7 English board",
+    "policy": "tas_solver",
+    "method": "upstream_game_solve_dfs",
+    "start_pegs": 9,
+    "pegs_removed": 8,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 49,
+    "termination_reason": "solved_one_peg",
+    "actions_sha256": "sha256:8db500a394ed96028bb24c0fa20b091443d3d324ae5cc1b4b0cbb3e45f7dd5de",
+    "state_sha256": "sha256:298dd38a7fc69a5d6d44d8494f6402330d2f5e1c4aef451c5f7516c8a4fa4c18",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xox##",
+      "##xxx##",
+      "xxxxxxx",
+      "xxxxxxx",
+      "xxxxxxx",
+      "##xxx##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 0.556,
+    "run2_elapsed_ms": 0.512,
+    "double_run_elapsed_ms": 1.068,
+    "host": "VM-16-14-ubuntu"
+  }
+}

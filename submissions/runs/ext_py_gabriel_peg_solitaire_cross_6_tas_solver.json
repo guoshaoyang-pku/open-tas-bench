@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "cross_6_tas_solver",
+  "rng_seed": 801,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        2,
+        5
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 1,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 2,
+      "from": [
+        2,
+        2
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 3,
+      "from": [
+        2,
+        5
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 4,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 1005,
+  "frames_or_moves": 5,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:cfe47a0fd22385e478445aff8a6b8e5d1a175c61e15ff63212e8bec80a650cc0",
+  "agent_id": "tas_upstream_exact_dfs",
+  "verified_at": "2026-12-26T02:19:45.638039Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "cross_6 (6 pegs, easy) tas_solver. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "easy",
+    "description": "6-peg cross formation on 7x7 English board",
+    "policy": "tas_solver",
+    "method": "upstream_game_solve_dfs",
+    "start_pegs": 6,
+    "pegs_removed": 5,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 13,
+    "termination_reason": "solved_one_peg",
+    "actions_sha256": "sha256:1f9b6093fe75ede8815e42f4732d393732593cf05510f741cc82c363ffcd824b",
+    "state_sha256": "sha256:298dd38a7fc69a5d6d44d8494f6402330d2f5e1c4aef451c5f7516c8a4fa4c18",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xox##",
+      "##xxx##",
+      "xxxxxxx",
+      "xxxxxxx",
+      "xxxxxxx",
+      "##xxx##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 0.147,
+    "run2_elapsed_ms": 0.125,
+    "double_run_elapsed_ms": 0.272,
+    "host": "VM-16-14-ubuntu"
+  }
+}

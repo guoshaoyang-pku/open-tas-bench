@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "arrowhead_11_baseline",
+  "rng_seed": 805,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        1,
+        4
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 2,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        4,
+        3
+      ],
+      "to": [
+        5,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        1,
+        3
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 4,
+      "from": [
+        3,
+        3
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 5,
+      "from": [
+        2,
+        1
+      ],
+      "over": [
+        3,
+        1
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "dir": "S"
+    }
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b1aebad3e34f9b2e65f85f3b55576a34eef23e173b2b33658ff0906313e848ce",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T02:19:45.650818Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "arrowhead_11 (11 pegs, easy_medium) baseline. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "easy_medium",
+    "description": "11-peg arrowhead formation on 7x7 English board",
+    "policy": "baseline",
+    "method": "greedy_first_neighbor",
+    "start_pegs": 11,
+    "pegs_removed": 6,
+    "remaining_pegs": 5,
+    "solved": false,
+    "nodes_expanded": 7,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:0b833d01783421c0701e2945f79de8189a399acba3a9494a8555a9bc9f0f85e5",
+    "state_sha256": "sha256:87f24c3ffb7ef81676c9f1c079f2a120c226051ec57c8115fb5b9b3bf10d253a",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xox##",
+      "##xxx##",
+      "xxxxxox",
+      "xxxxoxx",
+      "xoxxxxx",
+      "##xox##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 0.088,
+    "run2_elapsed_ms": 0.086,
+    "double_run_elapsed_ms": 0.174,
+    "host": "VM-16-14-ubuntu"
+  }
+}

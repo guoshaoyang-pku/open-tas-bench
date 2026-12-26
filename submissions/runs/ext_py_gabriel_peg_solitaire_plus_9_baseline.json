@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "plus_9_baseline",
+  "rng_seed": 802,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 1,
+      "from": [
+        3,
+        2
+      ],
+      "over": [
+        3,
+        1
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 2,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 3,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        5,
+        3
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "dir": "S"
+    }
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8922ec58a83c834fed68538d917c66e90d9ea968e28370aa8eec44df028dff4b",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T02:19:45.638511Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "plus_9 (9 pegs, easy) baseline. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "easy",
+    "description": "9-peg symmetric plus formation on 7x7 English board",
+    "policy": "baseline",
+    "method": "greedy_first_neighbor",
+    "start_pegs": 9,
+    "pegs_removed": 4,
+    "remaining_pegs": 5,
+    "solved": false,
+    "nodes_expanded": 5,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:987ba46e31a626f90ed629d9ebd297438cf4ac37409b33808a97854802a47445",
+    "state_sha256": "sha256:0223d72bd74c8ed254153fc2b0de63ce73c2a4238cd76a9868df98ea8d61902f",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xox##",
+      "##xxx##",
+      "xxxxxxx",
+      "oxoxxox",
+      "xxxxxxx",
+      "##xxx##",
+      "##xox##"
+    ],
+    "run1_elapsed_ms": 0.06,
+    "run2_elapsed_ms": 0.067,
+    "double_run_elapsed_ms": 0.127,
+    "host": "VM-16-14-ubuntu"
+  }
+}

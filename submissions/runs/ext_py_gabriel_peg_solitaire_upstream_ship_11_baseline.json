@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "upstream_ship_11_baseline",
+  "rng_seed": 804,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 1,
+      "from": [
+        3,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 2,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "dir": "N"
+    }
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:99a499f12291a1b349b6515fca726f2ee90367b0cfd6e9d26f13fd910207225d",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T02:19:45.644442Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "upstream_ship_11 (11 pegs, medium) baseline. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "medium",
+    "description": "11-peg upstream games/ship.txt formation",
+    "policy": "baseline",
+    "method": "greedy_first_neighbor",
+    "start_pegs": 11,
+    "pegs_removed": 3,
+    "remaining_pegs": 8,
+    "solved": false,
+    "nodes_expanded": 4,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:17e10fb840f2e7e656cddfff4d64dab730900b8b64ab64574f2124e60fd7e031",
+    "state_sha256": "sha256:aa878c14ccb5638605281f5912da11e27714416b29e6b3cc9d5157351491caa1",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xox##",
+      "##oxo##",
+      "xxxxxxx",
+      "xoxoxox",
+      "xxoxoxx",
+      "##xxx##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 0.068,
+    "run2_elapsed_ms": 0.062,
+    "double_run_elapsed_ms": 0.13,
+    "host": "VM-16-14-ubuntu"
+  }
+}

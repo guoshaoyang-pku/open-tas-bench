@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_sanguillao_sokoban",
+  "commit_sha": "0647de30be7d",
+  "level_id": "easy_corner_6x7_2box",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "R",
+    "U",
+    "r",
+    "D"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "moves_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:693ad2dc94ecb8ee0495b61a51244cb5ab80f17eb9e302f225e0082ce263cbfa",
+  "actions_sha256": "sha256:3ee089f53ecae1858680d018142df4c6197aa5bbf6265f65c26da99250425d4a",
+  "state_sha256": "sha256:b46c4c0aab075ac58528e1cbcff1564a6fdf0e47327412e8cc95b36eb0b4da70",
+  "agent_id": "tas_astar_optimal",
+  "verified_at": "2026-12-26T02:21:45Z",
+  "verified_double_run": true,
+  "notes": "SanGuillao/SokobanSolver (0647de30be7d, Unspecified license); difficulty=easy, source=curated:easy_corner_2box, variant=tas_solver.",
+  "extra": {
+    "upstream_repo": "https://github.com/SanGuillao/SokobanSolver",
+    "upstream_commit": "0647de30be7d997ffda509c7acf0e409077b3729",
+    "upstream_license": "Unspecified",
+    "upstream_source": "curated:easy_corner_2box",
+    "difficulty": "easy",
+    "map_sha256": "sha256:25550fee2406f54dcd391109029e8238bff9aedf9ecbdd5c94fe2eab97cbcd94",
+    "state_sha256": "sha256:b46c4c0aab075ac58528e1cbcff1564a6fdf0e47327412e8cc95b36eb0b4da70",
+    "width": 7,
+    "height": 6,
+    "boxes": 2,
+    "solved": true,
+    "moves": 4,
+    "pushes": 3,
+    "expansions": 12,
+    "cpp_python_replay_match": true
+  }
+}

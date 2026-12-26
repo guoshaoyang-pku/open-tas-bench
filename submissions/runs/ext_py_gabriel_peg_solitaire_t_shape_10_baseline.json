@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "t_shape_10_baseline",
+  "rng_seed": 803,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        0,
+        4
+      ],
+      "over": [
+        1,
+        4
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 1,
+      "from": [
+        0,
+        2
+      ],
+      "over": [
+        0,
+        3
+      ],
+      "to": [
+        0,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 3,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 4,
+      "from": [
+        0,
+        4
+      ],
+      "over": [
+        0,
+        3
+      ],
+      "to": [
+        0,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        2
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 6,
+      "from": [
+        2,
+        4
+      ],
+      "over": [
+        3,
+        4
+      ],
+      "to": [
+        4,
+        4
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 7,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        4,
+        4
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "dir": "E"
+    }
+  ],
+  "final_score": 8,
+  "frames_or_moves": 8,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:9119228eee09a3c34e1180c7790f1dac24b394fe6bcfb847f637bb3cbe4a018b",
+  "agent_id": "baseline_greedy_first_move",
+  "verified_at": "2026-12-26T02:19:45.640542Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "t_shape_10 (10 pegs, easy_medium) baseline. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "easy_medium",
+    "description": "10-peg T-shape formation on 7x7 English board",
+    "policy": "baseline",
+    "method": "greedy_first_neighbor",
+    "start_pegs": 10,
+    "pegs_removed": 8,
+    "remaining_pegs": 2,
+    "solved": false,
+    "nodes_expanded": 9,
+    "termination_reason": "deadlock_no_legal_moves",
+    "actions_sha256": "sha256:1f45cb92217e958b41aef22d6acb1d6a9b09841892cb073a9da507ac9ce10fd9",
+    "state_sha256": "sha256:a88e272d6bd40e94cb9460acdfc3a6d023ff1701bde21bd2b256d6df71b83cd5",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##oxx##",
+      "##xxx##",
+      "xxxxxxx",
+      "xxxxxxx",
+      "xxxxxox",
+      "##xxx##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 0.11,
+    "run2_elapsed_ms": 0.116,
+    "double_run_elapsed_ms": 0.226,
+    "host": "VM-16-14-ubuntu"
+  }
+}

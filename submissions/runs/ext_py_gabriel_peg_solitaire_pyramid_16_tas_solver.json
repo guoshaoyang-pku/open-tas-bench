@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_gabriel_peg_solitaire",
+  "commit_sha": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+  "level_id": "pyramid_16_tas_solver",
+  "rng_seed": 808,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "from": [
+        4,
+        5
+      ],
+      "over": [
+        3,
+        5
+      ],
+      "to": [
+        2,
+        5
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 1,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        4,
+        4
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 2,
+      "from": [
+        4,
+        6
+      ],
+      "over": [
+        4,
+        5
+      ],
+      "to": [
+        4,
+        4
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 3,
+      "from": [
+        4,
+        1
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 4,
+      "from": [
+        4,
+        4
+      ],
+      "over": [
+        4,
+        3
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 5,
+      "from": [
+        3,
+        4
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 6,
+      "from": [
+        2,
+        2
+      ],
+      "over": [
+        2,
+        3
+      ],
+      "to": [
+        2,
+        4
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 7,
+      "from": [
+        2,
+        5
+      ],
+      "over": [
+        2,
+        4
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 8,
+      "from": [
+        2,
+        3
+      ],
+      "over": [
+        3,
+        3
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 9,
+      "from": [
+        4,
+        3
+      ],
+      "over": [
+        4,
+        2
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 10,
+      "from": [
+        4,
+        0
+      ],
+      "over": [
+        4,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "dir": "E"
+    },
+    {
+      "i": 11,
+      "from": [
+        4,
+        2
+      ],
+      "over": [
+        3,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "dir": "N"
+    },
+    {
+      "i": 12,
+      "from": [
+        1,
+        4
+      ],
+      "over": [
+        1,
+        3
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "dir": "W"
+    },
+    {
+      "i": 13,
+      "from": [
+        1,
+        2
+      ],
+      "over": [
+        2,
+        2
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "dir": "S"
+    },
+    {
+      "i": 14,
+      "from": [
+        3,
+        2
+      ],
+      "over": [
+        3,
+        1
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "dir": "W"
+    }
+  ],
+  "final_score": 1015,
+  "frames_or_moves": 15,
+  "metric_label": "solve_bonus_plus_pegs_removed (solve_bonus=+1000, +1_per_peg_removed)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:4dc6a5524e889e7d81fbb0724838998d65faa003d6931e09640e648bf335959b",
+  "agent_id": "tas_upstream_exact_dfs",
+  "verified_at": "2026-12-26T02:19:45.683089Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "pyramid_16 (16 pegs, hard) tas_solver. Double-run verified on VM-16-14-ubuntu (Python 3.10.12).",
+  "extra": {
+    "upstream_repo": "gabriel-accetta/peg-solitaire-solver",
+    "upstream_commit": "0887da1480d170e899a3cdd5b1112097bb08e60d",
+    "license": "Unspecified",
+    "difficulty_tier": "hard",
+    "description": "16-peg pyramid formation on 7x7 English board",
+    "policy": "tas_solver",
+    "method": "upstream_game_solve_dfs",
+    "start_pegs": 16,
+    "pegs_removed": 15,
+    "remaining_pegs": 1,
+    "solved": true,
+    "nodes_expanded": 380,
+    "termination_reason": "solved_one_peg",
+    "actions_sha256": "sha256:ce48b84b28d32b1e1cada46997d127c93d249f594427dbf200912488ec5d93c5",
+    "state_sha256": "sha256:6ac735a193be46cdfc2a255b8d127281eeb5f9c41f975072778980f784b650ed",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      "##xxx##",
+      "##xxx##",
+      "xxxxxxx",
+      "oxxxxxx",
+      "xxxxxxx",
+      "##xxx##",
+      "##xxx##"
+    ],
+    "run1_elapsed_ms": 7.411,
+    "run2_elapsed_ms": 7.397,
+    "double_run_elapsed_ms": 14.808,
+    "host": "VM-16-14-ubuntu"
+  }
+}
