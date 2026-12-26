@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_panpapag",
+  "commit_sha": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+  "level_id": "cross_5x5_tas",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "var": "x_1_2",
+      "row": 1,
+      "col": 2,
+      "value": 6
+    },
+    {
+      "i": 1,
+      "var": "x_1_3",
+      "row": 1,
+      "col": 3,
+      "value": 4
+    },
+    {
+      "i": 2,
+      "var": "x_2_1",
+      "row": 2,
+      "col": 1,
+      "value": 1
+    },
+    {
+      "i": 3,
+      "var": "x_2_2",
+      "row": 2,
+      "col": 2,
+      "value": 8
+    },
+    {
+      "i": 4,
+      "var": "x_2_3",
+      "row": 2,
+      "col": 3,
+      "value": 9
+    },
+    {
+      "i": 5,
+      "var": "x_2_4",
+      "row": 2,
+      "col": 4,
+      "value": 5
+    },
+    {
+      "i": 6,
+      "var": "x_3_1",
+      "row": 3,
+      "col": 1,
+      "value": 5
+    },
+    {
+      "i": 7,
+      "var": "x_3_2",
+      "row": 3,
+      "col": 2,
+      "value": 1
+    },
+    {
+      "i": 8,
+      "var": "x_3_3",
+      "row": 3,
+      "col": 3,
+      "value": 6
+    },
+    {
+      "i": 9,
+      "var": "x_3_4",
+      "row": 3,
+      "col": 4,
+      "value": 2
+    },
+    {
+      "i": 10,
+      "var": "x_4_2",
+      "row": 4,
+      "col": 2,
+      "value": 7
+    },
+    {
+      "i": 11,
+      "var": "x_4_3",
+      "row": 4,
+      "col": 3,
+      "value": 2
+    }
+  ],
+  "final_score": 101195,
+  "frames_or_moves": 12,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*filled_cells, -min(assigns,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b78414b49f68795db197d62b1f9238c091e1f1aa8465dafaf881c345ce414788",
+  "agent_id": "tas_csp_mac",
+  "verified_at": "2026-12-26T01:44:47.694874Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "cross_5x5 (12 white cells, 8 runs, easy_medium) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "PanPapag/Kakuro",
+    "upstream_commit": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+    "license": "MIT",
+    "puzzle_id": "cross_5x5",
+    "puzzle_source": "curated",
+    "difficulty_tier": "easy_medium",
+    "description": "5x5 symmetric cross Kakuro (12 white cells)",
+    "policy": "tas",
+    "method": "subset_sum_ac_propagation_mrv_backtracking",
+    "total_cells": 12,
+    "filled_cells": 12,
+    "total_runs": 8,
+    "satisfied_runs": 8,
+    "solved": true,
+    "search_assigns": 5,
+    "backtracks": 0,
+    "budget_hit": false,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:c6c0b0cad33c94d45e567fb20d25a5fb178815c303abcd6ce0e51d710d99bf04",
+    "state_sha256": "sha256:dcc8ff76ec26561af2084c013eb1e27c464a69541b5bd68246c0499872ae3817",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      [
+        "#",
+        "#",
+        "22\\-",
+        "21\\-",
+        "#"
+      ],
+      [
+        "#",
+        "6\\10",
+        "6",
+        "4",
+        "7\\-"
+      ],
+      [
+        "-\\23",
+        "1",
+        "8",
+        "9",
+        "5"
+      ],
+      [
+        "-\\14",
+        "5",
+        "1",
+        "6",
+        "2"
+      ],
+      [
+        "#",
+        "-\\9",
+        "7",
+        "2",
+        "#"
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 2.463,
+    "run1_elapsed_ms": 2.463,
+    "run2_elapsed_ms": 2.47,
+    "double_run_elapsed_ms": 4.933
+  }
+}

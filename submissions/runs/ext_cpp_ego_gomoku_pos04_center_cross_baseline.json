@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_ego_gomoku",
+  "commit_sha": "662048650a412b2d06ebd03231728fb0d9e109dd",
+  "level_id": "pos04_center_cross",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    96,
+    95,
+    64,
+    79,
+    63,
+    143
+  ],
+  "final_score": -1,
+  "frames_or_moves": 6,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:0413bc8b7fb4a21d81d1524480298b0bbeaccd5c6e5c4c4d6801f75b34f869d2",
+  "actions_sha256": "sha256:cf50407f19d939f70f74d3d48601dce3d9fb513cb7b9aef45d79594469afed6a",
+  "state_sha256": "sha256:e53c2558862ca792bf7bb61cf9231afeec19359bf4e5cb30b7b5065ce3c30dbd",
+  "agent_id": "ego_baseline_greedy_1ply",
+  "verified_at": "2026-12-26T01:41:22Z",
+  "verified_double_run": true,
+  "notes": "pos04_center_cross (Center cross tension: (7,7)B, (7,6)W, (6,7)B, (8,7)W): ego_baseline_greedy_1ply (BLACK) vs fixed ab2_novcf (WHITE) on 15x15 Gomoku; outcome=opponent_win, moves=6, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": false,
+    "board_size": 15,
+    "pos_id": "pos04_center_cross",
+    "pos_desc": "Center cross tension: (7,7)B, (7,6)W, (6,7)B, (8,7)W",
+    "agent_policy": "greedy_1ply",
+    "opp_policy": "ab2_novcf",
+    "winner": 2,
+    "outcome": "opponent_win",
+    "final_board": "000000000000000000000000000000000000000000000000000000000000000110000000000000020000000000000002110000000000000210000000000000020000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "total_nodes_agent": 72,
+    "total_nodes_opp": 302,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    "move_scores": [
+      154,
+      -150,
+      108,
+      0,
+      110,
+      0
+    ],
+    "move_nodes": [
+      19,
+      302,
+      24,
+      0,
+      29,
+      0
+    ]
+  }
+}

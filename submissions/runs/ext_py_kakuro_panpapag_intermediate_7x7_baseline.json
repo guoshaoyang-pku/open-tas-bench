@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_panpapag",
+  "commit_sha": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+  "level_id": "intermediate_7x7_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "var": "x_1_3",
+      "row": 1,
+      "col": 3,
+      "value": 1
+    },
+    {
+      "i": 1,
+      "var": "x_1_4",
+      "row": 1,
+      "col": 4,
+      "value": 4
+    },
+    {
+      "i": 2,
+      "var": "x_1_5",
+      "row": 1,
+      "col": 5,
+      "value": 2
+    },
+    {
+      "i": 3,
+      "var": "x_2_1",
+      "row": 2,
+      "col": 1,
+      "value": 1
+    },
+    {
+      "i": 4,
+      "var": "x_2_2",
+      "row": 2,
+      "col": 2,
+      "value": 4
+    },
+    {
+      "i": 5,
+      "var": "x_2_3",
+      "row": 2,
+      "col": 3,
+      "value": 3
+    },
+    {
+      "i": 6,
+      "var": "x_2_4",
+      "row": 2,
+      "col": 4,
+      "value": 9
+    },
+    {
+      "i": 7,
+      "var": "x_2_5",
+      "row": 2,
+      "col": 5,
+      "value": 5
+    },
+    {
+      "i": 8,
+      "var": "x_3_1",
+      "row": 3,
+      "col": 1,
+      "value": 2
+    },
+    {
+      "i": 9,
+      "var": "x_3_2",
+      "row": 3,
+      "col": 2,
+      "value": 8
+    },
+    {
+      "i": 10,
+      "var": "x_3_3",
+      "row": 3,
+      "col": 3,
+      "value": 9
+    },
+    {
+      "i": 11,
+      "var": "x_3_5",
+      "row": 3,
+      "col": 5,
+      "value": 1
+    },
+    {
+      "i": 12,
+      "var": "x_3_6",
+      "row": 3,
+      "col": 6,
+      "value": 2
+    },
+    {
+      "i": 13,
+      "var": "x_4_1",
+      "row": 4,
+      "col": 1,
+      "value": 7
+    },
+    {
+      "i": 14,
+      "var": "x_4_2",
+      "row": 4,
+      "col": 2,
+      "value": 9
+    },
+    {
+      "i": 15,
+      "var": "x_4_4",
+      "row": 4,
+      "col": 4,
+      "value": 2
+    },
+    {
+      "i": 16,
+      "var": "x_4_5",
+      "row": 4,
+      "col": 5,
+      "value": 3
+    },
+    {
+      "i": 17,
+      "var": "x_4_6",
+      "row": 4,
+      "col": 6,
+      "value": 1
+    },
+    {
+      "i": 18,
+      "var": "x_5_2",
+      "row": 5,
+      "col": 2,
+      "value": 2
+    },
+    {
+      "i": 19,
+      "var": "x_5_3",
+      "row": 5,
+      "col": 3,
+      "value": 7
+    },
+    {
+      "i": 20,
+      "var": "x_5_4",
+      "row": 5,
+      "col": 4,
+      "value": 1
+    },
+    {
+      "i": 21,
+      "var": "x_5_5",
+      "row": 5,
+      "col": 5,
+      "value": 4
+    },
+    {
+      "i": 22,
+      "var": "x_5_6",
+      "row": 5,
+      "col": 6,
+      "value": 3
+    },
+    {
+      "i": 23,
+      "var": "x_6_2",
+      "row": 6,
+      "col": 2,
+      "value": 7
+    },
+    {
+      "i": 24,
+      "var": "x_6_3",
+      "row": 6,
+      "col": 3,
+      "value": 9
+    },
+    {
+      "i": 25,
+      "var": "x_6_4",
+      "row": 6,
+      "col": 4,
+      "value": 3
+    }
+  ],
+  "final_score": 91187,
+  "frames_or_moves": 26,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*filled_cells, -min(assigns,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c65c5ea16d7c8a460f3770d4fd3a2b8a2188f0761b538ea46df5597ad1a97cf8",
+  "agent_id": "baseline_bt_bounded",
+  "verified_at": "2026-12-26T01:44:47.724023Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "intermediate_7x7 (26 white cells, 16 runs, medium) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "PanPapag/Kakuro",
+    "upstream_commit": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+    "license": "MIT",
+    "puzzle_id": "intermediate_7x7",
+    "puzzle_source": "upstream:puzzles.intermediate_7x7",
+    "difficulty_tier": "medium",
+    "description": "Upstream PanPapag/Kakuro intermediate_7x7 puzzle",
+    "policy": "baseline",
+    "method": "deterministic_row_major_backtracking_bounded",
+    "total_cells": 26,
+    "filled_cells": 26,
+    "total_runs": 16,
+    "satisfied_runs": 16,
+    "solved": true,
+    "search_assigns": 11413,
+    "backtracks": 11387,
+    "budget_hit": false,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:639e072ffe0b529e9cc97243f2853d915d6e3dbcda896e54f147eaddb4f03a78",
+    "state_sha256": "sha256:50e7595ef719b43f5a12a6293998b71e15696aae7ea31d6cfcc7ba7cc9531282",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      [
+        "#",
+        "#",
+        "#",
+        "13\\-",
+        "13\\-",
+        "15\\-",
+        "#"
+      ],
+      [
+        "#",
+        "10\\-",
+        "30\\7",
+        "1",
+        "4",
+        "2",
+        "#"
+      ],
+      [
+        "-\\22",
+        "1",
+        "4",
+        "3",
+        "9",
+        "5",
+        "6\\-"
+      ],
+      [
+        "-\\19",
+        "2",
+        "8",
+        "9",
+        "6\\3",
+        "1",
+        "2"
+      ],
+      [
+        "-\\16",
+        "7",
+        "9",
+        "16\\6",
+        "2",
+        "3",
+        "1"
+      ],
+      [
+        "#",
+        "-\\17",
+        "2",
+        "7",
+        "1",
+        "4",
+        "3"
+      ],
+      [
+        "#",
+        "-\\19",
+        "7",
+        "9",
+        "3",
+        "#",
+        "#"
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 4.138,
+    "run1_elapsed_ms": 4.138,
+    "run2_elapsed_ms": 4.115,
+    "double_run_elapsed_ms": 8.253
+  }
+}

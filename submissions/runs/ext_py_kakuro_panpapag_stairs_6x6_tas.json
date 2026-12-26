@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_panpapag",
+  "commit_sha": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+  "level_id": "stairs_6x6_tas",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "var": "x_1_1",
+      "row": 1,
+      "col": 1,
+      "value": 1
+    },
+    {
+      "i": 1,
+      "var": "x_1_2",
+      "row": 1,
+      "col": 2,
+      "value": 2
+    },
+    {
+      "i": 2,
+      "var": "x_1_3",
+      "row": 1,
+      "col": 3,
+      "value": 3
+    },
+    {
+      "i": 3,
+      "var": "x_2_1",
+      "row": 2,
+      "col": 1,
+      "value": 4
+    },
+    {
+      "i": 4,
+      "var": "x_2_2",
+      "row": 2,
+      "col": 2,
+      "value": 7
+    },
+    {
+      "i": 5,
+      "var": "x_2_3",
+      "row": 2,
+      "col": 3,
+      "value": 5
+    },
+    {
+      "i": 6,
+      "var": "x_2_4",
+      "row": 2,
+      "col": 4,
+      "value": 6
+    },
+    {
+      "i": 7,
+      "var": "x_3_1",
+      "row": 3,
+      "col": 1,
+      "value": 2
+    },
+    {
+      "i": 8,
+      "var": "x_3_2",
+      "row": 3,
+      "col": 2,
+      "value": 8
+    },
+    {
+      "i": 9,
+      "var": "x_3_3",
+      "row": 3,
+      "col": 3,
+      "value": 6
+    },
+    {
+      "i": 10,
+      "var": "x_3_4",
+      "row": 3,
+      "col": 4,
+      "value": 9
+    },
+    {
+      "i": 11,
+      "var": "x_3_5",
+      "row": 3,
+      "col": 5,
+      "value": 4
+    },
+    {
+      "i": 12,
+      "var": "x_4_2",
+      "row": 4,
+      "col": 2,
+      "value": 9
+    },
+    {
+      "i": 13,
+      "var": "x_4_3",
+      "row": 4,
+      "col": 3,
+      "value": 7
+    },
+    {
+      "i": 14,
+      "var": "x_4_4",
+      "row": 4,
+      "col": 4,
+      "value": 4
+    },
+    {
+      "i": 15,
+      "var": "x_4_5",
+      "row": 4,
+      "col": 5,
+      "value": 1
+    },
+    {
+      "i": 16,
+      "var": "x_5_3",
+      "row": 5,
+      "col": 3,
+      "value": 1
+    },
+    {
+      "i": 17,
+      "var": "x_5_4",
+      "row": 5,
+      "col": 4,
+      "value": 5
+    },
+    {
+      "i": 18,
+      "var": "x_5_5",
+      "row": 5,
+      "col": 5,
+      "value": 2
+    }
+  ],
+  "final_score": 101894,
+  "frames_or_moves": 19,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*filled_cells, -min(assigns,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:c45f44addaae62d10298e7d26bbf3fb36bcb6736f89f1825445a1a778d92fdb6",
+  "agent_id": "tas_csp_mac",
+  "verified_at": "2026-12-26T01:44:47.715686Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "stairs_6x6 (19 white cells, 10 runs, medium) tas. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "PanPapag/Kakuro",
+    "upstream_commit": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+    "license": "MIT",
+    "puzzle_id": "stairs_6x6",
+    "puzzle_source": "curated",
+    "difficulty_tier": "medium",
+    "description": "6x6 stepped diagonal Kakuro (19 white cells)",
+    "policy": "tas",
+    "method": "subset_sum_ac_propagation_mrv_backtracking",
+    "total_cells": 19,
+    "filled_cells": 19,
+    "total_runs": 10,
+    "satisfied_runs": 10,
+    "solved": true,
+    "search_assigns": 6,
+    "backtracks": 0,
+    "budget_hit": false,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:1393d33c04674e4ef84275595de57125a793e10a09ab8387b2d0d36f7d5aafea",
+    "state_sha256": "sha256:3a4abc52df327beecae9db8cc4dfeebf25e9704ea3df93dfe6cb80a1cfe21c39",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      [
+        "#",
+        "7\\-",
+        "26\\-",
+        "22\\-",
+        "#",
+        "#"
+      ],
+      [
+        "-\\6",
+        "1",
+        "2",
+        "3",
+        "24\\-",
+        "#"
+      ],
+      [
+        "-\\22",
+        "4",
+        "7",
+        "5",
+        "6",
+        "7\\-"
+      ],
+      [
+        "-\\29",
+        "2",
+        "8",
+        "6",
+        "9",
+        "4"
+      ],
+      [
+        "#",
+        "-\\21",
+        "9",
+        "7",
+        "4",
+        "1"
+      ],
+      [
+        "#",
+        "#",
+        "-\\8",
+        "1",
+        "5",
+        "2"
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 4.026,
+    "run1_elapsed_ms": 4.026,
+    "run2_elapsed_ms": 4.019,
+    "double_run_elapsed_ms": 8.044
+  }
+}

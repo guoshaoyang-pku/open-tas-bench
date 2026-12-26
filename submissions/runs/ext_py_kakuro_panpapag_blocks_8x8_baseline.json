@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_panpapag",
+  "commit_sha": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+  "level_id": "blocks_8x8_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "var": "x_1_1",
+      "row": 1,
+      "col": 1,
+      "value": 7
+    },
+    {
+      "i": 1,
+      "var": "x_1_2",
+      "row": 1,
+      "col": 2,
+      "value": 9
+    },
+    {
+      "i": 2,
+      "var": "x_1_5",
+      "row": 1,
+      "col": 5,
+      "value": 5
+    },
+    {
+      "i": 3,
+      "var": "x_1_6",
+      "row": 1,
+      "col": 6,
+      "value": 9
+    },
+    {
+      "i": 4,
+      "var": "x_2_1",
+      "row": 2,
+      "col": 1,
+      "value": 6
+    },
+    {
+      "i": 5,
+      "var": "x_2_2",
+      "row": 2,
+      "col": 2,
+      "value": 3
+    },
+    {
+      "i": 6,
+      "var": "x_2_3",
+      "row": 2,
+      "col": 3,
+      "value": 9
+    },
+    {
+      "i": 7,
+      "var": "x_2_5",
+      "row": 2,
+      "col": 5,
+      "value": 2
+    },
+    {
+      "i": 8,
+      "var": "x_2_6",
+      "row": 2,
+      "col": 6,
+      "value": 7
+    },
+    {
+      "i": 9,
+      "var": "x_2_7",
+      "row": 2,
+      "col": 7,
+      "value": 8
+    },
+    {
+      "i": 10,
+      "var": "x_3_1",
+      "row": 3,
+      "col": 1,
+      "value": 9
+    },
+    {
+      "i": 11,
+      "var": "x_3_2",
+      "row": 3,
+      "col": 2,
+      "value": 1
+    },
+    {
+      "i": 12,
+      "var": "x_3_3",
+      "row": 3,
+      "col": 3,
+      "value": 2
+    },
+    {
+      "i": 13,
+      "var": "x_3_4",
+      "row": 3,
+      "col": 4,
+      "value": 3
+    },
+    {
+      "i": 14,
+      "var": "x_3_5",
+      "row": 3,
+      "col": 5,
+      "value": 4
+    },
+    {
+      "i": 15,
+      "var": "x_3_6",
+      "row": 3,
+      "col": 6,
+      "value": 5
+    }
+  ],
+  "final_score": -13400,
+  "frames_or_moves": 16,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*filled_cells, -min(assigns,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:34b27c9694f28bf7c2a9ae8cf2598bff509c6815700e1afb60a1378095532064",
+  "agent_id": "baseline_bt_bounded",
+  "verified_at": "2026-12-26T01:44:47.758187Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "blocks_8x8 (37 white cells, 19 runs, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "PanPapag/Kakuro",
+    "upstream_commit": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+    "license": "MIT",
+    "puzzle_id": "blocks_8x8",
+    "puzzle_source": "curated",
+    "difficulty_tier": "hard",
+    "description": "8x8 multi-block Kakuro (37 white cells)",
+    "policy": "baseline",
+    "method": "deterministic_row_major_backtracking_bounded",
+    "total_cells": 37,
+    "filled_cells": 16,
+    "total_runs": 19,
+    "satisfied_runs": 5,
+    "solved": false,
+    "search_assigns": 15000,
+    "backtracks": 15000,
+    "budget_hit": true,
+    "termination_reason": "assign_budget_exhausted",
+    "actions_sha256": "sha256:05e842f43bcf42e5428d98f9ce697eeea351efa38ea4ae933505e29c16d2b672",
+    "state_sha256": "sha256:5a577ef84af513657a3da03ad217882b234e3e5a579f601e1cf01156d91f6e2e",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      [
+        "#",
+        "22\\-",
+        "29\\-",
+        "#",
+        "#",
+        "41\\-",
+        "32\\-",
+        "#"
+      ],
+      [
+        "-\\16",
+        "7",
+        "9",
+        "20\\-",
+        "-\\14",
+        "5",
+        "9",
+        "9\\-"
+      ],
+      [
+        "-\\18",
+        "6",
+        "3",
+        "9",
+        "25\\17",
+        "2",
+        "7",
+        "8"
+      ],
+      [
+        "-\\33",
+        "9",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "."
+      ],
+      [
+        "#",
+        "6\\21",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "3\\-"
+      ],
+      [
+        "-\\38",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        "-\\6",
+        ".",
+        ".",
+        "-\\18",
+        ".",
+        ".",
+        ".",
+        "."
+      ],
+      [
+        "#",
+        "#",
+        "#",
+        "-\\6",
+        ".",
+        ".",
+        "#",
+        "#"
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 6.276,
+    "run1_elapsed_ms": 6.276,
+    "run2_elapsed_ms": 6.232,
+    "double_run_elapsed_ms": 12.508
+  }
+}

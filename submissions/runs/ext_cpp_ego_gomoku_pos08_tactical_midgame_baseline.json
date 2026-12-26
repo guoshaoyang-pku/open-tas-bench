@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_cpp_ego_gomoku",
+  "commit_sha": "662048650a412b2d06ebd03231728fb0d9e109dd",
+  "level_id": "pos08_tactical_midgame",
+  "rng_seed": 20261226,
+  "tick_rate_hz": 0,
+  "actions": [
+    84,
+    70,
+    140
+  ],
+  "final_score": 1,
+  "frames_or_moves": 3,
+  "metric_label": "agent_outcome_score",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:a7ee0ea2446cb6f370bd089e2200e6de071dba0561f0ace677e99138dc80bf71",
+  "actions_sha256": "sha256:80ac29f02322541bbac9226a486cedec9cb923962e77f8bf87e1c97431ce2439",
+  "state_sha256": "sha256:ae769de62e4c1c5fffeba5a1d6376c64f04da11787c0e7b335e6825444571b0f",
+  "agent_id": "ego_baseline_greedy_1ply",
+  "verified_at": "2026-12-26T01:41:22Z",
+  "verified_double_run": true,
+  "notes": "pos08_tactical_midgame (Balanced 8-stone tactical midgame): ego_baseline_greedy_1ply (BLACK) vs fixed ab2_novcf (WHITE) on 15x15 Gomoku; outcome=agent_win, moves=3, double-run verified on pro5kvrdma2.",
+  "extra": {
+    "solved": true,
+    "board_size": 15,
+    "pos_id": "pos08_tactical_midgame",
+    "pos_desc": "Balanced 8-stone tactical midgame",
+    "agent_policy": "greedy_1ply",
+    "opp_policy": "ab2_novcf",
+    "winner": 1,
+    "outcome": "agent_win",
+    "final_board": "000000000000000000000000000000000000000000000000000000000000000000000020000000000020100000000000011000000000000212000000000000120000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "total_nodes_agent": 51,
+    "total_nodes_opp": 0,
+    "double_run_match": true,
+    "verify_host": "pro5kvrdma2",
+    "move_players": [
+      1,
+      2,
+      1
+    ],
+    "move_scores": [
+      39932,
+      0,
+      10000000
+    ],
+    "move_nodes": [
+      26,
+      0,
+      25
+    ]
+  }
+}

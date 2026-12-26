@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_kakuro_panpapag",
+  "commit_sha": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+  "level_id": "diamond_7x7_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "var": "x_1_3",
+      "row": 1,
+      "col": 3,
+      "value": 4
+    },
+    {
+      "i": 1,
+      "var": "x_1_4",
+      "row": 1,
+      "col": 4,
+      "value": 9
+    },
+    {
+      "i": 2,
+      "var": "x_2_2",
+      "row": 2,
+      "col": 2,
+      "value": 1
+    },
+    {
+      "i": 3,
+      "var": "x_2_3",
+      "row": 2,
+      "col": 3,
+      "value": 5
+    },
+    {
+      "i": 4,
+      "var": "x_2_4",
+      "row": 2,
+      "col": 4,
+      "value": 8
+    },
+    {
+      "i": 5,
+      "var": "x_2_5",
+      "row": 2,
+      "col": 5,
+      "value": 9
+    },
+    {
+      "i": 6,
+      "var": "x_3_1",
+      "row": 3,
+      "col": 1,
+      "value": 1
+    },
+    {
+      "i": 7,
+      "var": "x_3_2",
+      "row": 3,
+      "col": 2,
+      "value": 2
+    },
+    {
+      "i": 8,
+      "var": "x_3_3",
+      "row": 3,
+      "col": 3,
+      "value": 3
+    },
+    {
+      "i": 9,
+      "var": "x_3_4",
+      "row": 3,
+      "col": 4,
+      "value": 7
+    },
+    {
+      "i": 10,
+      "var": "x_3_5",
+      "row": 3,
+      "col": 5,
+      "value": 8
+    },
+    {
+      "i": 11,
+      "var": "x_3_6",
+      "row": 3,
+      "col": 6,
+      "value": 9
+    },
+    {
+      "i": 12,
+      "var": "x_4_1",
+      "row": 4,
+      "col": 1,
+      "value": 3
+    },
+    {
+      "i": 13,
+      "var": "x_4_2",
+      "row": 4,
+      "col": 2,
+      "value": 6
+    },
+    {
+      "i": 14,
+      "var": "x_4_3",
+      "row": 4,
+      "col": 3,
+      "value": 8
+    },
+    {
+      "i": 15,
+      "var": "x_4_4",
+      "row": 4,
+      "col": 4,
+      "value": 2
+    },
+    {
+      "i": 16,
+      "var": "x_4_5",
+      "row": 4,
+      "col": 5,
+      "value": 1
+    },
+    {
+      "i": 17,
+      "var": "x_4_6",
+      "row": 4,
+      "col": 6,
+      "value": 4
+    },
+    {
+      "i": 18,
+      "var": "x_5_2",
+      "row": 5,
+      "col": 2,
+      "value": 9
+    },
+    {
+      "i": 19,
+      "var": "x_5_3",
+      "row": 5,
+      "col": 3,
+      "value": 1
+    },
+    {
+      "i": 20,
+      "var": "x_5_4",
+      "row": 5,
+      "col": 4,
+      "value": 6
+    },
+    {
+      "i": 21,
+      "var": "x_5_5",
+      "row": 5,
+      "col": 5,
+      "value": 3
+    },
+    {
+      "i": 22,
+      "var": "x_6_3",
+      "row": 6,
+      "col": 3,
+      "value": 9
+    },
+    {
+      "i": 23,
+      "var": "x_6_4",
+      "row": 6,
+      "col": 4,
+      "value": 1
+    }
+  ],
+  "final_score": 100553,
+  "frames_or_moves": 24,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*filled_cells, -min(assigns,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:7cf2c2e7d5be156612e138facfb4001eca3580afdb68fe37311c99a2640cb7cf",
+  "agent_id": "baseline_bt_bounded",
+  "verified_at": "2026-12-26T01:44:47.732058Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "diamond_7x7 (24 white cells, 12 runs, medium_hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "PanPapag/Kakuro",
+    "upstream_commit": "375ccf75cc5b40c7d2d6a2711a2baaff571d58d5",
+    "license": "MIT",
+    "puzzle_id": "diamond_7x7",
+    "puzzle_source": "curated",
+    "difficulty_tier": "medium_hard",
+    "description": "7x7 symmetric diamond Kakuro (25 white cells)",
+    "policy": "baseline",
+    "method": "deterministic_row_major_backtracking_bounded",
+    "total_cells": 24,
+    "filled_cells": 24,
+    "total_runs": 12,
+    "satisfied_runs": 12,
+    "solved": true,
+    "search_assigns": 1847,
+    "backtracks": 1823,
+    "budget_hit": false,
+    "termination_reason": "goal_reached",
+    "actions_sha256": "sha256:753eb44465416e92f65dcb6637a7841dfbc8877484c26a5f4d3d1ffeec3c2884",
+    "state_sha256": "sha256:c0cefeb6b58ec01670d1cc77177c478003270cd0ad997c6409a674c67201f0a8",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_grid": [
+      [
+        "#",
+        "#",
+        "#",
+        "30\\-",
+        "33\\-",
+        "#",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "18\\13",
+        "4",
+        "9",
+        "21\\-",
+        "#"
+      ],
+      [
+        "#",
+        "4\\23",
+        "1",
+        "5",
+        "8",
+        "9",
+        "13\\-"
+      ],
+      [
+        "-\\30",
+        "1",
+        "2",
+        "3",
+        "7",
+        "8",
+        "9"
+      ],
+      [
+        "-\\24",
+        "3",
+        "6",
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      [
+        "#",
+        "-\\19",
+        "9",
+        "1",
+        "6",
+        "3",
+        "#"
+      ],
+      [
+        "#",
+        "#",
+        "-\\10",
+        "9",
+        "1",
+        "#",
+        "#"
+      ]
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 1.161,
+    "run1_elapsed_ms": 1.161,
+    "run2_elapsed_ms": 1.07,
+    "double_run_elapsed_ms": 2.231
+  }
+}
