@@ -1,0 +1,68 @@
+// 8 diverse deterministic seeded FreeCell deals using upstream @parlour/engine
+// seeded Rng via freecellDealFor(seed, freeCells).
+export const SCENARIOS = [
+  {
+    level_id: "freecell_classic_s1001",
+    rng_seed: 1001,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 1001) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_classic_s1337",
+    rng_seed: 1337,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 1337) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_classic_s2026",
+    rng_seed: 2026,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 2026) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_classic_s4242",
+    rng_seed: 4242,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 4242) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_classic_s7777",
+    rng_seed: 7777,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 7777) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_classic_s9001",
+    rng_seed: 9001,
+    free_cells: 4,
+    rules_preset: "classic",
+    difficulty: "standard",
+    description: "Classic 4-cell FreeCell deal (seed 9001) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_relaxed_s3141",
+    rng_seed: 3141,
+    free_cells: 6,
+    rules_preset: "relaxed",
+    difficulty: "easy",
+    description: "Relaxed 6-cell FreeCell deal (seed 3141) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+  {
+    level_id: "freecell_relaxed_s8888",
+    rng_seed: 8888,
+    free_cells: 6,
+    rules_preset: "relaxed",
+    difficulty: "easy",
+    description: "Relaxed 6-cell FreeCell deal (seed 8888) dealt via Parlour seeded xoroshiro128+ Rng.",
+  },
+];

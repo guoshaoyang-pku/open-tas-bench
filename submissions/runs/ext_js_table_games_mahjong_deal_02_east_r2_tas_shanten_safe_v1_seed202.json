@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_table_games",
+  "commit_sha": "c6185a5621759fcf7ee2b9b04c076dee4c8bfeac",
+  "level_id": "mahjong_deal_02_east_r2",
+  "rng_seed": 202,
+  "tick_rate_hz": 1,
+  "actions": [
+    "t2:discard:White Dragon",
+    "t5:claim_chow:6 of Bamboo:no",
+    "t6:discard:West Wind",
+    "t10:discard:2 of Bamboo",
+    "t14:discard:South Wind",
+    "t18:discard:8 of Circles",
+    "t22:discard:2 of Characters",
+    "t26:discard:Green Dragon",
+    "t30:discard:1 of Circles",
+    "t32:claim_chow:6 of Bamboo:no",
+    "t33:discard:West Wind",
+    "t37:discard:Green Dragon",
+    "t41:discard:Red Dragon"
+  ],
+  "final_score": -19,
+  "frames_or_moves": 11,
+  "metric_label": "Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:8cbbd07a00a1d1b8423dad52a29643d2f7fac655db7d66eba79347ebefcec646",
+  "agent_id": "tas_shanten_safe_v1",
+  "verified_at": "2026-12-26T00:59:58.578Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/gddickinson/table_games (MIT, commit c6185a562175). 4-player Mahjong headless runner (run-headless.js modules). East round 2 (Seat 1 dealer), flowers & riichi enabled, seed=202. outcome=loss, winner=1, hand_score=19, net_score=-19, solved=false, turns=44, wall_remaining=28, deal_in_by=2.",
+  "extra": {
+    "upstream_repo": "https://github.com/gddickinson/table_games",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "ruleset": "4-player Mahjong (flowers + riichi, headless)",
+    "round_num": 2,
+    "wind": "east",
+    "dealer_seat": 1,
+    "description": "East round 2 (Seat 1 dealer), flowers & riichi enabled",
+    "outcome": "loss",
+    "winner_seat": 1,
+    "hand_score": 19,
+    "deal_in_by": 2,
+    "total_turns": 44,
+    "wall_remaining": 28,
+    "flowers": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "win_breakdown": [
+      {
+        "name": "Fully Concealed",
+        "points": 5,
+        "description": "No open melds when winning"
+      },
+      {
+        "name": "Riichi",
+        "points": 10,
+        "description": "Declared riichi before winning"
+      },
+      {
+        "name": "Flower Bonus",
+        "points": 4,
+        "description": "Bonus for each flower tile drawn"
+      }
+    ],
+    "seat0_discards": 11,
+    "seat0_claims_offered": 2,
+    "seat0_claims_accepted": 0,
+    "opponent_policy": "3x upstream MJ.AIEngine.AIEngine (Seats 1-3)",
+    "solved": false,
+    "actions_sha256": "sha256:27fb8264e272374a12984bae761e4d82353b6066ff463acefa0b828264c25ce8",
+    "state_sha256": "sha256:a19363faab1157c8285117b6c020f8d1de18cf74ac5f453a3036cacae1a9b276",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.068749
+  }
+}

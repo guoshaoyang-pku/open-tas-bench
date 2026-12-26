@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_table_games",
+  "commit_sha": "c6185a5621759fcf7ee2b9b04c076dee4c8bfeac",
+  "level_id": "mahjong_deal_02_east_r2",
+  "rng_seed": 202,
+  "tick_rate_hz": 1,
+  "actions": [
+    "t2:discard:4 of Bamboo",
+    "t5:claim_chow:6 of Bamboo:no",
+    "t6:discard:South Wind",
+    "t10:discard:Green Dragon",
+    "t14:discard:9 of Bamboo",
+    "t18:discard:8 of Circles",
+    "t19:claim_pong:West Wind:no",
+    "t22:discard:4 of Circles",
+    "t26:discard:1 of Circles",
+    "t30:discard:5 of Characters",
+    "t32:claim_chow:6 of Bamboo:no",
+    "t33:discard:Green Dragon",
+    "t37:discard:4 of Characters"
+  ],
+  "final_score": -264,
+  "frames_or_moves": 10,
+  "metric_label": "Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:e075dee27240bd89cf8820775cf274c820e7cc0909589b015b733187db26cab3",
+  "agent_id": "baseline_naive_discard_v1",
+  "verified_at": "2026-12-26T00:59:58.578Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/gddickinson/table_games (MIT, commit c6185a562175). 4-player Mahjong headless runner (run-headless.js modules). East round 2 (Seat 1 dealer), flowers & riichi enabled, seed=202. outcome=loss, winner=3, hand_score=14, net_score=-264, solved=false, turns=38, wall_remaining=34, deal_in_by=0.",
+  "extra": {
+    "upstream_repo": "https://github.com/gddickinson/table_games",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "ruleset": "4-player Mahjong (flowers + riichi, headless)",
+    "round_num": 2,
+    "wind": "east",
+    "dealer_seat": 1,
+    "description": "East round 2 (Seat 1 dealer), flowers & riichi enabled",
+    "outcome": "loss",
+    "winner_seat": 3,
+    "hand_score": 14,
+    "deal_in_by": 0,
+    "total_turns": 38,
+    "wall_remaining": 34,
+    "flowers": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "win_breakdown": [
+      {
+        "name": "Round Wind Pong",
+        "points": 10,
+        "description": "A pong/kong of the round wind"
+      },
+      {
+        "name": "Flower Bonus",
+        "points": 4,
+        "description": "Bonus for each flower tile drawn"
+      }
+    ],
+    "seat0_discards": 10,
+    "seat0_claims_offered": 3,
+    "seat0_claims_accepted": 0,
+    "opponent_policy": "3x upstream MJ.AIEngine.AIEngine (Seats 1-3)",
+    "solved": false,
+    "actions_sha256": "sha256:0b0d248a4d9c2c2998e1eea2ff3af31fc5887ff46a7f96e434211a2ebaec8693",
+    "state_sha256": "sha256:b6121b9c69a10af84c9dbff44567f59cbe97a8041f306974f9e47968488875fb",
+    "replay_verified": true,
+    "double_run_match": true,
+    "elapsed_sec": 0.037656
+  }
+}
