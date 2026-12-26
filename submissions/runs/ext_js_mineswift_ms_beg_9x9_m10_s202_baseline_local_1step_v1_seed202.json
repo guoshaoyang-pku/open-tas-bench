@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_mineswift",
+  "commit_sha": "f1e7023fdb52ff66df9a36570e0a35c3cc39c7a9",
+  "level_id": "ms_beg_9x9_m10_s202",
+  "rng_seed": 202,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "type": "open",
+      "row": 4,
+      "col": 4
+    },
+    {
+      "type": "open",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "type": "flag",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "type": "flag",
+      "row": 3,
+      "col": 3
+    },
+    {
+      "type": "open",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "type": "open",
+      "row": 2,
+      "col": 5
+    },
+    {
+      "type": "open",
+      "row": 0,
+      "col": 6
+    }
+  ],
+  "final_score": 10005,
+  "frames_or_moves": 7,
+  "metric_label": "Penalty-adjusted clicks (open_actions + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:213327959351e5671c4adb10b682db56bea02741859d202d1e99eeb430495c56",
+  "agent_id": "baseline_local_1step_v1",
+  "verified_at": "2026-12-26T00:24:30.976Z",
+  "verified_double_run": true,
+  "notes": "Upstream zWolfrost/mineswift (MIT, v1.6.0, commit f1e7023fdb). Tier=beginner, grid=9x9, mines=10. solved=false, lost=true, open_actions=5, flag_actions=2, safe_remaining=50, guesses=2, score=10005.",
+  "extra": {
+    "upstream_repo": "zWolfrost/mineswift",
+    "upstream_version": "1.6.0",
+    "license": "MIT",
+    "agent_tier": "baseline",
+    "difficulty_tier": "beginner",
+    "rows": 9,
+    "cols": 9,
+    "mines_count": 10,
+    "first_move": [
+      4,
+      4
+    ],
+    "actions_sha256": "sha256:22995079a0f9e056760b2d5ae22c248da72e34264153178b2a16255c46af7c32",
+    "state_sha256": "sha256:62751951ae173714d5312c4e6aac581bc1fe90cba310afeb69e5eb4b8c4450d8",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": false,
+    "lost": true,
+    "open_actions": 5,
+    "flag_actions": 2,
+    "invalid_actions": 0,
+    "safe_total": 71,
+    "open_safe": 21,
+    "safe_remaining": 50,
+    "flagged_correct": 2,
+    "wrong_flags": 0,
+    "guesses": 2,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "exact_prob_guesses": 0,
+    "elapsed_sec": 0.000147
+  }
+}

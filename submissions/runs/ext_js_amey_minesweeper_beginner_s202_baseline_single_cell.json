@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_amey_minesweeper",
+  "commit_sha": "90d62991929cc4d36c1ef09d254fdcad189f76ba",
+  "level_id": "beginner_s202_baseline_single_cell",
+  "rng_seed": 202,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      2,
+      2
+    ],
+    [
+      "flag",
+      2,
+      4
+    ],
+    [
+      "flag",
+      2,
+      5
+    ],
+    [
+      "open",
+      2,
+      6
+    ],
+    [
+      "open",
+      3,
+      4
+    ],
+    [
+      "flag",
+      4,
+      3
+    ],
+    [
+      "flag",
+      4,
+      4
+    ],
+    [
+      "open",
+      3,
+      5
+    ],
+    [
+      "open",
+      4,
+      5
+    ],
+    [
+      "open",
+      3,
+      6
+    ],
+    [
+      "open",
+      4,
+      6
+    ],
+    [
+      "open",
+      2,
+      7
+    ],
+    [
+      "open",
+      3,
+      7
+    ],
+    [
+      "open",
+      5,
+      3
+    ],
+    [
+      "flag",
+      5,
+      5
+    ],
+    [
+      "open",
+      6,
+      1
+    ],
+    [
+      "open",
+      6,
+      2
+    ],
+    [
+      "flag",
+      6,
+      0
+    ],
+    [
+      "flag",
+      8,
+      6
+    ],
+    [
+      "flag",
+      1,
+      7
+    ],
+    [
+      "flag",
+      1,
+      8
+    ],
+    [
+      "open",
+      0,
+      7
+    ]
+  ],
+  "final_score": 71,
+  "frames_or_moves": 22,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:4fda93cb00fbc95ca9a446311aa0e6a4afdd3410835617abee65644e012660fe",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T00:24:13.823Z",
+  "verified_double_run": true,
+  "notes": "Amey-Thakur/MINESWEEPER beginner (9x9, mines=10, seed=202) agent=baseline_single_cell: won 71/71 (100%), actions=22, guesses=0.",
+  "extra": {
+    "upstream_repo": "Amey-Thakur/MINESWEEPER",
+    "upstream_url": "https://github.com/Amey-Thakur/MINESWEEPER",
+    "license": "MIT",
+    "board_id": "beginner_s202",
+    "tier": "beginner",
+    "config": {
+      "rows": 9,
+      "cols": 9,
+      "mines": 10,
+      "seed": 202,
+      "first_click": [
+        2,
+        2
+      ]
+    },
+    "solved": true,
+    "status": "won",
+    "safe_cells_opened": 71,
+    "safe_cell_total": 71,
+    "clear_pct": 100,
+    "mine_cells_total": 10,
+    "mines_flagged_exact": 9,
+    "flags_placed": 9,
+    "exploded_pos": null,
+    "board_digest_sha256": "sha256:3581924f8a5c08907c9f982aa086445300c08f8e5aa6b82fe9708291226a402f",
+    "actions_sha256": "sha256:6718dfaa011520467157fe58eab335b8bb28c4b11f0ee29808d220acf2f7e450",
+    "state_sha256": "sha256:bf252c4e2ee35b22613574df469635930f06d3edddb5391562bb26411cca49bd",
+    "stats": {
+      "deduced_safe_moves": 12,
+      "deduced_flags": 9,
+      "guesses": 0,
+      "upstream_csp_safe": 0,
+      "upstream_csp_flags": 0,
+      "subset_deductions": 0,
+      "exact_csp_safe": 0,
+      "exact_csp_flags": 0,
+      "backtrack_nodes": 0
+    },
+    "elapsed_ms": 0.12
+  }
+}

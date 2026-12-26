@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_futoshiki",
+  "commit_sha": "bffc84c8b7c6b859f4eafa1d771bc3d842389915",
+  "level_id": "f7_inst50_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [],
+  "final_score": 25000,
+  "frames_or_moves": 25000,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:cb7fab9235b6c0cb7b7172db9e79c10a7b75c4a3e5d2fc09a357b05e76b1a906",
+  "agent_id": "baseline_fuv_odv_fwc",
+  "verified_at": "2026-12-26T00:24:28.831847Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "7x7 Tight Chains (23 ineq, 2 givens) | policy=baseline | status=budget_exceeded | nodes=25000 | dim=7x7 | ineq=23 | givens=2 | verified against unmodified upstream constraint.Binary/Unary.",
+  "extra": {
+    "upstream_repo": "eug/futoshiki",
+    "upstream_url": "https://github.com/eug/futoshiki",
+    "license": "MIT",
+    "source_file": "input/futoshiki_all.txt",
+    "instance_id": "f7_inst50",
+    "instance_idx": 50,
+    "instance_name": "7x7 Tight Chains (23 ineq, 2 givens)",
+    "difficulty_tier": "hard",
+    "dimension": 7,
+    "inequalities": 23,
+    "givens": 2,
+    "policy": "baseline",
+    "solved": false,
+    "is_cleared": false,
+    "status": "budget_exceeded",
+    "node_budget": 25000,
+    "nodes_expanded": 25000,
+    "backtracks": null,
+    "propagations": null,
+    "solution_verified": false,
+    "final_board": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "elapsed_ms": 791.831,
+    "actions_sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "state_sha256": "sha256:ea65d1b2f4cc12567c2345872f97d10dfb4a490ea0ce54334b6644c2ec9e273b"
+  }
+}

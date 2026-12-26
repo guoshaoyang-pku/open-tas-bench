@@ -1,0 +1,22 @@
+# ext_js_mineswift — Upstream Metadata
+
+- **Repository**: https://github.com/zWolfrost/mineswift
+- **Package**: `mineswift` v1.6.0
+- **Commit**: `f1e7023fdb52ff66df9a36570e0a35c3cc39c7a9` (`f1e7023fdb52`)
+- **Language**: TypeScript/JS (pre-built CJS `dist/mineswift.js` vendored under `vendor/mineswift.js`, zero deps, zero DOM)
+- **License**: MIT (`vendor/LICENSE`)
+- **Shims Applied**: Deterministic `mulberry32` PRNG passed to `new Minefield(...)` and temporarily bound to `Math.random` during board generation, solving, and replay (restored afterward). No upstream source modifications.
+- **Curated Boards (8 deterministically seeded boards across 4 tiers)**:
+  - `ms_beg_9x9_m10_s101` (Beginner, 9×9, 10 mines, seed 101)
+  - `ms_beg_9x9_m10_s202` (Beginner, 9×9, 10 mines, seed 202)
+  - `ms_int_16x16_m40_s303` (Intermediate, 16×16, 40 mines, seed 303)
+  - `ms_int_16x16_m40_s404` (Intermediate, 16×16, 40 mines, seed 404)
+  - `ms_cus_10x10_m22_s505` (Custom dense, 10×10, 22 mines, seed 505)
+  - `ms_cus_12x18_m45_s606` (Custom rectangular, 12×18, 45 mines, seed 606)
+  - `ms_exp_16x30_m99_s707` (Expert, 16×30, 99 mines, seed 707)
+  - `ms_exp_16x30_m99_s808` (Expert, 16×30, 99 mines, seed 808)
+- **Benchmark Agents**:
+  - `baseline_local_1step_v1`: Local 1-step safe/flag deduction only (deterministic row-major fallback guess when stuck; honest hits/losses).
+  - `tas_csp_exact_prob_v1`: Deterministic fixed-point 1-step + coupled-constraint subset deduction + connected-component CSP enumeration + exact global mine-count probability DP (minimum-risk guess when forced; honest hits/losses).
+- **Metric**: `Penalty-adjusted clicks (open_actions + 10000 if unsolved, lower is better)` (`higher_is_better: false`), with top-level `solved` propagated into `extra.solved` on every replay.
+- **Verification**: All solvers and double-run determinism checks (`determinism_hash`, `actions_sha256`, `state_sha256`) executed off-Mac on `pro5kvrdma2` (`nice -n 10`, Node v22.24.0, CPU-only, `/dev/shm/mineswift_work`, cleaned afterward).

@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_futoshiki",
+  "commit_sha": "bffc84c8b7c6b859f4eafa1d771bc3d842389915",
+  "level_id": "f5_inst19_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "step": 1,
+      "var": 12,
+      "cell": [
+        0,
+        1
+      ],
+      "val": 1
+    },
+    {
+      "step": 2,
+      "var": 13,
+      "cell": [
+        0,
+        2
+      ],
+      "val": 2
+    },
+    {
+      "step": 3,
+      "var": 14,
+      "cell": [
+        0,
+        3
+      ],
+      "val": 4
+    },
+    {
+      "step": 4,
+      "var": 15,
+      "cell": [
+        0,
+        4
+      ],
+      "val": 5
+    },
+    {
+      "step": 5,
+      "var": 21,
+      "cell": [
+        1,
+        0
+      ],
+      "val": 5
+    },
+    {
+      "step": 6,
+      "var": 22,
+      "cell": [
+        1,
+        1
+      ],
+      "val": 4
+    },
+    {
+      "step": 7,
+      "var": 23,
+      "cell": [
+        1,
+        2
+      ],
+      "val": 1
+    },
+    {
+      "step": 8,
+      "var": 24,
+      "cell": [
+        1,
+        3
+      ],
+      "val": 3
+    },
+    {
+      "step": 9,
+      "var": 25,
+      "cell": [
+        1,
+        4
+      ],
+      "val": 2
+    },
+    {
+      "step": 10,
+      "var": 31,
+      "cell": [
+        2,
+        0
+      ],
+      "val": 4
+    },
+    {
+      "step": 11,
+      "var": 32,
+      "cell": [
+        2,
+        1
+      ],
+      "val": 2
+    },
+    {
+      "step": 12,
+      "var": 33,
+      "cell": [
+        2,
+        2
+      ],
+      "val": 3
+    },
+    {
+      "step": 13,
+      "var": 34,
+      "cell": [
+        2,
+        3
+      ],
+      "val": 5
+    },
+    {
+      "step": 14,
+      "var": 35,
+      "cell": [
+        2,
+        4
+      ],
+      "val": 1
+    },
+    {
+      "step": 15,
+      "var": 41,
+      "cell": [
+        3,
+        0
+      ],
+      "val": 2
+    },
+    {
+      "step": 16,
+      "var": 43,
+      "cell": [
+        3,
+        2
+      ],
+      "val": 5
+    },
+    {
+      "step": 17,
+      "var": 45,
+      "cell": [
+        3,
+        4
+      ],
+      "val": 4
+    },
+    {
+      "step": 18,
+      "var": 51,
+      "cell": [
+        4,
+        0
+      ],
+      "val": 1
+    },
+    {
+      "step": 19,
+      "var": 52,
+      "cell": [
+        4,
+        1
+      ],
+      "val": 5
+    },
+    {
+      "step": 20,
+      "var": 53,
+      "cell": [
+        4,
+        2
+      ],
+      "val": 4
+    },
+    {
+      "step": 21,
+      "var": 54,
+      "cell": [
+        4,
+        3
+      ],
+      "val": 2
+    },
+    {
+      "step": 22,
+      "var": 55,
+      "cell": [
+        4,
+        4
+      ],
+      "val": 3
+    }
+  ],
+  "final_score": 199,
+  "frames_or_moves": 199,
+  "metric_label": "nodes_expanded (CSP assignments attempted; lower is better)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:8e8fa0fc2f3ab320dac703910c136fc72164a584263467023b4898e115318a27",
+  "agent_id": "baseline_fuv_odv_fwc",
+  "verified_at": "2026-12-26T00:24:28.831847Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "5x5 Open (4 ineq, 3 givens) | policy=baseline | status=solved | nodes=199 | dim=5x5 | ineq=4 | givens=3 | verified against unmodified upstream constraint.Binary/Unary.",
+  "extra": {
+    "upstream_repo": "eug/futoshiki",
+    "upstream_url": "https://github.com/eug/futoshiki",
+    "license": "MIT",
+    "source_file": "input/futoshiki_all.txt",
+    "instance_id": "f5_inst19",
+    "instance_idx": 19,
+    "instance_name": "5x5 Open (4 ineq, 3 givens)",
+    "difficulty_tier": "medium",
+    "dimension": 5,
+    "inequalities": 4,
+    "givens": 3,
+    "policy": "baseline",
+    "solved": true,
+    "is_cleared": true,
+    "status": "solved",
+    "node_budget": 25000,
+    "nodes_expanded": 199,
+    "backtracks": null,
+    "propagations": null,
+    "solution_verified": true,
+    "final_board": [
+      [
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        5,
+        4,
+        1,
+        3,
+        2
+      ],
+      [
+        4,
+        2,
+        3,
+        5,
+        1
+      ],
+      [
+        2,
+        3,
+        5,
+        1,
+        4
+      ],
+      [
+        1,
+        5,
+        4,
+        2,
+        3
+      ]
+    ],
+    "elapsed_ms": 1.777,
+    "actions_sha256": "sha256:688fb06ad91c0b589afe253475eb3bffb00405b2f96b7658a53aa879bb40544a",
+    "state_sha256": "sha256:9c28d45c0fb528aa76952545ffc03b20407bcaac271a5f51522287b7100ab400"
+  }
+}

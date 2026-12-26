@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_mineswift",
+  "commit_sha": "f1e7023fdb52ff66df9a36570e0a35c3cc39c7a9",
+  "level_id": "ms_cus_12x18_m45_s606",
+  "rng_seed": 606,
+  "tick_rate_hz": 60,
+  "actions": [
+    {
+      "type": "open",
+      "row": 6,
+      "col": 9
+    },
+    {
+      "type": "open",
+      "row": 5,
+      "col": 8
+    },
+    {
+      "type": "open",
+      "row": 5,
+      "col": 9
+    }
+  ],
+  "final_score": 10003,
+  "frames_or_moves": 3,
+  "metric_label": "Penalty-adjusted clicks (open_actions + 10000 if unsolved, lower is better)",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:ff47670b4d57e86400608d8189eca473b23d333f4dfa7b2df1e5fe9d95a25e81",
+  "agent_id": "tas_csp_exact_prob_v1",
+  "verified_at": "2026-12-26T00:24:31.005Z",
+  "verified_double_run": true,
+  "notes": "Upstream zWolfrost/mineswift (MIT, v1.6.0, commit f1e7023fdb). Tier=custom_rect, grid=12x18, mines=45. solved=false, lost=true, open_actions=3, flag_actions=0, safe_remaining=169, guesses=2, score=10003.",
+  "extra": {
+    "upstream_repo": "zWolfrost/mineswift",
+    "upstream_version": "1.6.0",
+    "license": "MIT",
+    "agent_tier": "tas",
+    "difficulty_tier": "custom_rect",
+    "rows": 12,
+    "cols": 18,
+    "mines_count": 45,
+    "first_move": [
+      6,
+      9
+    ],
+    "actions_sha256": "sha256:65333919b9cec148480e7bc027d5a227830f13c3c952f65fdf0346ccc6cb043b",
+    "state_sha256": "sha256:0b7976fc5212ab006a70a574b89b3c841aadfbb27de6d389f471124c9dff09e6",
+    "replay_verified": true,
+    "double_run_match": true,
+    "solved": false,
+    "lost": true,
+    "open_actions": 3,
+    "flag_actions": 0,
+    "invalid_actions": 0,
+    "safe_total": 171,
+    "open_safe": 2,
+    "safe_remaining": 169,
+    "flagged_correct": 0,
+    "wrong_flags": 0,
+    "guesses": 2,
+    "subset_deductions": 0,
+    "csp_deductions": 0,
+    "exact_prob_guesses": 2,
+    "elapsed_sec": 0.000256
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_amey_minesweeper",
+  "commit_sha": "90d62991929cc4d36c1ef09d254fdcad189f76ba",
+  "level_id": "custom_dense_s606_baseline_single_cell",
+  "rng_seed": 606,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      6,
+      6
+    ],
+    [
+      "flag",
+      3,
+      5
+    ],
+    [
+      "flag",
+      3,
+      10
+    ],
+    [
+      "flag",
+      6,
+      2
+    ],
+    [
+      "flag",
+      7,
+      3
+    ],
+    [
+      "flag",
+      7,
+      10
+    ],
+    [
+      "open",
+      7,
+      2
+    ],
+    [
+      "open",
+      0,
+      0
+    ],
+    [
+      "open",
+      0,
+      1
+    ]
+  ],
+  "final_score": 41,
+  "frames_or_moves": 9,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:3397d10f671e0703a37f0fa7976c079382a44bebe8ad384478f2b9520f98e76a",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T00:24:13.824Z",
+  "verified_double_run": true,
+  "notes": "Amey-Thakur/MINESWEEPER custom_dense (12x12, mines=30, seed=606) agent=baseline_single_cell: lost 41/114 (35.96%), actions=9, guesses=2.",
+  "extra": {
+    "upstream_repo": "Amey-Thakur/MINESWEEPER",
+    "upstream_url": "https://github.com/Amey-Thakur/MINESWEEPER",
+    "license": "MIT",
+    "board_id": "custom_dense_s606",
+    "tier": "custom_dense",
+    "config": {
+      "rows": 12,
+      "cols": 12,
+      "mines": 30,
+      "seed": 606,
+      "first_click": [
+        6,
+        6
+      ]
+    },
+    "solved": false,
+    "status": "lost",
+    "safe_cells_opened": 41,
+    "safe_cell_total": 114,
+    "clear_pct": 35.96,
+    "mine_cells_total": 30,
+    "mines_flagged_exact": 5,
+    "flags_placed": 5,
+    "exploded_pos": [
+      0,
+      1
+    ],
+    "board_digest_sha256": "sha256:367ad7deb86096503d1d5ad80dd0ca2aac7ba7cf2ca483399056379a249070dc",
+    "actions_sha256": "sha256:6a4804cf02ff713ca6283c57425ecc81e41bd7e4fe5fad067b13cef26c750a57",
+    "state_sha256": "sha256:79cb17d6179956e8a8f811f25ca1e8c9785527199e207ad56888653dda6f5e06",
+    "stats": {
+      "deduced_safe_moves": 1,
+      "deduced_flags": 5,
+      "guesses": 2,
+      "upstream_csp_safe": 0,
+      "upstream_csp_flags": 0,
+      "subset_deductions": 0,
+      "exact_csp_safe": 0,
+      "exact_csp_flags": 0,
+      "backtrack_nodes": 0
+    },
+    "elapsed_ms": 0.19
+  }
+}

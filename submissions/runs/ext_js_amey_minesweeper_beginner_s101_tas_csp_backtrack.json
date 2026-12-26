@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_amey_minesweeper",
+  "commit_sha": "90d62991929cc4d36c1ef09d254fdcad189f76ba",
+  "level_id": "beginner_s101_tas_csp_backtrack",
+  "rng_seed": 101,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      4,
+      4
+    ],
+    [
+      "flag",
+      0,
+      6
+    ],
+    [
+      "flag",
+      1,
+      1
+    ],
+    [
+      "flag",
+      4,
+      7
+    ],
+    [
+      "flag",
+      5,
+      2
+    ],
+    [
+      "flag",
+      5,
+      7
+    ],
+    [
+      "flag",
+      6,
+      2
+    ],
+    [
+      "flag",
+      6,
+      7
+    ],
+    [
+      "flag",
+      8,
+      6
+    ],
+    [
+      "open",
+      4,
+      8
+    ],
+    [
+      "open",
+      7,
+      7
+    ],
+    [
+      "open",
+      8,
+      7
+    ],
+    [
+      "open",
+      0,
+      1
+    ],
+    [
+      "open",
+      3,
+      0
+    ],
+    [
+      "open",
+      4,
+      0
+    ],
+    [
+      "open",
+      5,
+      8
+    ],
+    [
+      "open",
+      6,
+      8
+    ],
+    [
+      "open",
+      7,
+      8
+    ],
+    [
+      "open",
+      8,
+      8
+    ],
+    [
+      "flag",
+      2,
+      0
+    ],
+    [
+      "open",
+      0,
+      0
+    ],
+    [
+      "open",
+      1,
+      0
+    ],
+    [
+      "flag",
+      7,
+      1
+    ],
+    [
+      "open",
+      7,
+      0
+    ],
+    [
+      "open",
+      8,
+      1
+    ],
+    [
+      "open",
+      8,
+      0
+    ]
+  ],
+  "final_score": 71,
+  "frames_or_moves": 26,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:1c2910b15ea9e0157c0f70b8cf10314853b09b2d48bdefba81390c27879ea059",
+  "agent_id": "tas_csp_backtrack",
+  "verified_at": "2026-12-26T00:24:13.822Z",
+  "verified_double_run": true,
+  "notes": "Amey-Thakur/MINESWEEPER beginner (9x9, mines=10, seed=101) agent=tas_csp_backtrack: won 71/71 (100%), actions=26, guesses=0.",
+  "extra": {
+    "upstream_repo": "Amey-Thakur/MINESWEEPER",
+    "upstream_url": "https://github.com/Amey-Thakur/MINESWEEPER",
+    "license": "MIT",
+    "board_id": "beginner_s101",
+    "tier": "beginner",
+    "config": {
+      "rows": 9,
+      "cols": 9,
+      "mines": 10,
+      "seed": 101,
+      "first_click": [
+        4,
+        4
+      ]
+    },
+    "solved": true,
+    "status": "won",
+    "safe_cells_opened": 71,
+    "safe_cell_total": 71,
+    "clear_pct": 100,
+    "mine_cells_total": 10,
+    "mines_flagged_exact": 10,
+    "flags_placed": 10,
+    "exploded_pos": null,
+    "board_digest_sha256": "sha256:a23e2905396fcd1c7689d7a0b22e5eb5e6424f66ed0d80bf495389903b60b658",
+    "actions_sha256": "sha256:59112aa2f886fd5b0d5f8e6e3b51cd69e29a6479bcf25236e9dd44fea438da7f",
+    "state_sha256": "sha256:6b02bd9e02e3a093ae317f1c09c4f77da0f470715fb8b7e71da07e1d3f544cb5",
+    "stats": {
+      "deduced_safe_moves": 15,
+      "deduced_flags": 10,
+      "guesses": 0,
+      "upstream_csp_safe": 13,
+      "upstream_csp_flags": 9,
+      "subset_deductions": 0,
+      "exact_csp_safe": 2,
+      "exact_csp_flags": 1,
+      "backtrack_nodes": 7
+    },
+    "elapsed_ms": 1.36
+  }
+}

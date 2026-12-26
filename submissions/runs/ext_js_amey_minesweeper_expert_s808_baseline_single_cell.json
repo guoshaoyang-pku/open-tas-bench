@@ -1,0 +1,354 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_amey_minesweeper",
+  "commit_sha": "90d62991929cc4d36c1ef09d254fdcad189f76ba",
+  "level_id": "expert_s808_baseline_single_cell",
+  "rng_seed": 808,
+  "tick_rate_hz": 1,
+  "actions": [
+    [
+      "open",
+      4,
+      7
+    ],
+    [
+      "flag",
+      2,
+      10
+    ],
+    [
+      "open",
+      2,
+      11
+    ],
+    [
+      "flag",
+      3,
+      9
+    ],
+    [
+      "open",
+      3,
+      10
+    ],
+    [
+      "open",
+      4,
+      9
+    ],
+    [
+      "flag",
+      5,
+      9
+    ],
+    [
+      "open",
+      4,
+      10
+    ],
+    [
+      "open",
+      5,
+      10
+    ],
+    [
+      "open",
+      4,
+      11
+    ],
+    [
+      "open",
+      5,
+      11
+    ],
+    [
+      "open",
+      6,
+      9
+    ],
+    [
+      "flag",
+      3,
+      11
+    ],
+    [
+      "flag",
+      3,
+      12
+    ],
+    [
+      "open",
+      2,
+      12
+    ],
+    [
+      "flag",
+      1,
+      12
+    ],
+    [
+      "flag",
+      1,
+      13
+    ],
+    [
+      "open",
+      1,
+      14
+    ],
+    [
+      "open",
+      1,
+      15
+    ],
+    [
+      "open",
+      0,
+      12
+    ],
+    [
+      "open",
+      0,
+      13
+    ],
+    [
+      "flag",
+      0,
+      14
+    ],
+    [
+      "open",
+      0,
+      15
+    ],
+    [
+      "flag",
+      0,
+      16
+    ],
+    [
+      "flag",
+      1,
+      16
+    ],
+    [
+      "open",
+      2,
+      16
+    ],
+    [
+      "flag",
+      3,
+      16
+    ],
+    [
+      "open",
+      4,
+      16
+    ],
+    [
+      "flag",
+      5,
+      16
+    ],
+    [
+      "open",
+      6,
+      16
+    ],
+    [
+      "open",
+      0,
+      0
+    ],
+    [
+      "open",
+      0,
+      5
+    ],
+    [
+      "flag",
+      1,
+      5
+    ],
+    [
+      "open",
+      2,
+      3
+    ],
+    [
+      "open",
+      2,
+      4
+    ],
+    [
+      "open",
+      2,
+      5
+    ],
+    [
+      "open",
+      3,
+      5
+    ],
+    [
+      "flag",
+      4,
+      5
+    ],
+    [
+      "open",
+      5,
+      5
+    ],
+    [
+      "flag",
+      2,
+      1
+    ],
+    [
+      "flag",
+      2,
+      2
+    ],
+    [
+      "flag",
+      3,
+      4
+    ],
+    [
+      "open",
+      4,
+      4
+    ],
+    [
+      "open",
+      3,
+      3
+    ],
+    [
+      "open",
+      4,
+      3
+    ],
+    [
+      "open",
+      5,
+      3
+    ],
+    [
+      "open",
+      5,
+      4
+    ],
+    [
+      "open",
+      2,
+      0
+    ],
+    [
+      "open",
+      3,
+      0
+    ],
+    [
+      "open",
+      3,
+      1
+    ],
+    [
+      "flag",
+      3,
+      2
+    ],
+    [
+      "open",
+      4,
+      0
+    ],
+    [
+      "open",
+      4,
+      1
+    ],
+    [
+      "open",
+      4,
+      2
+    ],
+    [
+      "flag",
+      5,
+      0
+    ],
+    [
+      "flag",
+      5,
+      1
+    ],
+    [
+      "open",
+      5,
+      2
+    ],
+    [
+      "open",
+      0,
+      17
+    ]
+  ],
+  "final_score": 90,
+  "frames_or_moves": 58,
+  "metric_label": "safe_cells_opened (higher_is_better)",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:a1899938416cb38f963843126cc627d7e4aff1a83304fa08dd0ce385693a5b7d",
+  "agent_id": "baseline_single_cell",
+  "verified_at": "2026-12-26T00:24:13.842Z",
+  "verified_double_run": true,
+  "notes": "Amey-Thakur/MINESWEEPER expert (16x30, mines=99, seed=808) agent=baseline_single_cell: lost 90/381 (23.62%), actions=58, guesses=3.",
+  "extra": {
+    "upstream_repo": "Amey-Thakur/MINESWEEPER",
+    "upstream_url": "https://github.com/Amey-Thakur/MINESWEEPER",
+    "license": "MIT",
+    "board_id": "expert_s808",
+    "tier": "expert",
+    "config": {
+      "rows": 16,
+      "cols": 30,
+      "mines": 99,
+      "seed": 808,
+      "first_click": [
+        4,
+        7
+      ]
+    },
+    "solved": false,
+    "status": "lost",
+    "safe_cells_opened": 90,
+    "safe_cell_total": 381,
+    "clear_pct": 23.62,
+    "mine_cells_total": 99,
+    "mines_flagged_exact": 20,
+    "flags_placed": 20,
+    "exploded_pos": [
+      0,
+      17
+    ],
+    "board_digest_sha256": "sha256:134a7a0e92e443ca8837e07f1772a093020492c5a9e0f32d14e90392a486c87d",
+    "actions_sha256": "sha256:ce51db3b2445b1a62d6d88371c9a9a39352adf7cf3f5c7b432ad5e20d76413bf",
+    "state_sha256": "sha256:08fd65d271d50c07b2ae10894a19df7f46a6ce8d42ccbedc7cebf84f64f21a00",
+    "stats": {
+      "deduced_safe_moves": 34,
+      "deduced_flags": 20,
+      "guesses": 3,
+      "upstream_csp_safe": 0,
+      "upstream_csp_flags": 0,
+      "subset_deductions": 0,
+      "exact_csp_safe": 0,
+      "exact_csp_flags": 0,
+      "backtrack_nodes": 0
+    },
+    "elapsed_ms": 0.45
+  }
+}
