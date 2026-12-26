@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "corridor_maze_white_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f2"
+    },
+    {
+      "ply": 2,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black f7"
+    },
+    {
+      "ply": 3,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f3"
+    },
+    {
+      "ply": 4,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black g7"
+    },
+    {
+      "ply": 5,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f4"
+    },
+    {
+      "ply": 6,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h7"
+    },
+    {
+      "ply": 7,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 8,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black f6 v"
+    },
+    {
+      "ply": 9,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 10,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black c4 v"
+    },
+    {
+      "ply": 11,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 12,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black e4 h"
+    },
+    {
+      "ply": 13,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 14,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black d5 h"
+    },
+    {
+      "ply": 15,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 16,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h6"
+    },
+    {
+      "ply": 17,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f4"
+    },
+    {
+      "ply": 18,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black h7 h"
+    },
+    {
+      "ply": 19,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e4"
+    },
+    {
+      "ply": 20,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h5"
+    },
+    {
+      "ply": 21,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white d4"
+    },
+    {
+      "ply": 22,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h4"
+    },
+    {
+      "ply": 23,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white d3"
+    },
+    {
+      "ply": 24,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h3"
+    },
+    {
+      "ply": 25,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e3"
+    },
+    {
+      "ply": 26,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h2"
+    },
+    {
+      "ply": 27,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f3"
+    },
+    {
+      "ply": 28,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black h1"
+    }
+  ],
+  "final_score": -92,
+  "frames_or_moves": 28,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:de6164af7bb1c66ec7ae80b6b69b1a5c90c9063661d4602ada9f7d5d829f5212",
+  "agent_id": "greedy_shortest_path",
+  "verified_at": "2026-12-25T23:59:59.847586Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Staggered Corridor Maze (White) | policy=baseline | agent=white | opp=fixed_opp_d1_wallaware | outcome=loss | plies=28 | score=-92 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "corridor_maze_white",
+    "scenario_name": "Staggered Corridor Maze (White)",
+    "difficulty_tier": "tactical",
+    "board_size": 9,
+    "walls_per_player": 10,
+    "setup_commands": [
+      "playmove black e8",
+      "playmove white e2",
+      "playwall black b3 h",
+      "playwall white f7 h",
+      "playwall black d3 h",
+      "playwall white d7 h",
+      "playwall black f4 v",
+      "playwall white c6 v",
+      "playmove black e7"
+    ],
+    "agent_color": "white",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "black",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 28,
+    "walls_used_agent": 0,
+    "walls_used_opp": 5,
+    "final_dist_agent": 13,
+    "final_dist_opp": 0,
+    "search_nodes": 0,
+    "tt_hits": 0,
+    "max_depth_reached": 0,
+    "tas_depth": 0,
+    "tas_max_walls": 0,
+    "elapsed_ms": 26.703,
+    "actions_sha256": "sha256:a0c3795ea686b12e7f6372db2e459204d273bc83ff9728dadee90128fa3915ed",
+    "state_sha256": "sha256:9fc37b925457da8d5bcf9d102be817735d4528b2df4568a5b6886d7a14e0e8a6"
+  }
+}

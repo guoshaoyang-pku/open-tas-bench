@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "wall_deficit_white_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e2"
+    },
+    {
+      "ply": 2,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black f5"
+    },
+    {
+      "ply": 3,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e3"
+    },
+    {
+      "ply": 4,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e5"
+    },
+    {
+      "ply": 5,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e4"
+    },
+    {
+      "ply": 6,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e3"
+    },
+    {
+      "ply": 7,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 8,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e2"
+    },
+    {
+      "ply": 9,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 10,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e1"
+    }
+  ],
+  "final_score": -110,
+  "frames_or_moves": 10,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:8d37d5f5236e1a3e687b31405df8d82660e9a385e56ecf967ac2157461b2b7f7",
+  "agent_id": "greedy_shortest_path",
+  "verified_at": "2026-12-26T00:00:01.122364Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Wall Deficit Defense (White -2 walls) | policy=baseline | agent=white | opp=fixed_opp_d1_wallaware | outcome=loss | plies=10 | score=-110 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "wall_deficit_white",
+    "scenario_name": "Wall Deficit Defense (White -2 walls)",
+    "difficulty_tier": "hard",
+    "board_size": 9,
+    "walls_per_player": 6,
+    "setup_commands": [
+      "playmove black e8",
+      "playwall white d6 h",
+      "playmove black e7",
+      "playwall white f5 h",
+      "playmove black e6",
+      "playwall white c5 h",
+      "playmove black f6"
+    ],
+    "agent_color": "white",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "black",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 10,
+    "walls_used_agent": 0,
+    "walls_used_opp": 0,
+    "final_dist_agent": 4,
+    "final_dist_opp": 0,
+    "search_nodes": 0,
+    "tt_hits": 0,
+    "max_depth_reached": 0,
+    "tas_depth": 0,
+    "tas_max_walls": 0,
+    "elapsed_ms": 10.242,
+    "actions_sha256": "sha256:338964bdea8da6eca6fe0a39ee79d9d188b553826e42ee8a059894220f241287",
+    "state_sha256": "sha256:5b16a2cf7fe8cbf38a4925db46d2f4f82dd00a21e8b06c181f35cac96450aebb"
+  }
+}

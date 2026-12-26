@@ -1,0 +1,649 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_narabe",
+  "commit_sha": "60744c3d63b235d4ddd12aa2a7b6e5e3621b9e51",
+  "level_id": "anti_reversi_8x8_tas_id_alphabeta",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 3
+      },
+      "key": "p:2,3"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 2
+      },
+      "key": "p:4,2"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 3
+      },
+      "key": "p:5,3"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 4
+      },
+      "key": "p:6,4"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 3
+      },
+      "key": "p:6,3"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 2
+      },
+      "key": "p:6,2"
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 1
+      },
+      "key": "p:4,1"
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 2
+      },
+      "key": "p:2,2"
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 2
+      },
+      "key": "p:3,2"
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 3
+      },
+      "key": "p:1,3"
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 5
+      },
+      "key": "p:4,5"
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 5
+      },
+      "key": "p:5,5"
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 4
+      },
+      "key": "p:2,4"
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 6
+      },
+      "key": "p:4,6"
+    },
+    {
+      "ply": 15,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 6
+      },
+      "key": "p:6,6"
+    },
+    {
+      "ply": 16,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 1
+      },
+      "key": "p:3,1"
+    },
+    {
+      "ply": 17,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 2
+      },
+      "key": "p:5,2"
+    },
+    {
+      "ply": 18,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 1
+      },
+      "key": "p:5,1"
+    },
+    {
+      "ply": 19,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 1
+      },
+      "key": "p:1,1"
+    },
+    {
+      "ply": 20,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 5
+      },
+      "key": "p:2,5"
+    },
+    {
+      "ply": 21,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 4
+      },
+      "key": "p:5,4"
+    },
+    {
+      "ply": 22,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 1
+      },
+      "key": "p:2,1"
+    },
+    {
+      "ply": 23,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 6
+      },
+      "key": "p:1,6"
+    },
+    {
+      "ply": 24,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 1
+      },
+      "key": "p:0,1"
+    },
+    {
+      "ply": 25,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 0
+      },
+      "key": "p:1,0"
+    },
+    {
+      "ply": 26,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 6
+      },
+      "key": "p:2,6"
+    },
+    {
+      "ply": 27,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 2
+      },
+      "key": "p:1,2"
+    },
+    {
+      "ply": 28,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 6
+      },
+      "key": "p:0,6"
+    },
+    {
+      "ply": 29,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 5
+      },
+      "key": "p:1,5"
+    },
+    {
+      "ply": 30,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 5
+      },
+      "key": "p:6,5"
+    },
+    {
+      "ply": 31,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 7
+      },
+      "key": "p:1,7"
+    },
+    {
+      "ply": 32,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 7
+      },
+      "key": "p:6,7"
+    },
+    {
+      "ply": 33,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 6
+      },
+      "key": "p:7,6"
+    },
+    {
+      "ply": 34,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 4
+      },
+      "key": "p:0,4"
+    },
+    {
+      "ply": 35,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 6
+      },
+      "key": "p:5,6"
+    },
+    {
+      "ply": 36,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 6
+      },
+      "key": "p:3,6"
+    },
+    {
+      "ply": 37,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 5
+      },
+      "key": "p:3,5"
+    },
+    {
+      "ply": 38,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 7
+      },
+      "key": "p:3,7"
+    },
+    {
+      "ply": 39,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 2
+      },
+      "key": "p:0,2"
+    },
+    {
+      "ply": 40,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 4
+      },
+      "key": "p:1,4"
+    },
+    {
+      "ply": 41,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 7
+      },
+      "key": "p:5,7"
+    },
+    {
+      "ply": 42,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 0
+      },
+      "key": "p:2,0"
+    },
+    {
+      "ply": 43,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 5
+      },
+      "key": "p:7,5"
+    },
+    {
+      "ply": 44,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 4
+      },
+      "key": "p:7,4"
+    },
+    {
+      "ply": 45,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 5
+      },
+      "key": "p:0,5"
+    },
+    {
+      "ply": 46,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 3
+      },
+      "key": "p:0,3"
+    },
+    {
+      "ply": 47,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 7
+      },
+      "key": "p:2,7"
+    },
+    {
+      "ply": 48,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 0
+      },
+      "key": "p:0,0"
+    },
+    {
+      "ply": 49,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 0
+      },
+      "key": "p:3,0"
+    },
+    {
+      "ply": 50,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 0
+      },
+      "key": "p:4,0"
+    },
+    {
+      "ply": 51,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 7
+      },
+      "key": "p:4,7"
+    },
+    {
+      "ply": 52,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 7
+      },
+      "key": "p:7,7"
+    },
+    {
+      "ply": 53,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 0
+      },
+      "key": "p:6,0"
+    },
+    {
+      "ply": 54,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 1
+      },
+      "key": "p:6,1"
+    },
+    {
+      "ply": 55,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 0
+      },
+      "key": "p:5,0"
+    },
+    {
+      "ply": 56,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 0
+      },
+      "key": "p:7,0"
+    },
+    {
+      "ply": 57,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 1
+      },
+      "key": "p:7,1"
+    },
+    {
+      "ply": 58,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 3
+      },
+      "key": "p:7,3"
+    },
+    {
+      "ply": 59,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 7,
+        "col": 2
+      },
+      "key": "p:7,2"
+    },
+    {
+      "ply": 60,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 7
+      },
+      "key": "p:0,7"
+    }
+  ],
+  "final_score": 140,
+  "frames_or_moves": 60,
+  "metric_label": "win_speed_score (win: 200-plies, draw: 0, loss: plies-200)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:611138f316368a0b66f51ae93ba9be0f420967d3678c0519b2fb98eda986edf0",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:01:54.393Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "Anti-Reversi (8x8 Misere) | variant=antiReversi (8x8) | agent=tas_id_alphabeta | opp=det_d2_eval | outcome=win | plies=60 | score=140 | nodes=641163 | max_d=7 | double_run=true",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/narabe",
+    "upstream_url": "https://github.com/johnmorrisdotca/narabe",
+    "license": "MIT",
+    "scenario_id": "anti_reversi_8x8",
+    "variant": "antiReversi",
+    "board_size": 8,
+    "family": "misere_disc_flip",
+    "title": "Anti-Reversi (8x8 Misere)",
+    "agent_color": "black",
+    "opponent": "det_d2_eval",
+    "outcome": "win",
+    "winner": "black",
+    "win_by": "count",
+    "status": "won",
+    "solved": true,
+    "plies": 60,
+    "agent_moves": 30,
+    "search_nodes": 641163,
+    "tt_hits": 10919,
+    "max_depth_completed": 7,
+    "disc_counts": {
+      "black": 22,
+      "white": 42
+    },
+    "double_run_elapsed_ms": 14304,
+    "actions_sha256": "sha256:197726c14503aadf0f3953836caff9df56f1b300284a754dc0e9a33e318cd30f",
+    "state_sha256": "sha256:ffb9c0629fd33bc848860283312ac796df6aeff0eb9fa814ef034847948e0614"
+  }
+}

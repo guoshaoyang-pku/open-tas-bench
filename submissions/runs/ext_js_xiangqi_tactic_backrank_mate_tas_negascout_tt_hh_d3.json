@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "tactic_backrank_mate",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "e7i7",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        8,
+        7
+      ],
+      "piece": "R",
+      "capture": "R"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d1e2",
+      "from": [
+        3,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "i7i0",
+      "from": [
+        8,
+        7
+      ],
+      "to": [
+        8,
+        0
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "e0e1",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "e5f3",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        5,
+        3
+      ],
+      "piece": "N",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "c0a2",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        0,
+        2
+      ],
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "e8e1",
+      "from": [
+        4,
+        8
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "C",
+      "capture": "K"
+    }
+  ],
+  "final_score": 193,
+  "frames_or_moves": 7,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:4a0e3ac85693c156af0ebd61d370689592402e0b9b921f678afca4eaaef7ee24",
+  "agent_id": "tas_negascout_tt_hh_d3",
+  "verified_at": "2026-12-26T00:01:28.666Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=tactic_backrank_mate (tactic), agent=tas_negascout_tt_hh_d3, opp=opp_alphabeta_d2, outcome=win (king_captured), plies=7, mat_diff=1150, nodes=6105, tt_hits=2264.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "tactic",
+    "scenario_name": "Back-Rank Palace Assault (R+N+C)",
+    "initial_fen": "2b1k4/3a1a3/9/9/9/4N4/9/4R3r/4C4/3K5 w",
+    "agent_tier": "tas",
+    "search_depth": 3,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "king_captured",
+    "solved": true,
+    "plies": 7,
+    "max_plies": 20,
+    "final_fen": "8R/4Ca3/b3a4/5N3/9/9/9/9/9/3K5 b",
+    "final_material_diff": 1150,
+    "search_nodes": 6105,
+    "tt_hits": 2264,
+    "elapsed_ms": 24.37,
+    "actions_sha256": "sha256:c52ad09da64aef10a3711349ca768745ce900cebcd4367633cb74bccaf93399d",
+    "state_sha256": "sha256:28c518e867f4b7761d65b4b6696245c9677b75dc8aac3da6ab61ab7fecf4e2ea",
+    "replay_verified": true
+  }
+}

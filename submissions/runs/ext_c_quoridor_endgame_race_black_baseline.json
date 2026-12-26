@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "endgame_race_black_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white d4"
+    },
+    {
+      "ply": 2,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black f5"
+    },
+    {
+      "ply": 3,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white d5"
+    },
+    {
+      "ply": 4,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black g5"
+    },
+    {
+      "ply": 5,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playwall white g5 h"
+    },
+    {
+      "ply": 6,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black h5"
+    },
+    {
+      "ply": 7,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 8,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black i5"
+    },
+    {
+      "ply": 9,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e6"
+    },
+    {
+      "ply": 10,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black i4"
+    },
+    {
+      "ply": 11,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e7"
+    },
+    {
+      "ply": 12,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black i3"
+    },
+    {
+      "ply": 13,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e8"
+    },
+    {
+      "ply": 14,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black i2"
+    },
+    {
+      "ply": 15,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e9"
+    }
+  ],
+  "final_score": -105,
+  "frames_or_moves": 15,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:89c204cd99b433d73d058f055cb124d600d26d45cd93018cf4eb4a72ea6744ae",
+  "agent_id": "greedy_shortest_path",
+  "verified_at": "2026-12-26T00:00:01.384099Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Low-Wall Endgame Race (Black, 2 walls each) | policy=baseline | agent=black | opp=fixed_opp_d1_wallaware | outcome=loss | plies=15 | score=-105 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "endgame_race_black",
+    "scenario_name": "Low-Wall Endgame Race (Black, 2 walls each)",
+    "difficulty_tier": "endgame",
+    "board_size": 9,
+    "walls_per_player": 2,
+    "setup_commands": [
+      "playmove black e8",
+      "playmove white e2",
+      "playmove black e7",
+      "playmove white e3",
+      "playmove black e6",
+      "playmove white e4",
+      "playwall black e5 h",
+      "playwall white c6 h",
+      "playmove black f6"
+    ],
+    "agent_color": "black",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "white",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 15,
+    "walls_used_agent": 0,
+    "walls_used_opp": 1,
+    "final_dist_agent": 1,
+    "final_dist_opp": 0,
+    "search_nodes": 0,
+    "tt_hits": 0,
+    "max_depth_reached": 0,
+    "tas_depth": 0,
+    "tas_max_walls": 0,
+    "elapsed_ms": 9.593,
+    "actions_sha256": "sha256:7015836082c27622d587be968ca4be84d44354ab79445a3a00d888da59b84719",
+    "state_sha256": "sha256:ffa0d694a516013e679f589f0a6c86d2cb2450a66be3fcbec618892762f4f31c"
+  }
+}

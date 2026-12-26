@@ -1,0 +1,682 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_narabe",
+  "commit_sha": "60744c3d63b235d4ddd12aa2a7b6e5e3621b9e51",
+  "level_id": "breakthrough_8x8_tas_id_alphabeta",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 0,
+        "toRow": 5,
+        "toCol": 0
+      },
+      "key": "m:6,0->5,0"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 0,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,0->2,0"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 0,
+        "toRow": 4,
+        "toCol": 0
+      },
+      "key": "m:5,0->4,0"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 3,
+        "toCol": 0
+      },
+      "key": "m:2,0->3,0"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 1,
+        "toRow": 5,
+        "toCol": 2
+      },
+      "key": "m:6,1->5,2"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 2,
+        "toRow": 5,
+        "toCol": 1
+      },
+      "key": "m:6,2->5,1"
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 2,
+        "toRow": 2,
+        "toCol": 1
+      },
+      "key": "m:1,2->2,1"
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 1
+      },
+      "key": "m:5,1->4,1"
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 0,
+        "toRow": 4,
+        "toCol": 1
+      },
+      "key": "m:3,0->4,1"
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 2,
+        "toRow": 4,
+        "toCol": 1
+      },
+      "key": "m:5,2->4,1"
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 3,
+        "toRow": 2,
+        "toCol": 2
+      },
+      "key": "m:1,3->2,2"
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 3,
+        "toRow": 5,
+        "toCol": 2
+      },
+      "key": "m:6,3->5,2"
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 3
+      },
+      "key": "m:2,2->3,3"
+    },
+    {
+      "ply": 15,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 4,
+        "toRow": 5,
+        "toCol": 3
+      },
+      "key": "m:6,4->5,3"
+    },
+    {
+      "ply": 16,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 4,
+        "toRow": 2,
+        "toCol": 3
+      },
+      "key": "m:1,4->2,3"
+    },
+    {
+      "ply": 17,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 2,
+        "toRow": 4,
+        "toCol": 3
+      },
+      "key": "m:5,2->4,3"
+    },
+    {
+      "ply": 18,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 5,
+        "toRow": 2,
+        "toCol": 4
+      },
+      "key": "m:1,5->2,4"
+    },
+    {
+      "ply": 19,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 5,
+        "toRow": 5,
+        "toCol": 4
+      },
+      "key": "m:6,5->5,4"
+    },
+    {
+      "ply": 20,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 4,
+        "toRow": 3,
+        "toCol": 5
+      },
+      "key": "m:2,4->3,5"
+    },
+    {
+      "ply": 21,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 4,
+        "toRow": 4,
+        "toCol": 4
+      },
+      "key": "m:5,4->4,4"
+    },
+    {
+      "ply": 22,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 3,
+        "toRow": 4,
+        "toCol": 4
+      },
+      "key": "m:3,3->4,4"
+    },
+    {
+      "ply": 23,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 3,
+        "toRow": 4,
+        "toCol": 4
+      },
+      "key": "m:5,3->4,4"
+    },
+    {
+      "ply": 24,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 5,
+        "toRow": 4,
+        "toCol": 4
+      },
+      "key": "m:3,5->4,4"
+    },
+    {
+      "ply": 25,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 3,
+        "toRow": 3,
+        "toCol": 3
+      },
+      "key": "m:4,3->3,3"
+    },
+    {
+      "ply": 26,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 4,
+        "toRow": 5,
+        "toCol": 3
+      },
+      "key": "m:4,4->5,3"
+    },
+    {
+      "ply": 27,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 7,
+        "fromCol": 1,
+        "toRow": 6,
+        "toCol": 2
+      },
+      "key": "m:7,1->6,2"
+    },
+    {
+      "ply": 28,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 3,
+        "toRow": 6,
+        "toCol": 2
+      },
+      "key": "m:5,3->6,2"
+    },
+    {
+      "ply": 29,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 7,
+        "fromCol": 3,
+        "toRow": 6,
+        "toCol": 2
+      },
+      "key": "m:7,3->6,2"
+    },
+    {
+      "ply": 30,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 3,
+        "toRow": 3,
+        "toCol": 4
+      },
+      "key": "m:2,3->3,4"
+    },
+    {
+      "ply": 31,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 6,
+        "fromCol": 2,
+        "toRow": 5,
+        "toCol": 1
+      },
+      "key": "m:6,2->5,1"
+    },
+    {
+      "ply": 32,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 4,
+        "toRow": 4,
+        "toCol": 3
+      },
+      "key": "m:3,4->4,3"
+    },
+    {
+      "ply": 33,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 3,
+        "toRow": 2,
+        "toCol": 2
+      },
+      "key": "m:3,3->2,2"
+    },
+    {
+      "ply": 34,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 3,
+        "toRow": 5,
+        "toCol": 2
+      },
+      "key": "m:4,3->5,2"
+    },
+    {
+      "ply": 35,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 7,
+        "fromCol": 2,
+        "toRow": 6,
+        "toCol": 2
+      },
+      "key": "m:7,2->6,2"
+    },
+    {
+      "ply": 36,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 3,
+        "toCol": 0
+      },
+      "key": "m:2,0->3,0"
+    },
+    {
+      "ply": 37,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 1,
+        "toRow": 3,
+        "toCol": 0
+      },
+      "key": "m:4,1->3,0"
+    },
+    {
+      "ply": 38,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 1,
+        "toRow": 3,
+        "toCol": 0
+      },
+      "key": "m:2,1->3,0"
+    },
+    {
+      "ply": 39,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 0,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,0->3,1"
+    },
+    {
+      "ply": 40,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 0,
+        "toRow": 4,
+        "toCol": 0
+      },
+      "key": "m:3,0->4,0"
+    },
+    {
+      "ply": 41,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 5,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 0
+      },
+      "key": "m:5,1->4,0"
+    },
+    {
+      "ply": 42,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 6,
+        "toRow": 2,
+        "toCol": 5
+      },
+      "key": "m:1,6->2,5"
+    },
+    {
+      "ply": 43,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:3,1->2,0"
+    },
+    {
+      "ply": 44,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 5,
+        "toRow": 3,
+        "toCol": 4
+      },
+      "key": "m:2,5->3,4"
+    },
+    {
+      "ply": 45,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 0,
+        "toRow": 3,
+        "toCol": 0
+      },
+      "key": "m:4,0->3,0"
+    },
+    {
+      "ply": 46,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 4,
+        "toRow": 4,
+        "toCol": 3
+      },
+      "key": "m:3,4->4,3"
+    },
+    {
+      "ply": 47,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 0,
+        "toRow": 2,
+        "toCol": 1
+      },
+      "key": "m:3,0->2,1"
+    },
+    {
+      "ply": 48,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 3,
+        "toRow": 5,
+        "toCol": 4
+      },
+      "key": "m:4,3->5,4"
+    },
+    {
+      "ply": 49,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 0
+      },
+      "key": "m:2,0->1,0"
+    },
+    {
+      "ply": 50,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 0,
+        "fromCol": 1,
+        "toRow": 1,
+        "toCol": 0
+      },
+      "key": "m:0,1->1,0"
+    },
+    {
+      "ply": 51,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 1,
+        "toRow": 1,
+        "toCol": 0
+      },
+      "key": "m:2,1->1,0"
+    },
+    {
+      "ply": 52,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 0,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:0,0->1,1"
+    },
+    {
+      "ply": 53,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 0,
+        "toRow": 0,
+        "toCol": 0
+      },
+      "key": "m:1,0->0,0"
+    }
+  ],
+  "final_score": 147,
+  "frames_or_moves": 53,
+  "metric_label": "win_speed_score (win: 200-plies, draw: 0, loss: plies-200)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:f1e8c34cf5469ca9e84996e7a2d05af431e434def628d2e34b08142339c5d70d",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:02:19.719Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "Breakthrough (8x8) | variant=breakthrough (8x8) | agent=tas_id_alphabeta | opp=det_d2_eval | outcome=win | plies=53 | score=147 | nodes=737587 | max_d=5 | double_run=true",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/narabe",
+    "upstream_url": "https://github.com/johnmorrisdotca/narabe",
+    "license": "MIT",
+    "scenario_id": "breakthrough_8x8",
+    "variant": "breakthrough",
+    "board_size": 8,
+    "family": "pawn_race",
+    "title": "Breakthrough (8x8)",
+    "agent_color": "black",
+    "opponent": "det_d2_eval",
+    "outcome": "win",
+    "winner": "black",
+    "win_by": "reached",
+    "status": "won",
+    "solved": true,
+    "plies": 53,
+    "agent_moves": 27,
+    "search_nodes": 737587,
+    "tt_hits": 15546,
+    "max_depth_completed": 5,
+    "disc_counts": null,
+    "double_run_elapsed_ms": 6519,
+    "actions_sha256": "sha256:3ae4ae746229c75c20f79c2fb28572c4cb71568ffd7c7dfc30d66f0bb625eb36",
+    "state_sha256": "sha256:2c355f6baa7410f1956624573d1644b357c3f07935b848d87d24a1389504c808"
+  }
+}

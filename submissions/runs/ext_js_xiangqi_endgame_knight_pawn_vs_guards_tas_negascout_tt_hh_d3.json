@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "endgame_knight_pawn_vs_guards",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "c4d2",
+      "from": [
+        2,
+        4
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "piece": "N",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d0e1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "d2e0",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "N",
+      "capture": "K"
+    }
+  ],
+  "final_score": 197,
+  "frames_or_moves": 3,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:213545e12cc87292d765b0e5384351e23a5ed635d652f1cfbd12d289f64df1ac",
+  "agent_id": "tas_negascout_tt_hh_d3",
+  "verified_at": "2026-12-26T00:01:28.724Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=endgame_knight_pawn_vs_guards (endgame), agent=tas_negascout_tt_hh_d3, opp=opp_alphabeta_d2, outcome=win (king_captured), plies=3, mat_diff=100, nodes=246, tt_hits=72.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Knight + High Pawn vs 2 Guards",
+    "initial_fen": "3aka3/9/4P4/9/2N6/9/9/9/9/3K5 w",
+    "agent_tier": "tas",
+    "search_depth": 3,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "king_captured",
+    "solved": true,
+    "plies": 3,
+    "max_plies": 24,
+    "final_fen": "4Na3/4a4/4P4/9/9/9/9/9/9/3K5 b",
+    "final_material_diff": 100,
+    "search_nodes": 246,
+    "tt_hits": 72,
+    "elapsed_ms": 1.8,
+    "actions_sha256": "sha256:b8b986623d31cca617a8caa6188186a9a9a3b581e2f2a60d4b43941bfa804740",
+    "state_sha256": "sha256:2353cc4128ff7c45894dfd15506cfb42e860fa687b83454e6129b4c7c1505b75",
+    "replay_verified": true
+  }
+}

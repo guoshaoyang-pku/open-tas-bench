@@ -1,0 +1,750 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_narabe",
+  "commit_sha": "60744c3d63b235d4ddd12aa2a7b6e5e3621b9e51",
+  "level_id": "square_four_5x5_tas_id_alphabeta",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 2
+      },
+      "key": "p:2,2"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 2
+      },
+      "key": "p:1,2"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 1
+      },
+      "key": "p:3,1"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 3
+      },
+      "key": "p:1,3"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 1
+      },
+      "key": "p:2,1"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 2
+      },
+      "key": "p:3,2"
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 3
+      },
+      "key": "p:2,3"
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 0
+      },
+      "key": "p:2,0"
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 15,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 16,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 17,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 18,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 19,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 20,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 21,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 22,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 23,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 24,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 25,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 26,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 27,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 28,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 29,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 30,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 31,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 32,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 33,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 34,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 35,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 36,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 37,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 38,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 39,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 40,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 41,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 42,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 43,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 44,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 45,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 46,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 47,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 48,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 49,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 50,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 51,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 52,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 53,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 54,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 55,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 56,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    },
+    {
+      "ply": 57,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 3,
+        "fromCol": 1,
+        "toRow": 4,
+        "toCol": 2
+      },
+      "key": "m:3,1->4,2"
+    },
+    {
+      "ply": 58,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 2,
+        "fromCol": 0,
+        "toRow": 1,
+        "toCol": 1
+      },
+      "key": "m:2,0->1,1"
+    },
+    {
+      "ply": 59,
+      "player": "black",
+      "move": {
+        "kind": "move",
+        "fromRow": 4,
+        "fromCol": 2,
+        "toRow": 3,
+        "toCol": 1
+      },
+      "key": "m:4,2->3,1"
+    },
+    {
+      "ply": 60,
+      "player": "white",
+      "move": {
+        "kind": "move",
+        "fromRow": 1,
+        "fromCol": 1,
+        "toRow": 2,
+        "toCol": 0
+      },
+      "key": "m:1,1->2,0"
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 60,
+  "metric_label": "win_speed_score (win: 200-plies, draw: 0, loss: plies-200)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:6754ec1662bc7d40fe58d3562a12bc0a42aea0e3746af9ad005e30d68de661fd",
+  "agent_id": "tas_id_alphabeta",
+  "verified_at": "2026-12-26T00:02:13.143Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "Square Four (5x5 Teeko-style) | variant=squareFour (5x5) | agent=tas_id_alphabeta | opp=det_d2_eval | outcome=draw_cap | plies=60 | score=0 | nodes=844409 | max_d=6 | double_run=true",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/narabe",
+    "upstream_url": "https://github.com/johnmorrisdotca/narabe",
+    "license": "MIT",
+    "scenario_id": "square_four_5x5",
+    "variant": "squareFour",
+    "board_size": 5,
+    "family": "square_teeko",
+    "title": "Square Four (5x5 Teeko-style)",
+    "agent_color": "black",
+    "opponent": "det_d2_eval",
+    "outcome": "draw_cap",
+    "winner": null,
+    "win_by": null,
+    "status": "playing",
+    "solved": false,
+    "plies": 60,
+    "agent_moves": 30,
+    "search_nodes": 844409,
+    "tt_hits": 32208,
+    "max_depth_completed": 6,
+    "disc_counts": null,
+    "double_run_elapsed_ms": 10117,
+    "actions_sha256": "sha256:6c349c5466df2ee759c0be4936102cc7b4c159c84725578571a64c108caee51c",
+    "state_sha256": "sha256:0cd414983d4d14ca2591c61ae0783b0ecaf9333771500711a4f1a55274d6fb38"
+  }
+}

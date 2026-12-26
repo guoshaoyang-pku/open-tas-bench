@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "endgame_double_rook_mate",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "b7d7",
+      "from": [
+        1,
+        7
+      ],
+      "to": [
+        3,
+        7
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d0e1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "h7f7",
+      "from": [
+        7,
+        7
+      ],
+      "to": [
+        5,
+        7
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "e1f2",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "f7f2",
+      "from": [
+        5,
+        7
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "piece": "R",
+      "capture": "G"
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "f0e1",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "f2f1",
+      "from": [
+        5,
+        2
+      ],
+      "to": [
+        5,
+        1
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "uci": "e1f2",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "uci": "d7d0",
+      "from": [
+        3,
+        7
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "uci": "c0a2",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        0,
+        2
+      ],
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "uci": "d0e0",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "R",
+      "capture": "K"
+    }
+  ],
+  "final_score": 189,
+  "frames_or_moves": 11,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:33adc5aeb01d6b55902461b6ca4c428df05b68614fbef185ccf613bc1ea4fc76",
+  "agent_id": "tas_negascout_tt_hh_d3",
+  "verified_at": "2026-12-26T00:01:28.788Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=endgame_double_rook_mate (endgame), agent=tas_negascout_tt_hh_d3, opp=opp_alphabeta_d2, outcome=win (king_captured), plies=11, mat_diff=1200, nodes=6125, tt_hits=2242.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Double Rook vs Full Palace Defense",
+    "initial_fen": "2bakab2/9/9/9/9/9/9/1R5R1/9/3K5 w",
+    "agent_tier": "tas",
+    "search_depth": 3,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "king_captured",
+    "solved": true,
+    "plies": 11,
+    "max_plies": 24,
+    "final_fen": "4R1b2/5R3/b4a3/9/9/9/9/9/9/3K5 b",
+    "final_material_diff": 1200,
+    "search_nodes": 6125,
+    "tt_hits": 2242,
+    "elapsed_ms": 24.23,
+    "actions_sha256": "sha256:5c941dd31d87a43654b27fdf42e1e77ad4a0edbd2700b9b1a24012e85bd7839f",
+    "state_sha256": "sha256:0f69af9579c679204bb074ed6b251a046f73a21cceeac1cd80f7cce755f97a98",
+    "replay_verified": true
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "tactic_backrank_mate",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "e7i7",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        8,
+        7
+      ],
+      "piece": "R",
+      "capture": "R"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d1e2",
+      "from": [
+        3,
+        1
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "e5g6",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        6,
+        6
+      ],
+      "piece": "N",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "e0f0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "e8f8",
+      "from": [
+        4,
+        8
+      ],
+      "to": [
+        5,
+        8
+      ],
+      "piece": "C",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "f0e0",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "f8e8",
+      "from": [
+        5,
+        8
+      ],
+      "to": [
+        4,
+        8
+      ],
+      "piece": "C",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "uci": "e0f0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "uci": "e8f8",
+      "from": [
+        4,
+        8
+      ],
+      "to": [
+        5,
+        8
+      ],
+      "piece": "C",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "uci": "f0e0",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "uci": "f8e8",
+      "from": [
+        5,
+        8
+      ],
+      "to": [
+        4,
+        8
+      ],
+      "piece": "C",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 11,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:61c71d55dba331e6bc0c2f20bdb0440f2bac55d628b8165319590a5b3fb8dd1c",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:01:28.617Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=tactic_backrank_mate (tactic), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (threefold_repetition), plies=11, mat_diff=1150, nodes=233, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "tactic",
+    "scenario_name": "Back-Rank Palace Assault (R+N+C)",
+    "initial_fen": "2b1k4/3a1a3/9/9/9/4N4/9/4R3r/4C4/3K5 w",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "threefold_repetition",
+    "solved": false,
+    "plies": 11,
+    "max_plies": 20,
+    "final_fen": "2b1k4/5a3/4a4/9/9/9/6N2/8R/4C4/3K5 b",
+    "final_material_diff": 1150,
+    "search_nodes": 233,
+    "tt_hits": 0,
+    "elapsed_ms": 4.38,
+    "actions_sha256": "sha256:49d89ce3a7c4539d34caaf5c9aa3543fbf4fa6924135555ee34f39da3d20e0b5",
+    "state_sha256": "sha256:ab1be6729098cc86ae7f8a45d7fcc01b3717739b3eb3622c9ee0f63832dab5bb",
+    "replay_verified": true
+  }
+}

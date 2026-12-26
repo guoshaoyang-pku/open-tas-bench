@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "no_wall_sprint_white_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f4"
+    },
+    {
+      "ply": 2,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black d5"
+    },
+    {
+      "ply": 3,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 4,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black d4"
+    },
+    {
+      "ply": 5,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white g5"
+    },
+    {
+      "ply": 6,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c4"
+    },
+    {
+      "ply": 7,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white g6"
+    },
+    {
+      "ply": 8,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c3"
+    },
+    {
+      "ply": 9,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white g7"
+    },
+    {
+      "ply": 10,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c2"
+    },
+    {
+      "ply": 11,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white g8"
+    },
+    {
+      "ply": 12,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c1"
+    }
+  ],
+  "final_score": -108,
+  "frames_or_moves": 12,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:dc4921deb40d37ae90eb3d4ffe482af55bfa94d3ccef65302153d0202a6421d2",
+  "agent_id": "tas_ab_wallaware_d2",
+  "verified_at": "2026-12-26T00:00:01.544681Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "No-Wall Labyrinth Sprint (White, 0 walls left) | policy=tas | agent=white | opp=fixed_opp_d1_wallaware | outcome=loss | plies=12 | score=-108 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "no_wall_sprint_white",
+    "scenario_name": "No-Wall Labyrinth Sprint (White, 0 walls left)",
+    "difficulty_tier": "endgame",
+    "board_size": 9,
+    "walls_per_player": 2,
+    "setup_commands": [
+      "playmove black e8",
+      "playmove white e2",
+      "playmove black e7",
+      "playmove white e3",
+      "playwall black d4 h",
+      "playwall white e6 h",
+      "playwall black f4 v",
+      "playwall white c6 v",
+      "playmove black d7",
+      "playmove white f3",
+      "playmove black d6"
+    ],
+    "agent_color": "white",
+    "policy": "tas",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "black",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 12,
+    "walls_used_agent": 0,
+    "walls_used_opp": 0,
+    "final_dist_agent": 1,
+    "final_dist_opp": 0,
+    "search_nodes": 57,
+    "tt_hits": 0,
+    "max_depth_reached": 2,
+    "tas_depth": 2,
+    "tas_max_walls": 10,
+    "elapsed_ms": 4.766,
+    "actions_sha256": "sha256:b853ea527fe77d7a15a5dba7bf5b224948e977f8828f1732bab7ce443d70f9f9",
+    "state_sha256": "sha256:857b0924800a69faa55240762e12699febc674fb89fb11f816b94d6ea93f7a81"
+  }
+}

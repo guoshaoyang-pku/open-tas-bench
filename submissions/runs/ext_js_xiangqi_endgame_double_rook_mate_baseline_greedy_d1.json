@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "endgame_double_rook_mate",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "b7e7",
+      "from": [
+        1,
+        7
+      ],
+      "to": [
+        4,
+        7
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "c0e2",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "B",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "e7a7",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        0,
+        7
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "f0e1",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "h7i7",
+      "from": [
+        7,
+        7
+      ],
+      "to": [
+        8,
+        7
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "e1f0",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "d9d8",
+      "from": [
+        3,
+        9
+      ],
+      "to": [
+        3,
+        8
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "uci": "f0e1",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "uci": "d8e8",
+      "from": [
+        3,
+        8
+      ],
+      "to": [
+        4,
+        8
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "uci": "e1f0",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "uci": "e8d8",
+      "from": [
+        4,
+        8
+      ],
+      "to": [
+        3,
+        8
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "black",
+      "uci": "f0e1",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "red",
+      "uci": "d8e8",
+      "from": [
+        3,
+        8
+      ],
+      "to": [
+        4,
+        8
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "black",
+      "uci": "e1f0",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 15,
+      "side": "red",
+      "uci": "e8d8",
+      "from": [
+        4,
+        8
+      ],
+      "to": [
+        3,
+        8
+      ],
+      "piece": "K",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 15,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:ed4eb06370fd5f9f4b7774a16846a261b310593342969f3e5f5eb5a00d92a16a",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:01:28.738Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=endgame_double_rook_mate (endgame), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (threefold_repetition), plies=15, mat_diff=1000, nodes=276, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Double Rook vs Full Palace Defense",
+    "initial_fen": "2bakab2/9/9/9/9/9/9/1R5R1/9/3K5 w",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "threefold_repetition",
+    "solved": false,
+    "plies": 15,
+    "max_plies": 24,
+    "final_fen": "3akab2/9/4b4/9/9/9/9/R7R/3K5/9 b",
+    "final_material_diff": 1000,
+    "search_nodes": 276,
+    "tt_hits": 0,
+    "elapsed_ms": 6.16,
+    "actions_sha256": "sha256:16bcdac541723ce407e21480e2a14145b4274efdb5da298c0b067b60b67315e4",
+    "state_sha256": "sha256:1817b4ba3c237b3aa2fdf03be595f72024135db84f569a56b1b2f6ce62582af7",
+    "replay_verified": true
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "wall_deficit_white_tas",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e2"
+    },
+    {
+      "ply": 2,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black f5"
+    },
+    {
+      "ply": 3,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e3"
+    },
+    {
+      "ply": 4,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e5"
+    },
+    {
+      "ply": 5,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playwall white d2 h"
+    },
+    {
+      "ply": 6,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black d4 h"
+    },
+    {
+      "ply": 7,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f3"
+    },
+    {
+      "ply": 8,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e4"
+    },
+    {
+      "ply": 9,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f4"
+    },
+    {
+      "ply": 10,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black g4"
+    },
+    {
+      "ply": 11,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playwall white g4 h"
+    },
+    {
+      "ply": 12,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black e4"
+    },
+    {
+      "ply": 13,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playwall white f2 h"
+    },
+    {
+      "ply": 14,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black d4"
+    },
+    {
+      "ply": 15,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e4"
+    },
+    {
+      "ply": 16,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c4"
+    },
+    {
+      "ply": 17,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 18,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c3"
+    },
+    {
+      "ply": 19,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white f5"
+    },
+    {
+      "ply": 20,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playwall black f6 h"
+    },
+    {
+      "ply": 21,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white e5"
+    },
+    {
+      "ply": 22,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c2"
+    },
+    {
+      "ply": 23,
+      "player": "white",
+      "role": "agent",
+      "cmd": "playmove white d5"
+    },
+    {
+      "ply": 24,
+      "player": "black",
+      "role": "opponent",
+      "cmd": "playmove black c1"
+    }
+  ],
+  "final_score": -96,
+  "frames_or_moves": 24,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:159f3a9aab2dbcdb9061aeaf7eb25dfc8574e01a725bc3b89c5bbd37d450396f",
+  "agent_id": "tas_ab_wallaware_d2",
+  "verified_at": "2026-12-26T00:00:01.253821Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Wall Deficit Defense (White -2 walls) | policy=tas | agent=white | opp=fixed_opp_d1_wallaware | outcome=loss | plies=24 | score=-96 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "wall_deficit_white",
+    "scenario_name": "Wall Deficit Defense (White -2 walls)",
+    "difficulty_tier": "hard",
+    "board_size": 9,
+    "walls_per_player": 6,
+    "setup_commands": [
+      "playmove black e8",
+      "playwall white d6 h",
+      "playmove black e7",
+      "playwall white f5 h",
+      "playmove black e6",
+      "playwall white c5 h",
+      "playmove black f6"
+    ],
+    "agent_color": "white",
+    "policy": "tas",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "black",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 24,
+    "walls_used_agent": 3,
+    "walls_used_opp": 2,
+    "final_dist_agent": 5,
+    "final_dist_opp": 0,
+    "search_nodes": 259,
+    "tt_hits": 0,
+    "max_depth_reached": 2,
+    "tas_depth": 2,
+    "tas_max_walls": 10,
+    "elapsed_ms": 120.323,
+    "actions_sha256": "sha256:35aeac52bfb501bfe610f8b8415acf5ee9c5b75efbc6fd308fef695a12df8d70",
+    "state_sha256": "sha256:b3396af8cadb92c699e6040cb8ebab6566356addf097ca41c08120e714720cea"
+  }
+}

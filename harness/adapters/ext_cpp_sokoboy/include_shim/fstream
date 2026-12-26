@@ -1,0 +1,32 @@
+#pragma once
+#include_next <fstream>
+#include <filesystem>
+#include <string>
+
+namespace sokoboy_shim {
+template <typename CharT>
+class basic_ifstream_shim : public std::basic_ifstream<CharT> {
+  using Base = std::basic_ifstream<CharT>;
+public:
+  using Base::Base;
+  using Base::open;
+  void open(const wchar_t* s, std::ios_base::openmode mode = std::ios_base::in) {
+    Base::open(std::filesystem::path(s), mode);
+  }
+};
+template <typename CharT>
+class basic_ofstream_shim : public std::basic_ofstream<CharT> {
+  using Base = std::basic_ofstream<CharT>;
+public:
+  using Base::Base;
+  using Base::open;
+  void open(const wchar_t* s, std::ios_base::openmode mode = std::ios_base::out) {
+    Base::open(std::filesystem::path(s), mode);
+  }
+};
+} // namespace sokoboy_shim
+
+#define ifstream ::sokoboy_shim::basic_ifstream_shim<char>
+#define wifstream ::sokoboy_shim::basic_ifstream_shim<wchar_t>
+#define ofstream ::sokoboy_shim::basic_ofstream_shim<char>
+#define wofstream ::sokoboy_shim::basic_ofstream_shim<wchar_t>

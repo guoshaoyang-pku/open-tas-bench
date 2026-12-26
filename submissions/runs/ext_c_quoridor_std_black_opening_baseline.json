@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_c_quoridor",
+  "commit_sha": "1882a2eb7653d9f275a04f94934e66b3359e9077",
+  "level_id": "std_black_opening_baseline",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e8"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e2"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e7"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e3"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e6"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e4"
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e5"
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e6"
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e4"
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e7"
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e3"
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e8"
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "role": "agent",
+      "cmd": "playmove black e2"
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "role": "opponent",
+      "cmd": "playmove white e9"
+    }
+  ],
+  "final_score": -106,
+  "frames_or_moves": 14,
+  "metric_label": "win_speed_score (win: 120-plies, draw: 0, loss: plies-120)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:d163127a751b946fd99910e1a926109c7722efeb1f5d31c21a96ef92144d9071",
+  "agent_id": "greedy_shortest_path",
+  "verified_at": "2026-12-25T23:59:58.511999Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "Standard 9x9 Opening (Black) | policy=baseline | agent=black | opp=fixed_opp_d1_wallaware | outcome=loss | plies=14 | score=-106 | verified move-by-move via unmodified bin/ipquoridor QTP protocol.",
+  "extra": {
+    "upstream_repo": "pavlosdais/Quoridor",
+    "upstream_url": "https://github.com/pavlosdais/Quoridor",
+    "license": "MIT",
+    "scenario_id": "std_black_opening",
+    "scenario_name": "Standard 9x9 Opening (Black)",
+    "difficulty_tier": "standard",
+    "board_size": 9,
+    "walls_per_player": 10,
+    "setup_commands": [],
+    "agent_color": "black",
+    "policy": "baseline",
+    "opponent": "fixed_opp_d1_wallaware",
+    "outcome": "loss",
+    "winner": "white",
+    "is_draw": false,
+    "solved": false,
+    "is_cleared": false,
+    "plies_from_opening": 14,
+    "walls_used_agent": 0,
+    "walls_used_opp": 0,
+    "final_dist_agent": 1,
+    "final_dist_opp": 0,
+    "search_nodes": 0,
+    "tt_hits": 0,
+    "max_depth_reached": 0,
+    "tas_depth": 0,
+    "tas_max_walls": 0,
+    "elapsed_ms": 12.066,
+    "actions_sha256": "sha256:3df5b6311a4aa6b4235ef8e3a3035ce7366835ed2c2d164b8955cb7ae9f8bbbd",
+    "state_sha256": "sha256:7b69167ec43f82e75c37a158d01dbb6b4401f6f937f5b7ed95716ea41d6f7c3a"
+  }
+}

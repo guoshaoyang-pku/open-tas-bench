@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_narabe",
+  "commit_sha": "60744c3d63b235d4ddd12aa2a7b6e5e3621b9e51",
+  "level_id": "drop_four_7x7_baseline_greedy_d1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 2
+      },
+      "key": "p:6,2"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 4
+      },
+      "key": "p:6,4"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 1
+      },
+      "key": "p:6,1"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 6,
+        "col": 0
+      },
+      "key": "p:6,0"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 2
+      },
+      "key": "p:5,2"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 2
+      },
+      "key": "p:4,2"
+    },
+    {
+      "ply": 7,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 3
+      },
+      "key": "p:4,3"
+    },
+    {
+      "ply": 8,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 3
+      },
+      "key": "p:3,3"
+    },
+    {
+      "ply": 9,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 1
+      },
+      "key": "p:5,1"
+    },
+    {
+      "ply": 10,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 4,
+        "col": 1
+      },
+      "key": "p:4,1"
+    },
+    {
+      "ply": 11,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 1
+      },
+      "key": "p:3,1"
+    },
+    {
+      "ply": 12,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 3,
+        "col": 2
+      },
+      "key": "p:3,2"
+    },
+    {
+      "ply": 13,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 2
+      },
+      "key": "p:2,2"
+    },
+    {
+      "ply": 14,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 3
+      },
+      "key": "p:2,3"
+    },
+    {
+      "ply": 15,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 3
+      },
+      "key": "p:1,3"
+    },
+    {
+      "ply": 16,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 5,
+        "col": 0
+      },
+      "key": "p:5,0"
+    }
+  ],
+  "final_score": -184,
+  "frames_or_moves": 16,
+  "metric_label": "win_speed_score (win: 200-plies, draw: 0, loss: plies-200)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:65661d28873e8840f70a72a3c8610fd2eb8ce799d4c83505eb12a1c733037aee",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:01:54.418Z",
+  "verified_double_run": true,
+  "solved": false,
+  "notes": "Drop Four (7x7) | variant=dropFour (7x7) | agent=baseline_greedy_d1 | opp=det_d2_eval | outcome=loss | plies=16 | score=-184 | nodes=56 | max_d=1 | double_run=true",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/narabe",
+    "upstream_url": "https://github.com/johnmorrisdotca/narabe",
+    "license": "MIT",
+    "scenario_id": "drop_four_7x7",
+    "variant": "dropFour",
+    "board_size": 7,
+    "family": "gravity_line",
+    "title": "Drop Four (7x7)",
+    "agent_color": "black",
+    "opponent": "det_d2_eval",
+    "outcome": "loss",
+    "winner": "white",
+    "win_by": "line",
+    "status": "won",
+    "solved": false,
+    "plies": 16,
+    "agent_moves": 8,
+    "search_nodes": 56,
+    "tt_hits": 0,
+    "max_depth_completed": 1,
+    "disc_counts": null,
+    "double_run_elapsed_ms": 24,
+    "actions_sha256": "sha256:92b67badd20fac1b82288770d81c50ac26604f44499c486169c8dc20068d6cfc",
+    "state_sha256": "sha256:2fa72bdb3a30e7d9bb5f265583ff13d5509e75c154c4433e585d5730c78fea48"
+  }
+}

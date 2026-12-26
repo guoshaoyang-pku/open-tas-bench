@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "tactic_discovered_check",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "e5e2",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        4,
+        2
+      ],
+      "piece": "R",
+      "capture": "C"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d0e1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "e2c2",
+      "from": [
+        4,
+        2
+      ],
+      "to": [
+        2,
+        2
+      ],
+      "piece": "R",
+      "capture": "N"
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "a3e3",
+      "from": [
+        0,
+        3
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "c2c0",
+      "from": [
+        2,
+        2
+      ],
+      "to": [
+        2,
+        0
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "e1d2",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "c0e0",
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "R",
+      "capture": "K"
+    }
+  ],
+  "final_score": 193,
+  "frames_or_moves": 7,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:a14c61dc4136b4bf8ef9e3bafee0b7e885d1c8d29f0375bd5e188ee575ac5ae0",
+  "agent_id": "tas_negascout_tt_hh_d3",
+  "verified_at": "2026-12-26T00:01:28.608Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=tactic_discovered_check (tactic), agent=tas_negascout_tt_hh_d3, opp=opp_alphabeta_d2, outcome=win (king_captured), plies=7, mat_diff=450, nodes=5097, tt_hits=1373.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "tactic",
+    "scenario_name": "Cannon-Rook Battery Attack",
+    "initial_fen": "3aka3/9/2n1c4/r8/9/4R4/6N2/4C4/9/3K5 w",
+    "agent_tier": "tas",
+    "search_depth": 3,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "win",
+    "end_reason": "king_captured",
+    "solved": true,
+    "plies": 7,
+    "max_plies": 20,
+    "final_fen": "4Ra3/9/3a5/4r4/9/9/6N2/4C4/9/3K5 b",
+    "final_material_diff": 450,
+    "search_nodes": 5097,
+    "tt_hits": 1373,
+    "elapsed_ms": 28.91,
+    "actions_sha256": "sha256:a403f88d8822149278fd89e506190ef779169f246111cd88aef4fa8b1bc1bab8",
+    "state_sha256": "sha256:d16269f48e09620abfde4b8f557e759ae36385754c2dcdd35bf492f348905794",
+    "replay_verified": true
+  }
+}

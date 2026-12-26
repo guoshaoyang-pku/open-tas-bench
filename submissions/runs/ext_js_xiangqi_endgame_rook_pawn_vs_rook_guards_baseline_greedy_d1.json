@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_xiangqi",
+  "commit_sha": "273ebe7505119aedbc4815cb64a53c6b31b5af1a",
+  "level_id": "endgame_rook_pawn_vs_rook_guards",
+  "rng_seed": 20260501,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "side": "red",
+      "uci": "d7d4",
+      "from": [
+        3,
+        7
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "piece": "R",
+      "capture": "R"
+    },
+    {
+      "ply": 2,
+      "side": "black",
+      "uci": "d0e1",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": null
+    },
+    {
+      "ply": 3,
+      "side": "red",
+      "uci": "e2e1",
+      "from": [
+        4,
+        2
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "P",
+      "capture": "G"
+    },
+    {
+      "ply": 4,
+      "side": "black",
+      "uci": "f0e1",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "piece": "G",
+      "capture": "P"
+    },
+    {
+      "ply": 5,
+      "side": "red",
+      "uci": "d4d0",
+      "from": [
+        3,
+        4
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "R",
+      "capture": null
+    },
+    {
+      "ply": 6,
+      "side": "black",
+      "uci": "e0d0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "K",
+      "capture": "R"
+    },
+    {
+      "ply": 7,
+      "side": "red",
+      "uci": "e9f9",
+      "from": [
+        4,
+        9
+      ],
+      "to": [
+        5,
+        9
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 8,
+      "side": "black",
+      "uci": "d0e0",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 9,
+      "side": "red",
+      "uci": "f9e9",
+      "from": [
+        5,
+        9
+      ],
+      "to": [
+        4,
+        9
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 10,
+      "side": "black",
+      "uci": "e0d0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 11,
+      "side": "red",
+      "uci": "e9f9",
+      "from": [
+        4,
+        9
+      ],
+      "to": [
+        5,
+        9
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 12,
+      "side": "black",
+      "uci": "d0e0",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 13,
+      "side": "red",
+      "uci": "f9e9",
+      "from": [
+        5,
+        9
+      ],
+      "to": [
+        4,
+        9
+      ],
+      "piece": "K",
+      "capture": null
+    },
+    {
+      "ply": 14,
+      "side": "black",
+      "uci": "e0d0",
+      "from": [
+        4,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "piece": "K",
+      "capture": null
+    }
+  ],
+  "final_score": 0,
+  "frames_or_moves": 14,
+  "metric_label": "Outcome score (win=200-plies, draw=0, loss=-(200-plies))",
+  "higher_is_better": true,
+  "solved": false,
+  "determinism_hash": "sha256:5f3994f47d18764e132627315701b18151bc03838d19b9d0fb3baf4c9850c9d3",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:01:28.670Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lhttjdr/xiangqi (MIT, commit 273ebe7505). scenario=endgame_rook_pawn_vs_rook_guards (endgame), agent=baseline_greedy_d1, opp=opp_alphabeta_d2, outcome=draw (threefold_repetition), plies=14, mat_diff=0, nodes=99, tt_hits=0.",
+  "extra": {
+    "upstream_repo": "lhttjdr/xiangqi",
+    "upstream_url": "https://github.com/lhttjdr/xiangqi",
+    "license": "MIT",
+    "category": "endgame",
+    "scenario_name": "Rook + High Pawn vs Rook + 2 Guards",
+    "initial_fen": "3aka3/9/4P4/9/3r5/9/9/3R5/4A4/4K4 w",
+    "agent_tier": "baseline",
+    "search_depth": 1,
+    "opponent": "opp_alphabeta_d2",
+    "outcome": "draw",
+    "end_reason": "threefold_repetition",
+    "solved": false,
+    "plies": 14,
+    "max_plies": 24,
+    "final_fen": "3k5/4a4/9/9/9/9/9/9/4A4/4K4 w",
+    "final_material_diff": 0,
+    "search_nodes": 99,
+    "tt_hits": 0,
+    "elapsed_ms": 1.65,
+    "actions_sha256": "sha256:eac2f9dacfbf7f91bc1523e7263646bf91ab40ebde592988fd2737c194c69384",
+    "state_sha256": "sha256:087b46e1990f9d89a7db20466559f2f3dfbd0c6120aeb5c5b1a0405823148db8",
+    "replay_verified": true
+  }
+}

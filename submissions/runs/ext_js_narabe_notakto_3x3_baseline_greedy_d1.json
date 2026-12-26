@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_narabe",
+  "commit_sha": "60744c3d63b235d4ddd12aa2a7b6e5e3621b9e51",
+  "level_id": "notakto_3x3_baseline_greedy_d1",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "ply": 1,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 0
+      },
+      "key": "p:0,0"
+    },
+    {
+      "ply": 2,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 1
+      },
+      "key": "p:1,1"
+    },
+    {
+      "ply": 3,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 1,
+        "col": 2
+      },
+      "key": "p:1,2"
+    },
+    {
+      "ply": 4,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 0,
+        "col": 1
+      },
+      "key": "p:0,1"
+    },
+    {
+      "ply": 5,
+      "player": "black",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 0
+      },
+      "key": "p:2,0"
+    },
+    {
+      "ply": 6,
+      "player": "white",
+      "move": {
+        "kind": "place",
+        "row": 2,
+        "col": 1
+      },
+      "key": "p:2,1"
+    }
+  ],
+  "final_score": 194,
+  "frames_or_moves": 6,
+  "metric_label": "win_speed_score (win: 200-plies, draw: 0, loss: plies-200)",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:b3c2894f6add6d658a187d27a40f936366e56d01ae9f7c0e92d7175dcae58aee",
+  "agent_id": "baseline_greedy_d1",
+  "verified_at": "2026-12-26T00:02:13.146Z",
+  "verified_double_run": true,
+  "solved": true,
+  "notes": "Notakto (3x3 Impartial Misere) | variant=notakto (3x3) | agent=baseline_greedy_d1 | opp=det_d2_eval | outcome=win | plies=6 | score=194 | nodes=21 | max_d=1 | double_run=true",
+  "extra": {
+    "upstream_repo": "johnmorrisdotca/narabe",
+    "upstream_url": "https://github.com/johnmorrisdotca/narabe",
+    "license": "MIT",
+    "scenario_id": "notakto_3x3",
+    "variant": "notakto",
+    "board_size": 3,
+    "family": "impartial_misere",
+    "title": "Notakto (3x3 Impartial Misere)",
+    "agent_color": "black",
+    "opponent": "det_d2_eval",
+    "outcome": "win",
+    "winner": "black",
+    "win_by": "trap",
+    "status": "won",
+    "solved": true,
+    "plies": 6,
+    "agent_moves": 3,
+    "search_nodes": 21,
+    "tt_hits": 0,
+    "max_depth_completed": 1,
+    "disc_counts": null,
+    "double_run_elapsed_ms": 3,
+    "actions_sha256": "sha256:d87ca7e94553c3dac65e8d29e684b5783a3a5d2a3193f1f31c49400ef685096c",
+    "state_sha256": "sha256:1e36815862485c29964fb698a67825e1bae317b568f11c49b4a4b6943a333349"
+  }
+}
