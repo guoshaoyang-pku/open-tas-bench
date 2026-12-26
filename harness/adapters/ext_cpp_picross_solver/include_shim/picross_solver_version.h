@@ -1,0 +1,3 @@
+#pragma once
+
+#define PICROSS_SOLVER_LIBRARY_VERSION_STRING "1.0.0-0fe617a69ef8"

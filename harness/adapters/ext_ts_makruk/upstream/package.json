@@ -1,0 +1,75 @@
+{
+    "name": "@kaisukez/makruk-js",
+    "version": "4.0.2",
+    "description": "Makruk (thai chess)",
+    "author": "kaisukez",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/kaisukez/makruk-js.git"
+    },
+    "bugs": {
+        "url": "https://github.com/kaisukez/makruk-js/issues"
+    },
+    "homepage": "https://github.com/kaisukez/makruk-js#readme",
+    "keywords": [
+        "makruk",
+        "makruk-thai",
+        "thai-chess",
+        "chess-variant"
+    ],
+    "files": [
+        "dist"
+    ],
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "require": "./dist/index.js",
+            "import": "./dist/index.mjs"
+        },
+        "./bitboard": {
+            "types": "./dist/bitboard.d.ts",
+            "require": "./dist/bitboard.js",
+            "import": "./dist/bitboard.mjs"
+        },
+        "./0x88": {
+            "types": "./dist/0x88.d.ts",
+            "require": "./dist/0x88.js",
+            "import": "./dist/0x88.mjs"
+        },
+        "./package.json": "./package.json"
+    },
+    "packageManager": "pnpm@9.0.0",
+    "engines": {
+        "node": ">=20"
+    },
+    "scripts": {
+        "build": "rm -rf dist && tsup src/index.ts src/bitboard.ts src/0x88.ts --format cjs,esm --dts --minify",
+        "test": "jest -c jest.config.js --coverage",
+        "benchmark": "npm run build && node benchmark/index.js",
+        "benchmark:fen": "npm run build && node benchmark/index.js fen",
+        "benchmark:moves": "npm run build && node benchmark/index.js moves",
+        "benchmark:ai": "npm run build && node benchmark/index.js ai",
+        "benchmark:parallel": "npm run build && node benchmark/index.js parallel",
+        "web:dev": "pnpm --filter makruk-web dev",
+        "web:build": "pnpm --filter makruk-web build",
+        "web:preview": "pnpm --filter makruk-web preview"
+    },
+    "devDependencies": {
+        "@babel/preset-env": "^7.29.2",
+        "@babel/preset-typescript": "^7.28.5",
+        "@types/jest": "^30.0.0",
+        "@types/node": "^25.6.0",
+        "jest": "^30.3.0",
+        "ts-jest": "^29.4.9",
+        "ts-node": "^10.9.2",
+        "tsup": "^8.5.1",
+        "typescript": "^6.0.2"
+    },
+    "dependencies": {
+        "immer": "^11.0.1"
+    }
+}
