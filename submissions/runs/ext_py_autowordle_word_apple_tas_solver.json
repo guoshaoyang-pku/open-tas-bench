@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_apple",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "BLAND",
+    "CHILL",
+    "AMPLE",
+    "APPLE"
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:ae2ff65b4a7eda533f2edb228b101092978a55d4133463c54479b5d288972fbd",
+  "actions_sha256": "sha256:eae559ca5d62c8e65f8b449b00e763e3582624f5ae2c6cad273a449f81ed400b",
+  "state_sha256": "sha256:23ca49b96ddce7ede8d3904c7cf786931ec015a6fa7eef4c6c999958262bcc94",
+  "agent_id": "tas_shannon_entropy_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=APPLE (common double letter), policy=tas_solver, solved=True, guesses=5/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "APPLE",
+    "difficulty_category": "common double letter",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "tas_solver",
+    "solved": true,
+    "guesses_used": 5,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_Y_Y_",
+      "_YY__",
+      "___G_",
+      "G_GGG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 122
+      },
+      {
+        "turn": 2,
+        "before": 122,
+        "after": 10
+      },
+      {
+        "turn": 3,
+        "before": 10,
+        "after": 2
+      },
+      {
+        "turn": 4,
+        "before": 2,
+        "after": 1
+      },
+      {
+        "turn": 5,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.209683,
+      4.724893,
+      2.921928,
+      1.0,
+      0.0
+    ],
+    "solve_ms_run1": 636.471,
+    "solve_ms_run2": 635.002,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "top_400_unique_freq"
+  }
+}

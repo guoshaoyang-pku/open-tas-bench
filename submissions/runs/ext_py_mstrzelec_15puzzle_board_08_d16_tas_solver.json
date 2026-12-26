@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mstrzelec_15puzzle",
+  "commit_sha": "48e4932930f828abc224f585b4b60db13046cab4",
+  "level_id": "board_08_d16_tas_solver",
+  "rng_seed": 208,
+  "tick_rate_hz": 0,
+  "final_score": 16,
+  "frames_or_moves": 16,
+  "metric_label": "moves_to_solve (unsolved=+1000)",
+  "higher_is_better": false,
+  "determinism_hash": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+  "agent_id": "tas_astar_manh",
+  "verified_at": "2026-12-26T02:54:24.839748Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "board_08_d16 (expert, scramble=16, init_manhattan=12) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    "L",
+    "U",
+    "R",
+    "R",
+    "D",
+    "D",
+    "R",
+    "D",
+    "L",
+    "U",
+    "R",
+    "U",
+    "L",
+    "D",
+    "D",
+    "R"
+  ],
+  "extra": {
+    "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+    "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+    "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+    "license": "MIT",
+    "board_id": "board_08_d16",
+    "difficulty": "expert",
+    "scramble_steps": 16,
+    "initial_manhattan": 12,
+    "initial_state": [
+      [
+        5,
+        1,
+        2,
+        4
+      ],
+      [
+        6,
+        0,
+        3,
+        12
+      ],
+      [
+        9,
+        10,
+        8,
+        11
+      ],
+      [
+        13,
+        14,
+        15,
+        7
+      ]
+    ],
+    "final_state": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11,
+        12
+      ],
+      [
+        13,
+        14,
+        15,
+        0
+      ]
+    ],
+    "solved": true,
+    "strategy": "astr",
+    "strategy_param": "manh",
+    "dfs_depth_limit": null,
+    "num_states_visited": 18183,
+    "num_states_processed": 9075,
+    "max_depth": 16,
+    "elapsed_ms_run1": 222.786,
+    "elapsed_ms_run2": 206.814,
+    "double_run_hash_run1": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+    "double_run_hash_run2": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+    "host": "VM-16-14-ubuntu"
+  }
+}

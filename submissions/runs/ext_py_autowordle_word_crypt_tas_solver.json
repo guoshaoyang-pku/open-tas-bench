@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_crypt",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "FOUNT",
+    "CRYPT"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:341524dd3fdb0aba44db6f901c3709a62db20863e4e686200adcdd5db434c6ed",
+  "actions_sha256": "sha256:79f3d7fe9afa5fcdbc8706b3b03d5d11e395d1cadf01e1d9726e990e231b9412",
+  "state_sha256": "sha256:34cb866764d891da279ebba7060cfe9adf467b44845ad82b59674d9bbc38a0a8",
+  "agent_id": "tas_shannon_entropy_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRYPT (no A/E/I/O/U (rare consonants + Y)), policy=tas_solver, solved=True, guesses=3/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "CRYPT",
+    "difficulty_category": "no A/E/I/O/U (rare consonants + Y)",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "tas_solver",
+    "solved": true,
+    "guesses_used": 3,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "Y_Y__",
+      "____G",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 32
+      },
+      {
+        "turn": 2,
+        "before": 32,
+        "after": 2
+      },
+      {
+        "turn": 3,
+        "before": 2,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.209683,
+      4.28891,
+      1.0
+    ],
+    "solve_ms_run1": 181.606,
+    "solve_ms_run2": 181.195,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "top_400_unique_freq"
+  }
+}

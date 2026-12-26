@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_eerie",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AARGH",
+    "BERET",
+    "EERIE"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:d44260c1a9fe443419a46d8ea037470c8e9f3d98cdfc747250c4213fe9af7ed2",
+  "actions_sha256": "sha256:2baedb3a9103917913cbeaeeb75fff0f2efdeb96d68197ee124b69ade59afb0a",
+  "state_sha256": "sha256:bf9c900d208d9f5bf2c76b5e24f1dc6c4c8338b828d2ec3563346fb22a239b29",
+  "agent_id": "baseline_first_consistent_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=EERIE (triple E (extreme repeat letter)), policy=baseline, solved=True, guesses=3/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "EERIE",
+    "difficulty_category": "triple E (extreme repeat letter)",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 3,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "__G__",
+      "_GGY_",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 231
+      },
+      {
+        "turn": 2,
+        "before": 231,
+        "after": 6
+      },
+      {
+        "turn": 3,
+        "before": 6,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solve_ms_run1": 12.043,
+    "solve_ms_run2": 11.994,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "first_consistent"
+  }
+}

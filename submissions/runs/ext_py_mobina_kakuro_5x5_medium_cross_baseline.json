@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mobina_kakuro",
+  "commit_sha": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+  "level_id": "5x5_medium_cross_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "final_score": 100885,
+  "frames_or_moves": 12,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:0b08b7a48b593da617f1281ef87e4979ca808bee9fdde9f527c219459647b06e",
+  "agent_id": "baseline_naive_backtracking",
+  "verified_at": "2026-12-26T02:54:07.448410Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "5x5_medium_cross (5x5, 8 clues, medium) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 2,
+      "val": 7
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 3,
+      "val": 9
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 1,
+      "val": 7
+    },
+    {
+      "i": 3,
+      "r": 2,
+      "c": 2,
+      "val": 8
+    },
+    {
+      "i": 4,
+      "r": 2,
+      "c": 3,
+      "val": 4
+    },
+    {
+      "i": 5,
+      "r": 2,
+      "c": 4,
+      "val": 9
+    },
+    {
+      "i": 6,
+      "r": 3,
+      "c": 1,
+      "val": 4
+    },
+    {
+      "i": 7,
+      "r": 3,
+      "c": 2,
+      "val": 2
+    },
+    {
+      "i": 8,
+      "r": 3,
+      "c": 3,
+      "val": 3
+    },
+    {
+      "i": 9,
+      "r": 3,
+      "c": 4,
+      "val": 1
+    },
+    {
+      "i": 10,
+      "r": 4,
+      "c": 2,
+      "val": 4
+    },
+    {
+      "i": 11,
+      "r": 4,
+      "c": 3,
+      "val": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "MobinaAfsharii/kakuro",
+    "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+    "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+    "license": "MIT",
+    "puzzle_id": "5x5_medium_cross",
+    "puzzle_source": "constructed",
+    "difficulty_tier": "medium",
+    "description": "5x5 cross/diamond layout (12 white cells)",
+    "rows": 5,
+    "cols": 5,
+    "neighbor_links": 24,
+    "policy": "baseline",
+    "method": "upstream_board_naive_backtracking_bounded",
+    "total_cells": 12,
+    "filled_cells": 12,
+    "total_clues": 8,
+    "satisfied_clues": 8,
+    "duplicate_runs": 0,
+    "sum_mismatch_runs": 0,
+    "solved": true,
+    "nodes_expanded": 35,
+    "backtracks": 23,
+    "termination_reason": "solved",
+    "actions_sha256": "sha256:c9c48c756db1587c96abebe7e9867856041e02393aa2c9ca4b60f95d808fb656",
+    "state_sha256": "sha256:e092d8fe663a470b1d080474eb129e4ec42634b68bd2daac157cb388b5d320ec",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_board": [
+      "#|#   #|#   #|21  #|17  #|#",
+      "#|#   16|11 7     9     #|10",
+      "28|#  7     8     4     9",
+      "10|#  4     2     3     1",
+      "#|#   5|#   4     1     #|#"
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 1.955,
+    "run1_elapsed_ms": 1.955,
+    "run2_elapsed_ms": 1.939,
+    "double_run_elapsed_ms": 3.894
+  }
+}

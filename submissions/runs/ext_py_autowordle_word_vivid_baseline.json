@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_vivid",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AARGH",
+    "BEBOP",
+    "CILLS",
+    "DIDDY",
+    "TIMID",
+    "VIVID"
+  ],
+  "final_score": 6,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:3f753602052df7468626692ddaea319d6c8b2fb8edbe6afea0194b542efd4564",
+  "actions_sha256": "sha256:30d35fa3d7d25689aab34704f64510ee23e875e1bf06081c04ea922a67334bf7",
+  "state_sha256": "sha256:4c4079b572230606b326de82ee974c2301108f9dd5531fd898e664991974dd48",
+  "agent_id": "baseline_first_consistent_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=VIVID (double-double consonants & vowels), policy=baseline, solved=True, guesses=6/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "VIVID",
+    "difficulty_category": "double-double consonants & vowels",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 6,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_____",
+      "_____",
+      "_G___",
+      "YG___",
+      "_G_GG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 1795
+      },
+      {
+        "turn": 2,
+        "before": 1795,
+        "after": 308
+      },
+      {
+        "turn": 3,
+        "before": 308,
+        "after": 27
+      },
+      {
+        "turn": 4,
+        "before": 27,
+        "after": 2
+      },
+      {
+        "turn": 5,
+        "before": 2,
+        "after": 1
+      },
+      {
+        "turn": 6,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solve_ms_run1": 42.514,
+    "solve_ms_run2": 42.516,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "first_consistent"
+  }
+}

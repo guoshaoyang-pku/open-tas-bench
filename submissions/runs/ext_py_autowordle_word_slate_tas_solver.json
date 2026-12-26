@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_slate",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "STALK",
+    "SLATE"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:09721fdaacd574f0324f0132b3b652c4b983bd98cc25154f647abe59d51ec51c",
+  "actions_sha256": "sha256:34bf7987ef9bdac1cede43e2cfd997a9cf31d91d366c30799c78ee1c95a0a5a3",
+  "state_sha256": "sha256:bf9b06ec9da17617734a53c8c8aa57d99a743510350d319b21b8f0fd9b80cd0f",
+  "agent_id": "tas_shannon_entropy_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=SLATE (common opener (high frequency)), policy=tas_solver, solved=True, guesses=3/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "SLATE",
+    "difficulty_category": "common opener (high frequency)",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "tas_solver",
+    "solved": true,
+    "guesses_used": 3,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "YY_YY",
+      "GYGY_",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 20
+      },
+      {
+        "turn": 2,
+        "before": 20,
+        "after": 1
+      },
+      {
+        "turn": 3,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.209683,
+      3.508695,
+      0.0
+    ],
+    "solve_ms_run1": 132.503,
+    "solve_ms_run2": 131.944,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "top_400_unique_freq"
+  }
+}

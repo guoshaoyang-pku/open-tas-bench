@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_vivid",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "DOILY",
+    "CUPID",
+    "VIVID"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:7318e9fdea88a128040a0ec8bcba78d797d23d9999d56d78d1c803561b619203",
+  "actions_sha256": "sha256:4a2c366efe9bca15ca96d5afc394aa425439d5592ba994af88d6ac7bbc234ebd",
+  "state_sha256": "sha256:96bb07402a3d87978405e855bef239ace65d7a9346bfb49ffd5ae6b9d988b7ee",
+  "agent_id": "tas_shannon_entropy_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=VIVID (double-double consonants & vowels), policy=tas_solver, solved=True, guesses=4/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "VIVID",
+    "difficulty_category": "double-double consonants & vowels",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "tas_solver",
+    "solved": true,
+    "guesses_used": 4,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_____",
+      "Y_Y__",
+      "___GG",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 415
+      },
+      {
+        "turn": 2,
+        "before": 415,
+        "after": 4
+      },
+      {
+        "turn": 3,
+        "before": 4,
+        "after": 1
+      },
+      {
+        "turn": 4,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.209683,
+      5.450243,
+      2.0,
+      0.0
+    ],
+    "solve_ms_run1": 1766.969,
+    "solve_ms_run2": 1764.145,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "top_400_unique_freq"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mobina_kakuro",
+  "commit_sha": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+  "level_id": "test3_upstream_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "final_score": 100434,
+  "frames_or_moves": 4,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:a406d0996b39435085bd8b96b85c5ae9bd270433bd6d9a66a338c37310e98ae5",
+  "agent_id": "baseline_naive_backtracking",
+  "verified_at": "2026-12-26T02:54:07.437767Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "test3_upstream (3x3, 4 clues, trivial) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 1,
+      "val": 8
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 2,
+      "val": 7
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 1,
+      "val": 3
+    },
+    {
+      "i": 3,
+      "r": 2,
+      "c": 2,
+      "val": 1
+    }
+  ],
+  "extra": {
+    "upstream_repo": "MobinaAfsharii/kakuro",
+    "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+    "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+    "license": "MIT",
+    "puzzle_id": "test3_upstream",
+    "puzzle_source": "upstream",
+    "difficulty_tier": "trivial",
+    "description": "Upstream Test.TEST3 (3x3, 4 white cells)",
+    "rows": 3,
+    "cols": 3,
+    "neighbor_links": 8,
+    "policy": "baseline",
+    "method": "upstream_board_naive_backtracking_bounded",
+    "total_cells": 4,
+    "filled_cells": 4,
+    "total_clues": 4,
+    "satisfied_clues": 4,
+    "duplicate_runs": 0,
+    "sum_mismatch_runs": 0,
+    "solved": true,
+    "nodes_expanded": 6,
+    "backtracks": 2,
+    "termination_reason": "solved",
+    "actions_sha256": "sha256:9b91052a697677848d6ae1e85c4103b1c71e522d0287775f30c3524ec39b4039",
+    "state_sha256": "sha256:d194c6ab6e758239c84acb331b42114498a0ef2eb00f7dc50142a90a38318d59",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_board": [
+      "#|#   #|11  #|8",
+      "15|#  8     7",
+      "4|#   3     1"
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 0.18,
+    "run1_elapsed_ms": 0.18,
+    "run2_elapsed_ms": 0.135,
+    "double_run_elapsed_ms": 0.315
+  }
+}

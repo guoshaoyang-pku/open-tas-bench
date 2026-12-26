@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T02:55:13+00:00",
-  "total_runs": 4937,
-  "total_envs": 634,
+  "generated_at": "2026-12-26T03:02:57+00:00",
+  "total_runs": 5001,
+  "total_envs": 638,
   "skipped_runs": 2,
   "entries": [
     {
@@ -179756,6 +179756,760 @@
       "action_count": 328
     },
     {
+      "run_file": "submissions/runs/ext_js_reversai_cow_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "cow",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -38,
+      "frames_or_moves": 55,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:da0fc688bbbbc373f853de4af2977e68e1fa3d1a37c6b5df00f2adcc5144c8d8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:17.848Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=cow (Cow Opening (5-ply)), agent=baseline, opp=opp_static_d1, outcome=loss, score=13-51 (diff -38), plies=55, nodes=425.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Cow Opening (5-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "d6",
+          "e3",
+          "f4"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 13,
+        "white_discs": 51,
+        "disc_diff": -38,
+        "plies": 55,
+        "total_plies": 60,
+        "final_board": "22222222/21112222/22222212/22222212/22222212/12222212/11212212/12222222",
+        "search_nodes": 425,
+        "elapsed_ms": 13.3,
+        "actions_sha256": "sha256:ec95fae08758fa7f2b1e1e9355a1f3ea7a95f83b654b70d6ff1509c383fb4529",
+        "state_sha256": "sha256:02c6258ada8f0857970e87c411337a2682c3c7c830939be5f78c0df100937cfd",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_cow_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "cow",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 50,
+      "frames_or_moves": 55,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a317183bdcdb4d253af948b79fa5c9eab32fa967e258c5ac118af834fafa6ab0",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:18.948Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=cow (Cow Opening (5-ply)), agent=tas_solver, opp=opp_static_d1, outcome=win, score=57-7 (diff +50), plies=55, nodes=18083.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Cow Opening (5-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "d6",
+          "e3",
+          "f4"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 57,
+        "white_discs": 7,
+        "disc_diff": 50,
+        "plies": 55,
+        "total_plies": 60,
+        "final_board": "11111111/11221221/11211111/11111121/11111111/11112111/11111111/11111111",
+        "search_nodes": 18083,
+        "elapsed_ms": 565.2,
+        "actions_sha256": "sha256:edc46a45b06d1ce31744bcd640d8f60d0ff7e80d465a2df9db3eee384bd9cd57",
+        "state_sha256": "sha256:d5e09fd7e89a0ee8f3294b5df2460baab23901cb6124cba492fb2068afc8b930",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_diagonal_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "diagonal",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 0,
+      "frames_or_moves": 55,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:27c7e3334fbe13c4c1cb0d902ff7c6ce9ca0dbbd9003eadbc1c9cfd5740ec350",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:18.965Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=diagonal (Diagonal Opening (5-ply)), agent=baseline, opp=opp_static_d1, outcome=draw, score=32-32 (diff +0), plies=55, nodes=338.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Diagonal Opening (5-ply)",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "c5",
+          "d6"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "draw",
+        "solved": false,
+        "black_discs": 32,
+        "white_discs": 32,
+        "disc_diff": 0,
+        "plies": 55,
+        "total_plies": 60,
+        "final_board": "11111122/11111122/11111222/11112122/11221122/11121122/22222222/22222221",
+        "search_nodes": 338,
+        "elapsed_ms": 8.84,
+        "actions_sha256": "sha256:1b0344b34343cc20d2e7f354cf274746096acefafe38284c3f924db826a7e76b",
+        "state_sha256": "sha256:aed48131dbca107b81f56c30fe723961fd9daef70bc0a78f7be3416e1aaa6b40",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_diagonal_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "diagonal",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 24,
+      "frames_or_moves": 55,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:59f800d11ad6b52d353eb8a21743b15c7e644e756eaaee9a91ee484574974095",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:19.956Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=diagonal (Diagonal Opening (5-ply)), agent=tas_solver, opp=opp_static_d1, outcome=win, score=44-20 (diff +24), plies=55, nodes=15809.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Diagonal Opening (5-ply)",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "c5",
+          "d6"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 44,
+        "white_discs": 20,
+        "disc_diff": 24,
+        "plies": 55,
+        "total_plies": 60,
+        "final_board": "22111111/12111211/11221111/11122211/11111211/11212121/11222221/11111221",
+        "search_nodes": 15809,
+        "elapsed_ms": 518.92,
+        "actions_sha256": "sha256:e80bb7474c40c8f31f7a3625f30c6c5368a506c69356f3638fb61cb9f4d42932",
+        "state_sha256": "sha256:4bae82cbb799cb9ef69862da9349cb8061367534265888af834d4da39b230f06",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_heath_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "heath",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -38,
+      "frames_or_moves": 54,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:da7124306fec9408fff06d83877e816d4b4b9d0d97fac30b35a378b45cbc594b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:21.372Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=heath (Heath Opening), agent=baseline, opp=opp_static_d1, outcome=loss, score=13-51 (diff -38), plies=54, nodes=455.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Heath Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "e3",
+          "f4",
+          "f5"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 13,
+        "white_discs": 51,
+        "disc_diff": -38,
+        "plies": 54,
+        "total_plies": 60,
+        "final_board": "22222222/22221222/21212212/21122212/21222212/21222122/22221212/22222222",
+        "search_nodes": 455,
+        "elapsed_ms": 14.87,
+        "actions_sha256": "sha256:968954f94862b42fcd3087bd370ac294baeedf4d54b569f1a0c25051866e098d",
+        "state_sha256": "sha256:c8ecbd6cc71ca11abdf9c1c29f58e5ed846c63e35751165935f52d2cfdaea21c",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_heath_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "heath",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -12,
+      "frames_or_moves": 54,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:d9524c2b322bd4c957dc7600d5300577c155f89cc48b57708b0b2fb48b7d06b8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.762Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=heath (Heath Opening), agent=tas_solver, opp=opp_static_d1, outcome=loss, score=26-38 (diff -12), plies=54, nodes=41042.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Heath Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "e3",
+          "f4",
+          "f5"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 26,
+        "white_discs": 38,
+        "disc_diff": -12,
+        "plies": 54,
+        "total_plies": 60,
+        "final_board": "12222222/12222222/12112122/12221222/12212122/12211212/11122122/11111112",
+        "search_nodes": 41042,
+        "elapsed_ms": 1706,
+        "actions_sha256": "sha256:69466f13aeb0b63bdfafffe7dc9d0e6ed42025cb3ed67d99d4aaaecdb4557c97",
+        "state_sha256": "sha256:c12fcc15df655f87065ececab0c403e319ba0202691a6dbeb95d9c0feb06d859",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_parallel_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "parallel",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -30,
+      "frames_or_moves": 57,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:8b42206bf13fdf293617c42c8cf26260d536376353e53da4fa9e01156f300996",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:19.984Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=parallel (Parallel Opening (3-ply)), agent=baseline, opp=opp_static_d1, outcome=loss, score=17-47 (diff -30), plies=57, nodes=453.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Parallel Opening (3-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "f6"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 17,
+        "white_discs": 47,
+        "disc_diff": -30,
+        "plies": 57,
+        "total_plies": 60,
+        "final_board": "22222222/11121112/22212212/22122112/22122212/22222222/22111122/22222222",
+        "search_nodes": 453,
+        "elapsed_ms": 13.89,
+        "actions_sha256": "sha256:40a2c626ae4e0883d12749a4f9308ebd7d537e5965be764f67b5be3875d9332f",
+        "state_sha256": "sha256:c04f96af2a5bc23174b312e4b03b8e90a9f8314c20b2fd934a0848df47191d8a",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_parallel_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "parallel",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 40,
+      "frames_or_moves": 57,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:9467dcf53524d13093dca413ad9dc95c034b326d459c2b89f986acff2709ad64",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:21.344Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=parallel (Parallel Opening (3-ply)), agent=tas_solver, opp=opp_static_d1, outcome=win, score=52-12 (diff +40), plies=57, nodes=19601.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Parallel Opening (3-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "f6"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 52,
+        "white_discs": 12,
+        "disc_diff": 40,
+        "plies": 57,
+        "total_plies": 60,
+        "final_board": "11111111/11211111/12121111/12221111/12121211/11111111/12221111/11111111",
+        "search_nodes": 19601,
+        "elapsed_ms": 695.59,
+        "actions_sha256": "sha256:dfe1a458b93b06d9cddf29066997220540498cb68c10a1a00d55089ba6ebb9db",
+        "state_sha256": "sha256:f1c806b3b91f8177fee6580bdf6b44dd386af94c6bb45bd09923ee2bef31bdf6",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_perpendicular_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "perpendicular",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -30,
+      "frames_or_moves": 57,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:be5f86789857a873b27fc398e961f30140ffc45c75ad3254b77e136940aa5da4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.785Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=perpendicular (Perpendicular Opening (3-ply)), agent=baseline, opp=opp_static_d1, outcome=loss, score=17-47 (diff -30), plies=57, nodes=399.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Perpendicular Opening (3-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "e6"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 17,
+        "white_discs": 47,
+        "disc_diff": -30,
+        "plies": 57,
+        "total_plies": 60,
+        "final_board": "22222222/21112222/22221212/22212212/22122212/21222212/21111112/22222222",
+        "search_nodes": 399,
+        "elapsed_ms": 12.49,
+        "actions_sha256": "sha256:fa9aa5108ca8b3b21d448b79c0d1a52a83e6028bf4219ec7b8ab6a83cd0ebc10",
+        "state_sha256": "sha256:5cb6e17f327ee76ec36939c0b9ffa8ee4a242a432a8236f815d3abe148689e29",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_perpendicular_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "perpendicular",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 24,
+      "frames_or_moves": 57,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:81a1413687743c586eff0467be5dac4f0f1a73dc5c67121b50ae08bea2acc9f6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:26.270Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=perpendicular (Perpendicular Opening (3-ply)), agent=tas_solver, opp=opp_static_d1, outcome=win, score=44-20 (diff +24), plies=57, nodes=21062.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Perpendicular Opening (3-ply)",
+        "opening_prefix": [
+          "d3",
+          "c5",
+          "e6"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 44,
+        "white_discs": 20,
+        "disc_diff": 24,
+        "plies": 57,
+        "total_plies": 60,
+        "final_board": "12222222/11222212/11111112/11111122/11111122/11111121/11221111/11111111",
+        "search_nodes": 21062,
+        "elapsed_ms": 752.12,
+        "actions_sha256": "sha256:1255801b5b9ac17b61dfa87ab02026d6a484117df6fd6a1f2d18162cc0721abf",
+        "state_sha256": "sha256:8c478b93b2b5f9fa41d6282e646e607a15b9be3518faf5b4698e3772fa82b08a",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_rose_tamenori_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "rose_tamenori",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -42,
+      "frames_or_moves": 54,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:df124f0c4ea99af2760d6393deb5aaa1b01a3ac13b3a44cc341a896b8b07f1df",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:16.720Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=rose_tamenori (Rose-v-Tamenori Opening), agent=baseline, opp=opp_static_d1, outcome=loss, score=11-53 (diff -42), plies=54, nodes=437.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Rose-v-Tamenori Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "e3",
+          "f4",
+          "c5"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 11,
+        "white_discs": 53,
+        "disc_diff": -42,
+        "plies": 54,
+        "total_plies": 60,
+        "final_board": "22222221/22222211/22222211/22221221/22221221/22222221/22222222/22222212",
+        "search_nodes": 437,
+        "elapsed_ms": 12.7,
+        "actions_sha256": "sha256:b1a378cef75395c1d9674849d06d5566b12929e06ca100cba3ca2983314daf94",
+        "state_sha256": "sha256:09fd4cb8c3c6ada016db4a65bdc8d452b98d09e418c9753a0a92530543ea719f",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_rose_tamenori_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "rose_tamenori",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 51,
+      "frames_or_moves": 41,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:4bfa99f575c321cd497f734a6e0f861d0c36d109db473ee22e720be5fcfcc528",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:17.823Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=rose_tamenori (Rose-v-Tamenori Opening), agent=tas_solver, opp=opp_static_d1, outcome=win, score=51-0 (diff +51), plies=41, nodes=17559.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Rose-v-Tamenori Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "e3",
+          "f4",
+          "c5"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 51,
+        "white_discs": 0,
+        "disc_diff": 51,
+        "plies": 41,
+        "total_plies": 47,
+        "final_board": "00000000/11001100/11111101/11111111/11111111/11111111/11111111/11111111",
+        "search_nodes": 17559,
+        "elapsed_ms": 570.08,
+        "actions_sha256": "sha256:2af427f29238c2fab5f4e547e998d645c59eaac6548bbf956b529fc698de79f0",
+        "state_sha256": "sha256:695ab3f7a87a23729afc6d42c56800a6b086a80257fba103a6c833eb89ea658f",
+        "replay_verified": true
+      },
+      "action_count": 47
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_std_start_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "std_start",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -38,
+      "frames_or_moves": 60,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:651dbb668d2fe29567eb7e0042759f4fa3a850fc48ddf67c8811ce4f4e6d4d56",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:14.153Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=std_start (Standard Start (4 discs)), agent=baseline, opp=opp_static_d1, outcome=loss, score=13-51 (diff -38), plies=60, nodes=347.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Standard Start (4 discs)",
+        "opening_prefix": [],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 13,
+        "white_discs": 51,
+        "disc_diff": -38,
+        "plies": 60,
+        "total_plies": 60,
+        "final_board": "22222222/22122122/22111111/22122221/22222211/22222221/22222222/22222222",
+        "search_nodes": 347,
+        "elapsed_ms": 22.38,
+        "actions_sha256": "sha256:814a54af3ccdeadcd31a9029ceeedca5f257fdbd86dd6e767e81bd26919aaf6a",
+        "state_sha256": "sha256:1dadb9f89083ca8c7d31c963394c36ddb0dc62fc636e0899a2f93153a87ec9d0",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_std_start_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "std_start",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 44,
+      "frames_or_moves": 60,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:1472dd5bb171e616658cc42e5a1368a680e302197196728fac6a25c5e749e8ae",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:15.532Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=std_start (Standard Start (4 discs)), agent=tas_solver, opp=opp_static_d1, outcome=win, score=54-10 (diff +44), plies=60, nodes=21704.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Standard Start (4 discs)",
+        "opening_prefix": [],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 54,
+        "white_discs": 10,
+        "disc_diff": 44,
+        "plies": 60,
+        "total_plies": 60,
+        "final_board": "11111111/11122211/12111111/12111111/11111111/12211111/12212111/11111111",
+        "search_nodes": 21704,
+        "elapsed_ms": 715.87,
+        "actions_sha256": "sha256:1419bf49170a9c6dde3dd8b5b90e03f9f24cf60e6a612747cbdfe8c6bb5c6d09",
+        "state_sha256": "sha256:9ff5901dadb184143319abe6160d51535c6648618d95a6da8f90073354783fc2",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_tiger_baseline.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "tiger",
+      "agent_id": "baseline",
+      "agent_tier": "baseline",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": -42,
+      "frames_or_moves": 54,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:abe0205aab0dedfb74e2726d6e9125e27329fe1182501883352c43ca27afa7f7",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:15.550Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=tiger (Tiger Opening), agent=baseline, opp=opp_static_d1, outcome=loss, score=11-53 (diff -42), plies=54, nodes=336.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Tiger Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "c5",
+          "b4",
+          "d2"
+        ],
+        "agent_tier": "baseline",
+        "search_depth": 1,
+        "opponent": "opp_static_d1",
+        "outcome": "loss",
+        "solved": false,
+        "black_discs": 11,
+        "white_discs": 53,
+        "disc_diff": -42,
+        "plies": 54,
+        "total_plies": 60,
+        "final_board": "22222222/22222222/22222212/21112122/21221212/21112222/22222222/22222222",
+        "search_nodes": 336,
+        "elapsed_ms": 9.43,
+        "actions_sha256": "sha256:9e39af39271a7f1535759ddf15c8717fa1681634a99023e79c505fbcf4ab27d0",
+        "state_sha256": "sha256:6fe49bd574488630ad02b9efbd32d06ef9ba9a4c190c15c0794e0cd55571af15",
+        "replay_verified": true
+      },
+      "action_count": 60
+    },
+    {
+      "run_file": "submissions/runs/ext_js_reversai_tiger_tas_solver.json",
+      "game_id": "ext_js_reversai",
+      "level_id": "tiger",
+      "agent_id": "tas_solver",
+      "agent_tier": "solver",
+      "rng_seed": 20260681,
+      "tick_rate_hz": 0,
+      "final_score": 59,
+      "frames_or_moves": 53,
+      "metric_label": "Final Black disc differential (black - white)",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:749a4f4407d67f6848b9bb75e8b915b252dd2fa64fa8af638de28684b6949a18",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:16.695Z",
+      "notes": "Upstream https://github.com/Luunynliny/ReversAi (MIT, commit 92c73750a82f). scenario=tiger (Tiger Opening), agent=tas_solver, opp=opp_static_d1, outcome=win, score=61-2 (diff +59), plies=53, nodes=18841.",
+      "extra": {
+        "upstream_repo": "Luunynliny/ReversAi",
+        "upstream_url": "https://github.com/Luunynliny/ReversAi",
+        "license": "MIT",
+        "category": "opening",
+        "scenario_name": "Tiger Opening",
+        "opening_prefix": [
+          "d3",
+          "c3",
+          "c4",
+          "c5",
+          "b4",
+          "d2"
+        ],
+        "agent_tier": "tas",
+        "search_depth": 4,
+        "opponent": "opp_static_d1",
+        "outcome": "win",
+        "solved": true,
+        "black_discs": 61,
+        "white_discs": 2,
+        "disc_diff": 59,
+        "plies": 53,
+        "total_plies": 59,
+        "final_board": "11111111/11111111/11111111/11212111/11111111/11111110/11111111/11111111",
+        "search_nodes": 18841,
+        "elapsed_ms": 582.29,
+        "actions_sha256": "sha256:92524ca5621fcffcc6f39813225e18cae36535629369e254de30c071e303b344",
+        "state_sha256": "sha256:c2aa643e181daf60fe5fd778822bd0d1086089305d86cfba1b327c40c8293cfe",
+        "replay_verified": true
+      },
+      "action_count": 59
+    },
+    {
       "run_file": "submissions/runs/ext_js_reverse_minesweeper_preset_arrow_baseline.json",
       "game_id": "ext_js_reverse_minesweeper",
       "level_id": "preset_arrow_baseline",
@@ -227342,6 +228096,1214 @@
       }
     },
     {
+      "run_file": "submissions/runs/ext_py_autowordle_word_apple_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_apple",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 7,
+      "frames_or_moves": 6,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:aa14f15b54558a517a19058d9025fed74b79d215c286f354edba49e89b278632",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=APPLE (common double letter), policy=baseline, solved=False, guesses=6/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "APPLE",
+        "difficulty_category": "common double letter",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": false,
+        "guesses_used": 6,
+        "miss_penalty_applied": true,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "G____",
+          "G__Y_",
+          "G___G",
+          "G__GG",
+          "G__GG",
+          "G_GGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 133
+          },
+          {
+            "turn": 2,
+            "before": 133,
+            "after": 26
+          },
+          {
+            "turn": 3,
+            "before": 26,
+            "after": 17
+          },
+          {
+            "turn": 4,
+            "before": 17,
+            "after": 6
+          },
+          {
+            "turn": 5,
+            "before": 6,
+            "after": 4
+          },
+          {
+            "turn": 6,
+            "before": 4,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 13.266,
+        "solve_ms_run2": 13.361,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_apple_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_apple",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 5,
+      "frames_or_moves": 5,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:ae2ff65b4a7eda533f2edb228b101092978a55d4133463c54479b5d288972fbd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=APPLE (common double letter), policy=tas_solver, solved=True, guesses=5/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "APPLE",
+        "difficulty_category": "common double letter",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 5,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_Y_Y_",
+          "_YY__",
+          "___G_",
+          "G_GGG",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 122
+          },
+          {
+            "turn": 2,
+            "before": 122,
+            "after": 10
+          },
+          {
+            "turn": 3,
+            "before": 10,
+            "after": 2
+          },
+          {
+            "turn": 4,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "turn": 5,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          4.724893,
+          2.921928,
+          1.0,
+          0.0
+        ],
+        "solve_ms_run1": 636.471,
+        "solve_ms_run2": 635.002,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 5
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_audio_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_audio",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 5,
+      "frames_or_moves": 5,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:a0beb3d39f142a6fb6e255693daf4fe68103954627240b8730c884600dc33b05",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=AUDIO (vowel-heavy), policy=baseline, solved=True, guesses=5/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "AUDIO",
+        "difficulty_category": "vowel-heavy",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 5,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "G____",
+          "G____",
+          "G_YY_",
+          "GY_G_",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 133
+          },
+          {
+            "turn": 2,
+            "before": 133,
+            "after": 45
+          },
+          {
+            "turn": 3,
+            "before": 45,
+            "after": 5
+          },
+          {
+            "turn": 4,
+            "before": 5,
+            "after": 2
+          },
+          {
+            "turn": 5,
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 13.406,
+        "solve_ms_run2": 13.331,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 5
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_audio_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_audio",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 4,
+      "frames_or_moves": 4,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:f0a80ae2e1fe0eac7b2f56e6e214f6688addedd70a66226e9392cbc553a6d22b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=AUDIO (vowel-heavy), policy=tas_solver, solved=True, guesses=4/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "AUDIO",
+        "difficulty_category": "vowel-heavy",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 4,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_Y___",
+          "__Y__",
+          "_YGGY",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 191
+          },
+          {
+            "turn": 2,
+            "before": 191,
+            "after": 12
+          },
+          {
+            "turn": 3,
+            "before": 12,
+            "after": 1
+          },
+          {
+            "turn": 4,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          5.011,
+          3.584963,
+          0.0
+        ],
+        "solve_ms_run1": 942.245,
+        "solve_ms_run2": 950.896,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_crane_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_crane",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 3,
+      "frames_or_moves": 3,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:5b58aaeffe9eba454932fd94f025df68bb2bccb4193b119896da946d6cb0f213",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRANE (common consonants + vowels (standard)), policy=baseline, solved=True, guesses=3/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "CRANE",
+        "difficulty_category": "common consonants + vowels (standard)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 3,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "Y_Y__",
+          "_YGY_",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 231
+          },
+          {
+            "turn": 2,
+            "before": 231,
+            "after": 10
+          },
+          {
+            "turn": 3,
+            "before": 10,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 42.303,
+        "solve_ms_run2": 37.07,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 3
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_crane_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_crane",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 4,
+      "frames_or_moves": 4,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:37f90fe6b2a5aae318e408a2b9e0f2606fc3b28b63335fe5e1c1351f606bf595",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRANE (common consonants + vowels (standard)), policy=tas_solver, solved=True, guesses=4/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "CRANE",
+        "difficulty_category": "common consonants + vowels (standard)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 4,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_YYY_",
+          "_YYY_",
+          "_YY__",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 65
+          },
+          {
+            "turn": 2,
+            "before": 65,
+            "after": 5
+          },
+          {
+            "turn": 3,
+            "before": 5,
+            "after": 1
+          },
+          {
+            "turn": 4,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          4.092492,
+          1.921928,
+          0.0
+        ],
+        "solve_ms_run1": 384.1,
+        "solve_ms_run2": 381.061,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_crypt_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_crypt",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 6,
+      "frames_or_moves": 6,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:ffb3740721a0a977882670beaa93da436a7e21ebde3705d94036580fb975529a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRYPT (no A/E/I/O/U (rare consonants + Y)), policy=baseline, solved=True, guesses=6/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "CRYPT",
+        "difficulty_category": "no A/E/I/O/U (rare consonants + Y)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 6,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "__Y__",
+          "___Y_",
+          "G___Y",
+          "GG___",
+          "GG__G",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 652
+          },
+          {
+            "turn": 2,
+            "before": 652,
+            "after": 91
+          },
+          {
+            "turn": 3,
+            "before": 91,
+            "after": 6
+          },
+          {
+            "turn": 4,
+            "before": 6,
+            "after": 3
+          },
+          {
+            "turn": 5,
+            "before": 3,
+            "after": 1
+          },
+          {
+            "turn": 6,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 29.902,
+        "solve_ms_run2": 30.099,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_crypt_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_crypt",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 3,
+      "frames_or_moves": 3,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:341524dd3fdb0aba44db6f901c3709a62db20863e4e686200adcdd5db434c6ed",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRYPT (no A/E/I/O/U (rare consonants + Y)), policy=tas_solver, solved=True, guesses=3/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "CRYPT",
+        "difficulty_category": "no A/E/I/O/U (rare consonants + Y)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 3,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "Y_Y__",
+          "____G",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 32
+          },
+          {
+            "turn": 2,
+            "before": 32,
+            "after": 2
+          },
+          {
+            "turn": 3,
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          4.28891,
+          1.0
+        ],
+        "solve_ms_run1": 181.606,
+        "solve_ms_run2": 181.195,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 3
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_eerie_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_eerie",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 3,
+      "frames_or_moves": 3,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:d44260c1a9fe443419a46d8ea037470c8e9f3d98cdfc747250c4213fe9af7ed2",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=EERIE (triple E (extreme repeat letter)), policy=baseline, solved=True, guesses=3/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "EERIE",
+        "difficulty_category": "triple E (extreme repeat letter)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 3,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "__G__",
+          "_GGY_",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 231
+          },
+          {
+            "turn": 2,
+            "before": 231,
+            "after": 6
+          },
+          {
+            "turn": 3,
+            "before": 6,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 12.043,
+        "solve_ms_run2": 11.994,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 3
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_eerie_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_eerie",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 4,
+      "frames_or_moves": 4,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:e0f5e533b4afe68fd9d3936feeeda8320bdc52dae87e2c8f302de66aa8632684",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=EERIE (triple E (extreme repeat letter)), policy=tas_solver, solved=True, guesses=4/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "EERIE",
+        "difficulty_category": "triple E (extreme repeat letter)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 4,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "__GY_",
+          "_G___",
+          "_GG_G",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 39
+          },
+          {
+            "turn": 2,
+            "before": 39,
+            "after": 5
+          },
+          {
+            "turn": 3,
+            "before": 5,
+            "after": 1
+          },
+          {
+            "turn": 4,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          3.593757,
+          2.321928,
+          0.0
+        ],
+        "solve_ms_run1": 248.539,
+        "solve_ms_run2": 249.992,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_jazzy_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_jazzy",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 7,
+      "frames_or_moves": 6,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:00b7f0a79efcd45af28a318f92b3ebddc7d54d463be5c846e16d8e8475124e8a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=JAZZY (rare letters + double Z), policy=baseline, solved=False, guesses=6/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "JAZZY",
+        "difficulty_category": "rare letters + double Z",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": false,
+        "guesses_used": 6,
+        "miss_penalty_applied": true,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_G___",
+          "_G___",
+          "_G___",
+          "_G__G",
+          "_G__G",
+          "GG__G"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 445
+          },
+          {
+            "turn": 2,
+            "before": 445,
+            "after": 135
+          },
+          {
+            "turn": 3,
+            "before": 135,
+            "after": 43
+          },
+          {
+            "turn": 4,
+            "before": 43,
+            "after": 16
+          },
+          {
+            "turn": 5,
+            "before": 16,
+            "after": 10
+          },
+          {
+            "turn": 6,
+            "before": 10,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 19.415,
+        "solve_ms_run2": 19.375,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_jazzy_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_jazzy",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 5,
+      "frames_or_moves": 5,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:06b153037aa8964f5f1719ed5bc9f6d4733a67a97b6f293d6e9abaae41d1b57c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=JAZZY (rare letters + double Z), policy=tas_solver, solved=True, guesses=5/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "JAZZY",
+        "difficulty_category": "rare letters + double Z",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 5,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_G___",
+          "_Y___",
+          "_____",
+          "__Y__",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 141
+          },
+          {
+            "turn": 2,
+            "before": 141,
+            "after": 19
+          },
+          {
+            "turn": 3,
+            "before": 19,
+            "after": 6
+          },
+          {
+            "turn": 4,
+            "before": 6,
+            "after": 1
+          },
+          {
+            "turn": 5,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          4.521491,
+          3.181366,
+          2.584963,
+          0.0
+        ],
+        "solve_ms_run1": 769.418,
+        "solve_ms_run2": 785.509,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 5
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_slate_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_slate",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 5,
+      "frames_or_moves": 5,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:f29c5138390c24916cb466602094bd6ac88c682f852c916504d8b322679a9591",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=SLATE (common opener (high frequency)), policy=baseline, solved=True, guesses=5/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "SLATE",
+        "difficulty_category": "common opener (high frequency)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 5,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "Y____",
+          "_YG_Y",
+          "G_GYG",
+          "GGG_G",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 462
+          },
+          {
+            "turn": 2,
+            "before": 462,
+            "after": 15
+          },
+          {
+            "turn": 3,
+            "before": 15,
+            "after": 3
+          },
+          {
+            "turn": 4,
+            "before": 3,
+            "after": 2
+          },
+          {
+            "turn": 5,
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 39.32,
+        "solve_ms_run2": 39.341,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 5
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_slate_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_slate",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 3,
+      "frames_or_moves": 3,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:09721fdaacd574f0324f0132b3b652c4b983bd98cc25154f647abe59d51ec51c",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=SLATE (common opener (high frequency)), policy=tas_solver, solved=True, guesses=3/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "SLATE",
+        "difficulty_category": "common opener (high frequency)",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 3,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "YY_YY",
+          "GYGY_",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 20
+          },
+          {
+            "turn": 2,
+            "before": 20,
+            "after": 1
+          },
+          {
+            "turn": 3,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          3.508695,
+          0.0
+        ],
+        "solve_ms_run1": 132.503,
+        "solve_ms_run2": 131.944,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 3
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_vivid_baseline.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_vivid",
+      "agent_id": "baseline_first_consistent_py3",
+      "agent_tier": "baseline",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 6,
+      "frames_or_moves": 6,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:3f753602052df7468626692ddaea319d6c8b2fb8edbe6afea0194b542efd4564",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=VIVID (double-double consonants & vowels), policy=baseline, solved=True, guesses=6/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "VIVID",
+        "difficulty_category": "double-double consonants & vowels",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "baseline",
+        "solved": true,
+        "guesses_used": 6,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_____",
+          "_____",
+          "_G___",
+          "YG___",
+          "_G_GG",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 1795
+          },
+          {
+            "turn": 2,
+            "before": 1795,
+            "after": 308
+          },
+          {
+            "turn": 3,
+            "before": 308,
+            "after": 27
+          },
+          {
+            "turn": 4,
+            "before": 27,
+            "after": 2
+          },
+          {
+            "turn": 5,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "turn": 6,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solve_ms_run1": 42.514,
+        "solve_ms_run2": 42.516,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "first_consistent"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_autowordle_word_vivid_tas_solver.json",
+      "game_id": "ext_py_autowordle",
+      "level_id": "word_vivid",
+      "agent_id": "tas_shannon_entropy_py3",
+      "agent_tier": "solver",
+      "rng_seed": 0,
+      "tick_rate_hz": 1,
+      "final_score": 4,
+      "frames_or_moves": 4,
+      "metric_label": "guesses_to_solve",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:7318e9fdea88a128040a0ec8bcba78d797d23d9999d56d78d1c803561b619203",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:53:25Z",
+      "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=VIVID (double-double consonants & vowels), policy=tas_solver, solved=True, guesses=4/6.",
+      "extra": {
+        "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+        "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+        "target_word": "VIVID",
+        "difficulty_category": "double-double consonants & vowels",
+        "dict_size": 5758,
+        "max_guesses": 6,
+        "policy": "tas_solver",
+        "solved": true,
+        "guesses_used": 4,
+        "miss_penalty_applied": false,
+        "final_candidates_remaining": 1,
+        "responses": [
+          "_____",
+          "Y_Y__",
+          "___GG",
+          "GGGGG"
+        ],
+        "candidates_trace": [
+          {
+            "turn": 1,
+            "before": 5758,
+            "after": 415
+          },
+          {
+            "turn": 2,
+            "before": 415,
+            "after": 4
+          },
+          {
+            "turn": 3,
+            "before": 4,
+            "after": 1
+          },
+          {
+            "turn": 4,
+            "before": 1,
+            "after": 1
+          }
+        ],
+        "entropy_bits_trace": [
+          6.209683,
+          5.450243,
+          2.0,
+          0.0
+        ],
+        "solve_ms_run1": 1766.969,
+        "solve_ms_run2": 1764.145,
+        "double_run_hash_match": true,
+        "double_run_actions_match": true,
+        "double_run_state_match": true,
+        "action_encoding": "5-letter uppercase Wordle guesses",
+        "opener_strategy": "top_400_unique_freq"
+      },
+      "action_count": 4
+    },
+    {
       "run_file": "submissions/runs/ext_py_bao_endgame_deficit_705_baseline.json",
       "game_id": "ext_py_bao",
       "level_id": "endgame_deficit_705_baseline",
@@ -255673,6 +257635,2448 @@
         }
       },
       "action_count": 120
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_4x4_easy_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "4x4_easy_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100662,
+      "frames_or_moves": 9,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ea89b177dcda6a8056fe5fa307a384d38f37b42b9922810a2fbe94daa19d6eef",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.439644Z",
+      "notes": "4x4_easy (4x4, 6 clues, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "4x4_easy",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "easy",
+        "description": "4x4 full 3x3 playable block (9 white cells)",
+        "rows": 4,
+        "cols": 4,
+        "neighbor_links": 18,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 9,
+        "filled_cells": 9,
+        "total_clues": 6,
+        "satisfied_clues": 6,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 28,
+        "backtracks": 19,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:46fd240d37427568a1c261290268df606fd9abbe342327800ffe124367b43e97",
+        "state_sha256": "sha256:10a090eb1e826df8c01a9bfb7137164a9410d69c808f22ab9931e12f4aa62ff0",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|7   #|10  #|8",
+          "6|#   1     2     3",
+          "10|#  4     5     1",
+          "9|#   2     3     4"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.46,
+        "run1_elapsed_ms": 0.46,
+        "run2_elapsed_ms": 0.398,
+        "double_run_elapsed_ms": 0.858
+      },
+      "action_count": 9
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_4x4_easy_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "4x4_easy_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100688,
+      "frames_or_moves": 9,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:17bd0bf1ca2ddc76ae67b79980da593b9a69dbab69b60c13255dd9c1d072b220",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.441147Z",
+      "notes": "4x4_easy (4x4, 6 clues, easy) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "4x4_easy",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "easy",
+        "description": "4x4 full 3x3 playable block (9 white cells)",
+        "rows": 4,
+        "cols": 4,
+        "neighbor_links": 18,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 9,
+        "filled_cells": 9,
+        "total_clues": 6,
+        "satisfied_clues": 6,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 2,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:46fd240d37427568a1c261290268df606fd9abbe342327800ffe124367b43e97",
+        "state_sha256": "sha256:3d81e5dfbe5143bb536480ea4886d24409db5afa7583caabc9fafd6f3f6706db",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|7   #|10  #|8",
+          "6|#   1     2     3",
+          "10|#  4     5     1",
+          "9|#   2     3     4"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.715,
+        "run1_elapsed_ms": 0.715,
+        "run2_elapsed_ms": 0.497,
+        "double_run_elapsed_ms": 1.212
+      },
+      "action_count": 9
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_5x5_easy_diag_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "5x5_easy_diag_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100884,
+      "frames_or_moves": 10,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0b4b8e1e91025b90ed900c8ef028771b0e25fabea594a80a654658c14b7e828e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.442326Z",
+      "notes": "5x5_easy_diag (5x5, 8 clues, easy) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "5x5_easy_diag",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "easy",
+        "description": "5x5 stepped diagonal blocks (9 white cells)",
+        "rows": 5,
+        "cols": 5,
+        "neighbor_links": 20,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 10,
+        "filled_cells": 10,
+        "total_clues": 8,
+        "satisfied_clues": 8,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 16,
+        "backtracks": 6,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:e48c6f6c09f0cbb4c5e67dfd3b499c33d8a2f2cc300790b4ad626d2ac8bfa0db",
+        "state_sha256": "sha256:415bdc4038b739d3a8f4d8ae57162708719af2dc36a4bffd8a84176fd6f522e6",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|16  #|19  #|#   #|#",
+          "17|#  9     8     #|8   #|#",
+          "17|#  7     6     4     #|10",
+          "#|#   10|#  5     1     4",
+          "#|#   #|#   9|#   3     6"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.464,
+        "run1_elapsed_ms": 0.464,
+        "run2_elapsed_ms": 0.488,
+        "double_run_elapsed_ms": 0.952
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_5x5_easy_diag_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "5x5_easy_diag_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100898,
+      "frames_or_moves": 10,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a50c85df0ec66aadf447deffc2f20231366d07a6d1d26704c31299947c9523a5",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.444249Z",
+      "notes": "5x5_easy_diag (5x5, 8 clues, easy) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "5x5_easy_diag",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "easy",
+        "description": "5x5 stepped diagonal blocks (9 white cells)",
+        "rows": 5,
+        "cols": 5,
+        "neighbor_links": 20,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 10,
+        "filled_cells": 10,
+        "total_clues": 8,
+        "satisfied_clues": 8,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 2,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:e48c6f6c09f0cbb4c5e67dfd3b499c33d8a2f2cc300790b4ad626d2ac8bfa0db",
+        "state_sha256": "sha256:900f0d04e40dc99b0cd805be4c0f1844f1d078749c9448d8b059a3839309ae7a",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|16  #|19  #|#   #|#",
+          "17|#  9     8     #|8   #|#",
+          "17|#  7     6     4     #|10",
+          "#|#   10|#  5     1     4",
+          "#|#   #|#   9|#   3     6"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.923,
+        "run1_elapsed_ms": 0.923,
+        "run2_elapsed_ms": 0.753,
+        "double_run_elapsed_ms": 1.676
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_5x5_medium_cross_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "5x5_medium_cross_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100885,
+      "frames_or_moves": 12,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0b08b7a48b593da617f1281ef87e4979ca808bee9fdde9f527c219459647b06e",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.448410Z",
+      "notes": "5x5_medium_cross (5x5, 8 clues, medium) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "5x5_medium_cross",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "medium",
+        "description": "5x5 cross/diamond layout (12 white cells)",
+        "rows": 5,
+        "cols": 5,
+        "neighbor_links": 24,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 12,
+        "filled_cells": 12,
+        "total_clues": 8,
+        "satisfied_clues": 8,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 35,
+        "backtracks": 23,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:c9c48c756db1587c96abebe7e9867856041e02393aa2c9ca4b60f95d808fb656",
+        "state_sha256": "sha256:e092d8fe663a470b1d080474eb129e4ec42634b68bd2daac157cb388b5d320ec",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|21  #|17  #|#",
+          "#|#   16|11 7     9     #|10",
+          "28|#  7     8     4     9",
+          "10|#  4     2     3     1",
+          "#|#   5|#   4     1     #|#"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 1.955,
+        "run1_elapsed_ms": 1.955,
+        "run2_elapsed_ms": 1.939,
+        "double_run_elapsed_ms": 3.894
+      },
+      "action_count": 12
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_5x5_medium_cross_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "5x5_medium_cross_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100917,
+      "frames_or_moves": 12,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f4f65012048313b290615d2edd414da407dfddb643104c3e68f43ec568e167aa",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.456486Z",
+      "notes": "5x5_medium_cross (5x5, 8 clues, medium) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "5x5_medium_cross",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "medium",
+        "description": "5x5 cross/diamond layout (12 white cells)",
+        "rows": 5,
+        "cols": 5,
+        "neighbor_links": 24,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 12,
+        "filled_cells": 12,
+        "total_clues": 8,
+        "satisfied_clues": 8,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 3,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:c9c48c756db1587c96abebe7e9867856041e02393aa2c9ca4b60f95d808fb656",
+        "state_sha256": "sha256:86d94dd2359b7d4ade7d2ad77f321c4370537ca991682f9cbd44c0481749565b",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|21  #|17  #|#",
+          "#|#   16|11 7     9     #|10",
+          "28|#  7     8     4     9",
+          "10|#  4     2     3     1",
+          "#|#   5|#   4     1     #|#"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 4.709,
+        "run1_elapsed_ms": 4.709,
+        "run2_elapsed_ms": 3.034,
+        "double_run_elapsed_ms": 7.743
+      },
+      "action_count": 12
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_6x6_medium_1_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "6x6_medium_1_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 101084,
+      "frames_or_moves": 21,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:b6ee85a2d41582e2d6b4a473927946d31275c9751d180df688ca53f12223309f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.481741Z",
+      "notes": "6x6_medium_1 (6x6, 14 clues, medium) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "6x6_medium_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "medium",
+        "description": "6x6 staggered 2-5 length runs (20 white cells)",
+        "rows": 6,
+        "cols": 6,
+        "neighbor_links": 42,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 21,
+        "filled_cells": 21,
+        "total_clues": 14,
+        "satisfied_clues": 14,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 526,
+        "backtracks": 505,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:8593dd9a8c6555c468e7c98d8df35368152032d21e682361136c150fa60585a0",
+        "state_sha256": "sha256:c5dd16eeca6a5f599a3750e6c5bbe62affb7558cbe419c46a8fa77b8d634afee",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|17  #|18  #|#   #|21  #|15",
+          "16|#  9     7     14|18 5     9",
+          "28|#  8     1     4     9     6",
+          "#|#   11|10 3     6     2     #|15",
+          "26|#  9     2     8     1     6",
+          "6|#   1     5     13|#  4     9"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 12.683,
+        "run1_elapsed_ms": 12.683,
+        "run2_elapsed_ms": 12.107,
+        "double_run_elapsed_ms": 24.79
+      },
+      "action_count": 21
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_6x6_medium_1_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "6x6_medium_1_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 101605,
+      "frames_or_moves": 21,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:c01ec0d6cfc3c649a3630378fb7e6bd79fb2091eb0ad1d286d92ef5e9effd286",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.537366Z",
+      "notes": "6x6_medium_1 (6x6, 14 clues, medium) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "6x6_medium_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "medium",
+        "description": "6x6 staggered 2-5 length runs (20 white cells)",
+        "rows": 6,
+        "cols": 6,
+        "neighbor_links": 42,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 21,
+        "filled_cells": 21,
+        "total_clues": 14,
+        "satisfied_clues": 14,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 5,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:6d2248712b68e1666a89c92501977ccfdb63bc2478a01921b2ae70b4bb62d7e9",
+        "state_sha256": "sha256:04f6df35d37745725559bb44bb35a85f8848acccb93a1f26aa67b749a446e025",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|17  #|18  #|#   #|21  #|15",
+          "16|#  9     7     14|18 8     6",
+          "28|#  8     1     7     3     9",
+          "#|#   11|10 5     2     4     #|15",
+          "26|#  6     3     9     1     7",
+          "6|#   4     2     13|#  5     8"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 32.843,
+        "run1_elapsed_ms": 32.843,
+        "run2_elapsed_ms": 22.207,
+        "double_run_elapsed_ms": 55.05
+      },
+      "action_count": 21
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_7x7_hard_1_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "7x7_hard_1_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 101411,
+      "frames_or_moves": 28,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:8e6fb8a9e0b794f165d4f87f3e72b7c287d1032b404df3dc0cad89ef60bc3a8a",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.809936Z",
+      "notes": "7x7_hard_1 (7x7, 18 clues, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "7x7_hard_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "hard",
+        "description": "7x7 multi-region dense grid (26 white cells)",
+        "rows": 7,
+        "cols": 7,
+        "neighbor_links": 56,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 28,
+        "filled_cells": 28,
+        "total_clues": 18,
+        "satisfied_clues": 18,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 669,
+        "backtracks": 641,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:e2e4914343daee9c0667fcb36023ebf51c0defbf8d4280debd4746f87d5ff561",
+        "state_sha256": "sha256:f8f47d507486920297868019644be097bfe8ddb962238d0d81a2ff1b39bc6a7b",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|18  #|24  #|#   #|11  #|15",
+          "#|#   17|14 8     9     13|22 4     9",
+          "36|#  5     9     1     8     7     6",
+          "18|#  9     1     2     6     #|11  #|9",
+          "#|#   #|14  24|7  5     4     8     7",
+          "25|#  8     4     7     3     1     2",
+          "9|#   6     3     3|#   1     2     #|#"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 32.868,
+        "run1_elapsed_ms": 32.868,
+        "run2_elapsed_ms": 32.986,
+        "double_run_elapsed_ms": 65.854
+      },
+      "action_count": 28
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_7x7_hard_1_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "7x7_hard_1_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 102071,
+      "frames_or_moves": 28,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:ba68f7f616524e33d244fdd0c8987211c7eb6b05dedcd239f06bead6e5d2ec40",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:08.020867Z",
+      "notes": "7x7_hard_1 (7x7, 18 clues, hard) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "7x7_hard_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "hard",
+        "description": "7x7 multi-region dense grid (26 white cells)",
+        "rows": 7,
+        "cols": 7,
+        "neighbor_links": 56,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 28,
+        "filled_cells": 28,
+        "total_clues": 18,
+        "satisfied_clues": 18,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 9,
+        "backtracks": 1,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:782b1580704fe1fc2247f7f2152904cf8abc490dd3815cf30bcdf2c3b90d39df",
+        "state_sha256": "sha256:fbb7f7c1421a6b0e4270672b9cb4393bbb94fdc51116ab7b81f9221100e003fc",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|18  #|24  #|#   #|11  #|15",
+          "#|#   17|14 9     8     13|22 7     6",
+          "36|#  5     8     3     7     4     9",
+          "18|#  9     1     6     2     #|11  #|9",
+          "#|#   #|14  24|7  5     9     8     2",
+          "25|#  8     4     2     3     1     7",
+          "9|#   6     3     3|#   1     2     #|#"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 125.0,
+        "run1_elapsed_ms": 125.0,
+        "run2_elapsed_ms": 85.244,
+        "double_run_elapsed_ms": 210.244
+      },
+      "action_count": 28
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_8x8_hard_1_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "8x8_hard_1_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 78642,
+      "frames_or_moves": 38,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:0574a04b1e594e802fa3582b89439f377bdf99e25c4ec33bf8da14a3517815f8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:08.456161Z",
+      "notes": "8x8_hard_1 (8x8, 21 clues, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "8x8_hard_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "hard",
+        "description": "8x8 large multi-block grid (35 white cells)",
+        "rows": 8,
+        "cols": 8,
+        "neighbor_links": 76,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 38,
+        "filled_cells": 38,
+        "total_clues": 21,
+        "satisfied_clues": 21,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 23838,
+        "backtracks": 23800,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:fc87da4fa90322aa1a6c119488133cb346d447e9abfa4cfeaed1a64a29fea1a4",
+        "state_sha256": "sha256:ec67dbec1c9a83cf6f1aeea06df1413a09a819d9851ce1c3236ed3a969b13b9f",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|38  #|26  #|#   #|#   #|24  #|12",
+          "#|#   17|13 8     9     #|26  13|#  7     6",
+          "25|#  4     5     7     9     14|26 9     5",
+          "31|#  9     3     2     4     7     5     1",
+          "#|#   26|22 4     5     6     8     3     #|#",
+          "18|#  5     7     3     2     1     #|5   #|12",
+          "17|#  8     9     20|#  5     4     3     8",
+          "11|#  9     2     #|#   12|#  6     2     4"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 218.057,
+        "run1_elapsed_ms": 218.057,
+        "run2_elapsed_ms": 216.601,
+        "double_run_elapsed_ms": 434.658
+      },
+      "action_count": 38
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_8x8_hard_1_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "8x8_hard_1_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 102470,
+      "frames_or_moves": 38,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:cea50e05b32623db8c40ea650ddc27235fdb5d03ec664fed6ff26c6de73e144d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:09.291913Z",
+      "notes": "8x8_hard_1 (8x8, 21 clues, hard) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "8x8_hard_1",
+        "puzzle_source": "constructed",
+        "difficulty_tier": "hard",
+        "description": "8x8 large multi-block grid (35 white cells)",
+        "rows": 8,
+        "cols": 8,
+        "neighbor_links": 76,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 38,
+        "filled_cells": 38,
+        "total_clues": 21,
+        "satisfied_clues": 21,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 10,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:3864bddec5fa22007dc6728e2a2b3812fa827e2d9ed8b0ddb25c36d71eb840fa",
+        "state_sha256": "sha256:120e64394dc1aecfc998d55133054b2138d980fa87e5e16def7a726e38fa4f61",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|38  #|26  #|#   #|#   #|24  #|12",
+          "#|#   17|13 8     9     #|26  13|#  9     4",
+          "25|#  6     7     4     8     14|26 8     6",
+          "31|#  7     6     8     1     4     3     2",
+          "#|#   26|22 5     2     9     6     4     #|#",
+          "18|#  5     1     3     2     7     #|5   #|12",
+          "17|#  8     9     20|#  6     8     1     5",
+          "11|#  9     2     #|#   12|#  1     4     7"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 471.825,
+        "run1_elapsed_ms": 471.825,
+        "run2_elapsed_ms": 363.126,
+        "double_run_elapsed_ms": 834.951
+      },
+      "action_count": 38
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_test3_upstream_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "test3_upstream_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100434,
+      "frames_or_moves": 4,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a406d0996b39435085bd8b96b85c5ae9bd270433bd6d9a66a338c37310e98ae5",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.437767Z",
+      "notes": "test3_upstream (3x3, 4 clues, trivial) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "test3_upstream",
+        "puzzle_source": "upstream",
+        "difficulty_tier": "trivial",
+        "description": "Upstream Test.TEST3 (3x3, 4 white cells)",
+        "rows": 3,
+        "cols": 3,
+        "neighbor_links": 8,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 4,
+        "filled_cells": 4,
+        "total_clues": 4,
+        "satisfied_clues": 4,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 6,
+        "backtracks": 2,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:9b91052a697677848d6ae1e85c4103b1c71e522d0287775f30c3524ec39b4039",
+        "state_sha256": "sha256:d194c6ab6e758239c84acb331b42114498a0ef2eb00f7dc50142a90a38318d59",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|11  #|8",
+          "15|#  8     7",
+          "4|#   3     1"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.18,
+        "run1_elapsed_ms": 0.18,
+        "run2_elapsed_ms": 0.135,
+        "double_run_elapsed_ms": 0.315
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_test3_upstream_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "test3_upstream_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 100440,
+      "frames_or_moves": 4,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:f58786c5fb63aa30a3edbb1c0feab0f2202b428cdbed0757589397f5ed08dcc6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.438548Z",
+      "notes": "test3_upstream (3x3, 4 clues, trivial) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "test3_upstream",
+        "puzzle_source": "upstream",
+        "difficulty_tier": "trivial",
+        "description": "Upstream Test.TEST3 (3x3, 4 white cells)",
+        "rows": 3,
+        "cols": 3,
+        "neighbor_links": 8,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 4,
+        "filled_cells": 4,
+        "total_clues": 4,
+        "satisfied_clues": 4,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 0,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:9b91052a697677848d6ae1e85c4103b1c71e522d0287775f30c3524ec39b4039",
+        "state_sha256": "sha256:7ec820f121281092d4b1c172deb6fce0b9e8867e067d9f59571d111d5983c870",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|11  #|8",
+          "15|#  8     7",
+          "4|#   3     1"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 0.198,
+        "run1_elapsed_ms": 0.198,
+        "run2_elapsed_ms": 0.133,
+        "double_run_elapsed_ms": 0.331
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_test7_upstream_baseline.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "test7_upstream_baseline",
+      "agent_id": "baseline_naive_backtracking",
+      "agent_tier": "baseline",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 87234,
+      "frames_or_moves": 26,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:3bc202efd47f4b8a36b96e6fbe596aa9ba1d2027cb58ed7d36d9d9799aba70a2",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.690771Z",
+      "notes": "test7_upstream (7x7, 16 clues, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "test7_upstream",
+        "puzzle_source": "upstream",
+        "difficulty_tier": "hard",
+        "description": "Upstream Test.TEST7 (7x7, 26 white cells)",
+        "rows": 7,
+        "cols": 7,
+        "neighbor_links": 52,
+        "policy": "baseline",
+        "method": "upstream_board_naive_backtracking_bounded",
+        "total_cells": 26,
+        "filled_cells": 26,
+        "total_clues": 16,
+        "satisfied_clues": 16,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 14626,
+        "backtracks": 14600,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:f19e13277f8083c6a67f714d9d788f8a9d572ce91cfc0a8efc0b8ecf4c1eb9ff",
+        "state_sha256": "sha256:213b7cd83cdaad8f582c2c7a516853c84f14d6ef4824fecd814771f95deeee37",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|#   #|17  #|28  #|#   #|#",
+          "#|#   #|#   16|27 9     7     #|17  #|17",
+          "#|#   27|11 7     8     2     1     9",
+          "3|#   2     1     19|14 9     2     8",
+          "34|#  9     8     7     6     4     #|17",
+          "#|#   30|#  9     6     4     3     8",
+          "#|#   3|#   2     1     16|#  7     9"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 76.454,
+        "run1_elapsed_ms": 76.454,
+        "run2_elapsed_ms": 76.352,
+        "double_run_elapsed_ms": 152.806
+      },
+      "action_count": 26
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mobina_kakuro_test7_upstream_tas_solver.json",
+      "game_id": "ext_py_mobina_kakuro",
+      "level_id": "test7_upstream_tas_solver",
+      "agent_id": "tas_cp_mrv_solver",
+      "agent_tier": "solver",
+      "rng_seed": 703,
+      "tick_rate_hz": 0,
+      "final_score": 101860,
+      "frames_or_moves": 26,
+      "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+      "higher_is_better": true,
+      "determinism_hash": "sha256:a405b6981353c1fa0a2c1631a83b2a949dfefd89de2135a59380fa9ab8444947",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:07.743493Z",
+      "notes": "test7_upstream (7x7, 16 clues, hard) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "MobinaAfsharii/kakuro",
+        "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+        "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+        "license": "MIT",
+        "puzzle_id": "test7_upstream",
+        "puzzle_source": "upstream",
+        "difficulty_tier": "hard",
+        "description": "Upstream Test.TEST7 (7x7, 26 white cells)",
+        "rows": 7,
+        "cols": 7,
+        "neighbor_links": 52,
+        "policy": "tas_solver",
+        "method": "upstream_board_tuple_cp_plus_mrv_backtracking",
+        "total_cells": 26,
+        "filled_cells": 26,
+        "total_clues": 16,
+        "satisfied_clues": 16,
+        "duplicate_runs": 0,
+        "sum_mismatch_runs": 0,
+        "solved": true,
+        "nodes_expanded": 0,
+        "backtracks": 0,
+        "termination_reason": "solved",
+        "actions_sha256": "sha256:f19e13277f8083c6a67f714d9d788f8a9d572ce91cfc0a8efc0b8ecf4c1eb9ff",
+        "state_sha256": "sha256:5a9ffecbd997e88223f27e86967bc909550d454bfc516a53ae1bb1f3b6dfb5e1",
+        "determinism_hash_match": true,
+        "actions_sha256_match": true,
+        "state_sha256_match": true,
+        "final_board": [
+          "#|#   #|#   #|#   #|17  #|28  #|#   #|#",
+          "#|#   #|#   16|27 9     7     #|17  #|17",
+          "#|#   27|11 7     8     2     1     9",
+          "3|#   2     1     19|14 9     2     8",
+          "34|#  9     8     7     6     4     #|17",
+          "#|#   30|#  9     6     4     3     8",
+          "#|#   3|#   2     1     16|#  7     9"
+        ],
+        "host": "VM-16-14-ubuntu",
+        "elapsed_ms": 31.524,
+        "run1_elapsed_ms": 31.524,
+        "run2_elapsed_ms": 20.409,
+        "double_run_elapsed_ms": 51.933
+      },
+      "action_count": 26
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_01_d04_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_01_d04_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 101,
+      "tick_rate_hz": 0,
+      "final_score": 10,
+      "frames_or_moves": 10,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:bcf4da46c87effab5b2e33d285e9b883ef3486dd6f0588e33b477ad06d39fbb4",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_01_d04 (easy, scramble=4, init_manhattan=4) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_01_d04",
+        "difficulty": "easy",
+        "scramble_steps": 4,
+        "initial_manhattan": 4,
+        "initial_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            15,
+            11
+          ],
+          [
+            13,
+            0,
+            14,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 192,
+        "num_states_processed": 191,
+        "max_depth": 10,
+        "elapsed_ms_run1": 1.016,
+        "elapsed_ms_run2": 0.908,
+        "double_run_hash_run1": "sha256:bcf4da46c87effab5b2e33d285e9b883ef3486dd6f0588e33b477ad06d39fbb4",
+        "double_run_hash_run2": "sha256:bcf4da46c87effab5b2e33d285e9b883ef3486dd6f0588e33b477ad06d39fbb4",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_01_d04_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_01_d04_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 101,
+      "tick_rate_hz": 0,
+      "final_score": 4,
+      "frames_or_moves": 4,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:01bc8677e7f05b55f61e4ab39ca9325bf583dd7428ca6efe4a0ad99859b3058f",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_01_d04 (easy, scramble=4, init_manhattan=4) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_01_d04",
+        "difficulty": "easy",
+        "scramble_steps": 4,
+        "initial_manhattan": 4,
+        "initial_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            15,
+            11
+          ],
+          [
+            13,
+            0,
+            14,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 28,
+        "num_states_processed": 13,
+        "max_depth": 4,
+        "elapsed_ms_run1": 0.301,
+        "elapsed_ms_run2": 0.196,
+        "double_run_hash_run1": "sha256:01bc8677e7f05b55f61e4ab39ca9325bf583dd7428ca6efe4a0ad99859b3058f",
+        "double_run_hash_run2": "sha256:01bc8677e7f05b55f61e4ab39ca9325bf583dd7428ca6efe4a0ad99859b3058f",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 4
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_02_d06_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_02_d06_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 102,
+      "tick_rate_hz": 0,
+      "final_score": 6,
+      "frames_or_moves": 6,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:726150376eecbdde5e995070617e867a76e4314230cd5769c3efc2e82c9bdb4b",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_02_d06 (easy, scramble=6, init_manhattan=6) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_02_d06",
+        "difficulty": "easy",
+        "scramble_steps": 6,
+        "initial_manhattan": 6,
+        "initial_state": [
+          [
+            1,
+            2,
+            0,
+            3
+          ],
+          [
+            5,
+            6,
+            8,
+            4
+          ],
+          [
+            9,
+            10,
+            7,
+            11
+          ],
+          [
+            13,
+            14,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 375,
+        "num_states_processed": 374,
+        "max_depth": 10,
+        "elapsed_ms_run1": 1.761,
+        "elapsed_ms_run2": 1.684,
+        "double_run_hash_run1": "sha256:726150376eecbdde5e995070617e867a76e4314230cd5769c3efc2e82c9bdb4b",
+        "double_run_hash_run2": "sha256:726150376eecbdde5e995070617e867a76e4314230cd5769c3efc2e82c9bdb4b",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_02_d06_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_02_d06_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 102,
+      "tick_rate_hz": 0,
+      "final_score": 6,
+      "frames_or_moves": 6,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:bcd0492286688cef5b14eabf5f78e46cf971858ce5ac590cc1225fba6c9bd286",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_02_d06 (easy, scramble=6, init_manhattan=6) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_02_d06",
+        "difficulty": "easy",
+        "scramble_steps": 6,
+        "initial_manhattan": 6,
+        "initial_state": [
+          [
+            1,
+            2,
+            0,
+            3
+          ],
+          [
+            5,
+            6,
+            8,
+            4
+          ],
+          [
+            9,
+            10,
+            7,
+            11
+          ],
+          [
+            13,
+            14,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 98,
+        "num_states_processed": 45,
+        "max_depth": 6,
+        "elapsed_ms_run1": 0.758,
+        "elapsed_ms_run2": 0.637,
+        "double_run_hash_run1": "sha256:bcd0492286688cef5b14eabf5f78e46cf971858ce5ac590cc1225fba6c9bd286",
+        "double_run_hash_run2": "sha256:bcd0492286688cef5b14eabf5f78e46cf971858ce5ac590cc1225fba6c9bd286",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 6
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_03_d08_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_03_d08_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 103,
+      "tick_rate_hz": 0,
+      "final_score": 8,
+      "frames_or_moves": 8,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:676882c131d9c841d3b45190d522da97a29bc380cffe80a173fdb42177d559c2",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_03_d08 (medium, scramble=8, init_manhattan=8) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_03_d08",
+        "difficulty": "medium",
+        "scramble_steps": 8,
+        "initial_manhattan": 8,
+        "initial_state": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            5,
+            6,
+            7,
+            4
+          ],
+          [
+            9,
+            10,
+            12,
+            8
+          ],
+          [
+            13,
+            14,
+            11,
+            15
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 30,
+        "num_states_processed": 29,
+        "max_depth": 10,
+        "elapsed_ms_run1": 0.135,
+        "elapsed_ms_run2": 0.125,
+        "double_run_hash_run1": "sha256:676882c131d9c841d3b45190d522da97a29bc380cffe80a173fdb42177d559c2",
+        "double_run_hash_run2": "sha256:676882c131d9c841d3b45190d522da97a29bc380cffe80a173fdb42177d559c2",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_03_d08_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_03_d08_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 103,
+      "tick_rate_hz": 0,
+      "final_score": 8,
+      "frames_or_moves": 8,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:6fdd1a09ca3c2cce4ab6c8c0f46d885863c7776eb3ce7f107578550188fce2b1",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_03_d08 (medium, scramble=8, init_manhattan=8) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_03_d08",
+        "difficulty": "medium",
+        "scramble_steps": 8,
+        "initial_manhattan": 8,
+        "initial_state": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            5,
+            6,
+            7,
+            4
+          ],
+          [
+            9,
+            10,
+            12,
+            8
+          ],
+          [
+            13,
+            14,
+            11,
+            15
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 248,
+        "num_states_processed": 116,
+        "max_depth": 8,
+        "elapsed_ms_run1": 2.236,
+        "elapsed_ms_run2": 1.731,
+        "double_run_hash_run1": "sha256:6fdd1a09ca3c2cce4ab6c8c0f46d885863c7776eb3ce7f107578550188fce2b1",
+        "double_run_hash_run2": "sha256:6fdd1a09ca3c2cce4ab6c8c0f46d885863c7776eb3ce7f107578550188fce2b1",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 8
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_04_d10_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_04_d10_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 104,
+      "tick_rate_hz": 0,
+      "final_score": 10,
+      "frames_or_moves": 10,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:d7840f8987e778b673566d8e36e189eb8e6aee43ec82bce56aa86c732ca765cd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_04_d10 (medium, scramble=10, init_manhattan=10) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_04_d10",
+        "difficulty": "medium",
+        "scramble_steps": 10,
+        "initial_manhattan": 10,
+        "initial_state": [
+          [
+            1,
+            7,
+            6,
+            3
+          ],
+          [
+            5,
+            0,
+            2,
+            4
+          ],
+          [
+            9,
+            10,
+            11,
+            8
+          ],
+          [
+            13,
+            14,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 1857,
+        "num_states_processed": 1856,
+        "max_depth": 10,
+        "elapsed_ms_run1": 8.03,
+        "elapsed_ms_run2": 7.973,
+        "double_run_hash_run1": "sha256:d7840f8987e778b673566d8e36e189eb8e6aee43ec82bce56aa86c732ca765cd",
+        "double_run_hash_run2": "sha256:d7840f8987e778b673566d8e36e189eb8e6aee43ec82bce56aa86c732ca765cd",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_04_d10_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_04_d10_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 104,
+      "tick_rate_hz": 0,
+      "final_score": 10,
+      "frames_or_moves": 10,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:e8705f2eb466e51e007e97f94995ab8968cceb5651ba1fcd8c00e624218332de",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_04_d10 (medium, scramble=10, init_manhattan=10) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_04_d10",
+        "difficulty": "medium",
+        "scramble_steps": 10,
+        "initial_manhattan": 10,
+        "initial_state": [
+          [
+            1,
+            7,
+            6,
+            3
+          ],
+          [
+            5,
+            0,
+            2,
+            4
+          ],
+          [
+            9,
+            10,
+            11,
+            8
+          ],
+          [
+            13,
+            14,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 1497,
+        "num_states_processed": 717,
+        "max_depth": 10,
+        "elapsed_ms_run1": 11.552,
+        "elapsed_ms_run2": 11.543,
+        "double_run_hash_run1": "sha256:e8705f2eb466e51e007e97f94995ab8968cceb5651ba1fcd8c00e624218332de",
+        "double_run_hash_run2": "sha256:e8705f2eb466e51e007e97f94995ab8968cceb5651ba1fcd8c00e624218332de",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 10
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_05_d12_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_05_d12_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 205,
+      "tick_rate_hz": 0,
+      "final_score": 1010,
+      "frames_or_moves": 0,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:1c8102be5958801accf97a484f40d7663348c137b5a833fb16940879a96608d8",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_05_d12 (hard, scramble=12, init_manhattan=10) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_05_d12",
+        "difficulty": "hard",
+        "scramble_steps": 12,
+        "initial_manhattan": 10,
+        "initial_state": [
+          [
+            1,
+            2,
+            7,
+            3
+          ],
+          [
+            5,
+            6,
+            14,
+            4
+          ],
+          [
+            9,
+            11,
+            0,
+            8
+          ],
+          [
+            13,
+            10,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            7,
+            3
+          ],
+          [
+            5,
+            6,
+            14,
+            4
+          ],
+          [
+            9,
+            11,
+            0,
+            8
+          ],
+          [
+            13,
+            10,
+            15,
+            12
+          ]
+        ],
+        "solved": false,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 6306,
+        "num_states_processed": 6306,
+        "max_depth": 10,
+        "elapsed_ms_run1": 27.558,
+        "elapsed_ms_run2": 32.171,
+        "double_run_hash_run1": "sha256:1c8102be5958801accf97a484f40d7663348c137b5a833fb16940879a96608d8",
+        "double_run_hash_run2": "sha256:1c8102be5958801accf97a484f40d7663348c137b5a833fb16940879a96608d8",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_05_d12_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_05_d12_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 205,
+      "tick_rate_hz": 0,
+      "final_score": 12,
+      "frames_or_moves": 12,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:5c5e569f927333e7b71ba66f8bff3e383e1e08ba4e62ddeb68bd5d9b7f7a59df",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_05_d12 (hard, scramble=12, init_manhattan=10) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_05_d12",
+        "difficulty": "hard",
+        "scramble_steps": 12,
+        "initial_manhattan": 10,
+        "initial_state": [
+          [
+            1,
+            2,
+            7,
+            3
+          ],
+          [
+            5,
+            6,
+            14,
+            4
+          ],
+          [
+            9,
+            11,
+            0,
+            8
+          ],
+          [
+            13,
+            10,
+            15,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 5515,
+        "num_states_processed": 2706,
+        "max_depth": 12,
+        "elapsed_ms_run1": 47.102,
+        "elapsed_ms_run2": 52.471,
+        "double_run_hash_run1": "sha256:5c5e569f927333e7b71ba66f8bff3e383e1e08ba4e62ddeb68bd5d9b7f7a59df",
+        "double_run_hash_run2": "sha256:5c5e569f927333e7b71ba66f8bff3e383e1e08ba4e62ddeb68bd5d9b7f7a59df",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 12
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_06_d14_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_06_d14_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 206,
+      "tick_rate_hz": 0,
+      "final_score": 1014,
+      "frames_or_moves": 0,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:e7461f8f54bc515423c97203ca90baad4af3b9ee7fd488a127ad91f7dbd59ebd",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_06_d14 (hard, scramble=14, init_manhattan=14) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_06_d14",
+        "difficulty": "hard",
+        "scramble_steps": 14,
+        "initial_manhattan": 14,
+        "initial_state": [
+          [
+            5,
+            1,
+            3,
+            4
+          ],
+          [
+            9,
+            2,
+            6,
+            0
+          ],
+          [
+            13,
+            10,
+            8,
+            7
+          ],
+          [
+            14,
+            15,
+            11,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            5,
+            1,
+            3,
+            4
+          ],
+          [
+            9,
+            2,
+            6,
+            0
+          ],
+          [
+            13,
+            10,
+            8,
+            7
+          ],
+          [
+            14,
+            15,
+            11,
+            12
+          ]
+        ],
+        "solved": false,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 4950,
+        "num_states_processed": 4950,
+        "max_depth": 10,
+        "elapsed_ms_run1": 22.652,
+        "elapsed_ms_run2": 21.416,
+        "double_run_hash_run1": "sha256:e7461f8f54bc515423c97203ca90baad4af3b9ee7fd488a127ad91f7dbd59ebd",
+        "double_run_hash_run2": "sha256:e7461f8f54bc515423c97203ca90baad4af3b9ee7fd488a127ad91f7dbd59ebd",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_06_d14_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_06_d14_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 206,
+      "tick_rate_hz": 0,
+      "final_score": 14,
+      "frames_or_moves": 14,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:8f2a54a8ed92187884575d4848a243abcf3c3a3f54ea9937f48a6919203037c6",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_06_d14 (hard, scramble=14, init_manhattan=14) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_06_d14",
+        "difficulty": "hard",
+        "scramble_steps": 14,
+        "initial_manhattan": 14,
+        "initial_state": [
+          [
+            5,
+            1,
+            3,
+            4
+          ],
+          [
+            9,
+            2,
+            6,
+            0
+          ],
+          [
+            13,
+            10,
+            8,
+            7
+          ],
+          [
+            14,
+            15,
+            11,
+            12
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 7987,
+        "num_states_processed": 3937,
+        "max_depth": 14,
+        "elapsed_ms_run1": 80.765,
+        "elapsed_ms_run2": 79.799,
+        "double_run_hash_run1": "sha256:8f2a54a8ed92187884575d4848a243abcf3c3a3f54ea9937f48a6919203037c6",
+        "double_run_hash_run2": "sha256:8f2a54a8ed92187884575d4848a243abcf3c3a3f54ea9937f48a6919203037c6",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 14
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_07_d15_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_07_d15_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 207,
+      "tick_rate_hz": 0,
+      "final_score": 1011,
+      "frames_or_moves": 0,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:0b9cdb2bf359f2f3611ae81f8163235d7cad474fdfd1e56975c5c4fc3ba8d7da",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_07_d15 (expert, scramble=15, init_manhattan=11) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_07_d15",
+        "difficulty": "expert",
+        "scramble_steps": 15,
+        "initial_manhattan": 11,
+        "initial_state": [
+          [
+            2,
+            0,
+            7,
+            3
+          ],
+          [
+            1,
+            6,
+            4,
+            8
+          ],
+          [
+            5,
+            10,
+            11,
+            12
+          ],
+          [
+            9,
+            13,
+            14,
+            15
+          ]
+        ],
+        "final_state": [
+          [
+            2,
+            0,
+            7,
+            3
+          ],
+          [
+            1,
+            6,
+            4,
+            8
+          ],
+          [
+            5,
+            10,
+            11,
+            12
+          ],
+          [
+            9,
+            13,
+            14,
+            15
+          ]
+        ],
+        "solved": false,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 4930,
+        "num_states_processed": 4930,
+        "max_depth": 10,
+        "elapsed_ms_run1": 22.496,
+        "elapsed_ms_run2": 22.056,
+        "double_run_hash_run1": "sha256:0b9cdb2bf359f2f3611ae81f8163235d7cad474fdfd1e56975c5c4fc3ba8d7da",
+        "double_run_hash_run2": "sha256:0b9cdb2bf359f2f3611ae81f8163235d7cad474fdfd1e56975c5c4fc3ba8d7da",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_07_d15_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_07_d15_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 207,
+      "tick_rate_hz": 0,
+      "final_score": 15,
+      "frames_or_moves": 15,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:a902db9a49e91734b4f29e47775d1b986661ff828168b89a981058012d7ec53d",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_07_d15 (expert, scramble=15, init_manhattan=11) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_07_d15",
+        "difficulty": "expert",
+        "scramble_steps": 15,
+        "initial_manhattan": 11,
+        "initial_state": [
+          [
+            2,
+            0,
+            7,
+            3
+          ],
+          [
+            1,
+            6,
+            4,
+            8
+          ],
+          [
+            5,
+            10,
+            11,
+            12
+          ],
+          [
+            9,
+            13,
+            14,
+            15
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 19570,
+        "num_states_processed": 9826,
+        "max_depth": 15,
+        "elapsed_ms_run1": 213.316,
+        "elapsed_ms_run2": 212.458,
+        "double_run_hash_run1": "sha256:a902db9a49e91734b4f29e47775d1b986661ff828168b89a981058012d7ec53d",
+        "double_run_hash_run2": "sha256:a902db9a49e91734b4f29e47775d1b986661ff828168b89a981058012d7ec53d",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 15
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_08_d16_baseline.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_08_d16_baseline",
+      "agent_id": "baseline_dfs_rdul_d10",
+      "agent_tier": "baseline",
+      "rng_seed": 208,
+      "tick_rate_hz": 0,
+      "final_score": 1012,
+      "frames_or_moves": 0,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:1d0a15755a0214fa61103ea7945704529d58e20841888d2dafe6b9dc3e5eb864",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_08_d16 (expert, scramble=16, init_manhattan=12) baseline. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_08_d16",
+        "difficulty": "expert",
+        "scramble_steps": 16,
+        "initial_manhattan": 12,
+        "initial_state": [
+          [
+            5,
+            1,
+            2,
+            4
+          ],
+          [
+            6,
+            0,
+            3,
+            12
+          ],
+          [
+            9,
+            10,
+            8,
+            11
+          ],
+          [
+            13,
+            14,
+            15,
+            7
+          ]
+        ],
+        "final_state": [
+          [
+            5,
+            1,
+            2,
+            4
+          ],
+          [
+            6,
+            0,
+            3,
+            12
+          ],
+          [
+            9,
+            10,
+            8,
+            11
+          ],
+          [
+            13,
+            14,
+            15,
+            7
+          ]
+        ],
+        "solved": false,
+        "strategy": "dfs",
+        "strategy_param": "RDUL",
+        "dfs_depth_limit": 10,
+        "num_states_visited": 6291,
+        "num_states_processed": 6291,
+        "max_depth": 10,
+        "elapsed_ms_run1": 30.908,
+        "elapsed_ms_run2": 28.434,
+        "double_run_hash_run1": "sha256:1d0a15755a0214fa61103ea7945704529d58e20841888d2dafe6b9dc3e5eb864",
+        "double_run_hash_run2": "sha256:1d0a15755a0214fa61103ea7945704529d58e20841888d2dafe6b9dc3e5eb864",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 0
+    },
+    {
+      "run_file": "submissions/runs/ext_py_mstrzelec_15puzzle_board_08_d16_tas_solver.json",
+      "game_id": "ext_py_mstrzelec_15puzzle",
+      "level_id": "board_08_d16_tas_solver",
+      "agent_id": "tas_astar_manh",
+      "agent_tier": "solver",
+      "rng_seed": 208,
+      "tick_rate_hz": 0,
+      "final_score": 16,
+      "frames_or_moves": 16,
+      "metric_label": "moves_to_solve (unsolved=+1000)",
+      "higher_is_better": false,
+      "determinism_hash": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+      "verified_double_run": true,
+      "verified_at": "2026-12-26T02:54:24.839748Z",
+      "notes": "board_08_d16 (expert, scramble=16, init_manhattan=12) tas_solver. Double-run verified on VM-16-14-ubuntu.",
+      "extra": {
+        "upstream_repo": "m-strzelec/fifteen-puzzle-solver",
+        "upstream_url": "https://github.com/m-strzelec/fifteen-puzzle-solver",
+        "upstream_commit": "48e4932930f828abc224f585b4b60db13046cab4",
+        "license": "MIT",
+        "board_id": "board_08_d16",
+        "difficulty": "expert",
+        "scramble_steps": 16,
+        "initial_manhattan": 12,
+        "initial_state": [
+          [
+            5,
+            1,
+            2,
+            4
+          ],
+          [
+            6,
+            0,
+            3,
+            12
+          ],
+          [
+            9,
+            10,
+            8,
+            11
+          ],
+          [
+            13,
+            14,
+            15,
+            7
+          ]
+        ],
+        "final_state": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            0
+          ]
+        ],
+        "solved": true,
+        "strategy": "astr",
+        "strategy_param": "manh",
+        "dfs_depth_limit": null,
+        "num_states_visited": 18183,
+        "num_states_processed": 9075,
+        "max_depth": 16,
+        "elapsed_ms_run1": 222.786,
+        "elapsed_ms_run2": 206.814,
+        "double_run_hash_run1": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+        "double_run_hash_run2": "sha256:d8d8fb286f033768c598940a3d844802b9818196eb7db648b25bc1d3758b7566",
+        "host": "VM-16-14-ubuntu"
+      },
+      "action_count": 16
     },
     {
       "run_file": "submissions/runs/ext_py_mtafoya_sokoban_easy_001_upstream_preset_2box_baseline.json",

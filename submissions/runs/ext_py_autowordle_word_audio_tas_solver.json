@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_audio",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "TARES",
+    "CLING",
+    "PODIA",
+    "AUDIO"
+  ],
+  "final_score": 4,
+  "frames_or_moves": 4,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:f0a80ae2e1fe0eac7b2f56e6e214f6688addedd70a66226e9392cbc553a6d22b",
+  "actions_sha256": "sha256:ae051d77b8c0cd423e923c3d9815507b9c3f10b93ca66cf4d05aff2566811c14",
+  "state_sha256": "sha256:dd30b309d04652fe919c742ae91acb40957fdda48dd36ac311c9e2e6e7cea856",
+  "agent_id": "tas_shannon_entropy_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=AUDIO (vowel-heavy), policy=tas_solver, solved=True, guesses=4/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "AUDIO",
+    "difficulty_category": "vowel-heavy",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "tas_solver",
+    "solved": true,
+    "guesses_used": 4,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_Y___",
+      "__Y__",
+      "_YGGY",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 191
+      },
+      {
+        "turn": 2,
+        "before": 191,
+        "after": 12
+      },
+      {
+        "turn": 3,
+        "before": 12,
+        "after": 1
+      },
+      {
+        "turn": 4,
+        "before": 1,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      6.209683,
+      5.011,
+      3.584963,
+      0.0
+    ],
+    "solve_ms_run1": 942.245,
+    "solve_ms_run2": 950.896,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "top_400_unique_freq"
+  }
+}

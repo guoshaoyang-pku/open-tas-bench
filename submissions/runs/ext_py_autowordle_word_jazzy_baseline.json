@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_jazzy",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AARGH",
+    "BABEL",
+    "CACTI",
+    "DADDY",
+    "FANNY",
+    "JAMMY"
+  ],
+  "final_score": 7,
+  "frames_or_moves": 6,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": false,
+  "determinism_hash": "sha256:00b7f0a79efcd45af28a318f92b3ebddc7d54d463be5c846e16d8e8475124e8a",
+  "actions_sha256": "sha256:98a6701c3616966452fca0e2a17484f977625c6768f5cc91f86dc97124f8f8ea",
+  "state_sha256": "sha256:f83d1913be0add5f4ab8176053bd63162a1aaf19b383472b0a97e1c9ad47c032",
+  "agent_id": "baseline_first_consistent_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=JAZZY (rare letters + double Z), policy=baseline, solved=False, guesses=6/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "JAZZY",
+    "difficulty_category": "rare letters + double Z",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": false,
+    "guesses_used": 6,
+    "miss_penalty_applied": true,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "_G___",
+      "_G___",
+      "_G___",
+      "_G__G",
+      "_G__G",
+      "GG__G"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 445
+      },
+      {
+        "turn": 2,
+        "before": 445,
+        "after": 135
+      },
+      {
+        "turn": 3,
+        "before": 135,
+        "after": 43
+      },
+      {
+        "turn": 4,
+        "before": 43,
+        "after": 16
+      },
+      {
+        "turn": 5,
+        "before": 16,
+        "after": 10
+      },
+      {
+        "turn": 6,
+        "before": 10,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solve_ms_run1": 19.415,
+    "solve_ms_run2": 19.375,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "first_consistent"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_crane",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AARGH",
+    "BEARD",
+    "CRANE"
+  ],
+  "final_score": 3,
+  "frames_or_moves": 3,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:5b58aaeffe9eba454932fd94f025df68bb2bccb4193b119896da946d6cb0f213",
+  "actions_sha256": "sha256:a669c493569ece5b69c56e79bc30a7384cf816521cf8d160048d9278d7df55c2",
+  "state_sha256": "sha256:b0c3307e1446668337321c11984b82c7083874e88628c22fdbecd7058564ac6c",
+  "agent_id": "baseline_first_consistent_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=CRANE (common consonants + vowels (standard)), policy=baseline, solved=True, guesses=3/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "CRANE",
+    "difficulty_category": "common consonants + vowels (standard)",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 3,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "Y_Y__",
+      "_YGY_",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 231
+      },
+      {
+        "turn": 2,
+        "before": 231,
+        "after": 10
+      },
+      {
+        "turn": 3,
+        "before": 10,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solve_ms_run1": 42.303,
+    "solve_ms_run2": 37.07,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "first_consistent"
+  }
+}

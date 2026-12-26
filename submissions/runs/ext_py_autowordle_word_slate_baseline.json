@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_autowordle",
+  "commit_sha": "9f6454038955150cb471797e8fd832ced9d90bb7",
+  "level_id": "word_slate",
+  "rng_seed": 0,
+  "tick_rate_hz": 1,
+  "actions": [
+    "AARGH",
+    "BEADS",
+    "SCALE",
+    "SLAKE",
+    "SLATE"
+  ],
+  "final_score": 5,
+  "frames_or_moves": 5,
+  "metric_label": "guesses_to_solve",
+  "higher_is_better": false,
+  "solved": true,
+  "determinism_hash": "sha256:f29c5138390c24916cb466602094bd6ac88c682f852c916504d8b322679a9591",
+  "actions_sha256": "sha256:4267e86e556120ed9fd7546d2ed727bb65c2b74a34a7948a50c7f03666adee13",
+  "state_sha256": "sha256:3281e1ea0b16170e8059498afecfb027e2036547a0b6f66b0dbea1a6c924dec6",
+  "agent_id": "baseline_first_consistent_py3",
+  "verified_at": "2026-12-26T02:53:25Z",
+  "verified_double_run": true,
+  "notes": "NAU-OSS/AutoWordle (9f6454038955, MIT); target=SLATE (common opener (high frequency)), policy=baseline, solved=True, guesses=5/6.",
+  "extra": {
+    "upstream_repo": "https://github.com/NAU-OSS/AutoWordle",
+    "upstream_commit": "9f6454038955150cb471797e8fd832ced9d90bb7",
+    "target_word": "SLATE",
+    "difficulty_category": "common opener (high frequency)",
+    "dict_size": 5758,
+    "max_guesses": 6,
+    "policy": "baseline",
+    "solved": true,
+    "guesses_used": 5,
+    "miss_penalty_applied": false,
+    "final_candidates_remaining": 1,
+    "responses": [
+      "Y____",
+      "_YG_Y",
+      "G_GYG",
+      "GGG_G",
+      "GGGGG"
+    ],
+    "candidates_trace": [
+      {
+        "turn": 1,
+        "before": 5758,
+        "after": 462
+      },
+      {
+        "turn": 2,
+        "before": 462,
+        "after": 15
+      },
+      {
+        "turn": 3,
+        "before": 15,
+        "after": 3
+      },
+      {
+        "turn": 4,
+        "before": 3,
+        "after": 2
+      },
+      {
+        "turn": 5,
+        "before": 2,
+        "after": 1
+      }
+    ],
+    "entropy_bits_trace": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "solve_ms_run1": 39.32,
+    "solve_ms_run2": 39.341,
+    "double_run_hash_match": true,
+    "double_run_actions_match": true,
+    "double_run_state_match": true,
+    "action_encoding": "5-letter uppercase Wordle guesses",
+    "opener_strategy": "first_consistent"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_mobina_kakuro",
+  "commit_sha": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+  "level_id": "test7_upstream_baseline",
+  "rng_seed": 703,
+  "tick_rate_hz": 0,
+  "final_score": 87234,
+  "frames_or_moves": 26,
+  "metric_label": "kakuro_score (solved_bonus=+100000, +100*satisfied_clues, +10*filled_cells, -min(nodes_expanded,99999))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:3bc202efd47f4b8a36b96e6fbe596aa9ba1d2027cb58ed7d36d9d9799aba70a2",
+  "agent_id": "baseline_naive_backtracking",
+  "verified_at": "2026-12-26T02:54:07.690771Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "test7_upstream (7x7, 16 clues, hard) baseline. Double-run verified on VM-16-14-ubuntu.",
+  "actions": [
+    {
+      "i": 0,
+      "r": 1,
+      "c": 3,
+      "val": 9
+    },
+    {
+      "i": 1,
+      "r": 1,
+      "c": 4,
+      "val": 7
+    },
+    {
+      "i": 2,
+      "r": 2,
+      "c": 2,
+      "val": 7
+    },
+    {
+      "i": 3,
+      "r": 2,
+      "c": 3,
+      "val": 8
+    },
+    {
+      "i": 4,
+      "r": 2,
+      "c": 4,
+      "val": 2
+    },
+    {
+      "i": 5,
+      "r": 2,
+      "c": 5,
+      "val": 1
+    },
+    {
+      "i": 6,
+      "r": 2,
+      "c": 6,
+      "val": 9
+    },
+    {
+      "i": 7,
+      "r": 3,
+      "c": 1,
+      "val": 2
+    },
+    {
+      "i": 8,
+      "r": 3,
+      "c": 2,
+      "val": 1
+    },
+    {
+      "i": 9,
+      "r": 3,
+      "c": 4,
+      "val": 9
+    },
+    {
+      "i": 10,
+      "r": 3,
+      "c": 5,
+      "val": 2
+    },
+    {
+      "i": 11,
+      "r": 3,
+      "c": 6,
+      "val": 8
+    },
+    {
+      "i": 12,
+      "r": 4,
+      "c": 1,
+      "val": 9
+    },
+    {
+      "i": 13,
+      "r": 4,
+      "c": 2,
+      "val": 8
+    },
+    {
+      "i": 14,
+      "r": 4,
+      "c": 3,
+      "val": 7
+    },
+    {
+      "i": 15,
+      "r": 4,
+      "c": 4,
+      "val": 6
+    },
+    {
+      "i": 16,
+      "r": 4,
+      "c": 5,
+      "val": 4
+    },
+    {
+      "i": 17,
+      "r": 5,
+      "c": 2,
+      "val": 9
+    },
+    {
+      "i": 18,
+      "r": 5,
+      "c": 3,
+      "val": 6
+    },
+    {
+      "i": 19,
+      "r": 5,
+      "c": 4,
+      "val": 4
+    },
+    {
+      "i": 20,
+      "r": 5,
+      "c": 5,
+      "val": 3
+    },
+    {
+      "i": 21,
+      "r": 5,
+      "c": 6,
+      "val": 8
+    },
+    {
+      "i": 22,
+      "r": 6,
+      "c": 2,
+      "val": 2
+    },
+    {
+      "i": 23,
+      "r": 6,
+      "c": 3,
+      "val": 1
+    },
+    {
+      "i": 24,
+      "r": 6,
+      "c": 5,
+      "val": 7
+    },
+    {
+      "i": 25,
+      "r": 6,
+      "c": 6,
+      "val": 9
+    }
+  ],
+  "extra": {
+    "upstream_repo": "MobinaAfsharii/kakuro",
+    "upstream_url": "https://github.com/MobinaAfsharii/kakuro",
+    "upstream_commit": "220c77127cbdccbcb00b39b1deca487e0f995f06",
+    "license": "MIT",
+    "puzzle_id": "test7_upstream",
+    "puzzle_source": "upstream",
+    "difficulty_tier": "hard",
+    "description": "Upstream Test.TEST7 (7x7, 26 white cells)",
+    "rows": 7,
+    "cols": 7,
+    "neighbor_links": 52,
+    "policy": "baseline",
+    "method": "upstream_board_naive_backtracking_bounded",
+    "total_cells": 26,
+    "filled_cells": 26,
+    "total_clues": 16,
+    "satisfied_clues": 16,
+    "duplicate_runs": 0,
+    "sum_mismatch_runs": 0,
+    "solved": true,
+    "nodes_expanded": 14626,
+    "backtracks": 14600,
+    "termination_reason": "solved",
+    "actions_sha256": "sha256:f19e13277f8083c6a67f714d9d788f8a9d572ce91cfc0a8efc0b8ecf4c1eb9ff",
+    "state_sha256": "sha256:213b7cd83cdaad8f582c2c7a516853c84f14d6ef4824fecd814771f95deeee37",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "final_board": [
+      "#|#   #|#   #|#   #|17  #|28  #|#   #|#",
+      "#|#   #|#   16|27 9     7     #|17  #|17",
+      "#|#   27|11 7     8     2     1     9",
+      "3|#   2     1     19|14 9     2     8",
+      "34|#  9     8     7     6     4     #|17",
+      "#|#   30|#  9     6     4     3     8",
+      "#|#   3|#   2     1     16|#  7     9"
+    ],
+    "host": "VM-16-14-ubuntu",
+    "elapsed_ms": 76.454,
+    "run1_elapsed_ms": 76.454,
+    "run2_elapsed_ms": 76.352,
+    "double_run_elapsed_ms": 152.806
+  }
+}
