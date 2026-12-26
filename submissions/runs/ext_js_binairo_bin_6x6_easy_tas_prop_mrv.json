@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_binairo",
+  "commit_sha": "556795fe17b432d9103bd89e3857e7f7cfccd58f",
+  "level_id": "bin_6x6_easy",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      0,
+      4,
+      "B"
+    ],
+    [
+      4,
+      2,
+      "B"
+    ],
+    [
+      1,
+      2,
+      "B"
+    ],
+    [
+      4,
+      4,
+      "B"
+    ],
+    [
+      0,
+      5,
+      "R"
+    ],
+    [
+      5,
+      2,
+      "B"
+    ],
+    [
+      5,
+      1,
+      "R"
+    ],
+    [
+      3,
+      1,
+      "B"
+    ],
+    [
+      5,
+      0,
+      "R"
+    ],
+    [
+      1,
+      1,
+      "R"
+    ],
+    [
+      2,
+      1,
+      "B"
+    ],
+    [
+      1,
+      4,
+      "B"
+    ],
+    [
+      2,
+      4,
+      "R"
+    ],
+    [
+      1,
+      0,
+      "R"
+    ],
+    [
+      4,
+      0,
+      "B"
+    ],
+    [
+      4,
+      5,
+      "R"
+    ],
+    [
+      2,
+      0,
+      "B"
+    ],
+    [
+      3,
+      0,
+      "R"
+    ],
+    [
+      2,
+      5,
+      "R"
+    ],
+    [
+      3,
+      5,
+      "B"
+    ]
+  ],
+  "final_score": 24996,
+  "frames_or_moves": 4,
+  "metric_label": "Search efficiency score (solved: max(1, 25000 - nodes_expanded), unsolved: 0)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:d444d6f4a685fe84cf48443f127baa149b25da0e8052000360cb6e76d0de6625",
+  "agent_id": "tas_prop_mrv",
+  "verified_at": "2026-12-26T00:29:52.413Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lozinsky/binairo (MIT, commit 556795fe17b4). puzzle=bin_6x6_easy (6x6, easy, clues=16/36), agent=tas_prop_mrv, status=solved, solved=true, nodes=4, prop_steps=25, backtracks=0, upstream_valid=true.",
+  "extra": {
+    "upstream_repo": "lozinsky/binairo",
+    "upstream_url": "https://github.com/lozinsky/binairo",
+    "license": "MIT",
+    "size": 6,
+    "difficulty": "easy",
+    "gen_seed": 101,
+    "clues": 16,
+    "total_cells": 36,
+    "density": 0.444,
+    "initial_rows": [
+      "BBRR..",
+      "...R.B",
+      "..RB..",
+      "..RBR.",
+      ".R.R..",
+      "...BRB"
+    ],
+    "agent_tier": "tas",
+    "agent_label": "TAS Propagation (Triplet+Balance+Uniqueness) + MRV",
+    "status": "solved",
+    "solved": true,
+    "nodes_expanded": 4,
+    "prop_steps": 25,
+    "backtracks": 0,
+    "rule_counts": {
+      "triplet": 12,
+      "balance": 9,
+      "uniqueness": 4,
+      "mrvBranches": 4
+    },
+    "max_nodes": 25000,
+    "moves_placed": 20,
+    "upstream_valid": true,
+    "upstream_errors": [],
+    "final_rows": [
+      "BBRRBR",
+      "RRBRBB",
+      "BBRBRR",
+      "RBRBRB",
+      "BRBRBR",
+      "RRBBRB"
+    ],
+    "elapsed_ms": 0.9,
+    "actions_sha256": "sha256:75dc648d52c6e9e8b42855f869ec9ad0da25b81daffea3a4c15db7b1f8c96159",
+    "state_sha256": "sha256:bba93fc7af51c88c516dd8d3bdc7decf9b459f9af2ebbf6808d873ed119d1202",
+    "replay_verified": true
+  }
+}

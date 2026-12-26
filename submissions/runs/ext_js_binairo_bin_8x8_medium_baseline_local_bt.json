@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_binairo",
+  "commit_sha": "556795fe17b432d9103bd89e3857e7f7cfccd58f",
+  "level_id": "bin_8x8_medium",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      0,
+      0,
+      "R"
+    ],
+    [
+      0,
+      3,
+      "R"
+    ],
+    [
+      0,
+      4,
+      "B"
+    ],
+    [
+      0,
+      5,
+      "R"
+    ],
+    [
+      1,
+      1,
+      "R"
+    ],
+    [
+      1,
+      2,
+      "B"
+    ],
+    [
+      1,
+      3,
+      "R"
+    ],
+    [
+      1,
+      5,
+      "B"
+    ],
+    [
+      1,
+      6,
+      "R"
+    ],
+    [
+      1,
+      7,
+      "B"
+    ],
+    [
+      2,
+      0,
+      "B"
+    ],
+    [
+      2,
+      2,
+      "R"
+    ],
+    [
+      2,
+      4,
+      "R"
+    ],
+    [
+      2,
+      6,
+      "B"
+    ],
+    [
+      2,
+      7,
+      "R"
+    ],
+    [
+      3,
+      0,
+      "R"
+    ],
+    [
+      3,
+      2,
+      "R"
+    ],
+    [
+      3,
+      3,
+      "B"
+    ],
+    [
+      3,
+      6,
+      "B"
+    ],
+    [
+      3,
+      7,
+      "R"
+    ],
+    [
+      4,
+      0,
+      "R"
+    ],
+    [
+      4,
+      1,
+      "B"
+    ],
+    [
+      4,
+      3,
+      "R"
+    ],
+    [
+      4,
+      4,
+      "B"
+    ],
+    [
+      4,
+      6,
+      "R"
+    ],
+    [
+      4,
+      7,
+      "B"
+    ],
+    [
+      5,
+      2,
+      "B"
+    ],
+    [
+      5,
+      5,
+      "B"
+    ],
+    [
+      5,
+      7,
+      "R"
+    ],
+    [
+      6,
+      0,
+      "B"
+    ],
+    [
+      6,
+      2,
+      "R"
+    ],
+    [
+      6,
+      3,
+      "B"
+    ],
+    [
+      6,
+      4,
+      "B"
+    ],
+    [
+      6,
+      5,
+      "R"
+    ],
+    [
+      6,
+      6,
+      "R"
+    ],
+    [
+      6,
+      7,
+      "B"
+    ],
+    [
+      7,
+      2,
+      "R"
+    ],
+    [
+      7,
+      4,
+      "R"
+    ],
+    [
+      7,
+      5,
+      "B"
+    ],
+    [
+      7,
+      6,
+      "R"
+    ],
+    [
+      7,
+      7,
+      "B"
+    ]
+  ],
+  "final_score": 24585,
+  "frames_or_moves": 415,
+  "metric_label": "Search efficiency score (solved: max(1, 25000 - nodes_expanded), unsolved: 0)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:681d7977c4d7603e9085f583259ec76ebe8d228d6552e3fe6e6439e701c41f2f",
+  "agent_id": "baseline_local_bt",
+  "verified_at": "2026-12-26T00:29:52.413Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lozinsky/binairo (MIT, commit 556795fe17b4). puzzle=bin_8x8_medium (8x8, medium, clues=23/64), agent=baseline_local_bt, status=solved, solved=true, nodes=415, prop_steps=0, backtracks=176, upstream_valid=true.",
+  "extra": {
+    "upstream_repo": "lozinsky/binairo",
+    "upstream_url": "https://github.com/lozinsky/binairo",
+    "license": "MIT",
+    "size": 8,
+    "difficulty": "medium",
+    "gen_seed": 201,
+    "clues": 23,
+    "total_cells": 64,
+    "density": 0.359,
+    "initial_rows": [
+      ".BB...BR",
+      "B...R...",
+      ".R.B.B..",
+      ".B..BR..",
+      "..B..R..",
+      "BR.RR.B.",
+      ".R......",
+      "RB.B...."
+    ],
+    "agent_tier": "baseline",
+    "agent_label": "Baseline Local-Rule Backtracking",
+    "status": "solved",
+    "solved": true,
+    "nodes_expanded": 415,
+    "prop_steps": 0,
+    "backtracks": 176,
+    "rule_counts": {
+      "triplet": 0,
+      "balance": 0,
+      "uniqueness": 0,
+      "mrvBranches": 415
+    },
+    "max_nodes": 25000,
+    "moves_placed": 41,
+    "upstream_valid": true,
+    "upstream_errors": [],
+    "final_rows": [
+      "RBBRBRBR",
+      "BRBRRBRB",
+      "BRRBRBBR",
+      "RBRBBRBR",
+      "RBBRBRRB",
+      "BRBRRBBR",
+      "BRRBBRRB",
+      "RBRBRBRB"
+    ],
+    "elapsed_ms": 0.33,
+    "actions_sha256": "sha256:3a555e327b0e6380e4dffc0d30337bb472e817337ebe668526c3b8471776da47",
+    "state_sha256": "sha256:5d3031697e4f82e312520bd8ce15543b74a29f59573d40173014d54b063ea166",
+    "replay_verified": true
+  }
+}

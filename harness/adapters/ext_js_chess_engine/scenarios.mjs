@@ -1,0 +1,58 @@
+export const SCENARIOS = [
+  {
+    id: "opening_italian",
+    category: "opening",
+    name: "Italian Game (Giuoco Piano)",
+    fen: "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    maxPlies: 40,
+  },
+  {
+    id: "opening_sicilian",
+    category: "opening",
+    name: "Sicilian Defense (Open)",
+    fen: "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 5",
+    maxPlies: 40,
+  },
+  {
+    id: "mate1_backrank",
+    category: "mate_1",
+    name: "Back-Rank Mate in 1",
+    fen: "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    maxPlies: 6,
+  },
+  {
+    id: "mate2_opera",
+    category: "mate_2",
+    name: "Opera Game Mate in 2",
+    fen: "4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4 w k - 0 1",
+    maxPlies: 8,
+  },
+  {
+    id: "midgame_kiwipete",
+    category: "midgame",
+    name: "Kiwipete Tactical Midgame",
+    fen: "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+    maxPlies: 40,
+  },
+  {
+    id: "midgame_ruylopez",
+    category: "midgame",
+    name: "Ruy Lopez Chigorin Midgame",
+    fen: "r1bq1rk1/2p1bppp/p1np1n2/1p2p3/3PP3/1B3N1P/PPP2PP1/RNBQR1K1 w - - 0 9",
+    maxPlies: 40,
+  },
+  {
+    id: "endgame_lucena",
+    category: "endgame",
+    name: "Lucena Rook & Pawn Endgame",
+    fen: "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+    maxPlies: 40,
+  },
+  {
+    id: "endgame_kqk",
+    category: "endgame",
+    name: "Queen vs Lone King Mate",
+    fen: "8/8/8/4k3/8/8/3Q4/4K3 w - - 0 1",
+    maxPlies: 40,
+  },
+];

@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_binairo",
+  "commit_sha": "556795fe17b432d9103bd89e3857e7f7cfccd58f",
+  "level_id": "bin_8x8_sparse",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      0,
+      2,
+      "B"
+    ],
+    [
+      2,
+      2,
+      "R"
+    ],
+    [
+      2,
+      5,
+      "R"
+    ],
+    [
+      5,
+      2,
+      "B"
+    ],
+    [
+      3,
+      1,
+      "B"
+    ],
+    [
+      3,
+      2,
+      "R"
+    ],
+    [
+      6,
+      2,
+      "R"
+    ],
+    [
+      1,
+      6,
+      "R"
+    ],
+    [
+      4,
+      6,
+      "R"
+    ],
+    [
+      1,
+      2,
+      "B"
+    ],
+    [
+      2,
+      1,
+      "R"
+    ],
+    [
+      2,
+      7,
+      "R"
+    ],
+    [
+      1,
+      1,
+      "B"
+    ],
+    [
+      7,
+      1,
+      "B"
+    ],
+    [
+      7,
+      2,
+      "R"
+    ],
+    [
+      1,
+      0,
+      "R"
+    ],
+    [
+      1,
+      3,
+      "R"
+    ],
+    [
+      1,
+      7,
+      "B"
+    ],
+    [
+      4,
+      7,
+      "B"
+    ],
+    [
+      3,
+      3,
+      "B"
+    ],
+    [
+      4,
+      3,
+      "R"
+    ],
+    [
+      6,
+      3,
+      "B"
+    ],
+    [
+      7,
+      3,
+      "B"
+    ],
+    [
+      4,
+      0,
+      "B"
+    ],
+    [
+      0,
+      0,
+      "B"
+    ],
+    [
+      0,
+      6,
+      "B"
+    ],
+    [
+      0,
+      7,
+      "R"
+    ],
+    [
+      5,
+      0,
+      "B"
+    ],
+    [
+      6,
+      0,
+      "R"
+    ],
+    [
+      7,
+      0,
+      "R"
+    ],
+    [
+      5,
+      6,
+      "B"
+    ],
+    [
+      6,
+      6,
+      "R"
+    ],
+    [
+      7,
+      6,
+      "R"
+    ],
+    [
+      5,
+      7,
+      "R"
+    ],
+    [
+      6,
+      7,
+      "B"
+    ],
+    [
+      7,
+      7,
+      "B"
+    ],
+    [
+      0,
+      4,
+      "B"
+    ],
+    [
+      0,
+      5,
+      "R"
+    ],
+    [
+      1,
+      4,
+      "R"
+    ],
+    [
+      1,
+      5,
+      "B"
+    ],
+    [
+      5,
+      4,
+      "R"
+    ],
+    [
+      5,
+      5,
+      "B"
+    ],
+    [
+      3,
+      4,
+      "B"
+    ],
+    [
+      3,
+      5,
+      "R"
+    ],
+    [
+      4,
+      4,
+      "R"
+    ],
+    [
+      6,
+      4,
+      "B"
+    ],
+    [
+      4,
+      5,
+      "B"
+    ],
+    [
+      6,
+      5,
+      "R"
+    ],
+    [
+      7,
+      4,
+      "R"
+    ],
+    [
+      7,
+      5,
+      "B"
+    ]
+  ],
+  "final_score": 24988,
+  "frames_or_moves": 12,
+  "metric_label": "Search efficiency score (solved: max(1, 25000 - nodes_expanded), unsolved: 0)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:3d4041a416ebce8077956e87dfbaa5bf035405de00141a25bead051d74e78eb2",
+  "agent_id": "tas_prop_mrv",
+  "verified_at": "2026-12-26T00:29:52.413Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lozinsky/binairo (MIT, commit 556795fe17b4). puzzle=bin_8x8_sparse (8x8, hard, clues=14/64), agent=tas_prop_mrv, status=solved, solved=true, nodes=12, prop_steps=44, backtracks=0, upstream_valid=true.",
+  "extra": {
+    "upstream_repo": "lozinsky/binairo",
+    "upstream_url": "https://github.com/lozinsky/binairo",
+    "license": "MIT",
+    "size": 8,
+    "difficulty": "hard",
+    "gen_seed": 202,
+    "clues": 14,
+    "total_cells": 64,
+    "density": 0.219,
+    "initial_rows": [
+      ".R.R....",
+      "........",
+      "B..BB.B.",
+      "R.....BR",
+      ".RB.....",
+      ".R.R....",
+      ".B......",
+      "........"
+    ],
+    "agent_tier": "tas",
+    "agent_label": "TAS Propagation (Triplet+Balance+Uniqueness) + MRV",
+    "status": "solved",
+    "solved": true,
+    "nodes_expanded": 12,
+    "prop_steps": 44,
+    "backtracks": 0,
+    "rule_counts": {
+      "triplet": 29,
+      "balance": 13,
+      "uniqueness": 2,
+      "mrvBranches": 12
+    },
+    "max_nodes": 25000,
+    "moves_placed": 50,
+    "upstream_valid": true,
+    "upstream_errors": [],
+    "final_rows": [
+      "BRBRBRBR",
+      "RBBRRBRB",
+      "BRRBBRBR",
+      "RBRBBRBR",
+      "BRBRRBRB",
+      "BRBRRBBR",
+      "RBRBBRRB",
+      "RBRBRBRB"
+    ],
+    "elapsed_ms": 0.61,
+    "actions_sha256": "sha256:ccbfa06b503311bee224f0f0d983ee14a4c1410584216ea1ebe398938210e4ed",
+    "state_sha256": "sha256:d6f861cec9fd85060e4b7a7de352fa12fbee852936f9a80013a12dfa519eb290",
+    "replay_verified": true
+  }
+}

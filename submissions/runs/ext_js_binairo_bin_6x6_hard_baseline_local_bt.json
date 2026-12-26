@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_js_binairo",
+  "commit_sha": "556795fe17b432d9103bd89e3857e7f7cfccd58f",
+  "level_id": "bin_6x6_hard",
+  "rng_seed": 0,
+  "tick_rate_hz": 0,
+  "actions": [
+    [
+      0,
+      0,
+      "B"
+    ],
+    [
+      0,
+      1,
+      "B"
+    ],
+    [
+      0,
+      2,
+      "R"
+    ],
+    [
+      0,
+      4,
+      "B"
+    ],
+    [
+      0,
+      5,
+      "R"
+    ],
+    [
+      1,
+      0,
+      "R"
+    ],
+    [
+      1,
+      1,
+      "B"
+    ],
+    [
+      1,
+      3,
+      "B"
+    ],
+    [
+      1,
+      4,
+      "B"
+    ],
+    [
+      1,
+      5,
+      "R"
+    ],
+    [
+      2,
+      0,
+      "B"
+    ],
+    [
+      2,
+      2,
+      "B"
+    ],
+    [
+      2,
+      3,
+      "R"
+    ],
+    [
+      2,
+      5,
+      "B"
+    ],
+    [
+      3,
+      0,
+      "B"
+    ],
+    [
+      3,
+      1,
+      "R"
+    ],
+    [
+      3,
+      3,
+      "R"
+    ],
+    [
+      3,
+      5,
+      "R"
+    ],
+    [
+      4,
+      0,
+      "R"
+    ],
+    [
+      4,
+      1,
+      "B"
+    ],
+    [
+      4,
+      2,
+      "R"
+    ],
+    [
+      4,
+      3,
+      "B"
+    ],
+    [
+      4,
+      4,
+      "R"
+    ],
+    [
+      4,
+      5,
+      "B"
+    ],
+    [
+      5,
+      0,
+      "R"
+    ],
+    [
+      5,
+      4,
+      "R"
+    ],
+    [
+      5,
+      5,
+      "B"
+    ]
+  ],
+  "final_score": 24816,
+  "frames_or_moves": 184,
+  "metric_label": "Search efficiency score (solved: max(1, 25000 - nodes_expanded), unsolved: 0)",
+  "higher_is_better": true,
+  "solved": true,
+  "determinism_hash": "sha256:61e7dfc5fbfb3e2b7db609dca46534fa775147d57c786c45fab0f92fcc7c5676",
+  "agent_id": "baseline_local_bt",
+  "verified_at": "2026-12-26T00:29:52.413Z",
+  "verified_double_run": true,
+  "notes": "Upstream https://github.com/lozinsky/binairo (MIT, commit 556795fe17b4). puzzle=bin_6x6_hard (6x6, hard, clues=9/36), agent=baseline_local_bt, status=solved, solved=true, nodes=184, prop_steps=0, backtracks=72, upstream_valid=true.",
+  "extra": {
+    "upstream_repo": "lozinsky/binairo",
+    "upstream_url": "https://github.com/lozinsky/binairo",
+    "license": "MIT",
+    "size": 6,
+    "difficulty": "hard",
+    "gen_seed": 102,
+    "clues": 9,
+    "total_cells": 36,
+    "density": 0.25,
+    "initial_rows": [
+      "...R..",
+      "..R...",
+      ".R..R.",
+      "..B.B.",
+      "......",
+      ".RBB.."
+    ],
+    "agent_tier": "baseline",
+    "agent_label": "Baseline Local-Rule Backtracking",
+    "status": "solved",
+    "solved": true,
+    "nodes_expanded": 184,
+    "prop_steps": 0,
+    "backtracks": 72,
+    "rule_counts": {
+      "triplet": 0,
+      "balance": 0,
+      "uniqueness": 0,
+      "mrvBranches": 184
+    },
+    "max_nodes": 25000,
+    "moves_placed": 27,
+    "upstream_valid": true,
+    "upstream_errors": [],
+    "final_rows": [
+      "BBRRBR",
+      "RBRBBR",
+      "BRBRRB",
+      "BRBRBR",
+      "RBRBRB",
+      "RRBBRB"
+    ],
+    "elapsed_ms": 0.16,
+    "actions_sha256": "sha256:c7f70f2f8d68ae234f0ad4918c5375050810a43ba5377de03bbc42e714df2a5e",
+    "state_sha256": "sha256:4b05603649f0e6f4757f2d78ba9b3f8b77a416e4feecf2353cf02170a1ed5109",
+    "replay_verified": true
+  }
+}

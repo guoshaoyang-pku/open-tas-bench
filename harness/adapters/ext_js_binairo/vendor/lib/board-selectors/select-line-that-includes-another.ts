@@ -1,0 +1,17 @@
+import type { Board } from '../board/index.ts';
+
+export function selectLineThatIncludesAnother(target: Board) {
+  for (const board of target.toQuadrupleRotation()) {
+    for (const [start, head] of board.entries()) {
+      if (head.isFilled) {
+        for (const line of board.slice(start + 1)) {
+          if (!line.isEmpty && line.lengthOf('E') === 2 && line.balance === 0 && head.includes(line)) {
+            return { another: line, line: head, orientation: board.orientation };
+          }
+        }
+      }
+    }
+  }
+
+  return;
+}
