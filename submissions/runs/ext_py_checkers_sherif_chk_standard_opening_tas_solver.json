@@ -1,0 +1,1346 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers_sherif",
+  "commit_sha": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+  "level_id": "chk_standard_opening_tas_solver",
+  "rng_seed": 1001,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "from": [
+        0,
+        5
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -2.4
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 1.2
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "from": [
+        1,
+        6
+      ],
+      "to": [
+        0,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -3.2
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "from": [
+        0,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 1.2
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 1.6
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "from": [
+        2,
+        3
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "eval": 3.6
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          5
+        ]
+      ],
+      "eval": -0.8
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 3.6
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 4.8
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "from": [
+        2,
+        3
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          4
+        ]
+      ],
+      "eval": 6.0
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "from": [
+        5,
+        6
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          5
+        ]
+      ],
+      "eval": -15.2
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 6.8
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "from": [
+        1,
+        4
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 19.6
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          3
+        ]
+      ],
+      "eval": 21.6
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "from": [
+        0,
+        5
+      ],
+      "to": [
+        0,
+        1
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "eval": 0.4
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 20.8
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "from": [
+        5,
+        4
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 20.4
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          3
+        ]
+      ],
+      "eval": 21.6
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "from": [
+        6,
+        5
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          5,
+          4
+        ]
+      ],
+      "eval": 19.6
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "from": [
+        7,
+        2
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 21.6
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "from": [
+        7,
+        6
+      ],
+      "to": [
+        6,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.8
+    },
+    {
+      "i": 21,
+      "player": "B",
+      "from": [
+        6,
+        3
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 20.8
+    },
+    {
+      "i": 22,
+      "player": "W",
+      "from": [
+        6,
+        5
+      ],
+      "to": [
+        7,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.0
+    },
+    {
+      "i": 23,
+      "player": "B",
+      "from": [
+        5,
+        4
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 20.8
+    },
+    {
+      "i": 24,
+      "player": "W",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 37.4
+    },
+    {
+      "i": 25,
+      "player": "B",
+      "from": [
+        6,
+        1
+      ],
+      "to": [
+        7,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 38.6
+    },
+    {
+      "i": 26,
+      "player": "W",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          5
+        ]
+      ],
+      "eval": 33.8
+    },
+    {
+      "i": 27,
+      "player": "B",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        6,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 39.6
+    },
+    {
+      "i": 28,
+      "player": "W",
+      "from": [
+        2,
+        7
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 38.4
+    },
+    {
+      "i": 29,
+      "player": "B",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.4
+    },
+    {
+      "i": 30,
+      "player": "W",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        2,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 33.8
+    },
+    {
+      "i": 31,
+      "player": "B",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.4
+    },
+    {
+      "i": 32,
+      "player": "W",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 39.2
+    },
+    {
+      "i": 33,
+      "player": "B",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.4
+    },
+    {
+      "i": 34,
+      "player": "W",
+      "from": [
+        1,
+        4
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 38.4
+    },
+    {
+      "i": 35,
+      "player": "B",
+      "from": [
+        0,
+        3
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.4
+    },
+    {
+      "i": 36,
+      "player": "W",
+      "from": [
+        6,
+        7
+      ],
+      "to": [
+        5,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 38.2
+    },
+    {
+      "i": 37,
+      "player": "B",
+      "from": [
+        1,
+        4
+      ],
+      "to": [
+        2,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 39.4
+    },
+    {
+      "i": 38,
+      "player": "W",
+      "from": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 25.4
+    },
+    {
+      "i": 39,
+      "player": "B",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.2
+    },
+    {
+      "i": 40,
+      "player": "W",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 27.4
+    },
+    {
+      "i": 41,
+      "player": "B",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        2,
+        7
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 38.6
+    },
+    {
+      "i": 42,
+      "player": "W",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 39.1
+    },
+    {
+      "i": 43,
+      "player": "B",
+      "from": [
+        2,
+        7
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.6
+    },
+    {
+      "i": 44,
+      "player": "W",
+      "from": [
+        5,
+        6
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 37.9
+    },
+    {
+      "i": 45,
+      "player": "B",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        2,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.3
+    },
+    {
+      "i": 46,
+      "player": "W",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 50.1
+    },
+    {
+      "i": 47,
+      "player": "B",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 52.1
+    },
+    {
+      "i": 48,
+      "player": "W",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          5,
+          2
+        ]
+      ],
+      "eval": 37.6
+    },
+    {
+      "i": 49,
+      "player": "B",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 64.9
+    },
+    {
+      "i": 50,
+      "player": "W",
+      "from": [
+        4,
+        3
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          2
+        ]
+      ],
+      "eval": 22.9
+    },
+    {
+      "i": 51,
+      "player": "B",
+      "from": [
+        2,
+        5
+      ],
+      "to": [
+        6,
+        5
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "eval": 52.4
+    },
+    {
+      "i": 52,
+      "player": "W",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 23.2
+    },
+    {
+      "i": 53,
+      "player": "B",
+      "from": [
+        6,
+        5
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          5,
+          4
+        ]
+      ],
+      "eval": 37.7
+    },
+    {
+      "i": 54,
+      "player": "W",
+      "from": [
+        0,
+        1
+      ],
+      "to": [
+        1,
+        0
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.3
+    },
+    {
+      "i": 55,
+      "player": "B",
+      "from": [
+        7,
+        2
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          6,
+          3
+        ]
+      ],
+      "eval": 17.3
+    },
+    {
+      "i": 56,
+      "player": "W",
+      "from": [
+        7,
+        4
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.3
+    },
+    {
+      "i": 57,
+      "player": "B",
+      "from": [
+        5,
+        4
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 17.3
+    },
+    {
+      "i": 58,
+      "player": "W",
+      "from": [
+        6,
+        3
+      ],
+      "to": [
+        7,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.7
+    },
+    {
+      "i": 59,
+      "player": "B",
+      "from": [
+        6,
+        1
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 16.5
+    },
+    {
+      "i": 60,
+      "player": "W",
+      "from": [
+        7,
+        2
+      ],
+      "to": [
+        6,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 2.5
+    },
+    {
+      "i": 61,
+      "player": "B",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 17.3
+    },
+    {
+      "i": 62,
+      "player": "W",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 16.9
+    },
+    {
+      "i": 63,
+      "player": "B",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        2,
+        7
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 17.3
+    },
+    {
+      "i": 64,
+      "player": "W",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        0,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 14.9
+    },
+    {
+      "i": 65,
+      "player": "B",
+      "from": [
+        5,
+        2
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 16.9
+    },
+    {
+      "i": 66,
+      "player": "W",
+      "from": [
+        6,
+        1
+      ],
+      "to": [
+        5,
+        0
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 11.0
+    },
+    {
+      "i": 67,
+      "player": "B",
+      "from": [
+        6,
+        3
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.1
+    },
+    {
+      "i": 68,
+      "player": "W",
+      "from": [
+        0,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 13.7
+    },
+    {
+      "i": 69,
+      "player": "B",
+      "from": [
+        5,
+        4
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 15.2
+    },
+    {
+      "i": 70,
+      "player": "W",
+      "from": [
+        0,
+        7
+      ],
+      "to": [
+        1,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 3.8
+    },
+    {
+      "i": 71,
+      "player": "B",
+      "from": [
+        2,
+        7
+      ],
+      "to": [
+        0,
+        5
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          1,
+          6
+        ]
+      ],
+      "eval": 4.2
+    },
+    {
+      "i": 72,
+      "player": "W",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -11.0
+    },
+    {
+      "i": 73,
+      "player": "B",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        3,
+        6
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 3.8
+    },
+    {
+      "i": 74,
+      "player": "W",
+      "from": [
+        2,
+        3
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -11.0
+    },
+    {
+      "i": 75,
+      "player": "B",
+      "from": [
+        4,
+        3
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          3,
+          2
+        ]
+      ],
+      "eval": 3.8
+    },
+    {
+      "i": 76,
+      "player": "W",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          1
+        ]
+      ],
+      "eval": -11.0
+    },
+    {
+      "i": 77,
+      "player": "B",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        2,
+        7
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -9.5
+    },
+    {
+      "i": 78,
+      "player": "W",
+      "from": [
+        1,
+        2
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -11.0
+    },
+    {
+      "i": 79,
+      "player": "B",
+      "from": [
+        0,
+        5
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": -9.5
+    }
+  ],
+  "final_score": 99,
+  "frames_or_moves": 80,
+  "metric_label": "checkers_match_score (win=1000+piece_diff, draw=500, loss=max(0,100+piece_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:1166a2a5b17600b99c9f33000938f119fd7778150a8ef0ee56b060b282892ae4",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T03:02:48.105065Z",
+  "verified_double_run": true,
+  "solved": false,
+  "is_cleared": false,
+  "notes": "chk_standard_opening (opening) tas_solver: loss (W=0m+2k vs B=1m+2k, diff=-1) in 80 plies (score=99, ply_cap). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "Sherif-Abdou/Checkers",
+    "upstream_commit": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+    "license": "MIT",
+    "position_id": "chk_standard_opening",
+    "difficulty_tier": "opening",
+    "policy": "tas_solver",
+    "agent_player": "W",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "used_numpy_shim": true,
+    "termination": "ply_cap",
+    "outcome": "loss",
+    "winner": "BLACK",
+    "white_men": 0,
+    "white_kings": 2,
+    "black_men": 1,
+    "black_kings": 2,
+    "piece_diff": -1,
+    "solved": false,
+    "nodes_agent": 15164,
+    "nodes_opp": 1001,
+    "actions_sha256": "sha256:f1f7c0a002bf42f4e2fad6f76d34a9281e266906936ebf15d64cb623ffee00c1",
+    "state_sha256": "sha256:86f87585d5b29fe53200f3b73ba0f12b97ab148204bd5f0b6baf220b6c659f10",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 2605.922,
+    "run2_elapsed_ms": 2623.154,
+    "double_run_elapsed_ms": 5229.076,
+    "host": "VM-16-14-ubuntu"
+  }
+}

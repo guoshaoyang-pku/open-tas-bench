@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.0",
+  "game_id": "ext_py_checkers_sherif",
+  "commit_sha": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+  "level_id": "chk_double_jump_trap_tas_solver",
+  "rng_seed": 1003,
+  "tick_rate_hz": 0,
+  "actions": [
+    {
+      "i": 0,
+      "player": "W",
+      "from": [
+        5,
+        4
+      ],
+      "to": [
+        6,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 30.0
+    },
+    {
+      "i": 1,
+      "player": "B",
+      "from": [
+        5,
+        2
+      ],
+      "to": [
+        7,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          6,
+          3
+        ]
+      ],
+      "eval": 31.2
+    },
+    {
+      "i": 2,
+      "player": "W",
+      "from": [
+        3,
+        4
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "eval": 7.0
+    },
+    {
+      "i": 3,
+      "player": "B",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 32.0
+    },
+    {
+      "i": 4,
+      "player": "W",
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 40.0
+    },
+    {
+      "i": 5,
+      "player": "B",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 41.2
+    },
+    {
+      "i": 6,
+      "player": "W",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        0,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          1,
+          2
+        ]
+      ],
+      "eval": 41.0
+    },
+    {
+      "i": 7,
+      "player": "B",
+      "from": [
+        5,
+        0
+      ],
+      "to": [
+        4,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 43.0
+    },
+    {
+      "i": 8,
+      "player": "W",
+      "from": [
+        0,
+        5
+      ],
+      "to": [
+        1,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 41.0
+    },
+    {
+      "i": 9,
+      "player": "B",
+      "from": [
+        4,
+        1
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 42.2
+    },
+    {
+      "i": 10,
+      "player": "W",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        4,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 42.0
+    },
+    {
+      "i": 11,
+      "player": "B",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        0,
+        1
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 44.0
+    },
+    {
+      "i": 12,
+      "player": "W",
+      "from": [
+        4,
+        5
+      ],
+      "to": [
+        3,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 56.8
+    },
+    {
+      "i": 13,
+      "player": "B",
+      "from": [
+        0,
+        1
+      ],
+      "to": [
+        1,
+        2
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 58.8
+    },
+    {
+      "i": 14,
+      "player": "W",
+      "from": [
+        0,
+        3
+      ],
+      "to": [
+        2,
+        1
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          1,
+          2
+        ]
+      ],
+      "eval": 54.0
+    },
+    {
+      "i": 15,
+      "player": "B",
+      "from": [
+        3,
+        2
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 70.8
+    },
+    {
+      "i": 16,
+      "player": "W",
+      "from": [
+        1,
+        4
+      ],
+      "to": [
+        3,
+        2
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          2,
+          3
+        ]
+      ],
+      "eval": 87.2
+    },
+    {
+      "i": 17,
+      "player": "B",
+      "from": [
+        4,
+        3
+      ],
+      "to": [
+        5,
+        4
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 88.4
+    },
+    {
+      "i": 18,
+      "player": "W",
+      "from": [
+        6,
+        5
+      ],
+      "to": [
+        4,
+        3
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          5,
+          4
+        ]
+      ],
+      "eval": 10010.0
+    },
+    {
+      "i": 19,
+      "player": "B",
+      "from": [
+        7,
+        4
+      ],
+      "to": [
+        6,
+        5
+      ],
+      "type": "move",
+      "captures": [],
+      "eval": 10000.0
+    },
+    {
+      "i": 20,
+      "player": "W",
+      "from": [
+        5,
+        6
+      ],
+      "to": [
+        7,
+        4
+      ],
+      "type": "jump",
+      "captures": [
+        [
+          6,
+          5
+        ]
+      ],
+      "eval": 10030.0
+    }
+  ],
+  "final_score": 1007,
+  "frames_or_moves": 21,
+  "metric_label": "checkers_match_score (win=1000+piece_diff, draw=500, loss=max(0,100+piece_diff))",
+  "higher_is_better": true,
+  "determinism_hash": "sha256:563da5d0fe30e713a4375eb2fd64188df10434c481acddd840cea9b2324e41a8",
+  "agent_id": "tas_alphabeta_depth4",
+  "verified_at": "2026-12-26T03:02:48.105065Z",
+  "verified_double_run": true,
+  "solved": true,
+  "is_cleared": true,
+  "notes": "chk_double_jump_trap (tactical) tas_solver: win (W=5m+1k vs B=0m+0k, diff=+7) in 21 plies (score=1007, no_moves). Double-run verified on VM-16-14-ubuntu.",
+  "extra": {
+    "upstream_repo": "Sherif-Abdou/Checkers",
+    "upstream_commit": "629d47b691b8a90ecd10686819aca00f7ed42b7e",
+    "license": "MIT",
+    "position_id": "chk_double_jump_trap",
+    "difficulty_tier": "tactical",
+    "policy": "tas_solver",
+    "agent_player": "W",
+    "agent_depth": 4,
+    "opp_depth": 2,
+    "used_numpy_shim": true,
+    "termination": "no_moves",
+    "outcome": "win",
+    "winner": "WHITE",
+    "white_men": 5,
+    "white_kings": 1,
+    "black_men": 0,
+    "black_kings": 0,
+    "piece_diff": 7,
+    "solved": true,
+    "nodes_agent": 1633,
+    "nodes_opp": 133,
+    "actions_sha256": "sha256:41ccbaa6fb741859828c27dcbb62974b4cea2ff7f86108764bb6145926e8c657",
+    "state_sha256": "sha256:3380cc34dd8971c7fa3b7d26fbefe639c190bb9047c848f3e62df6685faac5e0",
+    "determinism_hash_match": true,
+    "actions_sha256_match": true,
+    "state_sha256_match": true,
+    "run1_elapsed_ms": 325.99,
+    "run2_elapsed_ms": 326.074,
+    "double_run_elapsed_ms": 652.063,
+    "host": "VM-16-14-ubuntu"
+  }
+}
