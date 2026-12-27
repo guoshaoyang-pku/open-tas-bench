@@ -60,6 +60,11 @@ REVISIONS = {
     "ext-ps-hard-v8-wordgame": ("logic", "上游关卡为 Multi-word Dictionary Game，核心规则是拼出字典中的单词。"),
 }
 
+# Wave 76 之后新增的明确归类环境（保留 Wave 76 冻结快照不变）。
+POST_WAVE76_ENVS = {
+    "ext_py_checkers_sherif": ("board", "Wave 77 新增 MIT Python 国际跳棋（8 残局/开局 × baseline/solver，16 条双跑校验轨迹）。"),
+}
+
 # 目录包含游戏、引擎、工具和多玩法合集。按 genre、optimization_objective 和
 # 实际应用场景选择代表玩法。用完整 repo 保证重排目录不影响结果。
 CATALOG_REPOS = {
@@ -394,10 +399,13 @@ def build_report(rows, root=ROOT):
         if not entry["game_id"] or not entry["level_id"]:
             raise ValueError("榜单存在空 game_id 或 level_id")
         groups[entry["game_id"]].append(entry)
-    require_same_ids("leaderboard.json", wave, groups)
+    require_same_ids("leaderboard.json", set(wave) | set(POST_WAVE76_ENVS), groups)
     for gid, (category, reason) in REVISIONS.items():
         if gid not in wave or category not in CATEGORIES or category == wave[gid][0] or not reason:
             raise ValueError(f"主玩法修订无效: {gid} -> {category}")
+    for gid, (category, reason) in POST_WAVE76_ENVS.items():
+        if gid in wave or category not in CATEGORIES or not reason:
+            raise ValueError(f"Wave 76 后新增环境分类无效: {gid} -> {category}")
     if leaderboard["total_runs"] != len(leaderboard["entries"]) or leaderboard["total_envs"] != len(groups):
         raise ValueError("榜单的 total_runs 或 total_envs 与 entries 不符")
     games = load_source("data/games.json")
@@ -417,21 +425,25 @@ def build_report(rows, root=ROOT):
     }
     environments = []
     for gid, entries in sorted(groups.items()):
-        original, levels, runs, cleared = wave[gid]
-        category = original
-        if gid in REVISIONS:
-            category, reason = REVISIONS[gid]
-            repo = links.get(gid, (None, None))[0]
-            issues["category_revisions"].append({
-                "game_id": gid, "from": original, "to": category, "reason": reason,
-                "catalog_genre": genres.get(repo), "example_metric": entries[0]["metric_label"],
-            })
-        stats = replay_stats(entries, files, issues)
-        for key, old in (("levels", levels), ("runs", runs), ("cleared_runs", cleared)):
-            if stats[key] != old:
-                issues["wave76_counts"].append({
-                    "game_id": gid, "metric": key, "wave76": old, "current": stats[key],
+        if gid in wave:
+            original, levels, runs, cleared = wave[gid]
+            category = original
+            if gid in REVISIONS:
+                category, reason = REVISIONS[gid]
+                repo = links.get(gid, (None, None))[0]
+                issues["category_revisions"].append({
+                    "game_id": gid, "from": original, "to": category, "reason": reason,
+                    "catalog_genre": genres.get(repo), "example_metric": entries[0]["metric_label"],
                 })
+            stats = replay_stats(entries, files, issues)
+            for key, old in (("levels", levels), ("runs", runs), ("cleared_runs", cleared)):
+                if stats[key] != old:
+                    issues["wave76_counts"].append({
+                        "game_id": gid, "metric": key, "wave76": old, "current": stats[key],
+                    })
+        else:
+            category = POST_WAVE76_ENVS[gid][0]
+            stats = replay_stats(entries, files, issues)
         group = categories[category]
         group["game_ids"].append(gid)
         group["counts"].update(stats)

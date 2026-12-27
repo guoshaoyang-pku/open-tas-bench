@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_sha256": {
-    "data/leaderboard.json": "a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1",
+    "data/leaderboard.json": "c51a5aa56d3be50f0f7ac387dd90717cb7b006c95457fe9db83e07d340a9a323",
     "data/games.json": "121dd42471da3a098bef22771ddafd68f287651f6b861ce0d2083120d2032c94"
   },
   "definitions": {
@@ -25,20 +25,20 @@
   },
   "totals": {
     "catalog_entries": 328,
-    "levels": 2933,
-    "runs": 5097,
-    "replays": 5097,
-    "nonempty_replays": 4911,
+    "levels": 2949,
+    "runs": 5113,
+    "replays": 5113,
+    "nonempty_replays": 4927,
     "empty_replays": 186,
-    "cleared_runs": 2912,
-    "cleared_levels": 2061,
-    "environments": 644,
-    "cleared_environments": 456
+    "cleared_runs": 2917,
+    "cleared_levels": 2066,
+    "environments": 645,
+    "cleared_environments": 457
   },
   "catalog_links": {
     "linked_environments": 268,
     "linked_repos": 129,
-    "unlinked_environments": 376,
+    "unlinked_environments": 377,
     "unlinked_repos": 199
   },
   "conflict_counts": {
@@ -49,7 +49,7 @@
     "clear_rule_on_raw_file": 26,
     "cleared_empty_actions": 6,
     "double_run_flag": 56,
-    "unlisted_replays": 0
+    "unlisted_replays": 1
   },
   "categories": [
     {
@@ -593,15 +593,15 @@
       "description": "轮流落子、移动棋子或在局面中选招。目标包括取胜、获得子力优势和解出指定战术题。",
       "counts": {
         "catalog_entries": 4,
-        "levels": 664,
-        "runs": 949,
-        "replays": 949,
-        "nonempty_replays": 949,
+        "levels": 680,
+        "runs": 965,
+        "replays": 965,
+        "nonempty_replays": 965,
         "empty_replays": 0,
-        "cleared_runs": 395,
-        "cleared_levels": 348,
-        "environments": 80,
-        "cleared_environments": 56
+        "cleared_runs": 400,
+        "cleared_levels": 353,
+        "environments": 81,
+        "cleared_environments": 57
       },
       "game_ids": [
         "checkers_micro",
@@ -667,6 +667,7 @@
         "ext_py_bao",
         "ext_py_baronet2_backgammon",
         "ext_py_checkers",
+        "ext_py_checkers_sherif",
         "ext_py_connect4",
         "ext_py_ctkano_tictactoe",
         "ext_py_esgrove_othello",
@@ -2248,7 +2249,9 @@
         "replay": null
       }
     ],
-    "unlisted_replays": []
+    "unlisted_replays": [
+      "submissions/runs/pvz_rhythm_pe_endless_peak_20w__timing_search_seed42.json"
+    ]
   },
   "environments": [
     {
@@ -7919,6 +7922,17 @@
       "empty_replays": 0,
       "cleared_runs": 4,
       "cleared_levels": 4
+    },
+    {
+      "game_id": "ext_py_checkers_sherif",
+      "category_id": "board",
+      "levels": 16,
+      "runs": 16,
+      "replays": 16,
+      "nonempty_replays": 16,
+      "empty_replays": 0,
+      "cleared_runs": 5,
+      "cleared_levels": 5
     },
     {
       "game_id": "ext_py_connect4",
