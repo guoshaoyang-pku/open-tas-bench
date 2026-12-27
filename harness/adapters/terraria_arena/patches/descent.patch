@@ -1,0 +1,214 @@
+--- a/mod/BossPilot/Campaign/HellBridge.cs
++++ b/mod/BossPilot/Campaign/HellBridge.cs
+@@ -370,7 +370,8 @@
+                 for (int bx = (int)(p.position.X / 16f); bx <= (int)((p.position.X + p.width - 1) / 16f); bx++)
+                     atRowHeight |= bx >= Plan.X0 && bx <= Plan.X1 && Plan.RowAt(bx) == goFeet;
+                 bool houseFloor = RowHouse && HellHouseTask.Inside(p) && Navigator.Grounded(p) && goFeet == Plan.Row;
+-                if (OnRow(p) || houseFloor || Nav.Arrived && Navigator.Grounded(p) && (atRowHeight || goFeet == Plan.Row))
++                if ((!p.pulley || Plan.PierRow == 0)
++                    && (OnRow(p) || houseFloor || Nav.Arrived && Navigator.Grounded(p) && (atRowHeight || goFeet == Plan.Row)))
+                 {
+                     // From where the row starts now (the dirt row's pillar or shaft may have moved it: wofr11_s47 kept
+                     // the old start's next cell, 100 tiles off over open air).
+@@ -381,7 +382,8 @@
+                 }
+                 // On a ceiling pier: down the rope to the row (hung on the first trip).
+                 int feetRow = (int)Math.Round((p.position.Y + p.height) / 16f);
+-                if (Plan.PierRow > 0 && feetRow >= Plan.PierRow && feetRow <= Plan.Row && Math.Abs(p.Center.X / 16f - (Plan.Start + 1)) < 2.5f
++                if (Plan.PierRow > 0 && feetRow >= Plan.PierRow && feetRow <= Plan.Row + (p.pulley ? 2 : 0)
++                    && Math.Abs(p.Center.X / 16f - (Plan.Start + 1)) < 2.5f
+                     && (Navigator.Grounded(p) || p.pulley || feetRow > Plan.PierRow))
+                 {
+                     phase = Phase.Link;
+@@ -1087,28 +1089,31 @@
+         int end = pr - 1;
+         while (end + 1 < row && (IsRope(sx, end + 1) || Platform(sx, end + 1))) end++;
+         bool hung = IsRope(sx, pr) && end >= row - 1;
+-        bool laid = IsRow(sx, row) && IsRow(sx + 1, row);
++        bool laid = PierLanding();
++        // Down passes through the platforms. Release a rope five tiles up; in a
++        // short free fall (including the dismount jump), do not catch it again.
++        if (laid && (p.pulley ? feet >= row - 5 : feet >= row - 18 && !Navigator.Grounded(p)))
++        {
++            Center(p, (sx + 1) * 16f);
++            p.controlJump = p.pulley;
++            return;
++        }
+         int rope = Bag.Find(p, it => it.type == ItemID.Rope);
+         if (p.pulley)
+         {
+-            // At the rope's end: the row's first platforms under it, then let go onto them (a tap sideways).
++            // At the rope's end, lay the first two platforms before releasing.
+             if (feet < row - 1)
+             {
+                 p.controlDown = true;
+                 return;
+             }
+-            if (!laid)
++            int plat = Bag.Find(p, IsPlatformItem);
++            if (plat < 0)
+             {
+-                int plat = Bag.Find(p, IsPlatformItem);
+-                if (plat < 0)
+-                {
+-                    Result = "fail: platforms ran out under the rope";
+-                    return;
+-                }
+-                UseAt(p, plat, new Point(IsRow(sx, row) ? sx + 1 : sx, row));
++                Result = "fail: platforms ran out under the rope";
+                 return;
+             }
+-            p.controlRight = true;
++            UseAt(p, plat, new Point(IsRow(sx, row) ? sx + 1 : sx, row));
+             return;
+         }
+         if (!Navigator.Grounded(p))
+@@ -1170,6 +1175,13 @@
+         p.controlDown = true;
+     }
+ 
++    private bool PierLanding()
++    {
++        for (int x = Plan.Start; x <= Plan.Start + 1; x++)
++            if (!IsRow(x, Plan.Row) || Main.tile[x, Plan.Row].IsActuated) return false;
++        return true;
++    }
++
+     /// <summary>On the laid row (the guard's lava rail stays off there: it would wall off the row's own way ahead).</summary>
+     public bool StandsOnRow(Player p) => Plan != null && OnRow(p);
+ 
+@@ -1196,7 +1208,17 @@
+     private int shaftTicks, shaftDepth, stallTicks, restTicks;
+     private readonly System.Collections.Generic.Dictionary<int, int> landingTicks = [];
+     private bool toShaft;
++    private int wetLanding;
+ 
++    // Only sink out of water into a clear, dry, body-sized opening in both columns.
++    private static bool DryExit(int sx, int floor)
++    {
++        for (int y = floor + 1; y <= floor + 3; y++)
++        for (int x = sx; x <= sx + 1; x++)
++            if (Main.tile[x, y].LiquidAmount > 0 || Main.tile[x, y].HasTile) return false;
++        return true;
++    }
++
+     /// <summary>
+     /// The hellevator: a 2-wide shaft (columns Start, Start+1) dug straight down from the surface to the
+     /// pier, standing in it and mining the two tiles under the feet. Liquid that shows up next to the shaft
+@@ -1332,8 +1354,13 @@
+             UseAt(p, block, c);
+             return true;
+         }
+-        // Out of breath in water that got in: swim up instead of digging on.
+-        if (p.wet && !p.lavaWet && p.breath < p.breathMax / 2)
++        bool landing = (Platform(sx, f) || Platform(sx + 1, f)) && !Navigator.SolidTile(sx, f) && !Navigator.SolidTile(sx + 1, f);
++        // A flooded landing over air: get the head through before stopping to heal.
++        // Otherwise the low-breath jump keeps putting us back on the same platform.
++        if (!p.wet || p.lavaWet) wetLanding = 0;
++        else if (wetLanding > 0 && fy > wetLanding && fy <= wetLanding + 3 && DryExit(sx, wetLanding)) return true;
++        bool sink = landing && p.wet && !p.lavaWet && DryExit(sx, f);
++        if (!sink && p.wet && !p.lavaWet && p.breath < p.breathMax / 2)
+         {
+             p.controlJump = true;
+             return true;
+@@ -1347,7 +1374,7 @@
+             return true;
+         }
+         // Caves the shaft crosses may have no rope yet: falls there hurt. Heal before going on down.
+-        if (p.statLife < p.statLifeMax2 * 0.7f)
++        if (!sink && p.statLife < p.statLifeMax2 * 0.7f)
+         {
+             if (p.statLife < p.statLifeMax2 * 0.5f && p.potionDelay == 0) p.QuickHeal();
+             stallTicks = 0;
+@@ -1356,7 +1383,7 @@
+         restTicks = 0;
+         // Standing on one of the shaft's landings (going down again after a death): drop through it. A
+         // block beside it (one put there by something else) is mined below.
+-        if ((Platform(sx, f) || Platform(sx + 1, f)) && !Navigator.SolidTile(sx, f) && !Navigator.SolidTile(sx + 1, f))
++        if (landing)
+         {
+             // Not onto lava: the shaft's columns down to their first solid cell (lf0wrkit_f8_s55_10_1: through two
+             // landings at 1052 and 1062 into a lava pocket under the shaft's foot). The navigator takes it from here.
+@@ -1369,7 +1396,11 @@
+                     if (shaftTicks % 300 == 0) Nav.Log?.Invoke($"shaft landing at {sx},{f}: lava under it at {y}, no drop");
+                     return false;
+                 }
++                // Link releases Down over this particular runway, unlike intermediate
++                // landings. Lava below an intact pair cannot veto the last short drop.
++                if (y == Plan.Row && Plan.PierRow > 0 && y - f <= 24 && PierLanding()) break;
+             }
++            if (sink) wetLanding = f;
+             p.controlDown = true;
+             return true;
+         }
+@@ -1745,6 +1776,39 @@
+         p.controlRight = Dir < 0;
+         p.controlLeft = Dir > 0;
+     }
++
++    // The first pass leaves one side of the rope completely exposed to knockback.
++    // Lay three of the second pass's cells now, using plain blocks already in the bag.
++    private int pierWait, pierTarget = -1;
++    private bool WidenPier(Player p)
++    {
++        if (pierTarget >= 0 && IsRow(pierTarget, Plan.Row))
++        {
++            placed++;
++            pierTarget = -1;
++        }
++        if (dirt || inHell || Plan.PierRow == 0 || pass != 0 || nextX != Origin + Dir ||
++            pierWait >= 180 || !Navigator.Grounded(p) || !PierLanding()) return false;
++        for (int i = 1; i <= 3; i++)
++        {
++            int x = (Dir < 0 ? Origin + 1 : Origin) - Dir * i;
++            if (x < Plan.X0 || x > Plan.X1) break;
++            if (IsRow(x, Plan.Row)) continue;
++            Point c = new(x, Plan.Row);
++            Tile t = Main.tile[x, Plan.Row];
++            if (t.HasTile || t.LiquidAmount > 0 || !Anchored(c) || !Navigator.InReach(p, c)
++                || p.Hitbox.Intersects(new Rectangle(x * 16, Plan.Row * 16, 16, 16))) break;
++            int slot = Bag.Find(p, it => it.type == ItemID.DirtBlock || it.type == ItemID.StoneBlock);
++            if (slot < 0) break;
++            Brake(p);
++            UseAt(p, slot, c);
++            pierTarget = x;
++            pierWait++;
++            return true;
++        }
++        return false;
++    }
++
+     private int extendTick0 = -1, mineTicks;
+     private readonly System.Collections.Generic.HashSet<int> minedCols = [];
+ 
+@@ -1774,6 +1838,7 @@
+             GoToRow();
+             return;
+         }
++        if (WidenPier(p)) return;
+         int end = End;
+         if (RowHouse && OpenDoors(p)) return;
+         while ((Dir > 0 ? nextX <= end : nextX >= end) && (IsRow(nextX, Plan.RowAt(nextX)) || left.Contains(new Point(nextX, Plan.RowAt(nextX)))) && (HeadClear(nextX) || HouseCol(nextX)))
+@@ -2031,9 +2096,19 @@
+ 
+     public override bool UsesItem => supply?.UsesItem ?? (phase is Phase.Extend or Phase.Go);
+     public override Navigator WalkNav => supply?.WalkNav ?? Nav;
+-    // On the dirt row in hell the pilot dodges (Burning Spheres were rf2's top cause, 943 of ~4000 damage, most at a pilot
+-    // standing to lay a cell); the evasive search keeps off lava and lands on the laid row.
+-    public override bool HoldStill => phase == Phase.Extend && !(dirt && inHell);
++    // The combat search rejects lava and penalizes falls. Let it dodge incoming fire
++    // on a continuous runway, but keep holding position at the edge and over gaps.
++    private bool DodgeRoom(Player p)
++    {
++        int cx = (int)(p.Center.X / 16f);
++        if (p.pulley || !OnRow(p) || cx - 3 < Plan.X0 || cx + 3 > Plan.X1) return false;
++        for (int x = cx - 3; x <= cx + 3; x++)
++            if (!IsRow(x, Plan.Row) || Main.tile[x, Plan.Row].IsActuated) return false;
++        return true;
++    }
++
++    public override bool HoldStill => phase == Phase.Extend && !(dirt && inHell)
++        && (dirt || inHell || !DodgeRoom(Main.LocalPlayer));
+     /// <summary>The trace's mode: the step's own phase (leaving the hell house, pillaring, laying) and the navigator's.</summary>
+     public override string Mode => (phase == Phase.Go && dirt && inHell ? (!left0 && HellHouseTask.Door != null ? "leave:" : UseStair && !stairDone ? "stair:" : !digDone ? "dig:" : pillarX >= 0 ? "pillar:" : "go:")
+         : phase == Phase.Extend ? $"lay{nextX}:" : phase + ":") + Nav.Mode;

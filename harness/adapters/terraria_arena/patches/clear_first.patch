@@ -1,0 +1,39 @@
+--- a/mod/BossPilot/Campaign/SkyBridge.cs
++++ b/mod/BossPilot/Campaign/SkyBridge.cs
+@@ -64,7 +64,7 @@
+ 
+     private enum Phase { Find, Go, Night, Pillar, Extend, Board, Done }
+     private Phase phase;
+-    private int phaseTicks, top, jumpPhase, tries, placedDirt, placedPlatforms, nextX, falls, rungTicks, airTicks, placeTicks;
++    private int phaseTicks, top, jumpPhase, tries, placedDirt, placedPlatforms, nextX, falls, rungTicks, airTicks, clearTicks, placeTicks;
+     private string note;
+ 
+     private int Dir => -Plan.Side;
+@@ -457,7 +457,7 @@
+         {
+             nextX += Dir;
+             placedPlatforms++;
+-            placeTicks = 0;
++            clearTicks = placeTicks = 0;
+             phaseTicks = 0;
+         }
+         if (Dir > 0 ? nextX > end : nextX < end)
+@@ -492,7 +492,8 @@
+             {
+                 Brake(p);
+                 UseAt(p, tool, cell);
+-                if (++placeTicks > 1500) Fail($"cell {cell} stays blocked ({TileID.Search.GetName(blocker.TileType)})");
++                // Chopping a tree can outlast the entire placement budget.
++                if (++clearTicks > 1500) Fail($"cell {cell} stays blocked ({TileID.Search.GetName(blocker.TileType)})");
+                 return;
+             }
+         }
+@@ -500,6 +501,8 @@
+         {
+             Brake(p);
+             UseAt(p, slot, cell);
++            if (clearTicks > 0 && placeTicks == 0)
++                Nav.Log?.Invoke($"skybridge {cell}: cleared in {clearTicks} ticks, first placement tick, anim {p.itemAnimation}, use {p.controlUseItem}");
+             // Counted from the first tick in reach (walking there takes its own time).
+             if (++placeTicks > 240) Fail($"platform at {cell} did not take");
+             return;

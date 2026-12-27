@@ -1,0 +1,14 @@
+--- a/mod/BossPilot/Explore/Tasks.cs
++++ b/mod/BossPilot/Explore/Tasks.cs
+@@ -192,7 +192,10 @@
+     {
+         Tick++;
+         phaseTicks++;
+-        if (Have(p) >= count)
++        // A used crystal leaves the inventory. Once the character has
++        // consumed all 15, further mining cannot improve pre-hardmode HP.
++        if (Have(p) >= count || (types.Count == 1 && types.Contains(TileID.Heart)
++                                && p.ConsumedLifeCrystals >= 15))
+         {
+             Result = "success";
+             return;

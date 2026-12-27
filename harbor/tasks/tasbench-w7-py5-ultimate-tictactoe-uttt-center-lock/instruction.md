@@ -1,0 +1,20 @@
+# ext_py_ultimate_tictactoe (uttt_center_lock)
+
+Solve/optimize ext_py_ultimate_tictactoe scenario `uttt_center_lock` to match or beat the verified TAS solution.
+
+## Spec
+- **Task / Game**: `tasbench-w7-py5-ultimate-tictactoe-uttt-center-lock` | `ext_py_ultimate_tictactoe` / `uttt_center_lock_tas_solver` (seed `6702`, `0 Hz`)
+- **Kernel**: `/opt/tasbench/harness/adapters/ext_py_ultimate_tictactoe/` via `harbor/runtime/py_ext_wave5.py` (shared in `tasbench-base:latest`; read-only)
+- **Metric**: `uttt_match_score (win=1000+max(0,81-moves), draw=500, loss=max(0,100+moves))` (higher is better); `solved == true` required (else reward `0.0`)
+- **Baseline / Target**: `128.0` (`baseline_greedy_depth1`) -> `1030` (`51` steps)
+
+## Deliverable (`/app/solution.json`)
+```json
+{"schema_version":"1.0","game_id":"ext_py_ultimate_tictactoe","level_id":"uttt_center_lock_tas_solver","rng_seed":6702,"actions":[...]}
+```
+- **Actions**: Macro/micro board coordinate moves per ply.
+
+## Verification
+- Double-run deterministic replay in an isolated verifier container; mismatches, illegal actions, or invalid JSON score `0.0`.
+- Reward is linearly normalized into `[0.0, 1.0]` from `baseline_score` to `reference_score`.
+- Local check: `python3 -B /opt/tasbench/harbor/runtime/verify_wave7.py --task /app/task.json --solution /app/solution.json --log-dir /logs/verifier`

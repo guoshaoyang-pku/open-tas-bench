@@ -1,0 +1,54 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Game and reinforcement learning benchmarks.}
+Early standardized game suites centered on single emulator or API abstractions.
+The Arcade Learning Environment (ALE) \citep{bellemare2013arcade} established Atari~2600 as a benchmark for general agents, and follow-up work formalized stochasticity and evaluation protocols \citep{machado2018revisiting}.
+OpenAI Gym \citep{brockman2016openai} and its maintained successor Gymnasium \citep{towers2025gymnasium} standardized the step-reset interface, while Gym Retro \citep{nichol2018gotta} broadened retro console coverage and Procgen \citep{cobbe2020leveraging} isolated procedural generalization.
+Beyond raster arcade frames, the NetHack Learning Environment \citep{kuttler2020nethack} and MiniHack \citep{samvelyan2021minihack} scaled complex symbolic dungeons; OpenSpiel \citep{lanctot2019openspiel} unified multi-agent board and card games; GVGAI \citep{perezliebana2019general} targeted multi-track general video game playing; MineDojo \citep{fan2022minedojo} scaled open-ended 3D Minecraft tasks; and PufferLib \citep{suarez2024pufferlib} streamlined high-throughput environment wrapping.
+TASBench complements these frameworks by indexing 328 independent open-source repositories across Python, Node.js, PuzzleScript, and C/C++, emphasizing verified optimal-control action tapes and replayable container packaging over RL training throughput alone.
+
+\paragraph{Search, planning, and superhuman game mastery.}
+Milestones including DQN \citep{mnih2015human}, AlphaZero \citep{silver2018general}, MuZero \citep{schrittwieser2020mastering}, AlphaStar \citep{vinyals2019grandmaster}, OpenAI Five \citep{berner2019dota}, and Gran Turismo Sophy \citep{wurman2022outracing} demonstrated superhuman play in targeted environments using substantial compute and specialized policies.
+TASBench provides a complementary diagnostic lens: rather than requiring a single neural architecture to train per title, it exposes verifiable optimization objectives and exact deterministic action-tape contracts so search algorithms, code-generating agents, learned policies, and human-guided planners can be compared within separated, audited tracks.
+
+\paragraph{LLM, VLM, and container-based agent benchmarks.}
+Recent benchmarks evaluate foundation models and autonomous agents over interactive software and games.
+SmartPlay \citep{wu2024smartplay}, BALROG \citep{paglieri2025balrog}, GameArena \citep{hu2025gamearena}, VideoGameBench \citep{zhang2025videogamebench}, lmgame-Bench \citep{hu2026lmgamebench}, Cradle \citep{tan2025cradle}, and Orak \citep{park2025orak} probe reasoning, perception, and planning across video and strategy games.
+In parallel, software and operating-system benchmarks including AgentBench \citep{liu2024agentbench}, SWE-bench \citep{jimenez2024swebench}, OSWorld \citep{xie2024osworld}, and Terminal-Bench \citep{merrill2026terminalbench} evaluate agents inside isolated shells and containers with executable verification tests.
+TASBench bridges both traditions: it adopts container-isolated, verifier-gated Harbor task packaging inspired by executable coding benchmarks \citep{jimenez2024swebench,merrill2026terminalbench}, while functioning as a dynamic, interactive extension of ARC-AGI \citep{chollet2019measure}.
+Where ARC-AGI evaluates skill-acquisition efficiency on static 2D grids with fixed examples, TASBench evaluates decision-making under uncertainty across 849 executable game tasks (plus 18 Terraria boss scenarios with 38 independent fight recordings): for strategy and real-time games, agents observe causal history only (never future spawns), pause to submit timestamped action macros, operate under evaluator-locked RNG seeds on the majority of tasks, and may retry under strict \texttt{retry\_count} and \texttt{total\_wall\_time\_sec} accounting.
+
+\paragraph{Reproducibility, contamination resistance, and human-in-the-loop.}
+Empirical studies show that subtle implementation choices, seed variance, and IEEE-754 floating-point differences \citep{goldberg1991what} alter experimental conclusions \citep{henderson2018deep}, motivating structured reproducibility checklists \citep{pineau2021improving}.
+Likewise, static public benchmarks suffer from training-data contamination \citep{srivastava2023beyond}, spurring continuous and execution-verified suites such as LiveCodeBench \citep{jain2025livecodebench} and LiveBench \citep{white2025livebench}.
+Finally, human-in-the-loop (HITL) surveys formalize how human feedback, tool use, and intervention budgets shape collaborative systems \citep{wu2022survey,mosqueirarey2023human}.
+TASBench translates these principles into concrete protocol rules: unique UUIDv4 canary headers per task, strict exclusion of reference tapes from agent images, explicit disclosure of cross-runtime floating-point drift, and a dedicated Track~C for audited HITL and hybrid TAS runs.
+
+\begin{table}[t]
+\centering
+\caption{Qualitative comparison between TASBench and representative RL, LLM game-agent, and container-based agent benchmarks. \emph{Double-run SHA-256} denotes automated replay verification asserting byte-identical state hashes across two independent executions; \emph{HITL track} denotes an explicit separated leaderboard track with mandatory intervention disclosure.}
+\label{tab:comparison}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{P{2.75cm} C{1.45cm} P{2.05cm} P{1.90cm} C{1.35cm} C{1.35cm} C{1.2cm} C{1.05cm}}
+\toprule
+\textbf{Benchmark} & \textbf{Scale} & \textbf{Runtimes} & \textbf{Primary Agents} & \textbf{Container Harbor} & \textbf{Double-Run SHA-256} & \textbf{Native Videos} & \textbf{HITL Track} \\
+\midrule
+ALE \citep{bellemare2013arcade,machado2018revisiting} & 50+ Atari & C++ emulator & RL & No & No & No & No \\
+Gym Retro \citep{nichol2018gotta} & $\sim$1,000 ROMs & Libretro cores & RL & No & No & No & No \\
+Procgen \citep{cobbe2020leveraging} & 16 games & C++/Qt & RL & No & No & No & No \\
+NetHack / MiniHack \citep{kuttler2020nethack,samvelyan2021minihack} & 1 engine / suites & C + Python & RL / Agent & No & No & No & No \\
+OpenSpiel \citep{lanctot2019openspiel} & 70+ games & C++/Python & RL / Search & No & No & No & No \\
+BALROG \citep{paglieri2025balrog} & 6 envs & Python wrappers & LLM / VLM & No & No & No & No \\
+VideoGameBench \citep{zhang2025videogamebench} & 20 games & Web / emulator & VLM & No & No & No & No \\
+lmgame-Bench \citep{hu2026lmgamebench} & 6 games & Python / gym & LLM / VLM & No & No & No & No \\
+Orak \citep{park2025orak} & 12 games & Diverse engines & LLM & No & No & No & No \\
+SWE-bench \citep{jimenez2024swebench} & 2,294 issues & Docker (Python) & Coding Agent & Yes (per-repo) & No & N/A & No \\
+OSWorld \citep{xie2024osworld} & 369 tasks & VM / desktop & Multimodal & Yes (VM) & No & N/A & No \\
+Terminal-Bench \citep{merrill2026terminalbench} & CLI tasks & Docker Harbor & CLI Agent & Yes & No & N/A & No \\
+\midrule
+\textbf{TASBench (ours)} & \textbf{644 envs / 849 tasks} & \textbf{Py, JS/TS, C/C++, PS} & \textbf{Agents, Models, HITL} & \textbf{Yes (shared)} & \textbf{Yes (100\%)} & \textbf{256 MP4s} & \textbf{Yes} \\
+\bottomrule
+\end{tabularx}
+\end{table}

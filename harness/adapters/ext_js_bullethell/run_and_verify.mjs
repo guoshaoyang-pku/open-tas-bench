@@ -12,7 +12,7 @@ import {
   runEpisode,
 } from './adapter.mjs';
 
-const REPO_ROOT = '/Users/guoshaoyang/Desktop/workdir/open-tas-bench';
+const REPO_ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..', '..');
 const RUNS_DIR = path.join(REPO_ROOT, 'submissions', 'runs');
 const ADAPTER_DIR = path.join(REPO_ROOT, 'harness', 'adapters', 'ext_js_bullethell');
 

@@ -1,0 +1,78 @@
+\section{Shared-Kernel Harbor v1.0 Architecture}
+\label{sec:harbor}
+
+Evaluating autonomous coding and search agents across 357 heterogeneous games introduces a severe systems bottleneck if every task ships its own container image, interpreter toolchain, and vendored engine copy.
+TASBench avoids duplication through a three-layer shared-kernel Harbor v1.0 design depicted in Figure~\ref{fig:architecture}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig1_architecture.pdf}
+\caption{TASBench three-layer architecture. Layer~1 maintains the open-source game catalog, 644 deterministic environments, and 5,097 verified action tapes. Layer~2 compiles runtimes and shared engines once inside \texttt{tasbench-base:latest} while keeping all 849 \texttt{tasbench-*} task directories under 6.12\,KB each with zero copied kernels or tapes. Layer~3 executes a separate double-run SHA-256 verifier, links pixel-verified native-client MP4s, and routes community entries into three separated leaderboard tracks.}
+\label{fig:architecture}
+\end{figure}
+
+\paragraph{Single shared base image (\texttt{tasbench-base:latest}).}
+Built once from \texttt{harbor/base/Dockerfile}, the shared image starts from \texttt{python:3.12-slim-bookworm}, installs Node.js~22~LTS and \texttt{gcc}/\texttt{g++}/\texttt{make}, and copies \texttt{harness/}, \texttt{data/}, \texttt{scripts/}, and \texttt{harbor/} into \texttt{/opt/tasbench/}.
+Crucially, \texttt{submissions/runs/} is \emph{not} copied into the base image, enforcing a filesystem boundary that prevents agents from reading reference action tapes during evaluation.
+Environment variable \texttt{TASBENCH\_ROOT} (with fallback \texttt{OPENTASBENCH\_\allowbreak ROOT}) locates the shared root in both Docker and offline host execution.
+
+\paragraph{Lightweight task layout and anti-leakage controls.}
+Every task directory under \texttt{harbor/tasks/\allowbreak tasbench-<slug>/} contains strictly 8 standard files: \texttt{task.toml}, \texttt{instruction.md}, \texttt{environment/\allowbreak Dockerfile}, \texttt{environment/\allowbreak task.json}, \texttt{environment/\allowbreak baseline.json}, \texttt{tests/\allowbreak test.sh}, \texttt{tests/\allowbreak task.json}, and \texttt{solution/\allowbreak solve.sh}.
+Each task's \texttt{environment/Dockerfile} is exactly three lines starting with \texttt{FROM tasbench-base:latest}.
+Across all 849 tasks, on-disk footprint totals 4,342.36\,KB (4.24\,MiB), ranging from 4.46\,KB to 6.12\,KB per task (mean 5.11\,KB), well below our enforced 15.0\,KB hard cap (Figure~\ref{fig:taxonomy}(b)).
+No task directory contains source files, compiled binaries, media files, or action tapes.
+
+Anti-leakage controls are enforced automatically by \texttt{tests/test\_harbor\_suite.py} (15 unit tests covering all 849 tasks plus the causal pause-and-plan controller):
+(i) every \texttt{task.toml} carries a unique UUIDv4 \texttt{\# harbor-canary GUID} header (849 distinct GUIDs, zero cross-task leaks);
+(ii) agent and verifier containers enforce \texttt{network\_mode = "no-network"} and \texttt{environment\_mode = "separate"};
+(iii) \texttt{environment/\allowbreak task.json} strips \texttt{reference\_run\_file} and oracle action sequences; and
+(iv) \texttt{solution/\allowbreak solve.sh} reads the reference tape from a read-only mount of \texttt{submissions/\allowbreak runs/} used strictly during oracle verification.
+
+\paragraph{Causal online pause-and-plan protocol for strategy games.}
+To prevent offline clairvoyance on dynamic strategy and real-time games, \texttt{harbor/runtime/\allowbreak causal\_session.py} implements \texttt{CausalPausePlanSession}:
+(i) \emph{history-only observability} exposes strictly states and events up to \texttt{current\_tick} while masking all future waves, future spawns, and internal RNG state (deep-cloned to block in-place tampering);
+(ii) \emph{pause-and-plan timed macros} allow the agent to pause, plan over observed history, and execute either a single action or a timestamped sequence $\{(t_i, a_i)\}$ inside $[t, t')$ before pausing again at an explicit timestamp $t'$;
+(iii) \emph{locked RNG seeds} enforce \texttt{seed\_modifiable = false} by default (attempting seed mutation raises \texttt{PermissionError}), reflecting the majority of TASBench tasks where seeds cannot be cherry-picked; and
+(iv) \emph{audited retries} reset cleanly to $t=0$ under the same locked seed while accumulating \texttt{retry\_count} and \texttt{total\_wall\_time\_sec} into the exported receipt.
+This design acts as an interactive, temporally coupled extension of ARC-AGI \citep{chollet2019measure}: systems must infer rules and react to unknown future arrivals under fixed seeds and budgeted retries.
+
+\paragraph{Modular manifests and runtime portability.}
+To prevent cross-suite merge conflicts and isolate engine dependencies, TASBench dynamically discovers all \texttt{harbor/manifest*.json} files across 8 manifests (Table~\ref{tab:manifests}).
+Because heterogeneous C/C++ games differ in source availability, every task declares an explicit portability class:
+\begin{itemize}[leftmargin=1.4em,itemsep=1.5pt,topsep=2pt]
+  \item \textbf{\texttt{portable\_cross\_platform} (681 tasks, 80.2\%):} Pure Python (264 tasks) and Node.js ESM/JS/PuzzleScript (417 tasks) running identically on \texttt{linux/amd64}, \texttt{linux/arm64}, and macOS hosts.
+  \item \textbf{\texttt{portable\_c\_source\_compiled} (66 tasks, 7.8\%):} Self-contained C (45) and C++ (21) drivers compiled from vendored source on demand via \texttt{gcc}/\texttt{g++}.
+  \item \textbf{\texttt{precompiled\_arm64\_binary} (102 tasks, 12.0\%):} Native macOS arm64 host binaries (Crisp C11, Tatham C, UCI chess engines, Rogue~5.4.4, ncurses Minesweeper). Cross-architecture Linux \texttt{x86\_64} containers must recompile these drivers from upstream source before execution.
+\end{itemize}
+Combined, 747 of 849 tasks (88.0\%) are portable across platforms via interpreted runtimes or on-demand source compilation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig2_taxonomy_footprint.pdf}
+\caption{Harbor v1.0 task coverage and storage efficiency. (a) All 849 \texttt{tasbench-*} tasks across the 13 gameplay disciplines stacked by runtime group (with total environment counts in parentheses). (b) On-disk size distribution across all 849 task directories (4.46--6.12\,KB, mean 5.11\,KB, total 4.24\,MiB) relative to the enforced 15.0\,KB cap.}
+\label{fig:taxonomy}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{The 8 modular Harbor v1.0 manifests composing the 849-task TASBench suite. Every manifest enforces unique \texttt{task\_id}s, exact 8-file layout, zero kernel duplication, and double-run SHA-256 verification.}
+\label{tab:manifests}
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabularx}{\textwidth}{l r L}
+\toprule
+\textbf{Manifest File} & \textbf{Tasks} & \textbf{Scope and Shared Runtime Engine} \\
+\midrule
+\texttt{manifest.json}              & 211 & Core Python base envs (86), micro envs incl.\ 4 PvZ (9), \texttt{ext\_py} (63), \texttt{ext\_js} (76) \\
+\texttt{manifest\_wave7.json}       & 153 & Extended JS (84) + Mastermind Py (13) + non-duplicate multi-level runs (56) \\
+\texttt{manifest\_wave5.json}       & 146 & Wave~5 \texttt{ext\_py} (60), \texttt{ext\_ts} (15), and \texttt{ext\_js} (71) across 50 games \\
+\texttt{manifest\_wave6.json}       & 121 & Wave~6 \texttt{ext\_py} (15), \texttt{ext\_ts} (57), and \texttt{ext\_js} (49) across 21 games \\
+\texttt{manifest\_native\_c.json}   & 100 & Crisp C11 (31), Tatham C (27), C drivers (32), C++ board drivers (10) \\
+\texttt{manifest\_native\_cpp.json} &  62 & Disjoint C/C++ games: 43 source-compiled (7 games) + 19 precompiled arm64 (9) \\
+\texttt{manifest\_puzzlescript.json}&  34 & Shared MIT PuzzleScript engine (\texttt{increpare/PuzzleScript}); 34 solved envs \\
+\texttt{manifest\_flagship.json}    &  22 & Standalone showcase games: 16 JS flagship (9 MIT/Apache-2.0) + 6 ncurses C \\
+\midrule
+\textbf{Total (8 manifests)}        & \textbf{849} & \textbf{357 unique \texttt{game\_id}s (4,342.36\,KB total; avg 5.11\,KB/task)} \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,494 @@
+{
+  "schema_version": "1.0",
+  "suite_name": "tasbench-harbor-flagship",
+  "suite": "tasbench-harbor-flagship",
+  "base_image": "tasbench-base:latest",
+  "verifier_entrypoint": "harbor/runtime/verify_flagship.py",
+  "task_id_prefix": "tasbench-flag-",
+  "vendored_engines": [
+    {
+      "slug": "canvas-vampire-survivors",
+      "upstream_url": "https://github.com/ricardo-foundry/canvas-vampire-survivors",
+      "pinned_commit_sha": "e616704889e57efc9c1f49098786a95c364008d3",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/canvas-vampire-survivors",
+      "engine_file_count": 6,
+      "engine_bytes": 96742
+    },
+    {
+      "slug": "html5-asteroids",
+      "upstream_url": "https://github.com/dmcinnes/HTML5-Asteroids",
+      "pinned_commit_sha": "930301cbda83ed3b120f64b801d937d077ee2da0",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/html5-asteroids",
+      "engine_file_count": 2,
+      "engine_bytes": 59134
+    },
+    {
+      "slug": "javascript-racer",
+      "upstream_url": "https://github.com/jakesgordon/javascript-racer",
+      "pinned_commit_sha": "3e8a060b5900755db27f899612a74a77427c853e",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/javascript-racer",
+      "engine_file_count": 2,
+      "engine_bytes": 49290
+    },
+    {
+      "slug": "mini-rts",
+      "upstream_url": "https://github.com/multiplayeragent/mini-rts",
+      "pinned_commit_sha": "321e970832c4ecce8cc477b2dd4115ebb2d04415",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/mini-rts",
+      "engine_file_count": 1,
+      "engine_bytes": 72260
+    },
+    {
+      "slug": "only-one",
+      "upstream_url": "https://github.com/js13kGames/only-one",
+      "pinned_commit_sha": "93fa08f5f725388f57a27f762704d524fc017969",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/only-one",
+      "engine_file_count": 1,
+      "engine_bytes": 19555
+    },
+    {
+      "slug": "out-of-office",
+      "upstream_url": "https://github.com/js13kGames/out-of-office",
+      "pinned_commit_sha": "85075a690e4096dbb7cdd37fc8fbe76ad53d6835",
+      "license": "Apache-2.0",
+      "vendor_dir": "harbor/runtime/vendor/flagship/out-of-office",
+      "engine_file_count": 17,
+      "engine_bytes": 73245
+    },
+    {
+      "slug": "rainbowball-2",
+      "upstream_url": "https://github.com/js13kGames/rainbowball-2",
+      "pinned_commit_sha": "c206d73c1282f97bd2804a4bee883038c26e8595",
+      "license": "Apache-2.0",
+      "vendor_dir": "harbor/runtime/vendor/flagship/rainbowball-2",
+      "engine_file_count": 20,
+      "engine_bytes": 85457
+    },
+    {
+      "slug": "retro-3d-example",
+      "upstream_url": "https://github.com/Sourdface/example-retro-3d",
+      "pinned_commit_sha": "42542436a6e7a135725e159adb4c6e6032dce976",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/retro-3d-example",
+      "engine_file_count": 15,
+      "engine_bytes": 46329
+    },
+    {
+      "slug": "roygbiv",
+      "upstream_url": "https://github.com/js13kGames/roygbiv",
+      "pinned_commit_sha": "21f7817c41045a93187375176d0a4f9f3050055b",
+      "license": "MIT",
+      "vendor_dir": "harbor/runtime/vendor/flagship/roygbiv",
+      "engine_file_count": 1,
+      "engine_bytes": 59887
+    }
+  ],
+  "notes": "Strictly additive Harbor v1.0 standalone Flagship Showcase expansion (`tasbench-flag-*`). Covers 22 verified deterministic tasks across 15 unique flagship games: 16 portable Node.js tasks (1 in-repo + 9 tiny permissive MIT/Apache-2.0 vendored engines under harbor/runtime/vendor/flagship/, 592 KB total) and 6 precompiled arm64 native C tasks (JoshuaS3/ncurses-minesweeper). 34 other uncovered standalone flagship games were honestly skipped due to missing local upstreams, non-permissive custom license, >250 KB single-file engine size, browser/WebGL requirements, missing action-tape replay mode, baseline tying/beating reference, or wall-clock timestamp nondeterminism.",
+  "tasks": [
+    {
+      "task_id": "tasbench-flag-tiny-platformer",
+      "title": "Flagship: JavaScript Tiny Platformer (level-json-default)",
+      "category": "platform",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "in_repo:harness/adapters/ext_web/tiny_platformer/upstream",
+      "engine_params": {},
+      "baseline_run": "submissions/runs/ext_tiny_platformer_baseline.json",
+      "reference_run": "submissions/runs/ext_tiny_platformer_search_v1.json",
+      "require_solved": false,
+      "objective": "Maximize treasure + monster score (100/coin + 250/kill) over 1800 ticks at 60 Hz on JavaScript Tiny Platformer (`level-json-default`, seed 42).",
+      "action_format": "Array of integer bitmasks (0..7: 1=left, 2=right, 4=jump) at 60 Hz."
+    },
+    {
+      "task_id": "tasbench-flag-asteroids",
+      "title": "Flagship: HTML5 Asteroids (classic-780x540)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/html5-asteroids",
+      "engine_params": {
+        "max_ticks": 3600
+      },
+      "baseline_run": "submissions/runs/ext_asteroids_baseline_spin_shoot_seed42.json",
+      "reference_run": "submissions/runs/ext_asteroids_aim_dodge_solver_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize arcade score over 3600 ticks (60 s @ 60 Hz) in dmcinnes/HTML5-Asteroids (`classic-780x540`, seed 42).",
+      "action_format": "Array of key-combo strings (`none` or `+`-joined subset of `left`, `right`, `up`, `space`)."
+    },
+    {
+      "task_id": "tasbench-flag-mini-rts",
+      "title": "Flagship: Mini RTS (seat0_vs_3bots_full_victory)",
+      "category": "strategy",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/mini-rts",
+      "engine_params": {
+        "max_ticks": 36000
+      },
+      "baseline_run": "submissions/runs/ext_mini_rts_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_mini_rts_scripted_econ_attack_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize combat progress score (`kills*100 + enemy_hall_damage`) against 3 AI bots over up to 36000 ticks in Mini RTS (`seat0_vs_3bots_full_victory`, seed 42).",
+      "action_format": "Sparse array of `[tick, command_object]` pairs (e.g. `[0, {\"k\":\"train\",\"b\":1,\"t\":0}]`)."
+    },
+    {
+      "task_id": "tasbench-flag-mini-rts-rush-s42",
+      "title": "Flagship: Mini RTS Rush (seat0_vs_3bots_full_victory, seed 42)",
+      "category": "strategy",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/mini-rts",
+      "engine_params": {
+        "max_ticks": 36000
+      },
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 10767
+      },
+      "reference_run": "submissions/runs/ext_mini_rts_rush_econ_wave_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize aggressive wave-push combat score (`kills*100 + enemy_hall_damage`) in Mini RTS Rush (`seat0_vs_3bots_full_victory`, seed 42).",
+      "action_format": "Sparse array of `[tick, command_object]` pairs."
+    },
+    {
+      "task_id": "tasbench-flag-mini-rts-rush-s99",
+      "title": "Flagship: Mini RTS Rush (seat0_vs_3bots_full_victory, seed 99)",
+      "category": "strategy",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/mini-rts",
+      "engine_params": {
+        "max_ticks": 36000
+      },
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 10767
+      },
+      "reference_run": "submissions/runs/ext_mini_rts_rush_econ_wave_seed99.json",
+      "require_solved": false,
+      "objective": "Maximize aggressive wave-push combat score (`kills*100 + enemy_hall_damage`) in Mini RTS Rush (`seat0_vs_3bots_full_victory`, seed 99).",
+      "action_format": "Sparse array of `[tick, command_object]` pairs."
+    },
+    {
+      "task_id": "tasbench-flag-only-one",
+      "title": "Flagship: Only One (full_run_5_levels_1life)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/only-one",
+      "engine_params": {
+        "max_ticks": 10800
+      },
+      "baseline_run": "submissions/runs/ext_only_one_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_only_one_scripted_kite_swing_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize kills in the 5-level arena combat gauntlet Only One (`full_run_5_levels_1life`, seed 42).",
+      "action_format": "Array of per-tick strings (`N`, `SPACE`, or comma-separated `W,A,S,D,SPACE,ATK` with optional `@mx,my` cursor aim)."
+    },
+    {
+      "task_id": "tasbench-flag-only-one-hard-s42",
+      "title": "Flagship: Only One Hard (full_run_5_levels_no_hit_48_kills, seed 42)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/only-one",
+      "engine_params": {
+        "max_ticks": 10800
+      },
+      "baseline_run": "submissions/runs/ext_only_one_hard_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_only_one_hard_scripted_combat_evasion_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize kills under the 10800-tick no-hit hard gauntlet in Only One Hard (`full_run_5_levels_no_hit_48_kills`, seed 42).",
+      "action_format": "Array of per-tick strings (`N`, `SPACE`, or comma-separated `W,A,S,D,SPACE,ATK` with optional `@mx,my` aim)."
+    },
+    {
+      "task_id": "tasbench-flag-only-one-hard-s99",
+      "title": "Flagship: Only One Hard (full_run_5_levels_no_hit_48_kills, seed 99)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/only-one",
+      "engine_params": {
+        "max_ticks": 10800
+      },
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 894
+      },
+      "reference_run": "submissions/runs/ext_only_one_hard_scripted_combat_evasion_seed99.json",
+      "require_solved": false,
+      "objective": "Maximize kills under the 10800-tick no-hit hard gauntlet in Only One Hard (`full_run_5_levels_no_hit_48_kills`, seed 99).",
+      "action_format": "Array of per-tick strings (`N`, `SPACE`, or comma-separated `W,A,S,D,SPACE,ATK` with optional `@mx,my` aim)."
+    },
+    {
+      "task_id": "tasbench-flag-out-of-office",
+      "title": "Flagship: Out of Office (meadow_normal)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/out-of-office",
+      "engine_params": {
+        "dif": 1,
+        "max_ticks": 80000
+      },
+      "baseline_run": "submissions/runs/ext_out_of_office_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_out_of_office_scripted_kite_aim_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize enemy kills in the top-down twin-stick arena shooter Out of Office (`meadow_normal`, dif=1, seed 42).",
+      "action_format": "Array of per-tick strings (`N`, `P:<idx>` perk select, or comma-separated `W,A,S,D,F,B` with `@mx,my` aim)."
+    },
+    {
+      "task_id": "tasbench-flag-out-of-office-hard",
+      "title": "Flagship: Out of Office Hard (meadow_hard_gauntlet_w40)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/out-of-office",
+      "engine_params": {
+        "dif": 2,
+        "max_ticks": 80000
+      },
+      "baseline_run": "submissions/runs/ext_out_of_office_hard_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_out_of_office_hard_scripted_kite_aim_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize enemy kills on HARD difficulty (1.4x enemy HP/spawns, dif=2) in Out of Office Hard (`meadow_hard_gauntlet_w40`, seed 42).",
+      "action_format": "Array of per-tick strings (`N`, `P:<idx>` perk select, or comma-separated `W,A,S,D,F,B` with `@mx,my` aim)."
+    },
+    {
+      "task_id": "tasbench-flag-rainbowball-2",
+      "title": "Flagship: Rainbowball 2 (div0-match0)",
+      "category": "physics",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/rainbowball-2",
+      "engine_params": {},
+      "baseline_run": "submissions/runs/ext_rainbowball_2_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_rainbowball_2_scripted_striker_seed42.json",
+      "require_solved": true,
+      "objective": "Win Fluffy League Match 1 and maximize score points in Rainbowball 2 (`div0-match0`, seed 42).",
+      "action_format": "Array of per-tick button strings (`N` or subset of `L`, `R`, `U`, `D`, `A`, `B`)."
+    },
+    {
+      "task_id": "tasbench-flag-retro-3d-s42",
+      "title": "Flagship: Retro 3D Platformer (retro3d_tower_full_clear, seed 42)",
+      "category": "platform",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/retro-3d-example",
+      "engine_params": {},
+      "baseline_run": "submissions/runs/ext_retro_3d_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_retro_3d_tas_seed42.json",
+      "require_solved": true,
+      "objective": "Collect >=10/12 coins without falling out of bounds and land on the tower goal deck within 900 ticks in Retro 3D (`retro3d_tower_full_clear_10coins_no_fall`, seed 42).",
+      "action_format": "Array of per-tick button strings (`N` or subset of `L`, `R`, `U`, `D`, `A`, `B`)."
+    },
+    {
+      "task_id": "tasbench-flag-retro-3d-s99",
+      "title": "Flagship: Retro 3D Platformer (retro3d_tower_full_clear, seed 99)",
+      "category": "platform",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/retro-3d-example",
+      "engine_params": {},
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 900
+      },
+      "reference_run": "submissions/runs/ext_retro_3d_tas_seed99.json",
+      "require_solved": true,
+      "objective": "Collect >=10/12 coins without falling out of bounds and land on the tower goal deck within 900 ticks in Retro 3D (`retro3d_tower_full_clear_10coins_no_fall`, seed 99).",
+      "action_format": "Array of per-tick button strings (`N` or subset of `L`, `R`, `U`, `D`, `A`, `B`)."
+    },
+    {
+      "task_id": "tasbench-flag-roygbiv",
+      "title": "Flagship: ROYGBIV (full_spectrum_boss_perfect_speed150)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/roygbiv",
+      "engine_params": {},
+      "baseline_run": "submissions/runs/ext_roygbiv_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_roygbiv_scripted_dodge_fire_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize enemy kills over up to 9000 ticks in the prism bullet-hell shooter ROYGBIV (`full_spectrum_boss_perfect_speed150`, seed 42).",
+      "action_format": "Array of per-tick strings (`N`, `1`/`2`/`3` upgrade pick, or subset of `U`, `D`, `L`, `R`, `1`, `2`, `3`)."
+    },
+    {
+      "task_id": "tasbench-flag-vampire-survivors",
+      "title": "Flagship: Canvas Vampire Survivors (crypt_nightmare_reaper_clear)",
+      "category": "shooter",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/canvas-vampire-survivors",
+      "engine_params": {
+        "stage_id": "crypt",
+        "difficulty": "nightmare",
+        "max_ticks": 15600
+      },
+      "baseline_run": "submissions/runs/ext_vampire_survivors_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_vampire_survivors_scripted_kiting_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize survival composite score (`kills*10 + time*5 + level*25`) in Sunken Crypt Nightmare mode (`crypt_nightmare_reaper_clear`, seed 42).",
+      "action_format": "Array of per-tick strings (`N` or movement subset of `L`, `R`, `U`, `D` with optional `0`/`1`/`2` upgrade choice)."
+    },
+    {
+      "task_id": "tasbench-flag-javascript-racer",
+      "title": "Flagship: JavaScript Racer v4 (v4_final_lap1)",
+      "category": "racing",
+      "family": "flagship-js",
+      "adapter_type": "js_flagship",
+      "portability": "portable_cross_platform",
+      "engine_source": "vendor:harbor/runtime/vendor/flagship/javascript-racer",
+      "engine_params": {},
+      "baseline_run": "submissions/runs/ext_racer_v4_lap1_baseline_hold_up_seed42.json",
+      "reference_run": "submissions/runs/ext_racer_v4_lap1_apex_steer_solver_seed42.json",
+      "require_solved": true,
+      "objective": "Complete Lap 1 and minimize lap time (seconds, lower is better) on jakesgordon/javascript-racer v4.final (`v4_final_lap1`, seed 42).",
+      "action_format": "Array of per-tick steering/throttle strings (`N` or subset of `U`, `D`, `L`, `R`)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper",
+      "title": "Flagship: ncurses Minesweeper 9x9 (9x9_m10)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 9,
+        "height": 9,
+        "mines": 10
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_baseline_sweep_seed42.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_scripted_deductive_seed42.json",
+      "require_solved": true,
+      "objective": "Clear all 71 safe cells without detonating a mine on JoshuaS3/ncurses-minesweeper (`9x9_m10`, seed 42).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper-hard-s1",
+      "title": "Flagship: ncurses Minesweeper Expert 30x16 (30x16_m99, seed 1)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 30,
+        "height": 16,
+        "mines": 99
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_hard_baseline_expert_seed1.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_hard_deductive_expert_seed1.json",
+      "require_solved": true,
+      "objective": "Maximize safe cells opened (out of 381) on Expert 30x16 (99 mines) JoshuaS3/ncurses-minesweeper (`30x16_m99`, seed 1).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper-hard-s7",
+      "title": "Flagship: ncurses Minesweeper Expert 30x16 (30x16_m99, seed 7)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 30,
+        "height": 16,
+        "mines": 99
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_hard_baseline_expert_seed7.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_hard_deductive_expert_seed7.json",
+      "require_solved": false,
+      "objective": "Maximize safe cells opened (out of 381) on Expert 30x16 (99 mines) JoshuaS3/ncurses-minesweeper (`30x16_m99`, seed 7).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper-hard-s13",
+      "title": "Flagship: ncurses Minesweeper Expert 30x16 (30x16_m99, seed 13)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 30,
+        "height": 16,
+        "mines": 99
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_hard_baseline_expert_seed13.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_hard_deductive_expert_seed13.json",
+      "require_solved": true,
+      "objective": "Maximize safe cells opened (out of 381) on Expert 30x16 (99 mines) JoshuaS3/ncurses-minesweeper (`30x16_m99`, seed 13).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper-hard-s42",
+      "title": "Flagship: ncurses Minesweeper Expert 30x16 (30x16_m99, seed 42)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 30,
+        "height": 16,
+        "mines": 99
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_hard_baseline_expert_seed42.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_hard_deductive_expert_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize safe cells opened (out of 381) on Expert 30x16 (99 mines) JoshuaS3/ncurses-minesweeper (`30x16_m99`, seed 42).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    },
+    {
+      "task_id": "tasbench-flag-ncurses-minesweeper-hard-s99",
+      "title": "Flagship: ncurses Minesweeper Expert 30x16 (30x16_m99, seed 99)",
+      "category": "logic",
+      "family": "flagship-native-c",
+      "adapter_type": "c_precompiled",
+      "portability": "precompiled_arm64_binary",
+      "engine_source": "in_repo:harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+      "engine_params": {
+        "binary_rel": "harness/adapters/ext_ncurses_minesweeper/bin/minesweeper_headless",
+        "width": 30,
+        "height": 16,
+        "mines": 99
+      },
+      "baseline_run": "submissions/runs/ext_ncurses_minesweeper_hard_baseline_expert_seed99.json",
+      "reference_run": "submissions/runs/ext_ncurses_minesweeper_hard_deductive_expert_seed99.json",
+      "require_solved": true,
+      "objective": "Maximize safe cells opened (out of 381) on Expert 30x16 (99 mines) JoshuaS3/ncurses-minesweeper (`30x16_m99`, seed 99).",
+      "action_format": "Array of single-character cursor/action commands: `U`, `D`, `L`, `R`, `F` (flag), `O` (open)."
+    }
+  ]
+}

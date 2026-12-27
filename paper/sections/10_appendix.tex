@@ -1,0 +1,126 @@
+\section{Harbor v1.0 Task Layout and Verifier Contract}
+\label{app:harbor_layout}
+
+Every task directory under \texttt{harbor/tasks/tasbench-<slug>/} contains strictly eight files totaling 4.46--6.12\,KB (no duplicated engines, binaries, media, or reference action tapes):
+
+\begin{lstlisting}
+harbor/tasks/tasbench-2048-standard/
+  task.toml                  # Schema 1.0, unique UUIDv4 canary, no-network, separate verifier
+  instruction.md             # Concise objective, action schema, seed, scoring contract
+  environment/
+    Dockerfile               # Exactly 3 lines: FROM tasbench-base:latest
+    task.json                # Public task spec (strips reference_run_file and oracle actions)
+    baseline.json            # Baseline score metadata for calibration
+  tests/
+    test.sh                  # Separate verifier entry calling shared harbor/runtime/verify*.py
+    task.json                # Verifier-side spec binding exact seed, hash scope, thresholds
+  solution/
+    solve.sh                 # Oracle-only extractor reading read-only submissions/runs/ mount
+\end{lstlisting}
+
+Candidate artifacts written to \texttt{/app/solution.json} obey the following minimal schema:
+
+\begin{lstlisting}
+{
+  "schema_version": "1.0",
+  "game_id": "2048",
+  "level_id": "standard-4x4",
+  "rng_seed": 42,
+  "actions": ["U", "L", "D", "R"]
+}
+\end{lstlisting}
+
+The shared verifier executes \texttt{actions} twice from a clean environment reset, asserts $\text{hash}_1 = \text{hash}_2$, and emits \texttt{/logs/verifier/reward.txt} ($\in [0.0, 1.0]$) plus \texttt{/logs/verifier/report.json}.
+
+\section{Community Submission Receipt and HITL Disclosure Schema}
+\label{app:submission_schema}
+
+All three community tracks submit JSON receipts validated against \texttt{scripts/validate\_submission.py} and replayed twice before leaderboard inclusion. Track~C (Human-in-the-Loop / Hybrid TAS) additionally requires the \texttt{hitl\_disclosure} block below:
+
+\begin{lstlisting}
+{
+  "schema_version": "1.0",
+  "track": "human_in_the_loop",          // "autonomous_agent" | "model_policy" | "human_in_the_loop"
+  "task_id": "tasbench-2048-standard",
+  "game_id": "2048",
+  "level_id": "standard-4x4",
+  "rng_seed": 42,
+  "seed_modifiable": false,
+  "upstream_commit_sha": "<40-char-sha>",
+  "submitter": "Name or Handle (Affiliation)",
+  "agent_or_model": "human+claude-code (scaffold vX.Y)",
+  "token_budget": null,
+  "retry_count": 2,
+  "total_wall_time_sec": 420.0,
+  "causal_protocol": {
+    "history_only": true,
+    "future_visible": false,
+    "pause_and_plan": true,
+    "pause_count": 14
+  },
+  "hitl_disclosure": {
+    "human_interventions": 3,
+    "human_wall_time_sec": 180.0,
+    "save_states_used": 2,
+    "assist_tools": ["python-search-script", "frame-stepper"]
+  },
+  "verifier_receipt": {
+    "determinism_hash": "sha256:...",
+    "final_score": 24320.0,
+    "reward": 1.0,
+    "double_run_verified": true
+  },
+  "actions": ["U", "L", "D", "R"]
+}
+\end{lstlisting}
+
+\section{Complete Reproducibility Commands}
+\label{app:commands}
+
+\begin{lstlisting}
+# 1. Build shared Harbor v1.0 base image once (omits submissions/runs/)
+docker build -f harbor/base/Dockerfile -t tasbench-base:latest .
+
+# 2. Validate structural invariants, <15 KB cap, and 849 unique task IDs offline
+python3.11 -B harbor/validate_all.py
+
+# 3. Run the 12-test anti-leakage and shared-kernel unittest suite
+python3.11 -B -m unittest discover -s tests -p "test_harbor_suite.py" -v
+
+# 4. Evaluate an agent, baseline, or oracle across all 849 tasks (or --suite portable)
+python3.11 -B harbor/eval_runner.py --suite all --agent oracle --out eval_oracle_849.json
+python3.11 -B harbor/eval_runner.py --suite portable --agent cmd:"python3 my_solver.py" --out eval_agent.json
+
+# 5. Rebuild self-contained white-theme web portals (Harbor + Report + Showcase)
+python3.11 -B scripts/build_harbor_page.py --out-dir site_out --native-dir site_out
+python3.11 -B scripts/build_report_page.py --out-dir site_out --snapshot tasbench_empirical_snapshot.json
+\end{lstlisting}
+
+\section{Manifest-Level Latency and Baseline Accounting}
+\label{app:manifests}
+
+Table~\ref{tab:manifest_eval} summarizes the full 849-task empirical evaluation broken down across all 8 modular manifests, complementing the per-discipline summary in Table~\ref{tab:eval_disc}.
+
+\begin{table}[h]
+\centering
+\caption{Full 849-task evaluation metrics across all 8 Harbor v1.0 manifests (offline macOS \texttt{arm64} host). \emph{Base Skipped} indicates tasks lacking a distinct baseline run (\texttt{no\_distinct\_baseline\_run}).}
+\label{tab:manifest_eval}
+\footnotesize
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{l r r r r r r}
+\toprule
+\textbf{Manifest} & \textbf{Oracle $N$} & \textbf{Base $N$} & \textbf{Base Skipped} & \textbf{Base Pass} & \textbf{Med (ms)} & \textbf{p95 (ms)} \\
+\midrule
+\texttt{manifest.json}               & 211 & 211 &  0 & 3 &  42.0 &    225.6 \\
+\texttt{manifest\_flagship.json}     &  22 &  18 &  4 & 0 & 439.7 & 16,858.2 \\
+\texttt{manifest\_native\_c.json}    & 100 &  67 & 33 & 2 &  53.2 &    540.3 \\
+\texttt{manifest\_native\_cpp.json}  &  62 &  49 & 13 & 0 &  60.5 & 18,825.0 \\
+\texttt{manifest\_puzzlescript.json} &  34 &  34 &  0 & 0 & 176.6 &    197.3 \\
+\texttt{manifest\_wave5.json}        & 146 & 144 &  2 & 9 & 133.6 &    282.6 \\
+\texttt{manifest\_wave6.json}        & 121 & 118 &  3 & 0 & 200.6 &    306.7 \\
+\texttt{manifest\_wave7.json}        & 153 & 142 & 11 & 1 & 139.2 &    292.3 \\
+\midrule
+\textbf{Total (8 manifests)}         & \textbf{849} & \textbf{783} & \textbf{66} & \textbf{15} & \textbf{134.5} & \textbf{501.1} \\
+\bottomrule
+\end{tabular}
+\end{table}

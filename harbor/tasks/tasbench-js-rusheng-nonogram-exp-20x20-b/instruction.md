@@ -1,0 +1,20 @@
+# JS Rusheng Nonogram: exp_20x20_b
+
+Solve the Nonogram puzzle with zero mistakes in minimal strokes (`10000 - strokes`). Level: `exp_20x20_b` (seed 402).
+
+## Spec
+- **Task / Game**: `tasbench-js-rusheng-nonogram-exp-20x20-b` | `ext_js_rusheng_nonogram` / `exp_20x20_b` (seed `402`, `1 Hz`)
+- **Kernel**: `/opt/tasbench/harness/adapters/ext_js_rusheng_nonogram/` (shared in `tasbench-base:latest`; read-only)
+- **Metric**: `Zero-mistake stroke-optimal score (10000 - strokes when solved with 0 mistakes; higher is better)` (higher is better); `solved == true` required (else reward `0.0`)
+- **Baseline / Target**: `9929` (`baseline_row_runs`) -> `9937` (`63` steps)
+
+## Deliverable (`/app/solution.json`)
+```json
+{"schema_version":"1.0","game_id":"ext_js_rusheng_nonogram","level_id":"exp_20x20_b","rng_seed":402,"actions":[...]}
+```
+- **Actions**: List of paint stroke strings `"H r c1 c2"`, `"V c r1 r2"`, or `"F r c"`.
+
+## Verification
+- Double-run deterministic replay in an isolated verifier container; mismatches, illegal actions, or invalid JSON score `0.0`.
+- Reward is linearly normalized into `[0.0, 1.0]` from `baseline_score` to `reference_score`.
+- Local check: `python3 /opt/tasbench/harbor/runtime/verify.py --task /app/task.json --solution /app/solution.json --log-dir /tmp/verify`

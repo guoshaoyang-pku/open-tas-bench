@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TASBench · 技术报告、引用与三赛道投稿</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#111827;
+  --muted:#4b5563;
+  --subtle:#6b7280;
+  --a:#0f766e;
+  --a-soft:#f0fdfa;
+  --a-line:#99f6e4;
+  --b:#1d4ed8;
+  --b-soft:#eff6ff;
+  --b-line:#bfdbfe;
+  --y:#b45309;
+  --y-soft:#fffbeb;
+  --y-line:#fde68a;
+  --edge:#e5e7eb;
+  --pane:#f8fafc;
+  --bg:#ffffff;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);overflow-x:clip}
+body{font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(94%,1180px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--a)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+header,nav,footer,.cta-row,.kpi-row,.sec-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+header,footer,.sec-head{justify-content:space-between}
+header{padding:12px 0;border-bottom:1px solid var(--edge);font-size:14px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(6px)}
+.brand{display:flex;min-height:40px;align-items:center;gap:9px;font-weight:700;font-size:17px;letter-spacing:-.01em}
+.mark{display:inline-flex;align-items:center;gap:3px}
+.mark i{width:4px;height:18px;transform:skewX(-20deg);background:var(--a)}
+.mark i:first-child{height:11px}
+.mark i:last-child{height:14px}
+#nav{margin-left:auto;gap:4px 16px;color:var(--muted)}
+#nav a{display:flex;align-items:center;min-height:38px}
+#nav a[aria-current="page"]{color:var(--ink);font-weight:650}
+section{margin:28px 0 36px;padding-top:24px;border-top:1px solid var(--edge)}
+section.hero{margin-top:0;padding-top:28px;border-top:0}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(22px,2.5vw,32px);font-weight:700;letter-spacing:-.02em;line-height:1.28}
+h2{font-size:clamp(18px,1.8vw,22px);font-weight:650;letter-spacing:-.01em;margin-bottom:10px}
+h3{font-size:15.5px;font-weight:650;margin-bottom:6px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:650;color:var(--a);background:var(--a-soft);border:1px solid var(--a-line);padding:2px 9px;border-radius:999px;margin-bottom:10px}
+.authors{margin-top:8px;color:var(--muted);font-size:14.5px}
+.abstract{margin-top:14px;color:var(--muted);max-width:86ch;font-size:14.5px;background:var(--pane);border:1px solid var(--edge);border-left:3px solid var(--a);border-radius:6px;padding:14px 16px}
+.note{margin-top:10px;font-size:13px;color:var(--subtle)}
+.cta-row{margin-top:18px;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border-radius:8px;font-size:14px;font-weight:600;border:1px solid var(--edge);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:hover{background:var(--pane);border-color:#9ca3af;color:var(--ink)}
+.btn-primary{background:var(--a);border-color:var(--a);color:#fff}
+.btn-primary:hover{background:#115e59;border-color:#115e59;color:#fff}
+.kpi-row{margin-top:20px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.kpi{background:var(--pane);border:1px solid var(--edge);border-radius:8px;padding:12px 14px}
+.kpi b{display:block;font-size:20px;color:var(--ink);font-weight:700;letter-spacing:-.02em}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.card{border:1px solid var(--edge);border-radius:8px;padding:16px;background:var(--bg);display:grid;gap:8px;align-content:start}
+.card.t-a{background:var(--b-soft);border-color:var(--b-line)}
+.card.t-b{background:var(--a-soft);border-color:var(--a-line)}
+.card.t-c{background:var(--y-soft);border-color:var(--y-line)}
+.card .tag{font-size:11.5px;font-weight:700;letter-spacing:.02em}
+.card.t-a .tag{color:var(--b)}
+.card.t-b .tag{color:var(--a)}
+.card.t-c .tag{color:var(--y)}
+.card ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink);display:grid;gap:4px}
+.code-wrap{position:relative;margin-top:10px}
+pre{margin:0;background:var(--pane);border:1px solid var(--edge);border-radius:8px;padding:14px 16px;overflow-x:auto;font:12.5px/1.55 var(--mono);color:var(--ink)}
+.copy-btn{position:absolute;top:8px;right:8px;padding:4px 10px;font-size:12px;font-weight:600;border-radius:6px;border:1px solid var(--edge);background:#fff;color:var(--ink);cursor:pointer}
+.copy-btn.copied{background:var(--a);border-color:var(--a);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:12px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--edge);text-align:left}
+th{background:var(--pane);font-weight:650;color:var(--subtle);font-size:12.5px}
+td.num,th.num{text-align:right}
+.tbl-scroll{overflow-x:auto;border:1px solid var(--edge);border-radius:8px}
+.tbl-scroll table{margin-top:0}
+footer{margin-top:40px;padding:18px 0 30px;border-top:1px solid var(--edge);font-size:13px;color:var(--subtle)}
+@media (max-width:900px){
+  .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="showcase.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TASBench</a>
+  <nav id="nav" aria-label="主导航">
+    <a href="showcase.html">游戏录像</a>
+    <a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a>
+    <a href="report.html" aria-current="page">论文 (Coming)</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="eyebrow">TECHNICAL REPORT · ARXIV PREPRINT COMING SOON</span>
+    <h1>TASBench: A Deterministic, Double-Run Verified Benchmark and Shared-Kernel Harbor Suite for Game Optimization, Autonomous Agents, and Human-in-the-Loop TAS</h1>
+    <p class="authors"><b>Shaoyang Guo</b> · Tsinghua University / MetaCircle · 2026-12-27</p>
+    <p class="abstract">
+      TASBench 面向确定性游戏最优化与工具辅助速通（TAS），覆盖 <b>328</b> 款开源游戏、<b>644</b> 个确定性环境（横跨 13 个学科、回合制到 240 Hz 实时物理）与 <b>5,097</b> 条双跑 SHA-256 哈希校验轨迹。基于共享内核 Harbor v1.0 架构，我们将 <b>849</b> 个轻量任务（<code>tasbench-*</code>，均值 5.11 KB，零内核/录像拷贝）分层挂载到单一基础镜像（<code>tasbench-base:latest</code>），并配套 <b>256</b> 部静音自动播放录像（榜单 246/254 = 96.9%）。欢迎社区提交 <b>Autonomous Agents</b>、<b>Foundation Models &amp; Policies</b> 与 <b>Human-in-the-Loop (HITL) / Hybrid TAS</b> 三大独立赛道成绩。
+    </p>
+    <p class="note">命名说明：本项目聚焦 Tool-Assisted Speedrun (TAS) 与确定性游戏评测，与 ACM Multimedia 2024 的音频空间化基准 <i>TASBench</i>（Li et al., 2024）无关；GitHub 仓库保留 <code>open-tas-bench</code> 路径以免破坏链接。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="paper/TASBench_Technical_Report.pdf" target="_blank" rel="noopener">下载技术报告 PDF（21 页）</a>
+      <a class="btn" href="harbor.html">浏览 849 个 Harbor 任务</a>
+      <a class="btn" href="#cite">复制 BibTeX 引用</a>
+      <a class="btn" href="#submit">查看三赛道投稿规范</a>
+    </div>
+    <div class="kpi-row" id="kpis"></div>
+  </section>
+
+  <section id="results">
+    <div class="sec-head">
+      <h2>全量 849 任务离线实测结果</h2>
+      <span class="note" id="hostNote"></span>
+    </div>
+    <div class="tbl-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>评估代理</th>
+            <th class="num">评测 / 总数</th>
+            <th class="num">通过数</th>
+            <th class="num">pass@1</th>
+            <th class="num">mean reward</th>
+            <th class="num">双跑确定性</th>
+            <th class="num">中位 / p95 校验延迟</th>
+          </tr>
+        </thead>
+        <tbody id="evalRows"></tbody>
+      </table>
+    </div>
+    <p class="note">注：<code>baseline</code> 跳过 66 个无独立基线的任务，60 个空序列或与驱动不一致的基线被严格拒收得 <code>0.0</code>；15 个通过项含 13 个满分平局与 2 个 <code>ext_c_skyscrapers</code> 唯一解网格（详见技术报告第 6 节与第 8 节）。全部校验在宿主机离线 Python 3.11 + Node.js + gcc/g++ 执行，本地未启动 Docker daemon。</p>
+  </section>
+
+  <section id="submit">
+    <h2>欢迎提交成绩：三大独立赛道</h2>
+    <p class="note">所有投稿均须通过统一的 <b>双跑 SHA-256 哈希核验闸门</b>（不接受口头或自报分数），并按赛道分离榜单以保证公平可比。</p>
+    <div class="grid-3">
+      <div class="card t-a">
+        <span class="tag">TRACK A · AUTONOMOUS AGENTS</span>
+        <h3>自主智能体</h3>
+        <ul>
+          <li>范围：Coding Agent、CLI/容器 Agent、工具调用与搜索脚手架（Harbor v1.0）</li>
+          <li>沙盒：<code>no-network</code> 容器，排除 <code>submissions/runs/</code></li>
+          <li>必填披露：脚手架版本、底座模型 ID、Token/耗时预算、环境步数</li>
+          <li>提交物：<code>/app/solution.json</code> + 校验器 <code>report.json</code> + 轨迹摘要</li>
+        </ul>
+      </div>
+      <div class="card t-b">
+        <span class="tag">TRACK B · MODELS &amp; POLICIES</span>
+        <h3>基础模型、RL 与求解策略</h3>
+        <ul>
+          <li>范围：零/少样本 LLM、VLM、RL 策略、树搜索与精确求解器</li>
+          <li>沙盒：固定 <code>rng_seed</code>、<code>tick_rate_hz</code> 与观测接口</li>
+          <li>必填披露：权重或 API 快照日期、文本/像素模态、训练暴露与算力</li>
+          <li>提交物：动作序列 JSON + 模型卡 / 一键复现命令</li>
+        </ul>
+      </div>
+      <div class="card t-c">
+        <span class="tag">TRACK C · HUMAN-IN-THE-LOOP &amp; TAS</span>
+        <h3>人机协同与混合 TAS</h3>
+        <ul>
+          <li>范围：人类玩家、人机 Co-pilot、逐帧 TAS 编辑器、调试器引导求解</li>
+          <li>沙盒：完全相同的引擎 commit、随机种子与计分契约</li>
+          <li>必填披露：<code>human_interventions</code>、人类耗时、存档/回溯次数、辅助工具</li>
+          <li>提交物：动作序列 JSON + <code>hitl_disclosure</code> 干预日志</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:20px">投稿 JSON 回执模板（支持 Track A / B / C）</h3>
+    <div class="code-wrap">
+      <button class="copy-btn" data-copy="receiptCode">复制 JSON</button>
+      <pre id="receiptCode">{
+  "schema_version": "1.0",
+  "track": "human_in_the_loop",
+  "task_id": "tasbench-2048-standard",
+  "game_id": "2048",
+  "level_id": "standard-4x4",
+  "rng_seed": 42,
+  "upstream_commit_sha": "&lt;40-char-sha&gt;",
+  "submitter": "Name or Handle (Affiliation)",
+  "agent_or_model": "human+claude-code (scaffold vX.Y)",
+  "token_budget": null,
+  "wall_time_sec": 420.0,
+  "hitl_disclosure": {
+    "human_interventions": 3,
+    "human_wall_time_sec": 180.0,
+    "save_states_used": 2,
+    "assist_tools": ["python-search-script", "frame-stepper"]
+  },
+  "verifier_receipt": {
+    "determinism_hash": "sha256:...",
+    "final_score": 24320.0,
+    "reward": 1.0,
+    "double_run_verified": true
+  },
+  "actions": ["U", "L", "D", "R"]
+}</pre>
+    </div>
+
+    <h3 style="margin-top:18px">本地复现与验证命令</h3>
+    <div class="code-wrap">
+      <button class="copy-btn" data-copy="cmdCode">复制命令</button>
+      <pre id="cmdCode">docker build -f harbor/base/Dockerfile -t tasbench-base:latest .
+python3.11 -B harbor/validate_all.py
+python3.11 -B -m unittest discover -s tests -p "test_harbor_suite.py" -v
+python3.11 -B harbor/eval_runner.py --suite portable --agent oracle --out eval_oracle.json</pre>
+    </div>
+  </section>
+
+  <section id="cite">
+    <h2>引用 TASBench（BibTeX）</h2>
+    <p class="note">如果你在研究或评测中使用了 TASBench 环境、Harbor 任务、双跑校验轨迹或三赛道榜规则，请引用：</p>
+    <div class="code-wrap">
+      <button class="copy-btn" data-copy="bibCode">复制 BibTeX</button>
+      <pre id="bibCode">@misc{guo2026tasbench,
+  title         = {TASBench: A Deterministic, Double-Run Verified Benchmark and
+                   Shared-Kernel Harbor Suite for Game Optimization, Autonomous
+                   Agents, and Human-in-the-Loop TAS},
+  author        = {Shaoyang Guo},
+  year          = {2026},
+  howpublished  = {arXiv preprint},
+  url           = {https://guoshaoyang-pku.github.io/TASBench-site/},
+  note          = {Code: https://github.com/guoshaoyang-pku/open-tas-bench}
+}</pre>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>TASBench · 白底静态零 CDN 站点 · 所有引文均经 CrossRef / arXiv / OpenAlex API 核验（39/39）</span>
+  <span><a href="showcase.html">返回录像馆</a> · <a href="harbor.html">Harbor 任务目录</a> · <a href="paper/TASBench_Technical_Report.pdf">技术报告 PDF</a></span>
+</footer>
+
+<script>
+const DATA = /*REPORT_DATA*/null;
+if (DATA) {
+  const kpis = [
+    [DATA.envs, '确定性环境（13 学科）'],
+    [DATA.runs.toLocaleString(), '双跑校验轨迹'],
+    [DATA.tasks, 'Harbor 任务（均值 ' + DATA.avg_kb + ' KB）'],
+    [DATA.movies, '在线自动播放 MP4'],
+    ['39 / 39', 'API 核验参考文献'],
+  ];
+  const kpiEl = document.getElementById('kpis');
+  kpis.forEach(([v, l]) => {
+    const d = document.createElement('div');
+    d.className = 'kpi';
+    const b = document.createElement('b'); b.textContent = v;
+    const s = document.createElement('span'); s.textContent = l;
+    d.append(b, s);
+    kpiEl.append(d);
+  });
+  document.getElementById('hostNote').textContent = '评测环境：离线 macOS arm64 宿主机（无本地 Docker daemon）';
+  const tb = document.getElementById('evalRows');
+  DATA.eval_rows.forEach(r => {
+    const tr = document.createElement('tr');
+    const cells = [r.label, r.evaluated, r.passed, r.pass_pct, r.mean_reward, r.det, r.lat];
+    cells.forEach((c, idx) => {
+      const td = document.createElement('td');
+      if (idx > 0) td.className = 'num';
+      td.textContent = c;
+      tr.append(td);
+    });
+    tb.append(tr);
+  });
+}
+
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const txt = document.getElementById(btn.dataset.copy).textContent;
+    const done = () => {
+      const orig = btn.textContent;
+      btn.textContent = '已复制';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = orig; btn.classList.remove('copied'); }, 1400);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(() => {
+        const ta = document.createElement('textarea');
+        ta.value = txt; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (_) {}
+        ta.remove(); done();
+      });
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (_) {}
+      ta.remove(); done();
+    }
+  });
+});
+</script>
+</body>
+</html>

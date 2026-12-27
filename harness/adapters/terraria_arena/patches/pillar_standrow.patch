@@ -1,0 +1,15 @@
+--- a/mod/BossPilot/Campaign/HellBridge.cs
++++ b/mod/BossPilot/Campaign/HellBridge.cs
+@@ -1050,9 +1050,11 @@
+             return true;
+         }
+         p.controlJump = p.velocity.Y < 0f;
++        // Knocked airborne before the first grounded tick: standRow is still 0 (cell.Y = -1).
++        if (standRow <= 0) return true;
+         // Under the body, wherever it drifted (wrn13_s47's pillar went into the column beside the feet).
+         var cell = new Point((int)(p.Center.X / 16f), standRow - 1);
+-        if (!Main.tile[cell.X, cell.Y].HasTile && p.position.Y + p.height <= cell.Y * 16 - 1) UseAt(p, slot, cell);
++        if (WorldGen.InWorld(cell.X, cell.Y, 1) && !Main.tile[cell.X, cell.Y].HasTile && p.position.Y + p.height <= cell.Y * 16 - 1) UseAt(p, slot, cell);
+         return true;
+     }
+ 

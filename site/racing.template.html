@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竞速 · TASBench</title>
+<style>
+:root{color-scheme:dark;--paper:#0b1116;--panel:#121c23;--edge:#2b3a44;--fg:#edf3f4;--dim:#a8bac7;--fast:#86e3cd;--warn:#f3c28a}
+*{box-sizing:border-box}html{scroll-padding-top:15px}body{margin:auto;width:min(94%,1440px);background:var(--paper);color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,nav,.head,.tools,.numbers,figcaption,footer{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap}header,.head,figcaption,footer{justify-content:space-between}
+header{padding:16px 0;font-size:14px;border-bottom:1px solid var(--edge)}nav{font-size:14px}a{color:var(--fast);text-decoration:none}a:hover{text-decoration:underline}
+#rally-pair{line-height:1.9;margin:0 0 22px;padding:14px 18px;background:var(--panel);border-radius:9px;font-size:14px;color:var(--dim)}#rally-pair b{color:#89dfc9}
+[hidden]{display:none!important}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.35;font-weight:620;letter-spacing:-.02em}h1{font-size:clamp(26px,2.6vw,38px)}h2{font-size:clamp(20px,2vw,28px)}h3{font-size:18px}
+section{margin:28px 0 40px}section+section,footer{padding-top:24px;border-top:1px solid var(--edge)}p,small,.dim{color:var(--dim)}small,footer{font-size:13px}.head{margin:0 0 12px}.numbers{color:var(--dim);font-size:14px}.numbers b{font-size:18px;color:var(--fg)}
+button,select,input{font:inherit;color:var(--fg);background:var(--panel);border:1px solid #354853;border-radius:6px;padding:8px 12px;cursor:pointer;min-width:0;max-width:100%;font-size:14px}
+button:hover,button[aria-pressed=true]{border-color:var(--fast);color:var(--fast)}:focus-visible{outline:3px solid var(--fast);outline-offset:3px}
+#gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.frame{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#05080b;border-radius:7px}
+.entry{color:var(--fg);display:grid;grid-template-columns:1fr;gap:3px;align-content:start}.entry:hover{text-decoration:none}.entry:hover img{outline:2px solid var(--fast)}.entry h3{font-size:17px;margin-top:5px}.entry p{font-size:13px}
+.good{color:var(--fast)}.warn{color:var(--warn)}.sub{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;color:var(--dim);font-size:13px}
+.pair,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.two{align-items:start;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+figcaption{padding:8px 0;font-size:14px;gap:4px 14px}figcaption span{color:var(--dim)}.intro{max-width:81ch;margin-bottom:15px}
+.tools{gap:8px 14px;margin:8px 0 18px}.tools input[type=range]{flex:1 1 180px;accent-color:var(--fast);padding:0;min-width:140px}.tools output{font-size:14px}
+.chart{display:grid;gap:4px}.bar{display:grid;grid-template-columns:minmax(124px,42%) 1fr 75px;align-items:center;text-align:left;gap:10px;border:1px solid transparent;background:transparent;padding:7px 8px;line-height:1.4}
+.bar[aria-pressed=true]{background:var(--panel)}.bar .rail{background:#263640;display:block;height:8px;border-radius:5px;overflow:hidden}.bar i{display:block;background:var(--fast);height:8px;min-width:0;border-radius:5px}.bar span:last-child{text-align:right}
+.info{border-left:2px solid #427967;padding:5px 0 6px 18px;overflow-wrap:anywhere}.info p{margin:10px 0}.info .sub{margin-top:14px}
+#lead{font-size:clamp(22px,2.4vw,36px);font-weight:600}#lead b{color:var(--fast)}#lead small{font-weight:400;margin-left:6px}
+#ranges,#options{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:12px 0}#ranges label{font-size:14px;color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--edge)}th{font-weight:500;color:var(--dim)}td:first-child{overflow-wrap:anywhere;width:33%}td small{display:block}td:not(:first-child),th:not(:first-child){white-space:nowrap}tr:hover td{background:#131d25}.scroll{max-width:100%;overflow:auto}
+.tag{display:inline-block;margin:2px 0 4px;font-size:12px;color:var(--warn)}#report{margin:10px 0}#explain p{margin:8px 0}
+footer{padding-bottom:32px}summary{cursor:pointer;color:var(--fast);font-size:14px}details{margin:18px 0}
+@media(max-width:1080px){#gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.two{gap:15px}.bar{grid-template-columns:minmax(110px,44%) 1fr 67px}.tools{gap:6px 10px}}
+@media(max-width:830px){#gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.info{padding-left:12px}.head{gap:8px}.numbers{gap:7px 15px}nav{gap:6px 15px}#sectors{order:1}.tools input[type=range]{min-width:160px}#ranges select{max-width:100%}}
+@media(max-width:530px){body{font-size:14px;width:92%}section{margin:18px 0 28px}section+section{padding-top:16px}.pair{grid-template-columns:1fr;gap:8px}.bar{grid-template-columns:minmax(100px,49%) 1fr 60px;font-size:13px;gap:7px;padding:8px 6px}#gallery{gap:15px 10px}.entry h3{font-size:15px}.entry p,.entry small{font-size:12px}header{gap:8px}.numbers{font-size:13px}.numbers b{font-size:15px}.tools output{flex:1 1 130px}td,th{padding:8px 6px;font-size:13px}td:first-child{min-width:154px}#lead small{display:block;margin:3px 0}.tools input[type=range]{order:-1;flex-basis:100%}}
+.study{min-width:0;border-top:1px solid var(--edge);padding-top:14px}
+.study svg{width:100%;display:block;margin:8px 0;background:#0b1116}
+.study .tools{margin:6px 0;justify-content:space-between;min-height:46px}
+.study .tools button{font-size:13px;padding:6px 8px}
+.study p{margin:10px 0 16px}.study .sub,.study h3{margin-bottom:8px}
+</style>
+</head>
+<body>
+<header><a href="showcase.html"><b>TASBench　/　竞速</b></a><nav><a href="#games">实机选帧</a><a id="duel-link" href="#duel">过弯对照</a><a href="#revised" hidden id="rev-link">新路线</a><a href="#timing">同条件计时</a><a href="#all">全部赛道</a><a id="split-link" href="splits.html">导入本地录像</a></nav></header>
+<main>
+<section id="games">
+<div class="head"><h1>赛道与驾驶</h1><div id="numbers" class="numbers"></div></div>
+<p class="intro">选择比赛查看原始画面、计时和操作记录。赛段计时会排除部分起跑准备时间，可能与录像长度不同。</p>
+<p id="rally-pair" hidden><a href="rally-compare.html"><b>雨夜拉力赛 · 同里程对照 ↗</b>　看两辆车如何过同一个发卡弯</a><br><span id="rally-status">榜单 68.683 秒　·　未入榜候选 60.367 秒　·　相差 998 步</span>　<a hidden id="near" href="rally-compare.html?route=7396&amp;point=gap">跳到桥边 · 净距 7.33 厘米 ↗</a></p>
+<div id="gallery"></div>
+</section>
+<section id="duel" hidden>
+<div class="head"><h2>Ghostline　过弯路线对照</h2><div class="sub" id="duelProof"></div></div>
+<p class="intro" id="lap"></p>
+<div class="pair">
+<figure><a id="leftFile"><img class="frame" id="left" alt="基线圈原生画面"></a><figcaption><b id="leftTitle">基线圈</b><span id="leftTime"></span></figcaption></figure>
+<figure><a id="rightFile"><img class="frame" id="right" alt="优化圈原生画面"></a><figcaption><b class="good">优化圈</b><span id="rightTime"></span></figcaption></figure>
+</div>
+<div class="tools"><button id="prev">上一个位置</button><input type="range" id="seek" aria-label="切换赛道位置" min="0" step="1"><button id="next">下一个位置</button><output id="pos"></output><button id="ghost" aria-pressed="false">同一时刻看幽灵车</button></div>
+<div class="two">
+<div><h3>每段节省的时间</h3><p class="sub">点赛段，比较同一段路上的两条线路。</p><div id="sectors" class="chart"></div></div>
+<div class="info" aria-live="polite"><h3 id="sectorName"></h3><p id="sectorTime"></p><p id="sectorStory"></p><small id="align"></small></div>
+</div>
+</section>
+<section id="revised" hidden>
+<div class="head"><h2>两次改线快在哪里</h2><span class="warn">本地复跑 · 未入榜</span></div>
+<p class="intro">同一赛道、种子与规则。移动滑杆检查原始位置或转向记录。图表来自操作和物理状态，未计入实机影像。</p>
+<div id="revisions" class="pair"></div>
+</section>
+<section id="timing">
+<div class="head"><h2>同条件计时对照</h2><a href="race-stats.json">查看计时依据 ↗</a></div>
+<p class="intro" id="how"></p>
+<div class="two">
+<div><h3>相对基线节省的时间比例</h3><p class="sub">精选对照 · 每行使用本场的基线与本场最短用时</p><div class="chart" id="savings"></div></div>
+<div class="info" id="facts" aria-live="polite"></div>
+</div>
+</section>
+<section id="all">
+<div class="head"><h2>按赛道查看榜单用时</h2><a href="leaderboard.html#scores">完整榜单 ↗</a></div>
+<p class="intro">这里列出通过筛选的适配器计时。点击数字定位到对应的原始记录。只有最短用时本身有画面时，才提供该条记录的实机链接。</p>
+<div id="ranges"><label for="game">游戏</label><select id="game"><option value="">全部竞速环境</option></select><label for="stat">对照条件</label><select id="stat"><option value="">不限</option><option value="paired">有可比基线</option><option value="only">没有基线</option></select><span id="total" class="sub" role="status"></span></div>
+<div class="scroll"><table><thead><tr><th>赛道和条件</th><th>基线</th><th>最短用时</th><th>节省比例</th><th>画面</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="report" class="sub"></div>
+<details><summary>哪些记录没有进入时间比较？</summary><div id="explain"></div></details>
+</section>
+<section id="local" hidden><div class="head"><h2>自带录像 · QQ 飞车等竞速游戏</h2><a href="splits.html">对照两段录像 ↗</a></div><p>载入两段本地比赛，标出起跑、检查点和终点。工具按相同的赛道、车型、圈数和条件比较分段，人工标记单独保存，不进入排行榜。当前没有经核验的 QQ 飞车实机成绩。</p></section>
+</main>
+<footer><a href="showcase.html">返回精选赛道</a><a href="native.html">原生回放馆</a><a href="race-stats.json">下载完整统计</a></footer>
+<script>
+'use strict';
+const data=/*COLLECTION*/null;
+const $=id=>document.getElementById(id);
+function el(tag,t,c){const a=document.createElement(tag);if(t!=null)a.textContent=t;if(c)a.className=c;return a}
+function link(url,s){const a=el('a',s);a.href=url;return a}
+const fixed=(x,n=3)=>x.toFixed(n), value=(n,unit)=>unit==='s'?fixed(n)+' 秒':n+({ms:' 毫秒',ticks:' 步',frames:' 帧'}[unit]||'');
+function source(r,label){return link('leaderboard.html#file='+r.run_file,label)}
+function bar(parent,name,part,text,fn){
+ const a=el('button',null,'bar'),rail=el('span',null,'rail'),fill=el('i');
+ fill.style.width=Math.min(100,Math.max(0,100*part))+'%';rail.append(fill);a.append(el('span',name),rail,el('span',text));a.onclick=fn;parent.append(a)
+}
+function mark(parent,index){[...parent.children].forEach((x,i)=>x.setAttribute('aria-pressed',String(i===index)))}
+function compareCandidate(r){
+ const card=el('article',null,'study'),old=r.original,cur=r.candidate;
+ const saved=r.before-r.after;
+ card.append(el('h3',r.title+'　'+r.before+' → '+r.after+' 步'),el('div',r.hz+' Hz　·　快 '+fixed(saved*1000/r.hz,1)+' 毫秒　·　'+fixed(100*saved/r.before,2)+'%','good'));
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ const add=(kind,attrs)=>{
+  const n=document.createElementNS(svg.namespaceURI,kind);
+  for(const [k,v]of Object.entries(attrs))n.setAttribute(k,v);
+  svg.append(n);return n
+ };
+ const colors=['#efbd83','#82e0cb'];
+ const tools=el('div',null,'tools'),legend=el('div',null,'sub'),counter=el('output'),range=el('input'),note=el('p'),files=el('div',null,'sub');
+ for(const [i,name]of ['榜单原输入','本地新输入'].entries()){
+  const item=el('span',(i?'━ ':'┅ ')+name);item.style.color=colors[i];legend.append(item)
+ }
+ function axis(start,end,set){
+  range.type='range';range.step=1;range.min=start;range.max=end;range.setAttribute('aria-label',r.title+' 选择模拟步');
+  range.oninput=()=>set(+range.value);
+  tools.append(range,counter)
+ }
+ const xy=(x,y)=>[x*10,-y*10];
+ const mark=(x,y,r,color)=>add('circle',{cx:x,cy:y,r,fill:color,stroke:'#0b1116','stroke-width':1.5});
+ const trace=(pts,i)=>add('polyline',{points:pts.join(' '),stroke:colors[i],fill:'none','stroke-width':2.5,'stroke-dasharray':i?'none':'6 4'});
+ const controls=el('div',null,'tools');
+ if(r.game==='drift_race_2d'){
+  svg.setAttribute('viewBox','-246 -154 492 308');
+  svg.setAttribute('aria-label','按同一时钟查看两条线路，圆圈是检查点的有效范围');
+  const [x,y,w,h]=r.bounds;
+  add('rect',{x:-10*x,y:-10*y,width:20*x,height:20*y,fill:'#222f39',stroke:'#57707c'});
+  add('rect',{x:-10*w,y:-10*h,width:20*w,height:20*h,fill:'#0b1116',stroke:'#57707c'});
+  r.targets.forEach(([x,y,d])=>add('circle',{cx:x*10,cy:-y*10,r:d*10,fill:'none',stroke:'#8095a7','stroke-dasharray':'3 5'}));
+  const dots=[old,cur].map((v,i)=>{trace(v.line.map(a=>xy(...a)),i);return mark(0,0,5,colors[i])});
+  const delta=add('text',{x:0,y:5,'font-size':16,fill:'#eef4f6','text-anchor':'middle'});
+  function show(t){
+   [old,cur].forEach((v,i)=>{
+    const [x,y]=xy(...v.line[Math.min(t,v.line.length-1)]);
+    dots[i].setAttribute('cx',x);dots[i].setAttribute('cy',y)
+   });
+   counter.textContent=t+' 步 / '+fixed(t/r.hz)+' 秒';
+   const i=cur.splits.findLastIndex(n=>n<=t);
+   delta.textContent=i<0?'首个检查点之前':(i===3?'终点':'检查点 '+(i+1))+'  ·  快 '+(old.splits[i]-cur.splits[i])+' 步';
+   [...controls.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(t===cur.splits[i])))
+  }
+  cur.splits.forEach((t,i)=>{const b=el('button',(i===3?'终点':'CP '+(i+1))+' · −'+(old.splits[i]-t));b.onclick=()=>{range.value=t;show(t)};controls.append(b)});
+  axis(0,r.before,show);range.value=r.after;show(r.after);
+  note.textContent='发卡弯单圈，按同一时钟标出两车位置。新路线的漂移从 '+old.drift+' 步增至 '+cur.drift+' 步，'+cur.drag.length+' 步受到路肩阻力，两圈均未撞墙。圆圈为检查点判定区。';
+ }else{
+  svg.setAttribute('viewBox','0 0 492 308');
+  svg.setAttribute('aria-label','末段转向操作对照，横轴为模拟步，纵轴为转向输入');
+  const pos=i=>45+429*i/(r.after-r.first),height=v=>142-112*v;
+  for(const v of [-1,-.5,0,.5,1]){
+    add('line',{x1:45,x2:474,y1:height(v),y2:height(v),stroke:v?'#2c3a45':'#627987'});
+    add('text',{x:38,y:height(v)+5,'font-size':13,fill:'#becbd5','text-anchor':'end'}).textContent=v
+  }
+  r.steering.forEach((row,i)=>trace(row.map((v,j)=>[+pos(j),height(v)]),i));
+  const line=add('line',{stroke:'#b8c8d2',y1:20,y2:266}),dots=colors.map(c=>mark(0,0,5,c));
+  for(const [n,anchor] of [[r.first,'start'],[r.after,'end']]){
+   add('text',{x:+pos(n-r.first),y:289,'font-size':14,fill:'#becbd5','text-anchor':anchor}).textContent=n+' 步'
+  }
+  const read=el('div',null,'sub');controls.append(read);
+  function show(t){
+   const i=t-r.first,x=+pos(i);line.setAttribute('x1',x);line.setAttribute('x2',x);
+   dots.forEach((d,k)=>{d.setAttribute('cx',x);d.setAttribute('cy',height(r.steering[k][i]))});
+   counter.textContent=t+' 步 / '+fixed(t/r.hz)+' 秒';
+   read.textContent='转向输入　'+r.steering.map(row=>fixed(row[i])).join(' → ')
+  }
+  axis(r.first,r.after,show);range.value=r.first+r.steering[0].findIndex((a,i)=>a!==r.steering[1][i]);show(+range.value);
+  note.textContent='峡谷赛道，两次都获胜。两条输入在共同赛程内只改动了 '+r.changed+' 步转向。第一圈均为 '+fixed(old.laps[0])+' 秒，第二圈从 '+fixed(old.laps[1])+' 秒降到 '+fixed(cur.laps[1])+' 秒。图中只展示玩家冲线前的共同区间。';
+ }
+ files.append(source(r,'原榜条目'),link(r.links.original,'原输入'),link(r.links.candidate,'新输入'),link(r.links.replay,'复跑记录'));
+ svg.setAttribute('role','img');card.append(legend,svg,tools,controls,note,files);$('revisions').append(card)
+}
+if(data.candidates?.length){
+ $('revised').hidden=$('rev-link').hidden=false;data.candidates.forEach(compareCandidate)
+}
+
+const names={};
+for(const c of data.gallery){
+ names[c.game]=c.title;const a=link('native.html#'+c.id);a.className='entry';
+ const img=el('img',null,'frame');img.src=c.image;img.alt=c.title+'原生画面';img.loading='lazy';
+ a.append(img,el('h3',c.title),el('p',c.result),el('small',(c.film?'有录像 · ':'')+c.count+' 张原图 · '+(c.coverage==='prefix'?'仅前段实机':!c.verified?'历史摘要未对齐':c.basis==='continued'?'赛后续算 · 摘要一致':'榜单摘要一致'),c.verified&&c.coverage==='game'&&c.basis!=='continued'?'good':'warn'));$('gallery').append(a)
+}
+for(const [number,unit] of [[data.counts.environments,'个驾驶环境'],[data.counts.runs,'条记录'],[data.gallery.length,'组实机画面']]){
+ const x=el('span');x.append(el('b',number),' '+unit);$('numbers').append(x)
+}
+$('rally-pair').hidden=!data.rally;
+if(data.sub60){
+ $('rally-status').textContent='榜单 68.683 秒　·　未入榜候选 59.992 秒　·　相差 1,043 步';
+ $('near').hidden=false;
+}
+$('split-link').hidden=!data.splits;$('local').hidden=!data.splits;
+const race=data.duel;
+$('duel-link').hidden=!race;
+if(race){
+ $('duel').hidden=false;
+ const {runs:r,pairs:frames,sections:s}=race;let useGhost=false;
+ $('lap').textContent='同一条环道，基线用时 '+fixed(r.baseline.lap_time_s)+' 秒，优化圈 '+fixed(r.best.lap_time_s)+' 秒。两圈都通过四个检查点，零碰墙。优化圈将松油从 '+r.baseline.lift_ticks+' 步减至 '+r.best.lift_ticks+' 步，另用了 '+r.best.drift_ticks+' 步漂移手刹。';
+ $('duelProof').append(source(r.baseline,'基线操作 ↗'),source(r.best,'优化操作 ↗'),link(race.evidence,'复跑记录 ↗'));
+ $('seek').max=frames.length-1;
+ function frame(i){
+  i=Math.max(0,Math.min(frames.length-1,i));$('seek').value=i;
+  $('prev').disabled=i===0;$('next').disabled=i===frames.length-1;
+  const f=frames[i],l=useGhost?f.ghost:f.baseline;
+  $('leftFile').href=$('left').src=l.path;$('rightFile').href=$('right').src=f.best.path;
+  $('leftTitle').textContent=useGhost?'优化圈与基线幽灵车':'基线圈';$('left').alt=$('leftTitle').textContent;
+  const label=c=>fixed(c.seconds)+' 秒 · 第 '+c.n+' 步';
+  $('leftTime').textContent=label(l);$('rightTime').textContent=label(f.best);
+  $('pos').textContent=(f.percent<0?'发车区':fixed(f.percent,1)+'%')+' · '+(i+1)+' / '+frames.length;
+  const sector=s.findIndex(x=>f.percent<=x.to_pct+0.00001),k=sector<0?s.length-1:sector;
+  const a=s[k];mark($('sectors'),k);$('sectorName').textContent=a.name;
+  $('sectorTime').textContent='基线 '+fixed(a.baseline.official_duration_s)+' 秒，优化圈 '+fixed(a.best.official_duration_s)+' 秒。本段节省 '+fixed(a.official_gain_s)+' 秒。';
+  $('sectorStory').textContent=a.observation;
+  $('align').textContent=useGhost?'左图由游戏原生幽灵车模式绘制，显示两车在优化圈这一时刻的位置。右图为同一时刻的纯净画面。':'两图取自两车经过同一段赛道时的原生离散帧，各自的表显时间不同。分段使用游戏实际过门计时。'
+ }
+ const cap=Math.max(...s.map(x=>x.official_gain_s));
+ s.forEach(x=>bar($('sectors'),x.name,x.official_gain_s/cap,fixed(x.official_gain_s)+' 秒',()=>frame(frames.findIndex(f=>f.station===x.example_station))));
+ $('seek').oninput=()=>frame(+$('seek').value);$('prev').onclick=()=>frame(+$('seek').value-1);$('next').onclick=()=>frame(+$('seek').value+1);
+ $('ghost').onclick=()=>{useGhost=!useGhost;$('ghost').setAttribute('aria-pressed',String(useGhost));$('ghost').textContent=useGhost?'返回同位置对照':'同一时刻看幽灵车';frame(+$('seek').value)};
+ frame(frames.findIndex(f=>f.station===s.find(x=>x.official_gain_s===cap).example_station))
+}
+const t=data.timing;
+$('how').textContent=t.eligible_runs+' 条记录满足筛选条件，分成 '+t.pb_groups+' 组。其中 '+t.paired_groups+' 组同时有基线和求解器成绩。按游戏版本、关卡、种子、车型和计时规则等分组，保留原始单位。';
+function detail(i){
+ const c=data.highlights[i],box=$('facts');mark($('savings'),i);box.replaceChildren(el('h3',c.title_zh));
+ const metric=el('div');metric.id='lead';metric.append(el('b',value(c.pb.final_score,c.unit)),el('small','基线 '+value(c.baseline.final_score,c.unit)));
+ const paths=el('div',null,'sub');paths.append(source(c.baseline,'查看基线 ↗'),source(c.pb,'查看最短用时 ↗'));
+ if(data.links[c.pb.run_file])paths.append(link('native.html#'+data.links[c.pb.run_file],'对应实机画面 ↗'));
+ box.append(metric,el('p',c.conditions_zh),el('p',c.summary_zh),paths)
+}
+data.highlights.forEach((c,i)=>bar($('savings'),c.title_zh,c.reduction_pct/100,fixed(c.reduction_pct,2)+'%',()=>detail(i)));
+if(data.highlights.length)detail(0);else $('timing').hidden=true;
+const gid=g=>names[g]||g.replace(/^ext_(js_|cpp_|py_|c_)?/,'').replaceAll('_',' ');
+for(const x of data.environments)$('game').add(new Option(gid(x.game_id)+' · '+x.runs+' 条',x.game_id));
+function refresh(){
+ const id=$('game').value,filter=$('stat').value;
+ const items=data.pbs.filter(c=>(!id||c.game_id===id)&&(!filter||(filter==='paired'?!!c.baseline&&c.result!=='no_solver':!c.baseline)));
+ $('rows').replaceChildren();$('total').textContent=items.length+' 组';
+ for(const c of items){
+  const row=el('tr'),label=el('td'),base=el('td'),win=el('td'),media=el('td');
+  label.append(link('leaderboard.html#env='+c.game_id,gid(c.game_id)),el('small',c.level_id+' · seed '+c.rng_seed));
+  if(c.baseline)base.append(source(c.baseline,value(c.baseline.final_score,c.unit)));else base.textContent='—';
+  win.append(source(c.pb,value(c.pb.final_score,c.unit)));const id=data.links[c.pb.run_file];
+  if(id)media.append(link('native.html#'+id,'原图 ↗'));else media.textContent='—';
+  if(c.pb.run_file.endsWith('/ext_js_velocity_rush_tas_circuit_1lap_terzo_v3.json'))label.append(el('span','仅适配器完赛，客户端复跑未冲线','tag'));
+  row.append(label,base,win,el('td',c.reduction_pct==null?'—':fixed(c.reduction_pct,2)+'%'),media);
+  $('rows').append(row)
+ }
+ $('report').replaceChildren();
+ if(id)$('report').append(link('leaderboard.html#env='+id,'查看该环境的全部原始记录 ↗'));
+ if(!items.length)$('report').append('当前条件下没有可用的完赛计时。')
+}
+$('game').onchange=$('stat').onchange=refresh;refresh();
+for(const c of Object.values(data.exclusions))$('explain').append(el('p',c.count+' 条 · '+c.reason_zh));
+</script>
+</body></html>

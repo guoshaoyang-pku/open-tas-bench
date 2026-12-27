@@ -1,0 +1,169 @@
+diff --git a/mod/BossPilot/Campaign/Hardmode.cs b/mod/BossPilot/Campaign/Hardmode.cs
+--- a/mod/BossPilot/Campaign/Hardmode.cs
++++ b/mod/BossPilot/Campaign/Hardmode.cs
+@@ -463,7 +463,9 @@
+     // (Vertebrae and Rotten Chunks before hardmode); otherwise under the cavern line.
+     private bool Surface => biome is "hallow_surface" or "evil_surface";
+ 
+-    private bool Biome(Tile t) => t.HasTile && (biome is "hallow" or "hallow_surface"
++    private bool Biome(Tile t) => t.HasTile && (biome == "snow_cavern"
++        ? t.TileType is TileID.SnowBlock or TileID.IceBlock
++        : biome is "hallow" or "hallow_surface"
+         ? t.TileType is TileID.Pearlstone or TileID.HallowedIce or TileID.HallowSandstone or TileID.HallowHardenedSand or TileID.Pearlsand
+             || Surface && t.TileType == TileID.HallowedGrass
+         : Surface && t.TileType is TileID.CorruptGrass or TileID.CrimsonGrass
+@@ -576,17 +578,26 @@
+         // with wall crawlers out of line at the edge of the zone leaves the walk only seconds at a time.
+         bool zone = biome switch
+         {
++            "snow_cavern" => p.ZoneSnow && p.ZoneRockLayerHeight,
+             "hallow_surface" => p.ZoneHallow && !p.ZoneRockLayerHeight,
+             "hallow" => p.ZoneHallow && p.ZoneRockLayerHeight,
+             "evil_surface" => (p.ZoneCorrupt || p.ZoneCrimson) && !p.ZoneRockLayerHeight,
+             _ => (p.ZoneCorrupt || p.ZoneCrimson) && p.ZoneRockLayerHeight,
+         };
+-        if (zone && Navigator.Grounded(p) && Tick > 60)
+-        {
+-            Result = "success";
+-            return;
+-        }
+-        if (Nav.Arrived && Navigator.Grounded(p))
++        // On a snow retry, reach the newly selected open pocket even if already
++        // inside the biome. Wait for the normal scene scan and require both flags.
++        if (biome == "snow_cavern")
++        {
++            Point at = Navigator.NodeOf(p);
++            if (Nav.Arrived && Nav.Goal.Contains(at.X, at.Y) && Navigator.Grounded(p))
++            {
++                Brake(p);
++                if (++settle >= 8) Result = zone ? "success" : "fail: outside snow cavern";
++                return;
++            }
++            settle = 0;
++        }
++        else if ((zone && Tick > 60 || Nav.Arrived) && Navigator.Grounded(p))
+         {
+             Result = "success";
+             return;
+@@ -599,6 +610,6 @@
+         }
+     }
+ 
+-    private int fails;
++    private int fails, settle;
+     public override object Detail => new { biome, spot = new[] { spot.X, spot.Y } };
+ }
+diff --git a/mod/BossPilot/Campaign/SkyBridge.cs b/mod/BossPilot/Campaign/SkyBridge.cs
+--- a/mod/BossPilot/Campaign/SkyBridge.cs
++++ b/mod/BossPilot/Campaign/SkyBridge.cs
+@@ -90,12 +90,14 @@
+     {
+         // "any": anywhere between the oceans, away from the evil biome (the mech bosses' bridge); the score
+         // prefers the spawn's side.
+-        bool any = biome == "any";
++        bool any = biome == "any", snow = biome == "snow";
+         Landmarks.Span span = any ? new Landmarks.Span { Biome = "any", X0 = 300, X1 = Main.maxTilesX - 300 }
++            : snow ? Landmarks.Spans().Where(s => s.Biome == "snow").OrderByDescending(s => s.Len).FirstOrDefault()
+             : Landmarks.Nearest(biome, Navigator.NodeOf(p).X);
+         if (span == null) return null;
+         int blocks = Bag.BuildBlocks(p), planks = Platforms(p);
+-        var evil = new EvilMap();
++        var evil = new BiomeMap();
++        var ice = snow ? new BiomeMap(snow: true) : null;
+         int[] rejected = new int[6];
+         BridgePlan best = null;
+         float bestScore = float.MaxValue;
+@@ -111,12 +113,14 @@
+             // more than ~36 tiles from the pilot, and after each arc it plunges ~45 tiles into the ground:
+             // the span's ground has to be flat so the arcs keep coming close.
+             var ground = new List<int>();
+-            for (int x = c - half - 12; x <= c + half + 12; x++) ground.Add(Landmarks.GroundY(x));
++            // Like Deerclops.SnowSite, measure the ground in the central 61 columns.
++            int reach = snow ? 30 : half + 12;
++            for (int x = c - reach; x <= c + reach; x++) ground.Add(Landmarks.GroundY(x));
+             ground.Sort();
+             int highest = ground[0], median = ground[ground.Count / 2];
+             // The Destroyer ("any") and the Brain of Cthulhu (a Crimson world) fly through the ground: only the
+             // Eater of Worlds needs it flat.
+-            if (!any && !WorldGen.crimson && median - highest > 6)
++            if (!any && !snow && !WorldGen.crimson && median - highest > 6)
+             {
+                 rejected[5]++;
+                 continue;
+@@ -146,7 +150,9 @@
+             }
+             // The pilot drifts +-34 tiles around the center during the fight: corrupt everywhere there (the
+             // Eater of Worlds), or nowhere near it (anything else).
+-            if (!any && (evil.Count(c - 34, row) < 500 || evil.Count(c, row) < 500 || evil.Count(c + 34, row) < 500)
++            // Snow count is a siting estimate only. Check the actual player's zone on arrival.
++            if (snow && (ice.Count(c, row - 2) < 1700 || evil.Count(c, row) > 150)
++                || !any && !snow && (evil.Count(c - 34, row) < 500 || evil.Count(c, row) < 500 || evil.Count(c + 34, row) < 500)
+                 || any && (evil.Count(c - 34, row) > 50 || evil.Count(c, row) > 50 || evil.Count(c + 34, row) > 50))
+             {
+                 rejected[1]++;
+@@ -169,13 +175,15 @@
+             // Hardmode's spread reaches the soil under most valleys: an evil foot of the pillar costs in
+             // proportion (only its lower rows are in the zone; the fight row itself must be clear, above).
+             float score = (safe ? 0f : 400f + (any ? evil.Count(tx, g) * 0.5f : 0f)) + (g - row) * 6f + (off + half) * 1.5f + Math.Abs(tx - Main.spawnTileX) * 0.3f + (median - highest) * (any ? 5f : 30f);
++            // A deep hollow directly below the deck can put the boss out of damage range.
++            if (snow) score += 60f * (Landmarks.GroundY(c) - highest) + 0.5f * Math.Abs(c - span.Mid);
+             if (score < bestScore)
+             {
+                 bestScore = score;
+                 best = new BridgePlan { Center = c, Row = row, TowerX = tx, Ground = g, Side = side, Half = half };
+             }
+         }
+-        siting = $"rejected ground/blocks {rejected[0]}, not flat {rejected[5]}, not evil {rejected[1]}, not clear {rejected[2]}; ok safe {rejected[3]}, unsafe {rejected[4]}"
++        siting = $"rejected ground/blocks {rejected[0]}, not flat {rejected[5]}, {(snow ? "not snow" : "not evil")} {rejected[1]}, not clear {rejected[2]}; ok safe {rejected[3]}, unsafe {rejected[4]}"
+             + (best != null ? $"; pillar evil {evil.Count(best.TowerX, best.Ground)}" : "");
+         return best;
+     }
+@@ -191,15 +199,15 @@
+     }
+ 
+     /// <summary>
+-    /// Corruption/crimson tiles in SceneMetrics' scan box around a point (Main.buffScanArea*), from a prefix
++    /// Evil or snow tiles in SceneMetrics' scan box around a point (Main.buffScanArea*), from a prefix
+     /// sum over the surface band.
+     /// </summary>
+-    private sealed class EvilMap
++    private sealed class BiomeMap
+     {
+         private const int Y0 = 40, Y1 = 600;
+         private readonly int[,] sum = new int[Main.maxTilesX + 1, Y1 - Y0 + 1];
+ 
+-        public EvilMap()
++        public BiomeMap(bool snow = false)
+         {
+             for (int x = 0; x < Main.maxTilesX; x++)
+             {
+@@ -207,7 +215,8 @@
+                 for (int y = Y0; y < Y1; y++)
+                 {
+                     Tile t = Main.tile[x, y];
+-                    if (t.HasTile && (TileID.Sets.Corrupt[t.TileType] || TileID.Sets.Crimson[t.TileType])) col++;
++                    if (t.HasTile && (snow ? t.TileType is TileID.SnowBlock or TileID.IceBlock
++                        : TileID.Sets.Corrupt[t.TileType] || TileID.Sets.Crimson[t.TileType])) col++;
+                     sum[x + 1, y - Y0 + 1] = sum[x, y - Y0 + 1] + col;
+                 }
+             }
+@@ -297,6 +306,19 @@
+                 if (Nav.Failure != null || phaseTicks > 36000) Fail("cannot get onto the bridge: " + (Nav.Failure ?? "timeout"));
+                 break;
+             case Phase.Done:
++                if (biome == "snow")
++                {
++                    Brake(p);
++                    if (phaseTicks < 8) break;
++                    int x = (int)(p.Center.X / 16f);
++                    if (!p.ZoneSnow || !Navigator.Grounded(p) || Math.Abs(x - Plan.Center) > 5
++                        || Math.Abs(p.Bottom.Y - Plan.Row * 16f) > 2f || !IsPlatform(x, Plan.Row))
++                    {
++                        Fail("not standing on the snow bridge in ZoneSnow");
++                        break;
++                    }
++                    note = $"ZoneSnow=true on deck {x},{Plan.Row}";
++                }
+                 Result = "success";
+                 break;
+         }

@@ -99,13 +99,11 @@
     margin-bottom: 14px;
   }
   .theater-title { display: flex; align-items: center; gap: 10px; font-size: 1.05rem; font-weight: 800; letter-spacing: -0.01em; }
-  .live-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 12px var(--emerald); animation: pulse 1.8s infinite; }
-  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.45;transform:scale(.85)} }
   .theater-sub { font-size: 0.8rem; color: var(--muted); }
 
-  /* 6 Selector Cards */
+  /* Selector cards */
   .theater-cards {
-    display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(168px, 1fr)); gap: 10px;
     margin-bottom: 16px;
   }
   .t-card {
@@ -381,7 +379,7 @@
       </div>
       <div>
         <h1>open-tas-bench <span class="brand-tag">LIVE SHOWCASE</span></h1>
-        <p id="header-sub">Deterministic AI Game-Mastery &amp; TAS Replay Benchmark · 219 Games · 290 Verified Runs</p>
+        <p id="header-sub">Deterministic AI Game-Mastery &amp; TAS Replay Benchmark</p>
       </div>
     </div>
     <a class="gh-link" href="https://github.com/guoshaoyang-pku/open-tas-bench" target="_blank" rel="noopener">
@@ -394,14 +392,14 @@
 <main class="wrap">
   <section class="kpi-bar" id="kpi-bar"></section>
 
-  <!-- ABOVE-THE-FOLD LIVE ANIMATED REPLAY THEATER -->
-  <section class="theater-shell" id="replay-theater">
+  <!-- Run examples -->
+  <section class="theater-shell" id="replay-theater" hidden>
     <div class="theater-head">
       <div>
-        <div class="theater-title"><span class="live-dot"></span> Live Animated Replay Theater</div>
-        <div class="theater-sub">6 real HTML5 &lt;canvas&gt; visualizers powered by verified double-run SHA-256 trajectories from <code>submissions/runs/*.json</code> — zero fabricated scores.</div>
+        <div class="theater-title">Replay Theater</div>
+        <div class="theater-sub"><span id="theater-count"></span> · Diagrams, input logs and sampled traces. No in-game footage.</div>
       </div>
-      <div id="theater-active-badge"></div>
+      <div class="theater-sub" id="theater-active-badge"></div>
     </div>
 
     <div class="theater-cards" id="theater-cards"></div>
@@ -411,8 +409,8 @@
         <div class="canvas-box">
           <canvas id="theater-canvas"></canvas>
           <div class="arcade-subtoggle" id="arcade-subtoggle">
-            <button class="sub-btn active" data-mode="2048" onclick="setArcadeMode('2048')">2048 · 35,892</button>
-            <button class="sub-btn" data-mode="racer" onclick="setArcadeMode('racer')">JS Racer · 128.15s</button>
+            <button class="sub-btn" data-mode="2048" onclick="selectTheater('arcade','2048')">2048</button>
+            <button class="sub-btn" data-mode="racer" onclick="selectTheater('arcade','racer')">JS Racer</button>
           </div>
         </div>
         <div class="controls">
@@ -465,7 +463,7 @@
     </div>
     <div class="toolbar">
       <div class="filter-group">
-        <input class="inp" id="g-search" placeholder="Search 219 games, repos, engines..." />
+        <input class="inp" id="g-search" placeholder="Search games, repos, engines..." />
         <select class="sel" id="g-cat"><option value="ALL">All Categories</option></select>
         <select class="sel" id="g-lic">
           <option value="ALL">All Licenses</option>
@@ -513,7 +511,10 @@
     </div>
     <div class="toolbar">
       <div class="filter-group">
-        <input class="inp" id="lb-search" placeholder="Filter 290 runs, envs, agents..." />
+        <input class="inp" id="lb-search" placeholder="Filter runs, envs, agents..." />
+        <a id="showcase-index" class="watch-btn" hidden>精选赛道</a>
+        <a id="native-index" class="watch-btn" hidden>原生画面</a>
+        <a id="categories-index" class="watch-btn" hidden>玩法分类</a>
         <button class="chip active" data-tier="ALL" onclick="setLbTier('ALL',this)">All Tiers</button>
         <button class="chip tier-S" data-tier="S" onclick="setLbTier('S',this)">S Tier</button>
         <button class="chip tier-A" data-tier="A" onclick="setLbTier('A',this)">A Tier</button>
@@ -685,27 +686,88 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
   }
 
   // ---------- KPI BAR ----------
-  const games = DATA.games || [];
-  const fws = DATA.frameworks || [];
-  const cc = DATA.closed_client || {};
-  const lb = DATA.leaderboard || { entries: [] };
-  const pvz = DATA.pvz || {};
+  const games = DATA?.games || [];
+  const fws = DATA?.frameworks || [];
+  const cc = DATA?.closed_client || {};
+  const lb = DATA?.leaderboard || {};
+  // Keep the original row index when sorting and filtering the table.
+  const entries = (lb.entries || []).map((e, index) => ({ ...e, index }));
+  document.getElementById("g-search").placeholder = "Search " + games.length.toLocaleString("en-US") + " games, repos, engines...";
+  document.getElementById("lb-search").placeholder = "Filter " + entries.length.toLocaleString("en-US") + " runs, envs, agents...";
+  const localMedia = new Map();
+  for (const item of DATA?.native_media || []) {
+    if (!/^[a-z0-9-]+$/.test(item.id) || !/^sha256:[0-9a-f]{64}$/.test(item.determinism_hash)) continue;
+    const match = entries.find(e => e.run_file === item.run_file && e.determinism_hash === item.determinism_hash);
+    if (match && match.game_id === item.game_id) localMedia.set(match, item);
+  }
+  document.getElementById("native-index").hidden = !localMedia.size;
+  if (localMedia.size) document.getElementById("native-index").href = "native.html";
+  if (DATA?.has_collection) {
+    document.getElementById("showcase-index").hidden = false;
+    document.getElementById("showcase-index").href = "showcase.html";
+  }
+  if (DATA?.has_categories) {
+    document.getElementById("categories-index").hidden = false;
+    document.getElementById("categories-index").href = "categories.html";
+  }
+  function mediaLink(entry) {
+    const m = localMedia.get(entry);
+    if (!m) return "";
+    const kind = m.coverage === "diagram" ? "上游物理图" : m.coverage === "prefix" ? "前段截图"
+      : (m.verified ? "原生" : "复跑") + (m.video ? "录像" : "截图");
+    return '<a class="watch-btn" href="native.html#'+m.id+'">'+kind+'</a> ';
+  }
+  const pvz = DATA?.pvz || {};
   const tc = lb.tier_counts || {};
   const esc_cnt = lb.eng_status_counts || {};
   const totalStars = games.reduce((a, g) => a + (g.stars || 0), 0);
 
+  // A card can contain multiple runs. Register each playable example separately.
+  const TH = DATA?.theater || {};
+  const previews = DATA?.previews || {};
+  const examples = [];
+  const hasItems = a => Array.isArray(a) && a.length > 0;
+  function addExample(key, kind, ready, mode = null) {
+    const run = mode === "racer" ? TH.arcade?.racer : TH[key];
+    if (!run?.run_file || !/^sha256:[0-9a-f]{64}$/.test(run.sha256) || !ready(run)) return;
+    const entry = entries.find(e => e.run_file === run.run_file && e.determinism_hash === run.sha256);
+    if (entry) examples.push({ key, mode, kind, run, entry });
+  }
+  addExample("sokoban", "Move log", t => hasItems(t.grid) && hasItems(t.actions));
+  addExample("snake", "Move log", t => t.actions?.length && t.total_steps === t.actions.length && hasItems(t.start_body) && hasItems(t.foods));
+  addExample("aiwana", "Sampled trace", t => hasItems(t.trace) && t.warp);
+  addExample("pvz", "Timing diagram", t => hasItems(t.events) && t.total_cs > 0);
+  addExample("clash", "Search diagram", t => hasItems(t.winning_ticks));
+  addExample("arcade", "Board illustration", t => t.actions_2048?.length && t.dir_counts, "2048");
+  addExample("arcade", "Sampled inputs", t => hasItems(t.samples) && t.samples.length > 1, "racer");
+  const theaterOrder = [...new Set(examples.map(x => x.key))];
+  const arcadeExamples = examples.filter(x => x.key === "arcade");
+  const theaterTargetFor = e => examples.find(x => x.entry === e);
+  // The builder assigns theater status by filename even when a trace is absent.
+  for (const e of entries) {
+    const eng = e.engineering;
+    if (eng?.stage !== "theater") continue;
+    const target = theaterTargetFor(e);
+    e.engineering = target
+      ? { ...eng, detail: `${eng.engine_type} · ${target.kind}` }
+      : { ...eng, stage: "catalog", label: "暂无示例", detail: "本页暂无对应示例" };
+  }
+  const exampleCount = examples.length + (examples.length === 1 ? " example" : " examples");
+  document.getElementById("theater-count").textContent =
+    theaterOrder.length + (theaterOrder.length === 1 ? " card · " : " cards · ") + exampleCount;
+
   document.getElementById("cnt-games").textContent = games.length;
-  document.getElementById("cnt-runs").textContent = lb.entries.length;
+  document.getElementById("cnt-runs").textContent = entries.length;
   document.getElementById("cnt-fw").textContent = fws.length;
   const hsub = document.getElementById("header-sub");
-  if (hsub) hsub.textContent = `Deterministic AI Game-Mastery & TAS Replay Benchmark · ${games.length} Games · ${lb.entries.length} Verified Runs`;
+  if (hsub) hsub.textContent = `Deterministic AI Game-Mastery & TAS Replay Benchmark · ${games.length} Games · ${entries.length} Verified Runs`;
 
   const kpis = [
     ["Curated Games", fmtNum(games.length), `${(cc.total_repos||0)} closed-client · ${(pvz.pvz1_propositions||[]).length} PvZ1 props`, "#10b981"],
-    ["Verified Runs", fmtNum(lb.entries.length), `Across ${lb.total_envs || 121} deterministic envs`, "#06b6d4"],
+    ["Verified Runs", fmtNum(entries.length), lb.total_envs ? `Across ${lb.total_envs} deterministic envs` : "", "#06b6d4"],
     ["含金量 S / A", `${tc.S || 0} / ${tc.A || 0}`, `B: ${tc.B || 0} · C: ${tc.C || 0} (游戏与解法本身)`, "#f59e0b"],
-    ["完成进度 · 双跑", `${(esc_cnt["剧场上线"]||0) + (esc_cnt["入榜"]||0) + (esc_cnt["双跑校验"]||0)} / ${lb.entries.length}`, `入榜 ${esc_cnt["入榜"]||0} · 剧场上线 ${esc_cnt["剧场上线"]||0}`, "#8b5cf6"],
-    ["Replay Theater", "6 Live", `★ ${fmtNum(totalStars)} community stars`, "#f43f5e"],
+    ["原文件标记双跑通过", `${(esc_cnt["剧场上线"]||0) + (esc_cnt["入榜"]||0) + (esc_cnt["双跑校验"]||0)} / ${entries.length}`, `入榜 ${esc_cnt["入榜"]||0} · 剧场上线 ${examples.length}`, "#8b5cf6"],
+    ["Replay Theater", exampleCount, `★ ${fmtNum(totalStars)} community stars`, "#f43f5e"],
   ];
   document.getElementById("kpi-bar").innerHTML = kpis.map(([l,v,s,c]) =>
     `<div class="kpi" style="--kc:${c}"><div class="kpi-label">${esc(l)}</div><div class="kpi-val">${esc(v)}</div><div class="kpi-sub">${esc(s)}</div></div>`
@@ -721,18 +783,15 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     });
   });
 
-  // ---------- LIVE ANIMATED REPLAY THEATER (6 REAL CANVAS PLAYERS) ----------
-  const TH = DATA.theater || {};
-  const theaterOrder = ["sokoban", "snake", "aiwana", "pvz", "clash", "arcade"].filter(k => TH[k]);
-  let activeKey = theaterOrder[0] || "sokoban";
-  let arcadeMode = "2048";
+  // ---------- REPLAY THEATER ----------
+  let activeExample = examples[0];
   let playing = true;
   let speed = 1;
   let progress = 0; // frame index (float)
   let lastTs = 0;
 
   const canvas = document.getElementById("theater-canvas");
-  const ctx = canvas.getContext("2d");
+  const ctx = activeExample && canvas.getContext("2d");
 
   function resizeCanvas() {
     const rect = canvas.parentElement.getBoundingClientRect();
@@ -741,12 +800,10 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     canvas.height = Math.max(220, Math.floor(rect.height * dpr));
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
-  window.addEventListener("resize", resizeCanvas);
-  resizeCanvas();
 
   // Precompute Sokoban frames
   let sokobanFrames = [];
-  if (TH.sokoban) {
+  if (theaterOrder.includes("sokoban")) {
     const raw = TH.sokoban.grid;
     const walls = new Set(), targets = new Set();
     let crates = new Set(), player = [0,0];
@@ -853,25 +910,21 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     return g2048Cache;
   }
 
-  function maxFramesFor(key) {
+  function maxFramesFor({key, mode, run}) {
     if (key === "sokoban") return Math.max(1, sokobanFrames.length - 1);
-    if (key === "snake") return TH.snake ? Math.max(1, TH.snake.total_steps || 1) : 1;
-    if (key === "aiwana") return Math.max(1, (TH.aiwana && Array.isArray(TH.aiwana.trace) ? TH.aiwana.trace.length : 0) - 1);
-    if (key === "pvz") return TH.pvz ? Math.max(1, TH.pvz.total_cs || 1) : 1;
+    if (key === "snake") return run.total_steps;
+    if (key === "aiwana") return Math.max(1, run.trace.length - 1);
+    if (key === "pvz") return run.total_cs;
     if (key === "clash") return 180;
-    if (key === "arcade") {
-      if (arcadeMode === "racer") return Math.max(1, (TH.arcade && TH.arcade.racer && Array.isArray(TH.arcade.racer.samples) ? TH.arcade.racer.samples.length : 0) - 1);
-      return TH.arcade && TH.arcade.actions_2048 && TH.arcade.actions_2048.length ? Math.max(1, TH.arcade.actions_2048.length) : 1;
-    }
-    return 100;
+    return mode === "racer" ? run.samples.length - 1 : run.actions_2048.length;
   }
-  function baseFpsFor(key) {
+  function baseFpsFor({key, mode}) {
     if (key === "sokoban") return 3.2;
     if (key === "snake") return 165;
     if (key === "aiwana") return 38;
     if (key === "pvz") return 650;
     if (key === "clash") return 30;
-    if (key === "arcade") return arcadeMode === "racer" ? 26 : 16;
+    if (key === "arcade") return mode === "racer" ? 26 : 16;
     return 30;
   }
 
@@ -885,55 +938,61 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
       arcade: `<svg width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="2" width="5" height="5" rx="1" fill="#06b6d4"/><rect x="9" y="2" width="5" height="5" rx="1" fill="#f59e0b"/><rect x="2" y="9" width="5" height="5" rx="1" fill="#8b5cf6"/><rect x="9" y="9" width="5" height="5" rx="1" fill="#10b981"/></svg>`,
     };
     document.getElementById("theater-cards").innerHTML = theaterOrder.map(k => {
-      const t = TH[k];
-      return `<button class="t-card ${k===activeKey?'active':''}" onclick="selectTheater('${k}')">
-        <div class="t-card-top"><span class="t-card-icon">${icons[k]||''}</span><span class="t-card-badge">${esc(t.badge)}</span></div>
-        <div class="t-card-name">${esc(t.title)}</div>
-        <div class="t-card-meta">${esc(t.agent)}</div>
+      const card = examples.filter(x => x.key === k);
+      const title = card.map(exampleTitle).join(" & ");
+      const badge = card.length > 1 ? card.length + " examples" : card[0].kind;
+      const meta = card.length > 1 ? card.map(x => x.kind).join(" · ") : card[0].run.agent;
+      return `<button class="t-card ${k===activeExample.key?'active':''}" onclick="selectTheater('${k}')">
+        <div class="t-card-top"><span class="t-card-icon">${icons[k]||''}</span><span class="t-card-badge">${esc(badge)}</span></div>
+        <div class="t-card-name">${esc(title)}</div>
+        <div class="t-card-meta">${esc(meta)}</div>
       </button>`;
     }).join("");
   }
 
+  function exampleTitle({mode, run}) {
+    return mode === "racer" ? "JS Racer" : mode === "2048" ? "2048" : run.title;
+  }
+
   function renderTelemetry() {
-    const t = TH[activeKey];
-    const isRacer = activeKey === "arcade" && arcadeMode === "racer" && t.racer;
-    const sha = isRacer ? t.racer.sha256 : t.sha256;
-    const notes = isRacer ? t.racer.notes : t.notes;
-    const runFile = isRacer ? t.racer.run_file : t.run_file;
-    document.getElementById("theater-active-badge").innerHTML = `<span class="tier-badge tier-S">VERIFIED · ${esc(t.badge)}</span>`;
-    document.getElementById("arcade-subtoggle").classList.toggle("show", activeKey === "arcade");
+    const {key, mode, kind, run, entry} = activeExample;
+    let subtitle = run.subtitle;
+    let metrics = run.metrics || [];
+    if (mode === "racer") {
+      subtitle = `${fmtNum(run.samples.length)} steering and throttle samples · ${run.agent}`;
+      metrics = [["Lap time", `${run.lap_time_s}s`], ["Frames", fmtNum(run.frames)]];
+    } else if (mode === "2048") {
+      subtitle = `First ${fmtNum(run.actions_2048.length)} moves · Illustrative tile spawns`;
+      metrics = [["Final score", fmtNum(run.score_2048)], ["Total moves", fmtNum(run.moves_2048)]];
+    }
+    document.getElementById("theater-active-badge").textContent = kind;
+    document.getElementById("arcade-subtoggle").classList.toggle("show", key === "arcade" && arcadeExamples.length > 1);
+    document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
     document.getElementById("theater-telemetry").innerHTML = `
       <div>
-        <div class="tel-title">${esc(isRacer ? "JS Racer (v4.final.html)" : t.title)}</div>
-        <div class="tel-sub">${esc(isRacer ? "Unmodified jakesgordon/javascript-racer · 60 Hz" : t.subtitle)}</div>
+        <div class="tel-title">${esc(exampleTitle(activeExample))}</div>
+        <div class="tel-sub">${esc(subtitle)}</div>
       </div>
       <div class="tel-grid">
-        ${t.metrics.map(([k,v]) => `<div class="tel-stat"><div class="tel-k">${esc(k)}</div><div class="tel-v">${esc(v)}</div></div>`).join("")}
+        ${metrics.map(([k,v]) => `<div class="tel-stat"><div class="tel-k">${esc(k)}</div><div class="tel-v">${esc(v)}</div></div>`).join("")}
       </div>
-      <div class="tel-note">${esc(notes)}</div>
-      <div class="sha-pill">✓ Double-run ${esc(sha)}</div>
-      <button class="watch-btn alt" style="width:100%;padding:8px" onclick="openTapeModal('${esc(runFile)}')">Inspect Verified Action Tape</button>
+      <div class="tel-note">${esc(run.notes)}</div>
+      <div class="sha-pill">Run · ${esc(run.sha256)}</div>
+      ${tapeButton(entry)}
     `;
   }
 
-  window.selectTheater = key => {
-    if (!TH[key]) return;
-    activeKey = key;
+  window.selectTheater = (key, mode) => {
+    const target = examples.find(x => x.key === key && (!mode || x.mode === mode));
+    if (!target) return;
+    activeExample = target;
     progress = 0;
     playing = true;
     document.getElementById("btn-play").textContent = "⏸ Pause";
     renderTheaterCards();
     renderTelemetry();
-    const m = maxFramesFor(activeKey);
-    document.getElementById("scrub-slider").max = m;
+    document.getElementById("scrub-slider").max = maxFramesFor(activeExample);
     document.getElementById("scrub-slider").value = 0;
-  };
-  window.setArcadeMode = mode => {
-    arcadeMode = mode;
-    progress = 0;
-    document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
-    document.getElementById("scrub-slider").max = maxFramesFor("arcade");
-    renderTelemetry();
   };
   window.togglePlay = () => {
     playing = !playing;
@@ -1226,7 +1285,7 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     const rx = ox + cell*4 + 34;
     if (rx + 140 < W) {
       ctx.fillStyle = "#f1f5f9"; ctx.font = "800 13px monospace";
-      ctx.fillText("VERIFIED RUN: 35,892 WIN", rx, oy + 20);
+      ctx.fillText(`FINAL SCORE: ${fmtNum(A.score_2048)}`, rx, oy + 20);
       ctx.fillStyle = "#94a3b8"; ctx.font = "600 11px monospace";
       ctx.fillText(`Moves: ${A.moves_2048} · ${Math.round(A.throughput)}/s`, rx, oy + 40);
       const dirs = ["U","L","D","R"], maxC = Math.max(...Object.values(A.dir_counts));
@@ -1296,9 +1355,10 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     if (!lastTs) lastTs = ts;
     const dt = Math.min(0.05, (ts - lastTs) / 1000);
     lastTs = ts;
-    const m = maxFramesFor(activeKey);
+    const {key: activeKey, mode} = activeExample;
+    const m = maxFramesFor(activeExample);
     if (playing) {
-      progress += dt * baseFpsFor(activeKey) * speed;
+      progress += dt * baseFpsFor(activeExample) * speed;
       if (progress >= m) progress = 0;
     }
     try {
@@ -1309,7 +1369,7 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
       else if (activeKey === "pvz") drawPvZ(W, H, progress);
       else if (activeKey === "clash") drawClash(W, H, progress);
       else if (activeKey === "arcade") {
-        if (arcadeMode === "racer" && TH.arcade && TH.arcade.racer) drawRacer(W, H, progress);
+        if (mode === "racer") drawRacer(W, H, progress);
         else draw2048(W, H, progress);
       }
       document.getElementById("scrub-slider").value = Math.floor(progress);
@@ -1321,10 +1381,13 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     }
   }
 
-  renderTheaterCards();
-  renderTelemetry();
-  document.getElementById("scrub-slider").max = maxFramesFor(activeKey);
-  requestAnimationFrame(loop);
+  if (activeExample) {
+    document.getElementById("replay-theater").hidden = false;
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+    window.selectTheater(activeExample.key, activeExample.mode);
+    requestAnimationFrame(loop);
+  }
 
   // ---------- GAME GALLERY (CARD VIEW DEFAULT + TABLE TOGGLE) ----------
   let gameView = "grid";
@@ -1344,6 +1407,7 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
   }
 
   function engBadge(eng) {
+    if (eng?.stage === "theater" && !examples.length) return "";
     const e = eng || { stage: "smoke", label: "烟雾通过", detail: "" };
     return `<span class="eng-badge eng-${esc(e.stage || 'smoke')}" title="${esc(e.detail || e.label || '')}">${esc(e.label || "烟雾通过")}</span>`;
   }
@@ -1423,28 +1487,82 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     renderLeaderboard();
   };
 
-  function theaterTargetFor(e) {
-    const rf = e.run_file || "";
-    if (rf.includes("ext_puzzlescript_sokoban_basic")) return "sokoban";
-    if (rf.includes("snake_12x12")) return "snake";
-    if (rf.includes("aiwana")) return "aiwana";
-    if (rf.includes("pvz_rhythm_pe_p6_cycle")) return "pvz";
-    if (rf.includes("melee_noncontiguous_hole")) return "clash";
-    if (rf.includes("ext_2048") || rf.includes("ext_racer")) return "arcade";
-    return null;
-  }
-
-  window.jumpToTheater = (key, runFile) => {
-    if (runFile && runFile.includes("ext_racer")) { arcadeMode = "racer"; document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode==="racer")); }
-    else if (runFile && runFile.includes("ext_2048")) { arcadeMode = "2048"; document.querySelectorAll(".sub-btn").forEach(b => b.classList.toggle("active", b.dataset.mode==="2048")); }
-    window.selectTheater(key);
+  window.jumpToTheater = index => {
+    const target = theaterTargetFor(entries[index]);
+    if (!target) return;
+    window.selectTheater(target.key, target.mode);
     document.getElementById("replay-theater").scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  window.openTapeModal = runFile => {
-    const e = lb.entries.find(x => x.run_file === runFile);
-    const pv = (DATA.previews || {})[runFile];
+  // CRISP's compress_actions stores only nonzero [start, duration, mask]
+  // spans. Gaps are idle frames, never extra actions. The title-screen A
+  // press in headless_driver.c precedes frame 0 and is outside this tape.
+  function decodeCrispInputs(e, pv) {
+    const n = e.frames_or_moves, limit = e.extra?.max_frames;
+    if (!/^ext_crisp_c_/.test(e.game_id) || e.tick_rate_hz !== 60 ||
+        !/actions are RLE \[start_frame, duration, mask\]/i.test(e.notes) ||
+        !Number.isSafeInteger(n) || n <= 0 || ![1800, 3600].includes(limit) || n > limit ||
+        !Array.isArray(pv?.actions) || pv.truncated !== false ||
+        pv.total !== pv.actions.length || pv.total !== e.action_count ||
+        (pv.total === 0) !== (e.agent_id === "baseline_noop")) return null;
+
+    const spans = [];
+    let end = 0, pressed = 0;
+    for (const item of pv.actions) {
+      // build_site.py serializes nested actions individually.
+      let span = item;
+      if (typeof item === "string") {
+        try { span = JSON.parse(item); } catch { return null; }
+      }
+      if (!Array.isArray(span) || span.length !== 3 || !span.every(Number.isSafeInteger)) return null;
+      const [start, duration, mask] = span;
+      if (start < end || duration <= 0 || start + duration > n || mask < 1 || mask > 63) return null;
+      spans.push(span);
+      end = start + duration;
+      pressed += duration;
+    }
+    return { spans, pressed, idle: n - pressed };
+  }
+
+  function actionPreviewText(e, pv) {
+    const inputs = decodeCrispInputs(e, pv);
+    if (inputs) {
+      const summary = `CRISP · ${e.frames_or_moves} frames at 60 Hz · ${inputs.pressed} pressed · ${inputs.idle} idle`;
+      if (!inputs.spans.length) return summary + "\n0 recorded actions. No buttons held during gameplay.";
+      return summary + `\n${inputs.spans.length} RLE spans [start frame, duration, mask] · A=1 B=2 Down=4 Up=8 Right=16 Left=32\n` +
+        JSON.stringify(inputs.spans);
+    }
+    if (hasItems(pv?.actions)) {
+      return `Total actions: ${pv.total ?? pv.actions.length}${pv.truncated ? " (showing first " + pv.actions.length + ")" : ""}\n` + JSON.stringify(pv.actions);
+    }
+    if (Array.isArray(pv?.actions) && pv.total === 0 && pv.truncated === false && e.action_count === 0) {
+      const x = e.extra || {};
+      if (e.game_id === "ext_js_marble_race" && e.agent_id === "upstream_default_drop" &&
+          x.action_events === 0 && x.release_tick === 0 && Number.isInteger(x.original_slot) && x.chosen_slot === x.original_slot)
+        return `0 recorded actions. Default drop from slot ${x.original_slot} at tick 0. No swap or delay.`;
+      if (e.game_id === "ext_js_pinertia" && e.agent_id === "baseline_no_flip" && x.action_count === 0)
+        return "0 recorded actions. No flipper events.";
+      if (e.game_id === "ext_mini_rts" && e.agent_id === "baseline_noop" && x.action_count === 0)
+        return "0 recorded actions. No player commands.";
+      const status = x.status || x.termination_reason || x.stop_reason || x.end_reason;
+      const steps = x.total_steps ?? x.steps_expanded ?? x.nodes_expanded;
+      const work = Number.isSafeInteger(steps) && steps > 0 && steps === e.frames_or_moves && x.solved === false
+        ? ` Solver steps: ${steps}.` : "";
+      return "0 recorded actions." + work + (status ? " Run status: " + status : "");
+    }
+    return "No action preview available for this run.";
+  }
+
+  function tapeButton(entry) {
+    const preview = previews[entry.run_file];
+    const label = hasItems(preview?.actions) ? "View Tape" : "Run Details";
+    return `<button class="watch-btn alt" onclick="openTapeModal(${entry.index})">${label}</button>`;
+  }
+
+  window.openTapeModal = index => {
+    const e = entries[index];
     if (!e) return;
+    const pv = previews[e.run_file];
     document.getElementById("modal-title").textContent = `${e.game_id} — ${e.agent_id}`;
     document.getElementById("modal-sub").textContent = `${e.run_file} · level: ${e.level_id}`;
     const p = e.prestige || { score: 0, tier: "C", breakdown: {} };
@@ -1455,11 +1573,9 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
       <span class="pill p-copy">操作/规划难度 ${p.breakdown.difficulty||0}/35</span>
       <span class="pill p-rest">非平凡/技巧深度 ${p.breakdown.depth||0}/30</span>
       ${engBadge(eng)}
-      <span class="pill p-perm">${esc(eng.engine_type || "Micro Env")} · ${eng.verified_double_run ? "SHA-256 双跑校验" : "待双跑"}</span>
+      <span class="pill p-perm">${esc(eng.engine_type || "Micro Env")} · ${eng.verified_double_run ? "双跑通过 · " + esc(eng.source_field) : "未记录双跑通过"}</span>
     `;
-    document.getElementById("modal-tape").textContent = pv
-      ? `Total actions: ${pv.total}${pv.truncated ? " (showing first 500)" : ""}\n` + JSON.stringify(pv.actions)
-      : "No preview tape available.";
+    document.getElementById("modal-tape").textContent = actionPreviewText(e, pv);
     document.getElementById("tape-modal").classList.add("open");
   };
   window.closeModal = () => document.getElementById("tape-modal").classList.remove("open");
@@ -1471,14 +1587,15 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
     const clr = document.getElementById("lb-cleared").checked;
     const sort = document.getElementById("lb-sort").value;
 
-    let rows = lb.entries.filter(e => {
+    let rows = entries.filter(e => {
       const p = e.prestige || {};
       const en = e.engineering || {};
       if (lbTier !== "ALL" && p.tier !== lbTier) return false;
       if (engStatus !== "ALL" && en.label !== engStatus) return false;
       if (eng !== "ALL" && en.engine_type !== eng) return false;
       if (clr && !p.cleared) return false;
-      if (q && !(e.game_id+" "+e.level_id+" "+e.agent_id+" "+e.metric_label+" "+(en.label||"")).toLowerCase().includes(q)) return false;
+      if (q.startsWith("env:")) return (e.game_id||"").toLowerCase() === q.slice(4);
+      if (q && !(e.game_id+" "+e.level_id+" "+e.agent_id+" "+e.metric_label+" "+(en.label||"")+" "+e.run_file).toLowerCase().includes(q)) return false;
       return true;
     });
     if (sort === "eng") rows.sort((a,b) => ((b.engineering?.level||0) - (a.engineering?.level||0)) || (b.prestige.score - a.prestige.score));
@@ -1503,13 +1620,39 @@ const DATA = /*__OPEN_TAS_BENCH_DATA__*/null;
         </td>
         <td title="${esc(en.detail || '')}">
           <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">${engBadge(en)}<span class="pill ${engCls}">${esc(en.engine_type)}</span></div>
-          <div class="axis-mini">${en.verified_double_run ? "✓ SHA-256 " : "○ 待校验 "}${esc((e.determinism_hash||"").slice(0,15))}…</div>
+          <div class="axis-mini">${en.verified_double_run ? "✓ SHA-256 " : "○ 无双跑标记 "}${esc((e.determinism_hash||"").slice(0,15))}…</div>
         </td>
-        <td>${tk ? `<button class="watch-btn" onclick="jumpToTheater('${tk}','${esc(e.run_file)}')">▶ Watch Replay</button>` : `<button class="watch-btn alt" onclick="openTapeModal('${esc(e.run_file)}')">View Tape</button>`}</td>
+        <td>${mediaLink(e)}${tk ? `<button class="watch-btn" onclick="jumpToTheater(${e.index})">View ${esc(tk.kind.toLowerCase())}</button>` : tapeButton(e)}</td>
       </tr>`;
     }).join("");
   };
   document.getElementById("lb-search").addEventListener("input", renderLeaderboard);
+  if (window.location?.hash?.startsWith("#env=")) {
+    const gid = window.location.hash.slice(5);
+    if (entries.some(e => e.game_id === gid)) {
+      document.getElementById("lb-search").value = "env:" + gid;
+      document.querySelector('[data-tab="leaderboard"]').click();
+      document.getElementById("panel-leaderboard").scrollIntoView({block:"start"});
+    }
+  } else if (window.location?.hash?.startsWith("#file=")) {
+    const path = window.location.hash.slice(6);
+    if (entries.some(e => e.run_file === path)) {
+      document.getElementById("lb-search").value = path;
+      document.querySelector('[data-tab="leaderboard"]').click();
+      document.getElementById("panel-leaderboard").scrollIntoView({block:"start"});
+    }
+  } else if (window.location?.hash === "#scores") {
+    document.querySelector('[data-tab="leaderboard"]').click();
+    document.getElementById("panel-leaderboard").scrollIntoView({block:"start"});
+  } else if (localMedia.size && window.location?.hash?.startsWith("#run=")) {
+    const id = window.location.hash.slice(5);
+    const run = [...localMedia.values()].find(m => m.id === id);
+    if (run) {
+      document.getElementById("lb-search").value = run.run_file;
+      document.querySelector('[data-tab="leaderboard"]').click();
+      document.getElementById("panel-leaderboard").scrollIntoView({block:"start"});
+    }
+  }
   renderLeaderboard();
 
   // ---------- CLOSED-CLIENT & PVZ1/PVZ2 ----------

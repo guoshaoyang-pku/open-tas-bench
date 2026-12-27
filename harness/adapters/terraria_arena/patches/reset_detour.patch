@@ -1,0 +1,11 @@
+--- a/mod/BossPilot/Campaign/CampaignRunner.cs
++++ b/mod/BossPilot/Campaign/CampaignRunner.cs
+@@ -1114,6 +1114,8 @@
+                 segIndex++;
+                 continue;
+             }
++            // The detour holds this segment's navigation logger and combat snapshot.
++            detour = null;
+             cur?.Trace?.Dispose();
+             SpawnsEnabled = s.Spawns ?? job.Spawns;
+             NoteRoute(segIndex);

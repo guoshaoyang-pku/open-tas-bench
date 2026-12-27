@@ -28,8 +28,8 @@ function resolvePuppeteer() {
     return require('puppeteer');
   } catch (_) {
     const candidates = [
-      '/Users/guoshaoyang/.npm/_npx/4b4c857f6efdfb61/node_modules/puppeteer',
-    ];
+      process.env.PUPPETEER_PATH,
+    ].filter(Boolean);
     for (const c of candidates) {
       if (fs.existsSync(c)) {
         return require(c);

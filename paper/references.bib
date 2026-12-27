@@ -1,0 +1,484 @@
+% Programmatically API-verified BibTeX bibliography for the TASBench technical report.
+% Every entry was fetched and verified against live authoritative APIs
+% (CrossRef, arXiv, OpenAlex, and official JMLR BibTeX for Pineau et al., 2021).
+% Pure ASCII / LaTeX-escaped for clean pdflatex + bibtex compilation.
+
+% ============================================================================
+% Pillar 1: Game & RL Benchmarks
+% ============================================================================
+
+@article{chollet2019measure,
+  title   = {On the Measure of Intelligence},
+  author  = {Chollet, Fran{\c{c}}ois},
+  journal = {arXiv preprint arXiv:1911.01547},
+  year    = {2019},
+  eprint  = {1911.01547},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  doi     = {10.48550/arXiv.1911.01547},
+  url     = {https://arxiv.org/abs/1911.01547}
+}
+
+@article{bellemare2013arcade,
+  author        = {Bellemare, Marc G. and Naddaf, Yavar and Veness, Joel and Bowling, Michael},
+  title         = {The Arcade Learning Environment: An Evaluation Platform for General Agents},
+  journal       = {Journal of Artificial Intelligence Research},
+  year          = {2013},
+  volume        = {47},
+  pages         = {253--279},
+  doi           = {10.1613/jair.3912},
+  eprint        = {1207.4708},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@article{machado2018revisiting,
+  author        = {Machado, Marlos C. and Bellemare, Marc G. and Talvitie, Erik and Veness, Joel and Hausknecht, Matthew and Bowling, Michael},
+  title         = {Revisiting the Arcade Learning Environment: Evaluation Protocols and Open Problems for General Agents},
+  journal       = {Journal of Artificial Intelligence Research},
+  year          = {2018},
+  volume        = {61},
+  pages         = {523--562},
+  doi           = {10.1613/jair.5699},
+  eprint        = {1709.06009},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{brockman2016openai,
+  author        = {Brockman, Greg and Cheung, Vicki and Pettersson, Ludwig and Schneider, Jonas and Schulman, John and Tang, Jie and Zaremba, Wojciech},
+  title         = {{OpenAI} Gym},
+  journal       = {arXiv preprint arXiv:1606.01540},
+  year          = {2016},
+  eprint        = {1606.01540},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/1606.01540}
+}
+
+@inproceedings{towers2025gymnasium,
+  author        = {Towers, Mark and Kwiatkowski, Ariel and Terry, Jordan and Balis, John U. and De Cola, Gianluca and Deleu, Tristan and Goul{\~a}o, Manuel and Kallinteris, Andreas and Krimmel, Markus and KG, Arjun and Perez-Vicente, Rodrigo and Pierr{\'e}, Andrea and Schulhoff, Sander and Tai, Jun Jet and Tan, Hannah and Younis, Omar G.},
+  title         = {Gymnasium: A Standard Interface for Reinforcement Learning Environments},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2025},
+  volume        = {38},
+  pages         = {163114--163129},
+  doi           = {10.52202/085713-4916},
+  eprint        = {2407.17032},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{nichol2018gotta,
+  author        = {Nichol, Alex and Pfau, Vicki and Hesse, Christopher and Klimov, Oleg and Schulman, John},
+  title         = {Gotta Learn Fast: A New Benchmark for Generalization in {RL}},
+  journal       = {arXiv preprint arXiv:1804.03720},
+  year          = {2018},
+  eprint        = {1804.03720},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/1804.03720}
+}
+
+@inproceedings{cobbe2020leveraging,
+  author        = {Cobbe, Karl and Hesse, Christopher and Hilton, Jacob and Schulman, John},
+  title         = {Leveraging Procedural Generation to Benchmark Reinforcement Learning},
+  booktitle     = {Proceedings of the International Conference on Machine Learning ({ICML})},
+  year          = {2020},
+  volume        = {119},
+  series        = {Proceedings of Machine Learning Research},
+  pages         = {2048--2056},
+  url           = {https://proceedings.mlr.press/v119/cobbe20a.html},
+  eprint        = {1912.01588},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@inproceedings{kuttler2020nethack,
+  author        = {K{\"u}ttler, Heinrich and Nardelli, Nantas and Miller, Alexander H. and Raileanu, Roberta and Selvatici, Marco and Grefenstette, Edward and Rockt{\"a}schel, Tim},
+  title         = {The {NetHack} Learning Environment},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2020},
+  volume        = {33},
+  pages         = {7671--7684},
+  url           = {https://proceedings.neurips.cc/paper_files/paper/2020/hash/569ff987c643b4bedf504efda8f786c2-Abstract.html},
+  eprint        = {2006.13760},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@inproceedings{samvelyan2021minihack,
+  author        = {Samvelyan, Mikayel and Kirk, Robert and Kurin, Vitaly and Parker-Holder, Jack and Jiang, Minqi and Hambro, Eric and Petroni, Fabio and K{\"u}ttler, Heinrich and Grefenstette, Edward and Rockt{\"a}schel, Tim},
+  title         = {{MiniHack} the Planet: A Sandbox for Open-Ended Reinforcement Learning Research},
+  booktitle     = {Thirty-fifth Conference on Neural Information Processing Systems Datasets and Benchmarks Track},
+  year          = {2021},
+  eprint        = {2109.13202},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2109.13202}
+}
+
+@article{lanctot2019openspiel,
+  author        = {Lanctot, Marc and Lockhart, Edward and Lespiau, Jean-Baptiste and Zambaldi, Vinicius and Upadhyay, Satyaki and P{\'e}rolat, Julien and Srinivasan, Sriram and Timbers, Finbarr and Tuyls, Karl and Omidshafiei, Shayegan and Hennes, Daniel and Morrill, Dustin and Muller, Paul and Ewalds, Timo and Faulkner, Ryan and Kram{\'a}r, J{\'a}nos and De Vylder, Bart and Saeta, Brennan and Bradbury, James and Ding, David and Borgeaud, Sebastian and Lai, Matthew and Schrittwieser, Julian and Anthony, Thomas and Hughes, Edward and Danihelka, Ivo and Ryan-Davis, Jonah},
+  title         = {{OpenSpiel}: A Framework for Reinforcement Learning in Games},
+  journal       = {arXiv preprint arXiv:1908.09453},
+  year          = {2019},
+  eprint        = {1908.09453},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/1908.09453}
+}
+
+@article{perezliebana2019general,
+  author        = {Perez-Liebana, Diego and Liu, Jialin and Khalifa, Ahmed and Gaina, Raluca D. and Togelius, Julian and Lucas, Simon M.},
+  title         = {General Video Game {AI}: A Multitrack Framework for Evaluating Agents, Games, and Content Generation Algorithms},
+  journal       = {{IEEE} Transactions on Games},
+  year          = {2019},
+  volume        = {11},
+  number        = {3},
+  pages         = {195--214},
+  doi           = {10.1109/tg.2019.2901021}
+}
+
+@inproceedings{fan2022minedojo,
+  author        = {Fan, Linxi and Wang, Guanzhi and Jiang, Yunfan and Mandlekar, Ajay and Yang, Yuncong and Zhu, Haoyi and Tang, Andrew and Huang, De-An and Zhu, Yuke and Anandkumar, Anima},
+  title         = {{MineDojo}: Building Open-Ended Embodied Agents with Internet-Scale Knowledge},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2022},
+  volume        = {35},
+  pages         = {18343--18362},
+  doi           = {10.52202/068431-1333},
+  eprint        = {2206.08853},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{suarez2024pufferlib,
+  author        = {Suarez, Joseph},
+  title         = {{PufferLib}: Making Reinforcement Learning Libraries and Environments Play Nice},
+  journal       = {arXiv preprint arXiv:2406.12905},
+  year          = {2024},
+  eprint        = {2406.12905},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2406.12905}
+}
+
+% ============================================================================
+% Pillar 2: Search, Planning & Superhuman Game Mastery
+% ============================================================================
+
+@article{silver2018general,
+  author        = {Silver, David and Hubert, Thomas and Schrittwieser, Julian and Antonoglou, Ioannis and Lai, Matthew and Guez, Arthur and Lanctot, Marc and Sifre, Laurent and Kumaran, Dharshan and Graepel, Thore and Lillicrap, Timothy and Simonyan, Karen and Hassabis, Demis},
+  title         = {A general reinforcement learning algorithm that masters chess, shogi, and {Go} through self-play},
+  journal       = {Science},
+  year          = {2018},
+  volume        = {362},
+  number        = {6419},
+  pages         = {1140--1144},
+  doi           = {10.1126/science.aar6404}
+}
+
+@article{schrittwieser2020mastering,
+  author        = {Schrittwieser, Julian and Antonoglou, Ioannis and Hubert, Thomas and Simonyan, Karen and Sifre, Laurent and Schmitt, Simon and Guez, Arthur and Lockhart, Edward and Hassabis, Demis and Graepel, Thore and Lillicrap, Timothy and Silver, David},
+  title         = {Mastering {Atari}, {Go}, chess and shogi by planning with a learned model},
+  journal       = {Nature},
+  year          = {2020},
+  volume        = {588},
+  number        = {7839},
+  pages         = {604--609},
+  doi           = {10.1038/s41586-020-03051-4},
+  eprint        = {1911.08265},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{vinyals2019grandmaster,
+  author        = {Vinyals, Oriol and Babuschkin, Igor and Czarnecki, Wojciech M. and Mathieu, Micha{\"e}l and Dudzik, Andrew and Chung, Junyoung and Choi, David H. and Powell, Richard and Ewalds, Timo and Georgiev, Petko and Oh, Junhyuk and Horgan, Dan and Kroiss, Manuel and Danihelka, Ivo and Huang, Aja and Sifre, Laurent and Cai, Trevor and Agapiou, John P. and Jaderberg, Max and Vezhnevets, Alexander S. and Leblond, R{\'e}mi and Pohlen, Tobias and Dalibard, Valentin and Budden, David and Sulsky, Yury and Molloy, James and Paine, Tom L. and Gulcehre, Caglar and Wang, Ziyu and Pfaff, Tobias and Wu, Yuhuai and Ring, Roman and Yogatama, Dani and W{\"u}nsch, Dario and McKinney, Katrina and Smith, Oliver and Schaul, Tom and Lillicrap, Timothy and Kavukcuoglu, Koray and Hassabis, Demis and Apps, Chris and Silver, David},
+  title         = {Grandmaster level in {StarCraft II} using multi-agent reinforcement learning},
+  journal       = {Nature},
+  year          = {2019},
+  volume        = {575},
+  number        = {7782},
+  pages         = {350--354},
+  doi           = {10.1038/s41586-019-1724-z}
+}
+
+@article{berner2019dota,
+  author        = {Berner, Christopher and Brockman, Greg and Chan, Brooke and Cheung, Vicki and Debiak, Przemys{\l}aw and Dennison, Christy and Farhi, David and Fischer, Quirin and Hashme, Shariq and Hesse, Chris and J{\'o}zefowicz, Rafal and Gray, Scott and Olsson, Catherine and Pachocki, Jakub and Petrov, Michael and Pinto, Henrique P. d. O. and Raiman, Jonathan and Salimans, Tim and Schlatter, Jeremy and Schneider, Jonas and Sidor, Szymon and Sutskever, Ilya and Tang, Jie and Wolski, Filip and Zhang, Susan},
+  title         = {{Dota 2} with Large Scale Deep Reinforcement Learning},
+  journal       = {arXiv preprint arXiv:1912.06680},
+  year          = {2019},
+  eprint        = {1912.06680},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/1912.06680}
+}
+
+@article{wurman2022outracing,
+  author        = {Wurman, Peter R. and Barrett, Samuel and Kawamoto, Kenta and MacGlashan, James and Subramanian, Kaushik and Walsh, Thomas J. and Capobianco, Roberto and Devlic, Alisa and Eckert, Franziska and Fuchs, Florian and Gilpin, Leilani and Khandelwal, Piyush and Kompella, Varun and Lin, HaoChih and MacAlpine, Patrick and Oller, Declan and Seno, Takuma and Sherstan, Craig and Thomure, Michael D. and Aghabozorgi, Houmehr and Barrett, Leon and Douglas, Rory and Whitehead, Dion and D{\"u}rr, Peter and Stone, Peter and Spranger, Michael and Kitano, Hiroaki},
+  title         = {Outracing champion {Gran Turismo} drivers with deep reinforcement learning},
+  journal       = {Nature},
+  year          = {2022},
+  volume        = {602},
+  number        = {7896},
+  pages         = {223--228},
+  doi           = {10.1038/s41586-021-04357-7}
+}
+
+@article{mnih2015human,
+  author        = {Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and Rusu, Andrei A. and Veness, Joel and Bellemare, Marc G. and Graves, Alex and Riedmiller, Martin and Fidjeland, Andreas K. and Ostrovski, Georg and Petersen, Stig and Beattie, Charles and Sadik, Amir and Antonoglou, Ioannis and King, Helen and Kumaran, Dharshan and Wierstra, Daan and Legg, Shane and Hassabis, Demis},
+  title         = {Human-level control through deep reinforcement learning},
+  journal       = {Nature},
+  year          = {2015},
+  volume        = {518},
+  number        = {7540},
+  pages         = {529--533},
+  doi           = {10.1038/nature14236}
+}
+
+% ============================================================================
+% Pillar 3: Autonomous Agents, Coding & Game-Agent / Container Benchmarks
+% ============================================================================
+
+@inproceedings{jimenez2024swebench,
+  author        = {Jimenez, Carlos E. and Yang, John and Wettig, Alexander and Yao, Shunyu and Pei, Kexin and Press, Ofir and Narasimhan, Karthik},
+  title         = {{SWE-bench}: Can Language Models Resolve Real-World {GitHub} Issues?},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2024},
+  pages         = {54107--54157},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html},
+  eprint        = {2310.06770},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@inproceedings{liu2024agentbench,
+  author        = {Liu, Xiao and Yu, Hao and Zhang, Hanchen and Xu, Yifan and Lei, Xuanyu and Lai, Hanyu and Gu, Yu and Ding, Hangliang and Men, Kaiwen and Yang, Kejuan and Zhang, Shudan and Deng, Xiang and Zeng, Aohan and Du, Zhengxiao and Zhang, Chenhui and Shen, Sheng and Zhang, Tianjun and Su, Yu and Sun, Huan and Huang, Minlie and Dong, Yuxiao and Tang, Jie},
+  title         = {{AgentBench}: Evaluating {LLMs} as Agents},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2024},
+  pages         = {52989--53046},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2024/hash/e9df36b21ff4ee211a8b71ee8b7e9f57-Abstract-Conference.html},
+  eprint        = {2308.03688},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@inproceedings{xie2024osworld,
+  author        = {Xie, Tianbao and Zhang, Danyang and Chen, Jixuan and Li, Xiaochuan and Zhao, Siheng and Cao, Ruisheng and Hua, Toh and Cheng, Zhoujun and Shin, Dongchan and Lei, Fangyu and Liu, Yitao and Xu, Yiheng and Zhou, Shuyan and Savarese, Silvio and Xiong, Caiming and Zhong, Victor and Yu, Tao},
+  title         = {{OSWorld}: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  year          = {2024},
+  volume        = {37},
+  pages         = {52040--52094},
+  doi           = {10.52202/079017-1650},
+  eprint        = {2404.07972},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@inproceedings{paglieri2025balrog,
+  author        = {Paglieri, Davide and Cupia{\l}, Bart{\l}omiej and Coward, Samuel and Piterbarg, Ulyana and Wolczyk, Maciej and Khan, Akbir and Pignatelli, Eduardo and Kuci{\'n}ski, {\L}ukasz and Pinto, Lerrel and Fergus, Rob and Foerster, Jakob Nicolaus and Parker-Holder, Jack and Rockt{\"a}schel, Tim},
+  title         = {{BALROG}: Benchmarking Agentic {LLM} and {VLM} Reasoning On Games},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  pages         = {36061--36097},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/f0b1515be276f6ba82b4f2b25e50bef0-Abstract-Conference.html},
+  eprint        = {2411.13543},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@article{zhang2025videogamebench,
+  author        = {Zhang, Alex L. and Griffiths, Thomas L. and Narasimhan, Karthik R. and Press, Ofir},
+  title         = {{VideoGameBench}: Can Vision-Language Models complete popular video games?},
+  journal       = {arXiv preprint arXiv:2505.18134},
+  year          = {2025},
+  eprint        = {2505.18134},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2505.18134}
+}
+
+@inproceedings{hu2026lmgamebench,
+  author        = {Hu, Lanxiang and Huo, Mingjia and Zhang, Yuxuan and Yu, Haoyang and Xing, Eric P. and Stoica, Ion and Rosing, Tajana and Jin, Haojian and Zhang, Hao},
+  title         = {{lmgame-Bench}: How Good are {LLMs} at Playing Games?},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2026},
+  pages         = {81308--81356},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/83a4ea71b13bc86308a2bd0b5e07fb61-Abstract-Conference.html},
+  eprint        = {2505.15146},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@inproceedings{hu2025gamearena,
+  author        = {Hu, Lanxiang and Li, Qiyu and Xie, Anze and Jiang, Nan and Stoica, Ion and Jin, Haojian and Zhang, Hao},
+  title         = {{GameArena}: Evaluating {LLM} Reasoning through Live Computer Games},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  pages         = {33278--33309},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/520416e27d3b0cef3cd70a083e2991c7-Abstract-Conference.html},
+  eprint        = {2412.06394},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@inproceedings{merrill2026terminalbench,
+  author        = {Merrill, Mike A. and Shaw, Alexander G. and Carlini, Nicholas and Li, Boxuan and Raj, Harsh and Bercovich, Ivan and Shi, Lin and Shin, Jeong Yeon and Walshe, Thomas and Buchanan, E. Kelly and Shen, Junhong and Ye, Guanghao and Lin, Haowei and Poulos, Jason and Wang, Maoyu and Nezhurina, Marianna and Jitsev, Jenia and Lu, Di and Mastromichalakis, Orfeas Menis and Xu, Zhiwei and Chen, Zizhao and Liu, Yue and Zhang, Robert and Chen, Leon Liangyu and Kashyap, Anurag and Uslu, Jan-Lucas and Li, Jeffrey and Wu, Jianbo and Yan, Minghao and Bian, Song and Sharma, Vedang and Sun, Ke and Dillmann, Steven and Anand, Akshay and Lanpouthakoun, Andrew and Koopah, Bardia and Hu, Changran and Guha, Etash and Dreiman, Gabriel H. S. and Zhu, Jiacheng and Krauth, Karl and Zhong, Li and Muennighoff, Niklas and Amanfu, Robert and Tan, Shangyin and Pimpalgaonkar, Shreyas and Aggarwal, Tushar and Lin, Xiangning and Lan, Xin and Zhao, Xuandong and Liang, Yiqing and Wang, Yuanli and Wang, Zilong and Zhou, Changzhi and Heineman, David and Liu, Hange and Trivedi, Harsh and Yang, John and Lin, Junhong and Shetty, Manish and Yang, Michael and Omi, Nabil and Raoof, Negin and Li, Shanda and Zhuo, Terry Yue and Lin, Wuwei and Dai, Yiwei and Wang, Yuxin and Chai, Wenhao and Zhou, Shang and Wahdany, Dariush and She, Ziyu and Hu, Jiaming and Dong, Zhikang and Zhu, Yuxuan and Cui, Sasha and Saiyed, Ahson and Kolbeinsson, Arinbj{\"o}rn and Hu, Jesse and Rytting, Christopher Michael and Marten, Ryan and Wang, Yixin and Dimakis, Alex and Konwinski, Andy and Schmidt, Ludwig},
+  title         = {{Terminal-Bench}: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2026},
+  pages         = {40903--40986},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html},
+  eprint        = {2601.11868},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SE}
+}
+
+@inproceedings{wu2024smartplay,
+  author        = {Wu, Yue and Tang, Xuan and Mitchell, Tom M. and Li, Yuanzhi},
+  title         = {{SmartPlay}: A Benchmark for {LLMs} as Intelligent Agents},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2024},
+  pages         = {1543--1561},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2024/hash/063d1fadbde557466bf5bcffe814a64e-Abstract-Conference.html},
+  eprint        = {2310.01557},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@inproceedings{tan2025cradle,
+  author        = {Tan, Weihao and Zhang, Wentao and Xu, Xinrun and Xia, Haochong and Ding, Ziluo and Li, Boyu and Zhou, Bohan and Yue, Junpeng and Jiang, Jiechuan and Li, Yewen and An, Ruyi and Qin, Molei and Zong, Chuqiao and Zheng, Longtao and Wu, Yujie and Chai, Xiaoqiang and Bi, Yifei and Xie, Tianbao and Gu, Pengjie and Li, Xiyun and Zhang, Ceyao and Tian, Long and Wang, Chaojie and Wang, Xinrun and Karlsson, B{\"o}rje F. and An, Bo and Yan, Shuicheng and Lu, Zongqing},
+  title         = {{Cradle}: Empowering Foundation Agents Towards General Computer Control},
+  booktitle     = {Proceedings of the International Conference on Machine Learning ({ICML})},
+  year          = {2025},
+  volume        = {267},
+  series        = {Proceedings of Machine Learning Research},
+  pages         = {58658--58725},
+  url           = {https://proceedings.mlr.press/v267/tan25h.html},
+  eprint        = {2403.03186},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI}
+}
+
+@article{park2025orak,
+  author        = {Park, Dongmin and Kim, Minkyu and Choi, Beongjun and Kim, Junhyuck and Lee, Keon and Lee, Jonghyun and Park, Inkyu and Lee, Byeong-Uk and Hwang, Jaeyoung and Ahn, Jaewoo and Mahabaleshwarkar, Ameya S. and Kartal, Bilal and Biswas, Pritam and Suhara, Yoshi and Lee, Kangwook and Cho, Jaewoong},
+  title         = {{Orak}: A Foundational Benchmark for Training and Evaluating {LLM} Agents on Diverse Video Games},
+  journal       = {arXiv preprint arXiv:2506.03610},
+  year          = {2025},
+  eprint        = {2506.03610},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2506.03610}
+}
+
+@inproceedings{li2024tas,
+  author        = {Li, Zhaojian and Zhao, Bin and Yuan, Yuan},
+  title         = {{TAS}: Personalized Text-guided Audio Spatialization},
+  booktitle     = {Proceedings of the 32nd {ACM} International Conference on Multimedia},
+  year          = {2024},
+  pages         = {9029--9037},
+  doi           = {10.1145/3664647.3681626}
+}
+
+% ============================================================================
+% Pillar 4: Reproducibility, Determinism, Floating-Point, Anti-Contamination & HITL
+% ============================================================================
+
+@inproceedings{henderson2018deep,
+  author        = {Henderson, Peter and Islam, Riashat and Bachman, Philip and Pineau, Joelle and Precup, Doina and Meger, David},
+  title         = {Deep Reinforcement Learning That Matters},
+  booktitle     = {Proceedings of the {AAAI} Conference on Artificial Intelligence},
+  year          = {2018},
+  volume        = {32},
+  doi           = {10.1609/aaai.v32i1.11694},
+  eprint        = {1709.06560},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{pineau2021improving,
+  author        = {Pineau, Joelle and Vincent-Lamarre, Philippe and Sinha, Koustuv and Larivi{\`e}re, Vincent and Beygelzimer, Alina and d'Alch{\'e}-Buc, Florence and Fox, Emily and Larochelle, Hugo},
+  title         = {Improving Reproducibility in Machine Learning Research (A Report from the {NeurIPS} 2019 Reproducibility Program)},
+  journal       = {Journal of Machine Learning Research},
+  year          = {2021},
+  volume        = {22},
+  number        = {164},
+  pages         = {1--20},
+  url           = {http://jmlr.org/papers/v22/20-303.html},
+  eprint        = {2003.12206},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@article{goldberg1991what,
+  author        = {Goldberg, David},
+  title         = {What every computer scientist should know about floating-point arithmetic},
+  journal       = {{ACM} Computing Surveys},
+  year          = {1991},
+  volume        = {23},
+  number        = {1},
+  pages         = {5--48},
+  doi           = {10.1145/103162.103163}
+}
+
+@article{srivastava2023beyond,
+  author        = {Srivastava, Aarohi and Rastogi, Abhinav and Rao, Abhishek and Shoeb, Abu Awal Md and Abid, Abubakar and others},
+  title         = {Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models},
+  journal       = {Transactions on Machine Learning Research},
+  year          = {2023},
+  url           = {https://openreview.net/forum?id=uyTL5Bvosj},
+  eprint        = {2206.04615},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@article{mosqueirarey2023human,
+  author        = {Mosqueira-Rey, Eduardo and Hern{\'a}ndez-Pereira, Elena and Alonso-R{\'i}os, David and Bobes-Bascar{\'a}n, Jos{\'e} and Fern{\'a}ndez-Leal, {\'A}ngel},
+  title         = {Human-in-the-loop machine learning: a state of the art},
+  journal       = {Artificial Intelligence Review},
+  year          = {2023},
+  volume        = {56},
+  number        = {4},
+  pages         = {3005--3054},
+  doi           = {10.1007/s10462-022-10246-w}
+}
+
+@article{wu2022survey,
+  author        = {Wu, Xingjiao and Xiao, Luwei and Sun, Yixuan and Zhang, Junhang and Ma, Tianlong and He, Liang},
+  title         = {A survey of human-in-the-loop for machine learning},
+  journal       = {Future Generation Computer Systems},
+  year          = {2022},
+  volume        = {135},
+  pages         = {364--381},
+  doi           = {10.1016/j.future.2022.05.014},
+  eprint        = {2108.00941},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
+}
+
+@inproceedings{jain2025livecodebench,
+  author        = {Jain, Naman and Han, King and Gu, Alex and Li, Wen-Ding and Yan, Fanjia and Zhang, Tianjun and Wang, Sida and Solar-Lezama, Armando and Sen, Koushik and Stoica, Ion},
+  title         = {{LiveCodeBench}: Holistic and Contamination Free Evaluation of Large Language Models for Code},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  pages         = {58791--58831},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html},
+  eprint        = {2403.07974},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SE}
+}
+
+@inproceedings{white2025livebench,
+  author        = {White, Colin and Dooley, Samuel and Roberts, Manley and Pal, Arka and Feuer, Ben and Jain, Siddhartha and Shwartz-Ziv, Ravid and Jain, Neel and Saifullah, Khalid and Dey, Sreemanti and {Shubh-Agrawal} and Sandha, Sandeep Singh and Naidu, Siddartha and Hegde, Chinmay and LeCun, Yann and Goldstein, Tom and Neiswanger, Willie and Goldblum, Micah},
+  title         = {{LiveBench}: A Challenging, Contamination-Limited {LLM} Benchmark},
+  booktitle     = {International Conference on Learning Representations ({ICLR})},
+  year          = {2025},
+  pages         = {91595--91631},
+  url           = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/e4a46394ba5378b3f9a186a5b4c650d1-Abstract-Conference.html},
+  eprint        = {2406.19314},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}

@@ -1,0 +1,18 @@
+--- a/mod/BossPilot/Explore/Resources.cs
++++ b/mod/BossPilot/Explore/Resources.cs
+@@ -22,6 +22,7 @@
+         ["cobalt"] = TileID.Cobalt, ["palladium"] = TileID.Palladium, ["mythril"] = TileID.Mythril,
+         ["orichalcum"] = TileID.Orichalcum, ["adamantite"] = TileID.Adamantite, ["titanium"] = TileID.Titanium,
+         ["chlorophyte"] = TileID.Chlorophyte,
++        ["ruby"] = TileID.Ruby,
+     };
+ 
+     public static readonly Dictionary<int, int> TileDrop = new()
+@@ -31,6 +32,7 @@
+         [TileID.Platinum] = ItemID.PlatinumOre, [TileID.Demonite] = ItemID.DemoniteOre, [TileID.Crimtane] = ItemID.CrimtaneOre,
+         [TileID.Meteorite] = ItemID.Meteorite, [TileID.Hellstone] = ItemID.Hellstone, [TileID.Obsidian] = ItemID.Obsidian,
+         [TileID.Heart] = ItemID.LifeCrystal,
++        [TileID.Ruby] = ItemID.Ruby,
+         [TileID.Cobalt] = ItemID.CobaltOre, [TileID.Palladium] = ItemID.PalladiumOre, [TileID.Mythril] = ItemID.MythrilOre,
+         [TileID.Orichalcum] = ItemID.OrichalcumOre, [TileID.Adamantite] = ItemID.AdamantiteOre, [TileID.Titanium] = ItemID.TitaniumOre,
+         [TileID.Chlorophyte] = ItemID.ChlorophyteOre,

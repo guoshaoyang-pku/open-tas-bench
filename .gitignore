@@ -2,3 +2,35 @@
 !/submissions/runs/
 /submissions/runs/*
 !/submissions/runs/*.json
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node & OS clutter
+node_modules/
+.DS_Store
+
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary Harbor validation workdirs
+harbor/.validate_*
+
+# LaTeX build artifacts & figure previews
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.blg
+paper/fig_preview/

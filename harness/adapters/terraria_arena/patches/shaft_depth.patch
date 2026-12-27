@@ -1,0 +1,12 @@
+--- a/mod/BossPilot/Campaign/HellBridge.cs
++++ b/mod/BossPilot/Campaign/HellBridge.cs
+@@ -245,7 +245,8 @@
+         int ground = int.MaxValue;
+         for (int gx = x - 3; gx <= x + 4; gx++) ground = Math.Min(ground, Landmarks.GroundY(gx));
+         c = new Column { Top = ground - 2 };
+-        int bottom = Main.UnderworldLayer + 70;
++        // Find tries rows through +60, then a floor up to MaxPillar tiles lower.
++        int bottom = Main.UnderworldLayer + Math.Max(70, 60 + MaxPillar);
+         c.Air = new int[Math.Max(1, bottom - c.Top + 1)];
+         int air = 0;
+         for (int y = c.Top; y <= bottom; y++)

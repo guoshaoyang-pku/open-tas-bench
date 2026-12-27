@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>官方与自定义场地 · 双屏回放</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1216;--well:#141d23;--fg:#edf4f4;--dim:#a9b9bf;--mint:#83e4c6;--amber:#ffbf73;--line:#2b3a42}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 -apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1720px);margin:0 auto;padding:18px 0 50px}
+nav,.row,.tools,.line,.links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+nav,.row,.line{justify-content:space-between}nav{border-bottom:1px solid var(--line);padding-bottom:14px}
+nav b{font-size:12px;letter-spacing:.1em;color:var(--dim)}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,2vw,32px)}h2{font-size:17px;line-height:1.3}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}p,small,output,footer{color:var(--dim)}
+button,select{font:inherit;background:#18242b;border:1px solid #394c56;cursor:pointer;color:inherit;padding:6px 12px;border-radius:7px;max-width:100%}
+button:disabled{opacity:.42}button:hover:not(:disabled){border-color:var(--mint)}:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+#intro{margin:20px 0 16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+article{min-width:0;background:var(--well);border:1px solid var(--line);border-radius:10px;overflow:hidden;--tint:var(--mint)}
+article+article{--tint:var(--amber)}article .line{padding:12px 14px}article h2,article strong{color:var(--tint)}
+.media{position:relative;background:black;aspect-ratio:16/9}video{display:block;width:100%;height:100%;object-fit:contain}
+.end{position:absolute;right:12px;bottom:12px;background:#0b1014eb;color:white;padding:4px 10px;border-radius:4px;font-size:12px}
+.reading{padding:11px 14px}.data{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 13px;align-items:baseline}
+.data b{font-size:18px}.data span,.data output{color:var(--dim)}.reading p{margin:6px 0 10px}
+.tools{margin:10px 0}#start{background:var(--mint);color:#061b17;border-color:var(--mint);font-weight:600;min-width:6em}
+#time{margin-left:auto;text-align:right}.timeline{padding:12px 0;margin-bottom:10px;border-bottom:1px solid var(--line)}
+#frame{width:100%;accent-color:var(--mint);cursor:ew-resize;margin:0;vertical-align:middle}.rail{height:9px;background:#1d2933;margin:5px 0;border-radius:3px;overflow:hidden}.rail i{display:block;height:100%;background:var(--mint)}.rail+.rail i{background:var(--amber)}
+#warning{color:var(--amber);overflow-wrap:anywhere}#error{color:#ffa393}.line small{font-size:13px}.links{gap:10px 16px}
+footer{margin-top:15px;font-size:13px;max-width:92ch}
+@media(max-width:840px){.grid{grid-template-columns:1fr;gap:10px}main{padding-top:12px}.reading{padding:7px 10px}.reading p{margin:3px 0}article .line{padding:8px 10px}
+#intro{margin:12px 0}.tools{gap:6px}.tools button,.tools select{padding:5px 9px}#time{margin-left:0}h2{font-size:15px}.timeline{padding-top:5px}#dock{position:sticky;bottom:0;z-index:1;background:var(--bg);padding-bottom:7px}.rail{height:5px}.tools{margin:6px 0}}
+</style></head><body><main>
+<nav><b>OPEN TAS BENCH　 /　 TERRARIA</b><div class="links"><a id="return" href="arena.html">单场回放</a><a href="editor.html">编辑平台</a></div></nav>
+<div class="row" id="intro"><h1>官方与自定义场地</h1><div class="tools"><span id="count"></span><select aria-label="对照场景" id="choose"></select></div></div>
+<div id="panes" class="grid"></div>
+<template id="panel">
+<article><div class="line"><h2></h2><div class="metrics"></div></div>
+<div class="media"><video muted playsinline preload="auto" disablepictureinpicture></video><div hidden class="end">战斗已结束 · 保留末帧</div></div>
+<div class="reading">
+<div class="data"><b class="hp"></b><span class="shots"></span><output class="tick"></output></div>
+<p class="layout"></p><div class="links"><a class="solo">单独观看 ↗</a><a class="edit">编辑此场地 ↗</a><a class="receipt">收据</a></div>
+</div></article></template>
+<div class="timeline" id="dock">
+<div class="tools"><button id="start">播放两场</button><button id="back">−1 帧</button><button id="forward">+1 帧</button><select aria-label="速度" id="rate"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<button id="first">首个终点</button><button id="last">最后 5 秒</button><output id="time"></output></div>
+<input id="frame" type="range" aria-label="对齐两场的帧号" min="0" max="1" step="1" value="0"><div class="rail"><i></i></div><div class="rail"><i></i></div>
+</div>
+<p id="error" role="alert"></p><p id="warning" role="status"></p>
+<details id="inventory" hidden><summary>查看召唤前库存原值</summary><p id="quantities"></p></details>
+<footer>两段录像从战斗第 0 帧对齐。暂停和逐帧时，两侧跳到相同帧号。较短的一场结束后保留最后一帧。播放时两套解码器可能暂时相差几帧，可核对各自的帧号。独立试炼使用预设装备，战斗随机数各自生成。单条入选录像仅供观察走位和受击。</footer>
+</main>
+<script>
+'use strict';
+const pairs=/*PAIRS*/[];
+const $=id=>document.getElementById(id),raw=new Map(),panel=$('panel'),selector=$('choose');
+const controls=['start','back','forward','first','last','frame','rate'];
+let selected=null,sides=[],clock=0,master=0,limit=0,playing=false,token=0,canPlay=false;
+function loadFrames(k,rows){raw.set(k,rows)}
+function guard(v){canPlay=v;for(const k of controls)$(k).disabled=!v}
+function fail(msg){stop();guard(false);$('error').textContent=msg}
+function data(c){
+ if(raw.has(c.key))return Promise.resolve();
+ return new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.src='fights/'+c.key+'.js';
+  script.onload=()=>{script.remove();if(raw.get(c.key)?.length===c.frames)resolve();else reject(new Error('状态帧数不一致'))};
+  script.onerror=()=>{script.remove();reject(new Error('逐帧数据未加载'))};
+  document.head.append(script);
+ })
+}
+function stop(){
+ playing=false;for(const s of sides)s.v.pause();$('start').textContent='播放两场'
+}
+function draw(s,i){
+ const q=raw.get(s.c.key)?.[i];if(!q)return;
+ s.node.querySelector('.hp').textContent='生命 '+q[0]+' / '+q[1];
+ s.node.querySelector('.shots').textContent='敌方弹幕 '+q[2]+'　友方 '+q[3];
+ s.node.querySelector('.tick').textContent='帧 '+i+' / '+(s.c.frames-1);
+ s.node.querySelector('.end').hidden=i<s.c.frames-1
+}
+function read(i){
+ clock=Math.max(0,Math.min(i,limit));$('frame').value=clock;
+ $('time').textContent=(clock/60).toFixed(3)+' 秒　·　第 '+clock+' 帧';
+}
+function jump(i){
+ if(!canPlay)return;
+ stop();read(Math.round(i));
+ for(const s of sides){
+  const frame=Math.min(clock,s.c.frames-1);
+  s.v.currentTime=(frame+.25)/60;draw(s,frame);
+ }
+}
+function now(s){return Math.max(0,Math.min(s.c.frames-1,Math.floor(s.v.currentTime*60+.00001)))}
+function animate(ticket){
+ if(!playing||ticket!==token)return;
+ const leader=sides[master],i=now(leader);read(i);
+ for(const s of sides){
+  const target=Math.min(i,s.c.frames-1), actual=now(s);
+  if(s!==leader&&!s.v.seeking&&Math.abs(target-actual)>4){
+   s.v.currentTime=(target+.25)/60
+  }
+  draw(s,actual);
+ }
+ if(leader.v.ended){jump(limit);return}
+ requestAnimationFrame(()=>animate(ticket))
+}
+async function toggle(){
+ if(!canPlay)return;
+ if(playing){jump(now(sides[master]));return}
+ if(clock>=limit)jump(0);
+ const ticket=token;
+ playing=true;$('start').textContent='暂停对齐';
+ try{
+  await Promise.all(sides.filter(s=>clock<s.c.frames-1).map(s=>s.v.play()));
+  if(ticket===token&&playing)animate(ticket)
+ }catch(e){if(playing&&ticket===token&&e.name!=='AbortError')fail('视频播放失败，请查看各自原片。')}
+}
+function attach(c,index){
+ const node=panel.content.firstElementChild.cloneNode(true),v=node.querySelector('video');
+ const label=index?'自定义平台':'官方场地';
+ node.querySelector('h2').textContent=label;
+ const status=({victory:'获胜',death:'阵亡',timeout:'超时',despawn:'离场'})[c.result]||c.result;
+ node.querySelector('.metrics').textContent=status+' · '+(c.frames/60).toFixed(2)+' 秒 · '+(c.hits?'受击 '+c.hits+' 次':'无伤');
+ node.querySelector('.layout').textContent=c.rows.length?'平台高度 / 长度 / 偏移（格）　'+c.rows.map(r=>r.join(' / ')).join('　·　'):'地面，无附加平台';
+ node.querySelector('.solo').href='arena.html?clip='+encodeURIComponent(c.key);
+ node.querySelector('.receipt').href='fights/'+c.key+'.json';
+ node.querySelector('.edit').href='editor.html?scenario='+encodeURIComponent(selected.name)+(index?'&layout='+encodeURIComponent(JSON.stringify({rows:c.rows})):'');
+ v.setAttribute('aria-label',selected.title+' · '+label);v.muted=true;v.playsInline=true;
+ const ready=new Promise((resolve,reject)=>{
+  v.onloadeddata=resolve;v.onerror=()=>reject(new Error('无法读取 '+label+' 录像'));
+ });
+ v.src='fights/'+c.key+'.mp4';v.load();v.playbackRate=Number($('rate').value);
+ $('panes').append(node);
+ return {node,c,v,ready:Promise.all([ready,data(c)])}
+}
+async function choose(idx){
+ const ticket=++token;stop();guard(false);$('error').textContent='';selector.value=idx;
+ for(const s of sides){s.v.removeAttribute('src');s.v.load()}
+ selected=pairs[idx];$('panes').replaceChildren();
+ $('return').href='arena.html?clip='+encodeURIComponent(selected.clips[0].key);
+ document.title=selected.title+' · 场地对比';
+ sides=selected.clips.map(attach);master=Number(sides[1].c.frames>sides[0].c.frames);
+ limit=sides[master].c.frames-1;read(0);$('frame').max=limit;
+ document.querySelectorAll('.rail i').forEach((el,k)=>el.style.width=100*sides[k].c.frames/(limit+1)+'%');
+ const fmt=v=>Array.isArray(v)?v.join('、'):String(v);
+ const rawKit=selected.differences.map(k=>k+'　官方　'+fmt(sides[0].c.kit[k])+'　／　自定义　'+fmt(sides[1].c.kit[k])).join('。');
+ $('warning').textContent=selected.note||(rawKit?'两场初始记录有差异。'+rawKit:'召唤前记录的难度、生命、武器、装备、坐骑和增益一致。');
+ $('inventory').hidden=!selected.note;
+ $('inventory').open=false;
+ $('quantities').textContent=rawKit;
+ try{await Promise.all(sides.map(s=>s.ready));if(ticket!==token)return;guard(true);jump(0)}
+ catch(e){if(ticket===token)fail(e.message)}
+}
+$('start').onclick=toggle;$('frame').oninput=e=>jump(Number(e.target.value));
+$('back').onclick=()=>jump(clock-1);$('forward').onclick=()=>jump(clock+1);
+$('first').onclick=()=>jump(Math.min(...sides.map(s=>s.c.frames))-1);$('last').onclick=()=>jump(limit-299);
+$('rate').onchange=e=>{for(const s of sides)s.v.playbackRate=Number(e.target.value)};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('select,input,textarea'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(clock+(e.key==='ArrowLeft'?-1:1))}
+ if(e.code==='Space'&&!e.target.matches('button,a')){e.preventDefault();toggle()}
+});
+if(pairs.length){
+ $('count').textContent=pairs.length+' 组';
+ pairs.forEach((p,i)=>selector.add(new Option(p.title+(pairs.some(x=>x!==p&&x.name===p.name)?' · '+p.clips[1].layout.slice(-6):''),i)));
+ selector.onchange=()=>choose(Number(selector.value));
+ const key=new URLSearchParams(location.search).get('clip')||'dst_flat_night';
+ choose(Math.max(0,pairs.findIndex(p=>p.clips.some(c=>c.key===key))));
+}else fail('请从本机已导出的录像目录打开双屏回放。');
+</script></body></html>

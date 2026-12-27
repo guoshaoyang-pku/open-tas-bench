@@ -1,0 +1,16 @@
+\section{Limitations and Conclusion}
+\label{sec:limitations}
+
+\paragraph{Honest limitations.}
+Four concrete constraints bound the current release of TASBench and motivate follow-up engineering:
+\begin{enumerate}[leftmargin=1.4em,itemsep=2pt,topsep=2pt]
+  \item \textbf{Offline host validation versus Docker CI.} All 849 Harbor task evaluations and 15 suite tests (12 structural/anti-leakage/eval tests plus 3 causal pause-and-plan tests) reported in Sections~\ref{sec:harbor} and~\ref{sec:eval} ran offline on a macOS \texttt{arm64} host executing the real \texttt{solve.sh} and \texttt{test.sh} scripts. A local Docker daemon was not run during this release cycle; automated CI builds and runs inside \texttt{tasbench-base:latest} (Python~3.12, Node.js~22~LTS, \texttt{linux/amd64} and \texttt{linux/arm64}) remain a priority next step.
+  \item \textbf{Architecture portability for 102 native binaries.} While 747/849 tasks (88.0\%) are portable via Python, Node.js, or on-demand C/C++ compilation, 102 tasks rely on precompiled macOS \texttt{arm64} drivers. Running those 102 tasks on Linux \texttt{x86\_64} requires recompiling their drivers from upstream source, and as \texttt{libroguelike/bsp\_doors\_s303} demonstrates, compiler-dependent hash values should be pinned per ISA.
+  \item \textbf{Unique-grid solver instrumentation caveat.} Two native C Skyscrapers tasks (\texttt{tasbench-c-\allowbreak skyscrapers-\allowbreak 4x4-asym} and \texttt{-5x5-full}) accept a baseline solution that matches the puzzle's unique valid grid despite performing substantially more backtracks (276 and 942 vs.\ 1 and 3). Future verifier revisions should separate grid-validity puzzles from backtrack-count optimization metrics.
+  \item \textbf{Repository exclusions and frontier gaps.} Thirty-seven unsolved PuzzleScript frontier levels (\texttt{ext-ps-hard-*}) are excluded until verified solutions exist, two \texttt{ext\_iwanna\_*} engines are excluded from shared vendoring under non-OSI custom licenses, and five showcase cards cannot match baseline hashes across V8 versions due to 1-ULP transcendental drift. Moreover, the main source repository is currently private pending final public-release review; the static showcase, Harbor catalog, and technical report are publicly accessible via GitHub Pages.
+\end{enumerate}
+
+\paragraph{Conclusion.}
+TASBench combines breadth across 328 open-source games and 644 deterministic environments with lightweight, anti-leakage Harbor v1.0 packaging (849 \texttt{tasbench-*} tasks averaging 5.11\,KB each over one shared base image) and strict double-run SHA-256 verification.
+Full-suite offline evaluations confirm 0.00\% (0/849) no-op pass@1, 1.92\% (15/783) shipped baseline pass@1, and 100.00\% (849/849) oracle pass@1 at 134.5\,ms median verifier latency, paired with 246/254 (96.9\%) pixel-verified native-client replay videos and 10 online independent showcase videos.
+By publishing exact failure forensics alongside an open three-track submission protocol for autonomous agents, foundation models, and human-in-the-loop TAS runs, TASBench aims to provide a durable, auditable foundation for reproducible game-mastery research.

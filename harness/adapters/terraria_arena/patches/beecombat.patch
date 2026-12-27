@@ -1,0 +1,205 @@
+--- a/mod/BossPilot/Bosses/QueenBee.cs
++++ b/mod/BossPilot/Bosses/QueenBee.cs
+@@ -81,8 +81,173 @@
+     private float halfWidth;
+     private int patrolDir = 1;
+ 
++    private bool hive;
++    private int hiveDir, lastDamage, lastHp, lastLane;
++    private Vector2 lane;
++    private float sampleX;
++    private int sampleTick, turnUntil, turnDir;
++
++    private static bool Clear(Vector2 a, Vector2 b) => Collision.CanHitLine(a, 1, 1, b, 1, 1);
++
++    // Prefer a shallow, dry landing. Read only the column under the candidate.
++    private static float LandingCost(Vector2 at, int height)
++    {
++        int x = (int)(at.X / 16f);
++        float foot = at.Y + height * 0.5f;
++        for (int i = 0; i < 7; i++)
++        {
++            float y = foot + i * 16f;
++            if (Collision.SolidCollision(new Vector2(at.X - 2f, y), 4, 16)) return 0f;
++            int row = (int)(y / 16f);
++            if (!WorldGen.InWorld(x, row, 2)) return 18f;
++            var below = Main.tile[x, row];
++            if (below.LiquidAmount > 64)
++                return below.LiquidType is LiquidID.Lava or LiquidID.Shimmer ? 100f : 10f;
++        }
++        return 10f;
++    }
++
++    // Probe a body-width corridor up then across, or across then down.
++    // The existing hazard planner chooses the jump timing and may reject this goal.
++    private void HiveGoal(Player p, NPC boss, int tick, ref Goal g)
++    {
++        Vector2 c = p.Center, b = boss.Center;
++        float d = Vector2.Distance(c, b);
++        bool visible = d <= 480f && Clear(c, b);
++        bool pinned = tick - lastDamage <= 75;
++        if (visible && d >= 96f && !pinned)
++        {
++            lane = c;
++            lastLane = tick;
++        }
++        bool recover = (!visible || pinned || d < 96f) && tick - lastLane <= 360
++            && Math.Abs(lane.X - c.X) > 40f;
++        // If the whole last interval made little progress despite damage, try the other exit.
++        if (tick - sampleTick >= 60)
++        {
++            if (pinned && Math.Abs(c.X - sampleX) < 32f)
++            {
++                turnDir = -hiveDir;
++                turnUntil = tick + 48;
++            }
++            sampleTick = tick;
++            sampleX = c.X;
++        }
++        bool charge = boss.ai[0] == 0f;
++        bool lining = charge && boss.ai[1] % 2f == 0f;
++        if (Math.Abs(c.X - g.X) > 12 * 16) hiveDir = c.X > g.X ? -1 : 1;
++        int side = recover ? Math.Sign(lane.X - c.X) :
++            (lining || d < 128f) && Math.Abs(c.X - b.X) > 8f ? Math.Sign(c.X - b.X) : hiveDir;
++        if (tick < turnUntil) { side = turnDir; recover = false; }
++        // Prefer headroom as a locked pass approaches. The dry planner can overestimate
++        // how quickly a submerged player will clear the charge vertically.
++        float closing = (c.X - b.X) * Math.Sign(boss.velocity.X);
++        bool incoming = charge && !lining && closing > 0f && Math.Abs(boss.velocity.X) > 6f
++            && closing < 36f * Math.Abs(boss.velocity.X) && Math.Abs(b.Y - c.Y) < 80f;
++        // Do not run off the larva ledge toward a distant spawn. Keep jump room for a pass.
++        bool hold = charge && d > 480f && !pinned && !recover;
++        float best = float.NegativeInfinity;
++        Vector2 dest = c;
++        for (int up = recover && lane.Y > c.Y + 16f ? -3 : 0; up <= 5; up++)
++        {
++            if (up > 0 && Collision.SolidCollision(p.position - new Vector2(0, up * 16), p.width, p.height + up * 16)) break;
++            for (int dx = -6; dx <= 6; dx++)
++            {
++                Vector2 at = c + new Vector2(dx * 16, -up * 16);
++                if (at.X < g.MinX || at.X > g.MaxX) continue;
++                Vector2 corner = p.position + new Vector2(Math.Min(dx, 0) * 16, -Math.Max(up, 0) * 16);
++                if (Collision.SolidCollision(corner, p.width + Math.Abs(dx) * 16, p.height)) continue;
++                if (up < 0 && Collision.SolidCollision(p.position + new Vector2(dx * 16, 0), p.width, p.height - up * 16)) continue;
++                int x = (int)(at.X / 16), y = (int)(at.Y / 16);
++                if (!WorldGen.InWorld(x, y, 8)) continue;
++                var cell = Main.tile[x, y];
++                bool wet = cell.LiquidAmount > 64;
++                if (wet && cell.LiquidType is LiquidID.Lava or LiquidID.Shimmer) continue;
++                float score = hold ? -Math.Abs(dx) : dx * side;
++                if (recover) score -= Vector2.Distance(at, lane) / 16f;
++                if (wet) score -= 9f;
++                if (incoming && p.honeyWet && b.Y >= c.Y - 16f) score += Math.Min(up, 4) * 2.25f;
++                if (d <= 480f && Clear(at, b)) score += 9f;
++                if (pinned || d < 128f) score += Math.Min(8f, Vector2.Distance(at, b) / 16f);
++                if (Collision.SolidCollision(at - new Vector2(p.width / 2f, p.height / 2f + 48), p.width, 48)) score -= 3f;
++                score -= Math.Abs(up) * (lining ? 1.5f : 0.65f);
++                if (score <= best) continue;
++                score -= LandingCost(at, p.height);
++                if (score > best) { best = score; dest = at; }
++            }
++        }
++        if (!hold && Math.Abs(dest.X - c.X) >= 32f) hiveDir = Math.Sign(dest.X - c.X);
++        else if (!hold && !lining && Math.Abs(dest.X - c.X) < 8f && tick >= turnUntil)
++        {
++            turnDir = -side;
++            turnUntil = tick + 36;
++            hiveDir = turnDir;
++        }
++        g.X = dest.X;
++        g.Tol = 12f;
++        g.WX = pinned || recover ? 4f : 2f;
++        g.PreferY = dest.Y;
++        g.WY = dest.Y < c.Y || p.honeyWet ? 2.5f : 0.45f;
++        g.KeepJump = charge && !pinned && dest.Y >= c.Y;
++    }
++
++    private static bool HiveShot(Player p, NPC boss, out Vector2 aim)
++    {
++        NPC bee = NearestThreat(p, 420f, n => n.type is NPCID.Bee or NPCID.BeeSmall);
++        bool urgent = bee != null && Vector2.Distance(p.Center, bee.Center) < 144f;
++        if (urgent && TryShot(p, bee, out aim)) return true;
++        if (TryShot(p, boss, out aim)) return true;
++        return bee != null && !urgent && TryShot(p, bee, out aim);
++    }
++
++    // Aim at exposed interior points of the moving hitbox. Test the approximate arrow arc,
++    // keeping point-blank shots when the target overlaps the player.
++    private static bool TryShot(Player p, NPC n, out Vector2 aim)
++    {
++        Vector2 from = p.Center;
++        aim = n.Center;
++        if (n.dontTakeDamage) return false;
++        if (Math.Abs(from.X - aim.X) < (n.width + p.width) * 0.5f &&
++            Math.Abs(from.Y - aim.Y) < (n.height + p.height) * 0.5f)
++        {
++            if (Vector2.Distance(from, aim) < 1f) aim.X += 8f;
++            return true;
++        }
++        var (speed, gravity, delay) = Common.Combat.Ballistics.Of(p);
++        if (speed < 1f) return false;
++        float ox = n.width * 0.35f, oy = n.height * 0.35f;
++        ReadOnlySpan<Vector2> points = [Vector2.Zero, new(-ox, 0), new(ox, 0), new(0, -oy), new(0, oy)];
++        foreach (Vector2 offset in points)
++        {
++            Vector2 target = n.Center + offset;
++            Vector2 meet = Gun.Lead(from, target, n.velocity, speed);
++            float t = Vector2.Distance(from, meet) / speed;
++            if (t > 36f || Vector2.Distance(meet, target + n.velocity * t) > 8f) continue;
++            float fall = Math.Max(0f, t - delay);
++            Vector2 cursor = meet - new Vector2(0, 0.5f * gravity * fall * fall);
++            float midFall = Math.Max(0f, t * 0.5f - delay);
++            Vector2 mid = (from + cursor) * 0.5f + new Vector2(0, 0.5f * gravity * midFall * midFall);
++            if (!Clear(from, mid) || !Clear(mid, meet)) continue;
++            aim = cursor;
++            return true;
++        }
++        return false;
++    }
++
+     protected override void Begin(Player p, FightContext ctx)
+     {
++        hive = ctx.Scenario.Name == "campaign_queen_bee" && ctx.Scenario.Arena == "natural";
++        if (hive)
++        {
++            hiveDir = 1;
++            lastDamage = lastLane = -10000;
++            lastHp = p.statLife;
++            sampleX = p.Center.X;
++            sampleTick = ctx.Tick;
++            turnUntil = 0;
++            Planner.FallCost = true;
++            Planner.AllowDown = false;
++        }
+         halfWidth = ctx.Scenario.Arena switch { "enclosed" => 47f, "natural" => 55f, _ => 57f } * 16f;
+     }
+ 
+@@ -94,6 +259,14 @@
+         aim = boss?.Center ?? p.Center + new Vector2(0, -200);
+         shoot = boss != null;
+         bool qb = boss != null && boss.type == NPCID.QueenBee;
++        if (hive)
++        {
++            if (p.statLife < lastHp) lastDamage = ctx.Tick;
++            lastHp = p.statLife;
++            // Continue scoring beyond first contact while pinned. These are planner settings only.
++            Planner.CountHits = ctx.Tick - lastDamage <= 75 || (!Planner.CountHits && Planner.LastHitAt == 1);
++            Planner.Horizon = Planner.CountHits ? 60 : 40;
++        }
+         AddGenericHazards(p, n => qb && n.whoAmI == boss.whoAmI);
+         if (!qb) return goal;
+ 
+@@ -112,6 +285,13 @@
+         else if (left < Planner.Horizon) Planner.AddQueenBee(boss, enrage, 6f, Math.Max(left, 1));
+         else Planner.AddNpc(boss, 8f);
+ 
++        if (hive)
++        {
++            HiveGoal(p, boss, ctx.Tick, ref goal);
++            shoot = HiveShot(p, boss, out aim);
++            return goal;
++        }
++
+         // While she lines up a charge, stand ~25 tiles off so the dash has to cover distance.
+         float dx = p.Center.X - boss.Center.X;
+         if (boss.ai[0] == 0f && boss.ai[1] % 2f == 0f)

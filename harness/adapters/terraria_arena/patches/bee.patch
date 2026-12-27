@@ -1,0 +1,239 @@
+--- a/mod/BossPilot/Campaign/CampaignRunner.cs
++++ b/mod/BossPilot/Campaign/CampaignRunner.cs
+@@ -473,7 +473,9 @@
+             && Collision.HurtTiles(p.position - new Vector2(16f), p.width + 32, p.height + 32, p).type < 0)
+             SaveCheckpoint(segIndex, "rolling");
+         if (cur.Exec is FightTask fight) fight.Poll();
+-        if (!p.dead && Rescue(p)) return;
++        // A bee can appear even on a tick taken by the travel combat layer.
++        if (!p.dead && cur.Exec is BeeTask bee) bee.Poll(p, cur.Ticks);
++        if (!p.dead && !(job.Goal == "queen_bee" && job.Flags.GetValueOrDefault("bee_walk_only")) && Rescue(p)) return;
+         if (p.dead)
+         {
+             // The game respawns the pilot (Player.UpdateDead); a fight ends on its own first.
+@@ -1704,6 +1706,8 @@
+                 return new PlantTask(Item(), s.Count);
+             case "mow":
+                 return new PlantTask(Item(), s.Count, mow: true);
++            case "bee_site":
++                return new BeeTask(s.Target, s.Count, attempt);
+             case "orbs":
+                 return new OrbTask(s.Count > 0 ? s.Count : 3);
+             case "sow":
+--- a/mod/BossPilot/Campaign/Gather.cs
++++ b/mod/BossPilot/Campaign/Gather.cs
+@@ -602,3 +602,155 @@
+ 
+     public override object Detail => new { water = new[] { water.X, water.Y } };
+ }
++
++/// <summary>Walk into a natural hive. Only the larva mode may hand off to a fight.</summary>
++internal sealed class BeeTask(string target, int count, int attempt) : Step
++{
++    private readonly List<Point> sites = [];
++    private readonly BuffTask buffs = new();
++    private Point cell = new(-1, -1);
++    private int tile, drop, waiting, skipped, work, presses, goneAt, queenAt, pickAt;
++    private bool busy, inJungle, preexisting;
++
++    private bool Intact()
++    {
++        if (cell.X < 0) return false;
++        Tile t = Main.tile[cell.X, cell.Y];
++        return target == "honey" ? t.LiquidType == LiquidID.Honey && t.LiquidAmount > 0
++            : t.HasTile && t.TileType == tile;
++    }
++
++    public override void Start(Player p)
++    {
++        preexisting = NPC.downedQueenBee || NPC.AnyNPCs(NPCID.QueenBee);
++        if (preexisting) { Result = "fail: queen already active or downed"; return; }
++        int top = (int)Main.worldSurface + 1;
++        if (target == "honey")
++        {
++            for (int x = 45; x < Main.maxTilesX - 45; x++)
++            for (int y = top; y < Main.UnderworldLayer; y++)
++            {
++                Tile t = Main.tile[x, y];
++                if (t.LiquidAmount >= 100 && t.LiquidType == LiquidID.Honey && Main.tile[x, y - 1].LiquidAmount == 0)
++                    sites.Add(new Point(x, y));
++            }
++        }
++        else
++        {
++            tile = target switch
++            {
++                "larva" when TileID.Search.TryGetId("Larva", out int larva) => larva,
++                "block" => TileID.HoneyBlock, "hive" => TileID.Hive, _ => -1,
++            };
++            if (tile < 0) { Result = "fail: unknown bee target"; return; }
++            if (target != "larva")
++            {
++                if (!ItemID.Search.TryGetId(target == "block" ? "HoneyBlock" : "Hive", out drop))
++                { Result = "fail: unknown bee material"; return; }
++                if (Bag.Count(p, drop) >= count) { Result = "success"; return; }
++            }
++            foreach (var vein in Resources.ScanVeins([tile], new Rectangle(45, top, Main.maxTilesX - 90, Main.UnderworldLayer - top)))
++                if (target == "larva") sites.Add(vein.Centroid);
++                else sites.AddRange(vein.Tiles);
++        }
++        if (target == "larva") buffs.Start(p);
++        Nav.HiveAccess = (x, y) => Math.Abs(x - cell.X) <= 48 && Math.Abs(y - cell.Y) <= 36;
++        Next(p);
++    }
++
++    private void Next(Player p)
++    {
++        if (sites.Count == 0) { Result = "fail: no remaining underground " + target; return; }
++        Point at = Navigator.NodeOf(p);
++        // Prefer room for the natural-arena plan's +/-14 tile patrol and clear shots.
++        float Cost(Point c)
++        {
++            float cost = Resources.TravelEstimate(at, c);
++            if (target != "larva") return cost;
++            for (int x = c.X - 14; x <= c.X + 14; x++)
++            for (int y = c.Y - 8; y <= c.Y; y++)
++                if (Navigator.SolidTile(x, y) || Main.tile[x, y].LiquidAmount > 64) cost += 10;
++            return cost;
++        }
++        // A death or timeout should not force the same first approach again.
++        cell = target == "larva" && cell.X < 0 && attempt > 0
++            ? sites.OrderBy(Cost).ElementAt(attempt % sites.Count) : sites.MinBy(Cost);
++        sites.Remove(cell);
++        waiting = work = presses = pickAt = goneAt = 0;
++        Nav.SetGoal(target switch
++        {
++            "honey" => new StationGoal([cell]),
++            "larva" => new BoxGoal(cell.X - 3, cell.Y - 1, cell.X + 1, cell.Y + 2),
++            _ => new ReachGoal([cell], Navigator.PickBoost(p)),
++        });
++        Nav.Log?.Invoke($"bee {target} at {cell} from {at}");
++    }
++
++    // AfterTick also runs on frames preempted by an enemy. Never credit a swing alone.
++    public void Poll(Player p, int tick)
++    {
++        if (Result != null || target != "larva") return;
++        if (presses > 0 && pickAt == 0) pickAt = tick;
++        if (goneAt == 0 && !Intact()) goneAt = tick;
++        if (NPC.AnyNPCs(NPCID.QueenBee))
++        {
++            queenAt = tick;
++            inJungle = p.ZoneJungle && p.position.Y / 16f > Main.worldSurface;
++            Result = goneAt > 0 && tick - goneAt <= 120 ? "success" : "fail: queen without recent target break";
++        }
++        else if (goneAt > 0 && tick - goneAt > 120) Result = "fail: larva gone but no queen";
++    }
++
++    public override void Control(Player p)
++    {
++        if (Result != null) return;
++        Tick++;
++        busy = false;
++        if (drop > 0 && Bag.Count(p, drop) >= count) { Result = "success"; return; }
++        if (!Intact())
++        {
++            if (target == "larva") { Brake(p); return; }
++            if (drop > 0 && (++waiting < 12 || waiting < 300 && Collect(p, [drop], cell.ToWorldCoordinates(), 12f))) return;
++            Next(p);
++            return;
++        }
++        Point at = Navigator.NodeOf(p);
++        if (Navigator.Grounded(p) && Nav.Goal.Contains(at.X, at.Y) &&
++            (target == "honey" || Navigator.InReach(p, cell, Navigator.PickBoost(p))))
++        {
++            Brake(p);
++            if (target is "honey" or "larva")
++            {
++                inJungle = p.ZoneJungle && p.position.Y / 16f > Main.worldSurface;
++                if (!inJungle)
++                {
++                    if (++waiting > 60) Next(p);
++                    return;
++                }
++                if (target == "honey") { Result = "success"; return; }
++            }
++            busy = true;
++            if (target == "larva" && buffs.Result == null) { buffs.Control(p); return; }
++            if (p.inventory[Kit.PickSlot].pick <= 0) { Result = "fail: missing pick"; return; }
++            if (++work <= 360)
++            {
++                UseAt(p, Kit.PickSlot, cell);
++                if (p.controlUseItem) presses++;
++                return;
++            }
++        }
++        else
++        {
++            Nav.Control(p);
++            if (Nav.Failure == null && (!Nav.Arrived || ++waiting < 90)) return;
++        }
++        if (++skipped >= 12) Result = "fail: cannot reach " + target;
++        else Next(p);
++    }
++
++    public override bool UsesItem => busy;
++    public override object Detail => new { target, cell = new[] { cell.X, cell.Y }, tile, skipped, presses,
++        tile_name = tile > 0 ? TileID.Search.GetName(tile) : null,
++        preexisting, pick_tick = pickAt, gone_tick = goneAt, queen_tick = queenAt, jungle = inJungle,
++        buffs = target == "larva" ? buffs.Detail : null };
++}
+--- a/mod/BossPilot/Explore/NavGrid.cs
++++ b/mod/BossPilot/Explore/NavGrid.cs
+@@ -16,6 +16,7 @@
+ 
+     public readonly int Pick, UseTime;
+     private readonly Player player;
++    public Func<int, int, bool> HiveAccess { get; init; }
+     private readonly Dictionary<int, int> cache = [];
+ 
+     public Miner(Player p, Item pickaxe)
+@@ -35,7 +36,8 @@
+         int type = t.TileType;
+         // Hive blocks release bees when broken: route round them like rock the pick cannot cut.
+         if (Pick <= 0 || Main.tileAxe[type] || Main.tileHammer[type] || type is TileID.Boulder or TileID.Explosives
+-            or TileID.Containers or TileID.Containers2 or TileID.DemonAltar or TileID.Hive) return -1;
++            or TileID.Containers or TileID.Containers2 or TileID.DemonAltar) return -1;
++        if (type == TileID.Hive && HiveAccess?.Invoke(x, y) != true) return -1;
+         if (!WorldGen.CanKillTile(x, y)) return -1;
+         // Hellstone mined below the underworld line leaves lava in its place (WorldGen.KillTile).
+         if (type == TileID.Hellstone && y > Main.UnderworldLayer) return -1;
+--- a/mod/BossPilot/Explore/Navigator.cs
++++ b/mod/BossPilot/Explore/Navigator.cs
+@@ -18,6 +18,9 @@
+ /// </summary>
+ internal sealed class Navigator
+ {
++    // Only the navigator entering a particular hive opts into mining its shell.
++    public Func<int, int, bool> HiveAccess;
++    private Miner HeldPick(Player p) => new(p, p.inventory[Kit.PickSlot]) { HiveAccess = this.HiveAccess };
+     public IGoal Goal { get; private set; }
+     public bool Arrived { get; private set; }
+     public string Failure { get; private set; }
+@@ -826,7 +829,7 @@
+             else Walk(p, node, node.X + dir, dir, 2f);
+             return;
+         }
+-        var miner = new Miner(p, p.inventory[Kit.PickSlot]);
++        var miner = HeldPick(p);
+         // Lava beside a cell to dig (a pocket the shaft meets over the underworld: f3 batch, 6 hellevators given up
+         // "cannot dig" next to one): blocks into the lava cells first, as a runner plugs it, for up to 3 s.
+         if (cells.All(c => miner.Ticks(c.X, c.Y) >= 0 && !NavGrid.Blacklist.Contains(NavGrid.Key(c.X, c.Y))) && Kit.Blocks(p) > 0 && lavaPlugTicks < 180)
+@@ -907,7 +910,7 @@
+         if (planner == null)
+         {
+             JumpTemplates.Use(MoveStats.From(p));
+-            var miner = new Miner(p, p.inventory[Kit.PickSlot]);
++            var miner = HeldPick(p);
+             (int x0, int y0, int w, int h) = Window(node, Goal.Nearest(node), 1f + 0.6f * planFailStreak);
+             var grid = new NavGrid(x0, y0, w, h, miner, Threats);
+             // The 20 px body can stand on the last pixels of a ledge, where the rounded node has no floor:
+@@ -1432,7 +1435,7 @@
+                 }
+                 if (workLimit == 0)
+                 {
+-                    int ticks = new Miner(p, p.inventory[Kit.PickSlot]).Ticks(c.X, c.Y);
++                    int ticks = HeldPick(p).Ticks(c.X, c.Y);
+                     workLimit = ticks < 0 ? 1 : ticks * 2 + 90;
+                     (mineType, mineExpect) = (Main.tile[c.X, c.Y].TileType, ticks);
+                 }

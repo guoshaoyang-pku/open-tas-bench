@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开局到首杀 · OpenTASBench</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1116;--panel:#141c24;--line:#2b3946;--text:#edf3f8;--muted:#a8b7c8;--mint:#6ce2c2;--amber:#ffbe71;--steel:#5579af;--red:#ff9389}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}main{width:min(1136px,92vw);margin:auto;padding:24px 0 62px}
+a{color:var(--mint);text-underline-offset:4px;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,.line,.links,footer,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px 21px}header,.line{justify-content:space-between}
+header{padding-bottom:19px;border-bottom:1px solid var(--line)}header span,.tag{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}header b{color:var(--text)}nav,.links{font-size:14px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,4.1vw,47px);line-height:1.25;letter-spacing:-.04em;margin:32px 0 10px}h2{margin:36px 0 10px;font-size:23px;line-height:1.45}h3{font-size:18px}p,small,footer{color:var(--muted)}p{max-width:86ch}.box{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px 23px;margin-top:17px}
+.mint{color:var(--mint)}.neg{color:var(--red)}.amber{color:var(--amber)}small{font-size:13px}
+.legend{font-size:13px;color:var(--muted);gap:14px}.legend i{width:10px;height:10px;display:inline-block;background:var(--steel);border-radius:2px;margin-right:6px}.legend .combat{background:var(--amber)}.legend .hp{background:var(--mint)}
+button,select{font:inherit;color:inherit;background:#101720;border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer;max-width:100%}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+button:hover,button[aria-pressed=true]{border-color:var(--mint);background:#16322e}button[aria-pressed=true]{color:var(--mint)}
+#fresh{scroll-margin-top:14px}#fresh h2{margin:0}#fresh small,#overview small{display:block}
+#fresh label,.filters,#pair{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#fresh label{color:var(--muted);font-size:14px;max-width:100%}#fresh select{color:var(--text);min-width:0}
+.filters{gap:8px 18px}#seedNote{font-size:13px;margin:6px 0 14px}
+#pair{border-top:1px solid var(--line);padding-top:14px}#pair strong{overflow-wrap:anywhere}#pair a{margin-left:auto;font-size:14px}
+#stats,.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#stats{padding:13px 0 16px}#stats div{border-left:2px solid var(--line);padding-left:13px}
+#stats b{display:block;font-size:clamp(18px,2vw,25px);font-weight:600;letter-spacing:-.025em}
+#bars{display:grid;gap:4px;margin:12px 0}.bar{display:grid;align-items:center;gap:18px;grid-template-columns:minmax(240px,1.45fr) 3fr;border-color:transparent;background:#101720;text-align:left;padding:10px 14px}
+.route{overflow-wrap:anywhere}.route b{font-weight:550}.route small{font-size:12px;text-wrap:pretty}.route em,#targets em{display:inline-block;font-style:normal;max-width:100%}.metric span{display:block;font-size:16px}
+.metric i{display:block;height:5px;background:#293846;border-radius:2px;overflow:hidden;margin-top:4px}
+.metric i::after{display:block;content:"";background:#88abe0;width:var(--share);height:100%}
+.metric.seconds i::after{background:var(--amber)}.metric.after i::after{background:var(--mint)}
+.metric.sorted small{color:var(--mint)}.metric.sorted span{font-weight:650}
+.entry{display:grid;grid-template-columns:1fr 1fr;gap:16px}.entry .box{min-width:0}.entry .tag{margin:0 0 8px}.entry strong{font-size:19px}
+.scroll{overflow:auto;margin:12px 0;border-radius:9px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;text-align:right}td,th{padding:11px 14px;border-bottom:1px solid var(--line)}th{color:var(--muted);background:var(--panel);font-size:13px;font-weight:500}tr:last-child td{border-bottom:none}tr.selected{background:#122921}td:first-child,th:first-child{text-align:left}
+td button{padding:4px 9px;font-size:13px}#evidence{scroll-margin:18px}#selected{font-size:15px}#lineplot{display:block;width:100%;height:202px;cursor:crosshair;touch-action:pan-y;margin-top:10px}
+#time{width:100%;margin:8px 0;accent-color:var(--mint);cursor:ew-resize}#probe b{color:var(--mint)}#evidence .links{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}#description{margin-top:8px}
+details{margin:15px 0}summary{cursor:pointer;color:var(--mint)}.text{overflow-wrap:anywhere}footer{font-size:13px;margin-top:35px;padding-top:16px;border-top:1px solid var(--line)}
+#targets{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));margin:15px 0 7px}
+#targets button{display:grid;align-content:start;gap:3px;padding:13px 14px;text-align:left;border-radius:10px;background:var(--panel);min-width:0;overflow-wrap:anywhere}
+#targets button[aria-pressed=true],#targets button:hover{border-color:var(--mint);background:#16322e}
+#targets b{font-size:23px;letter-spacing:-.02em;color:var(--mint)}
+#targets small{line-height:1.55;text-wrap:balance}#targets span{font-weight:600}#targets span::after{content:'↓';float:right;color:var(--muted)}
+#bossLegend[hidden],#pair [hidden]{display:none}
+#compareTitle:focus{outline:none}
+@media(min-width:1100px){#targets:has(>button:nth-child(6)){grid-template-columns:repeat(4,1fr)}}
+@media(max-width:860px){.bar{grid-template-columns:1fr;gap:8px}.route{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px}.box{padding:15px 13px}}
+@media(max-width:740px){
+ main{padding-top:16px}#intro,#description,#sample,#detail{text-wrap:pretty}nav,.links{gap:8px 16px}.entry{grid-template-columns:1fr;gap:0}.legend{gap:8px}#lineplot{height:168px}h2{font-size:20px}
+ #targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#targets button{padding:9px 10px}#targets b{font-size:19px}#targets small{font-size:12px}
+ #targets button:last-child:nth-child(odd){grid-column:1/-1;grid-template-columns:auto auto;align-items:center;justify-content:space-between}
+ #targets button:last-child:nth-child(odd) span::after{display:none}#targets button:last-child:nth-child(odd) :is(b,small:last-child){text-align:right}
+ #fresh select,#pick{font-size:16px;min-height:44px;padding:5px 7px}.filters{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);width:100%;gap:7px}.filters select{width:100%}
+ #fresh label{gap:3px;min-width:0}#fresh select{max-width:100%}#pair label{width:100%}#against{flex:1}#pair a{margin:0;padding:4px 0}#stats,.metrics{gap:7px}#stats div{padding-left:6px}#stats b{font-size:clamp(14px,3.9vw,19px)}
+ .bar{padding:9px 7px;font-size:14px}.metric span{font-size:clamp(12px,3.4vw,16px)}.metric small,#stats small{font-size:12px}
+ td button,#time{min-height:40px}
+}
+#note{font-size:13px;margin-top:12px} #description,#detail,#sample,#probe{overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<header><span><b>OpenTASBench</b>　 /　 TERRARIA　 ·　 CAMPAIGN</span><nav><!-- LINKS --><a href="routes/index.json">完整数据 ↗</a></nav></header>
+<h1>从新角色到首杀</h1>
+<p id="intro">新角色在自然世界中采集、制作装备、搭建场地。每条路线从开局计时，包含等夜、阵亡和重试。以下为无窗口服务器的实测记录。独立试炼的装备与录像另列。</p>
+<section id="overview">
+<h2>各 Boss 的首次击杀</h2>
+<small>选择 Boss 对照路线。卡片展示全部种子中<span id="mode"></span>最短的一场。</small>
+<div id="targets" role="group" aria-label="首杀目标"></div>
+</section>
+<section class="box" id="fresh" aria-labelledby="compareTitle">
+<div class="line">
+<h2 id="compareTitle" tabindex="-1"></h2>
+<div class="filters">
+<label>世界种子<select id="seed"></select></label>
+<label>用时从短到长<select id="sort"><option value="after">开局到击杀</option><option value="start">采集准备</option><option value="seconds">本场战斗</option></select></label>
+</div>
+</div>
+<p id="seedNote"></p>
+<div id="pair"><strong id="subject"></strong><label id="compareWith">比<select id="against" aria-label="选择对照路线"></select></label><a id="inspect" href="#evidence">查看本场证据 ↓</a></div>
+<div id="stats" aria-live="polite"></div>
+<small>采集准备从开局算到本场开战，含等夜、此前的战斗和重试。各列分别以最长用时为满格。分项和总计独立四舍五入，可能相差 0.1 秒。</small>
+<div id="bars" role="group" aria-label="选择首杀路线"></div>
+<div class="line"><small>点选一行，切换上方对照和下方证据。死亡按整条路线统计，受击只算本场。</small><a href="#overview">切换 Boss ↑</a></div>
+</section>
+<h2>逐场核对</h2>
+<section id="evidence" class="box">
+<div class="line"><label for="pick"><strong>选择一场战斗</strong></label><select id="pick"></select></div>
+<p id="description"></p>
+<div id="chart">
+<div class="line" style="margin-top:14px"><div class="legend"><span><i class="hp"></i>玩家生命比例</span><span id="bossLegend"><i class="combat"></i><span id="bossName"></span></span></div><strong id="probe"></strong></div>
+<svg viewBox="0 0 1000 200" preserveAspectRatio="none" id="lineplot" role="img" aria-label="战斗生命值采样"></svg>
+<input id="time" type="range" aria-label="选择实际采样点" min="0" max="1" value="0" step="1">
+<p id="sample" style="font-size:13px"></p>
+<p id="note"></p>
+</div>
+<p id="detail" style="margin-top:8px"></p><div class="links" id="files"></div>
+<details><summary>核对战前制作及消耗</summary><div id="craft"></div></details>
+</section>
+<div id="insight" class="entry"></div>
+<h2>新角色 · 包括失败尝试</h2>
+<p>首杀需要连续开局、审计通过，战斗胜利与世界进度一致。使用召唤物须有消耗记录。蜂王也可在地下丛林的幼虫被破坏后生成。骷髅王须有夜间老人诅咒记录及头部生命采样。死亡数按整条路线统计，战斗中受击单独列出。</p>
+<div class="scroll" id="started"></div>
+<h2>从存档继续 · 配装对照</h2>
+<p>这些分支保留读档前的物品、进度与时钟。可比较战斗过程，不合并为连续成绩。相同存档也可能有不同的出生位置、敌人和掉落。</p>
+<div class="scroll" id="resumed"></div>
+<h2>如何读这批数据</h2>
+<p id="limits"></p>
+<p style="margin-top:8px">每 10 个模拟帧采样一次，首尾采样可能离召唤或击杀相差数帧。耗时取自内核结算。最后一击的来源和伤害分类可能缺失。多部位生命值分开计算，曲线只展示标明的部位。</p>
+<details><summary>查看所有运行的结果、异常计数与原文件</summary><div id="all"></div></details>
+<footer>OpenTASBench　 /　 专用服务器记录　·　未提交公开榜单　·　无外部网络请求</footer>
+</main>
+<script>
+'use strict';
+const runs=/*RUNS*/[];
+const $=id=>document.getElementById(id);
+const safe=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bosses={king_slime:'史莱姆王',queen_bee:'蜂王',deerclops:'独眼巨鹿',eye_of_cthulhu:'克苏鲁之眼',brain_of_cthulhu:'克苏鲁之脑',eater_of_worlds:'世界吞噬怪',skeletron:'骷髅王',wall_of_flesh:'血肉墙'};
+const items={Abeemination:'憎恶之蜂',DeerThing:'鹿华',Hive:'蜂巢',HoneyBlock:'蜂蜜块',Stinger:'毒刺',BottledHoney:'瓶装蜂蜜',FlinxFur:'小雪怪皮毛',Lens:'晶状体',CrimtaneOre:'猩红矿',DemoniteOre:'魔矿',
+ Ruby:'红宝石',SlimeCrown:'史莱姆王冠',PlatinumCrown:'铂金王冠',GoldCrown:'金王冠',Gel:'凝胶',GuideVoodooDoll:'向导巫毒娃娃',UnholyArrow:'邪箭',RecallPotion:'回忆药水',FlamingArrow:'烈焰箭',JestersArrow:'小丑箭',WoodenArrow:'木箭',FallenStar:'坠落之星',SuspiciousLookingEye:'可疑眼球',BloodySpine:'血腥脊椎',WormFood:'蠕虫诱饵',PlatinumBow:'铂金弓',IronBow:'铁弓',WoodenBow:'木弓',StoneBlock:'石块',Torch:'火把',Wood:'木材',WoodPlatform:'木平台'};
+const outcomes={victory:'胜',death:'阵亡',despawn:'离场',timeout:'超时'};
+const sec=x=>Number(x).toFixed(1);
+const stamp=x=>{const d=Math.round(x*10);return Math.floor(d/36000)+':'+String(Math.floor(d/600)%60).padStart(2,'0')+':'+(d%600/10).toFixed(1).padStart(4,'0')};
+const list=o=>Object.entries(o||{}).map(([k,v])=>safe(items[k]||k)+' × '+safe(v)).join('、')||'—';
+const link=(x,p,t)=>'<a href="routes/'+encodeURIComponent(x.key)+'/'+encodeURI(p)+'">'+t+' ↗</a>';
+const table=(cols,rs)=>'<table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rs.join('')+'</tbody></table>';
+const row=(a,i)=>'<tr'+(i!==undefined?' data-row="'+i+'"':'')+'>'+a.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+const entries=runs.flatMap(r=>r.fights.map((f,i)=>({r,f,n:i+1}))).map((e,i)=>({...e,i}));
+const firsts=entries.filter(e=>e.f.outcome==='victory'&&e.r.observed_first_kills.includes(e.f.boss)&&e.f===e.r.fights.find(x=>x.outcome==='victory'&&x.boss===e.f.boss));
+const name=x=>safe(x.r.label)+' · '+safe(bosses[x.f.boss]||x.f.boss)+(x.r.fights.length>1?' #'+x.n:'');
+const bow=f=>f.held.includes(3480)?'铂金弓':f.held.includes(99)?'铁弓':f.held.map(i=>'ID '+i).join(' / ');
+const unique=new Set(runs.flatMap(r=>r.observed_first_kills));
+const bossName=b=>bosses[b]||b;
+const world=r=>r.evil==='crimson'?'猩红':'腐化';
+const routeName=e=>e.r.label+(e.r.fights.length>1?' #'+e.n:'');
+const caption=e=>routeName(e)+' · 种子 '+e.r.seed;
+const anchor=e=>'#'+e.r.key+'-'+e.n;
+const phases=['start','seconds','after'];
+const headings=Object.fromEntries(Array.from($('sort').options,o=>[o.value,o.textContent]));
+const duration=(f,k)=>k==='seconds'?sec(f[k])+' 秒':stamp(f[k]);
+function ranked(boss,seed=''){
+ const mode=$('sort').value;
+ return firsts.filter(e=>e.f.boss===boss&&(!seed||String(e.r.seed)===seed))
+  .sort((a,b)=>a.f[mode]-b.f[mode]||a.f.after-b.f.after||a.i-b.i);
+}
+function showTargets(){
+ const mode=$('sort').value;
+ $('overview').hidden=$('fresh').hidden=!firsts.length;
+ $('mode').textContent=headings[mode];
+ $('targets').innerHTML=[...unique].map(b=>{
+  const best=ranked(b)[0];
+  if(!best)return '';
+  const {f,i}=best,other=mode==='after'?'seconds':'after';
+  const secondary=(other==='seconds'?'战斗 ':'总计 ')+duration(f,other);
+  return '<button data-go="'+i+'" data-boss="'+safe(b)+'" aria-controls="fresh" aria-pressed="'+(subject?.f.boss===b)+'">'+
+   '<span>'+safe(bossName(b))+'</span><b>'+duration(f,mode)+'</b><small>'+secondary+' · <em>受击 '+f.hits+' 次</em></small>'+
+   '<small>'+safe(routeName(best))+' · <em>'+safe(bow(f))+'</em></small></button>';
+ }).join('');
+}
+let subject=null;
+function showDifference(){
+ const other=entries[$('against').value];
+ const mixed=other&&String(other.r.seed)!==String(subject.r.seed);
+ $('seedNote').className=mixed?'amber':'';
+ $('seedNote').textContent=!other?'当前只有一条路线，以下为实测用时。'
+  :mixed?'跨种子对照 · 地形、资源和随机过程可能不同。用时差不能归因于路线或装备。'
+  :'相同种子 '+subject.r.seed+' · 世界类型和随机过程仍可能不同。';
+ $('stats').innerHTML=phases.map(k=>{
+  // Subtract each recorded clock independently at its published precision.
+  const diff=other?Math.round(subject.f[k]*10)-Math.round(other.f[k]*10):0;
+  const text=!other?duration(subject.f,k):diff===0?'用时相同':(diff<0?'少 ':'多 ')+sec(Math.abs(diff)/10)+' 秒';
+  return '<div><small>'+headings[k]+'</small><b class="'+(diff<0?'mint':diff>0?'neg':'')+'">'+text+'</b></div>';
+ }).join('');
+}
+function compare(entry,refresh=false){
+ const boss=entry.f.boss;
+ const changed=subject?.f.boss!==boss;
+ if(changed){
+  const matches=ranked(boss),seeds=[...new Set(matches.map(e=>String(e.r.seed)))];
+  $('seed').replaceChildren(new Option('全部种子',''),...seeds.map(s=>new Option(s,s)));
+ }
+ if($('seed').value&&String(entry.r.seed)!==$('seed').value){$('seed').value='';refresh=true}
+ const rows=ranked(boss,$('seed').value);
+ // The comparison always uses qualified first kills. Evidence may show any attempt.
+ const previous=subject;
+ subject=entry;
+ for(const b of $('targets').children)b.setAttribute('aria-pressed',b.dataset.boss===boss);
+ $('compareTitle').textContent=bossName(boss)+' · '+rows.length+' 条首杀路线';
+ $('subject').textContent=caption(entry);
+ $('inspect').href=anchor(entry);
+ const others=rows.filter(e=>e!==entry);
+ const reference=entries[$('against').value];
+ $('compareWith').hidden=!others.length;
+ $('against').replaceChildren(...others.map(e=>new Option(caption(e),e.i)));
+ if(others.includes(reference))$('against').value=reference.i;
+ else if(others.includes(previous))$('against').value=previous.i;
+ showDifference();
+ if(!changed&&!refresh){
+  for(const b of $('bars').children)b.setAttribute('aria-pressed',Number(b.dataset.go)===entry.i);
+  return;
+ }
+ const max=phases.map(k=>Math.max(1,...rows.map(e=>e.f[k])));
+ $('bars').innerHTML=rows.map(({r,f,i},rank)=>{
+  const metrics=phases.map((k,j)=>{
+   const sorted=k===$('sort').value;
+   return '<span class="metric '+k+(sorted?' sorted':'')+'"><small>'+headings[k]+(sorted?' ↑':'')+
+    '</small><span>'+duration(f,k)+'</span><i style="--share:'+100*f[k]/max[j]+'%"></i></span>';
+  }).join('');
+  const info='种子 '+safe(r.seed)+' · '+world(r)+' · '+safe(bow(f))+
+   ' · <em>死亡 '+r.deaths+' 次</em> · <em>受击 '+f.hits+' 次</em>';
+  return '<button class="bar" data-go="'+i+'" aria-pressed="'+(i===entry.i)+'"><span class="route"><b>'+
+   (rank+1)+'　'+safe(routeName(rows[rank]))+'</b><small>'+info+'</small></span><span class="metrics">'+metrics+'</span></button>';
+ }).join('');
+}
+const lookup=k=>entries.find(x=>x.r.key===k);
+const card=(tag,t,s)=>'<div class="box"><div class="tag">'+tag+'</div><strong>'+t+'</strong><p>'+s+'</p></div>';
+if(['directFresh','directRepeat1','directRepeat2'].every(k=>lookup(k)?.f.outcome==='victory')){
+ const g=['directFresh','directRepeat1','directRepeat2'].map(k=>lookup(k));
+ const vals=g.map(x=>x.f.seconds);
+ $('insight').innerHTML+=card('同一路线 · 三次开局','100 生命，铁弓和烈焰箭','三次战斗各用 '+vals.map(sec).join('、')+' 秒。整条路线共死亡 '+g.reduce((a,x)=>a+x.r.deaths,0)+' 次。计时差异包含采集与等待夜晚。')
+}
+if(lookup('brainJester')&&lookup('brainFire')){
+ const a=lookup('brainJester').f,b=lookup('brainFire').f;
+ $('insight').innerHTML+=card('同一存档 · 克脑','小丑箭 '+sec(a.seconds)+' 秒，烈焰箭 '+sec(b.seconds)+' 秒','前者消耗 '+a.used.JestersArrow+' 支，受击 '+a.hits+' 次。后者消耗 '+b.used.FlamingArrow+' 支，受击 '+b.hits+' 次。各试一次，详见下方分支。')
+}
+function populate(target,resume){
+ const rs=entries.filter(x=>(x.r.resume!==null)===resume).map(({r,f,n,i})=>row(['<button data-go="'+i+'">'+safe(r.label)+(r.fights.length>1?' #'+n:'')+' ↗</button>',safe(bosses[f.boss]||f.boss),resume?'第 '+r.resume+' 段':r.deaths,f.life.join(' / '),safe(bow(f)),list(f.used),sec(f.seconds),f.hits,'<span class="'+(f.outcome==='victory'?'mint':'neg')+'">'+safe(outcomes[f.outcome]||f.outcome)+'</span>'],i));
+ $(target).innerHTML=rs.length?table(['路线','目标',resume?'读档':'死亡','战初生命','持有武器','箭矢消耗','战斗（秒）','受击','结果'],rs):'<p>本批没有对应战斗。</p>';
+}
+populate('started',false);populate('resumed',true);
+const warning=r=>r.exceptions===null?'未记录':Object.values(r.exceptions).reduce((s,v)=>s+v,0);
+$('all').innerHTML='<div class="scroll">'+table(['路线','记录结果','累计时钟','死亡','审计计数','发装','异常','证据'],runs.map(r=>row([safe(r.label),safe(r.result),stamp(r.game_seconds),r.deaths,r.audit_total,r.editor_grants,warning(r),link(r,'receipt.json','回执')+'　'+link(r,'out/campaign.json','流程')+'　'+link(r,'out/segments.jsonl','分段')])))+'</div><p>遇到的异常包括保存地图和读取堆栈符号时的异常。详见各场回执与异常计数文件。审计中零次调用仅适用于已监测的函数。</p>';
+$('limits').textContent='本批 '+runs.length+' 条路线。世界种子 '+[...new Set(runs.map(r=>r.seed))].join('、')+'。有连续开局首杀证据的目标为 '+([...unique].map(b=>bosses[b]||b).join('、')||'无')+'。各次开局独立，随机过程有差异。数据可核对战斗结果，尚未证明输入可逐帧确定性复现。';
+$('pick').innerHTML=entries.map(x=>'<option value="'+x.i+'">'+name(x)+'</option>').join('');
+const plot=$('lineplot'),scrub=$('time');
+let current=null;
+function probe(){
+ const f=current.f, v=Number(scrub.value),q=f.samples[v];
+ if(!q)return;
+ const x=1000*v/Math.max(1,f.samples.length-1);
+ $('cursor').setAttribute('x1',x);$('cursor').setAttribute('x2',x);
+ $('probe').innerHTML='<b>'+q[1]+' / '+f.life[1]+'</b>'+(f.boss_max?'　<span class="amber">'+(q[2]??'—')+' / '+f.boss_max+'</span>':'');
+ $('sample').textContent='首个采样后 '+(q[0]/60).toFixed(2)+' 秒　·　内核 tick '+(f.start_tick+q[0])+'　·　采样 '+(v+1)+' / '+f.samples.length;
+}
+function summonEvidence(r,f){
+ const t=f.trigger;
+ if(t?.method==='larva')return '地下丛林幼虫被破坏后生成 · '+(t.pick_input===true?'有挥镐输入证据':'未记录到挥镐输入证据');
+ if(t?.method==='Abeemination'||t?.method==='DeerThing'){
+  const step=r.crafting.filter(s=>s.at<=f.start&&s.gained?.[t.method]>0).at(-1);
+  const count=t.consumed??f.summons?.[t.method];
+  return '召唤物　'+safe(items[t.method])+'（'+t.method+'）'+(count==null?'':' × '+safe(count))+
+   '　 /　制作段消耗　'+(step?list(step.used):'未记录');
+ }
+ return f.curse?'夜间接近地牢老人，服务器触发诅咒（'+f.curse.attempts+' 次交互）':'召唤物　'+list(f.summons);
+}
+function select(i,refresh=false){
+ if(!entries[i])return;
+ if(current&&current.i!==i&&location.hash===anchor(current))history.replaceState(null,'',anchor(entries[i]));
+ current=entries[i];
+ const {r,f}=current;
+ $('pick').value=i;
+ const candidate=firsts.includes(current)?current:ranked(f.boss)[0]||subject||defaultFirst;
+ if(candidate)compare(candidate,refresh);
+ for(const b of document.querySelectorAll('td [data-go]'))b.setAttribute('aria-pressed',Number(b.dataset.go)===i);
+ for(const tr of document.querySelectorAll('[data-row]'))tr.classList.toggle('selected',Number(tr.dataset.row)===i);
+ $('description').textContent=(r.resume!==null?'读档分支 · 第 '+r.resume+' 段':r.clean?'新角色 · 计数审计通过':'需核查的独立运行')+'　/　种子 '+r.seed+' · '+world(r)+'　/　'+bow(f)+'　/　'+(outcomes[f.outcome]||f.outcome)+' · '+sec(f.seconds)+' 秒　/　受击 '+f.hits+' 次';
+ $('chart').hidden=!f.samples.length;
+ if(f.samples.length){
+  const part=({skeletron:'骷髅王头部',brain_of_cthulhu:'克脑本体',wall_of_flesh:'血肉墙口部'})[f.boss]||bosses[f.boss]||f.boss;
+  $('bossLegend').hidden=!f.boss_max;
+  $('bossName').textContent=part+'生命比例';
+  plot.setAttribute('aria-label','玩家'+(f.boss_max?'和'+part:'')+'的生命值随战斗时间变化');
+  $('note').textContent=({skeletron:'仅统计头部。双手的生命值单独计算。',brain_of_cthulhu:'本体在第一阶段受到护盾保护，曲线不含飞眼怪。',eater_of_worlds:'身体会断成多段，单个体节的生命值无法表示整场进度。这里只展示玩家。'})[f.boss]||'';
+  const path=(col,total,color)=>{let d='',pen=false;f.samples.forEach((p,j)=>{if(p[col]===null){pen=false;return}d+=(pen?'L':'M')+(1000*j/Math.max(1,f.samples.length-1)).toFixed(2)+','+(193-186*Math.max(0,Math.min(1,p[col]/total))).toFixed(2);pen=true});return '<path d="'+d+'" stroke="'+color+'" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"/>'};
+  plot.innerHTML=[7,53.5,100,146.5,193].map(y=>'<path d="M0,'+y+' h1000" stroke="#314255"/>').join('')+(f.boss_max?path(2,f.boss_max,'#ffbe71'):'')+path(1,f.life[1],'#6ce2c2')+'<line id="cursor" y1="0" y2="200" stroke="#e0fcff" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+  scrub.max=f.samples.length-1;scrub.value=Math.floor(f.samples.length/2);probe()
+ }
+ const trigger=summonEvidence(r,f);
+ $('detail').innerHTML=trigger+'　 /　箭矢消耗　'+list(f.used)+(f.outcome==='victory'?'　 /　最后一击　'+safe(items[f.killed_by]||({FireArrow:'烈焰箭',WoodenArrowFriendly:'木箭',FallingStar:'坠星'})[f.killed_by]||f.killed_by||'来源未记全'):'');
+ let files=link(r,'out/'+f.trace,'战斗采样')+link(r,'out/segments.jsonl','完整分段')+link(r,'out/campaign.json','角色与世界状态')+link(r,'job.json','路线定义')+link(r,'receipt.json','文件校验');
+ if(r.pilot)files+=link(r,'pilot.json','导航版本与补丁');
+ if(r.exceptions!==null)files+=link(r,'out/exception_counts.json','异常记录');
+ if(r.resume!==null)files+=link(r,'resume_state.json','读档状态');
+ $('files').innerHTML=files;
+ const cs=r.crafting.filter(s=>s.at<=f.start).map(s=>row([stamp(s.at),safe(s.segment),list(s.gained),list(s.used)]));
+ $('craft').innerHTML=(r.resume===null?'':'<p>这里只列读档以后、召唤以前的制作段。</p>')+'<div class="scroll">'+table(['时间','步骤','物品增加','物品消耗'],cs)+'</div>';
+}
+$('pick').onchange=e=>select(Number(e.target.value));
+scrub.oninput=probe;
+for(const type of ['pointerdown','pointermove'])plot.addEventListener(type,e=>{if(e.buttons===0&&e.pointerType!=='mouse')return;const rect=plot.getBoundingClientRect();scrub.value=Math.round((e.clientX-rect.left)/rect.width*scrub.max);probe()});
+$('sort').onchange=()=>{showTargets();compare(subject,true)};
+$('seed').onchange=()=>{
+ const rows=ranked(subject.f.boss,$('seed').value);
+ select((rows.includes(subject)?subject:rows[0]).i,true);
+};
+$('against').onchange=showDifference;
+const defaultFirst=ranked('eye_of_cthulhu')[0]||firsts[0];
+showTargets();
+function inspect(){
+ const found=entries.find(e=>anchor(e)===location.hash);
+ if(!found)return false;
+ select(found.i);
+ $('pick').focus({preventScroll:true});
+ $('evidence').scrollIntoView({block:'start'});
+ return true;
+}
+window.addEventListener('hashchange',inspect);
+$('inspect').onclick=e=>{
+ if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&e.currentTarget.hash===location.hash){e.preventDefault();inspect()}
+};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-go]');if(!b)return;
+ if(b.dataset.boss)$('seed').value='';
+ select(Number(b.dataset.go),!!b.dataset.boss);
+ if(b.dataset.boss){
+  $('compareTitle').focus({preventScroll:true});
+  if($('stats').getBoundingClientRect().bottom>innerHeight)$('fresh').scrollIntoView({block:'start'});
+ }else if(b.closest('#bars')){
+  if($('pair').getBoundingClientRect().top<0){
+   $('compareTitle').focus({preventScroll:true});
+   $('fresh').scrollIntoView({block:'start'});
+  }
+ }else{
+  $('pick').focus({preventScroll:true});
+  $('evidence').scrollIntoView({block:'start'});
+ }
+});
+if(!entries.length)$('evidence').hidden=true;
+else if(!inspect())select(defaultFirst?.i??0);
+</script></body></html>

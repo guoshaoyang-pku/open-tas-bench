@@ -1,0 +1,87 @@
+--- a/mod/BossPilot/Campaign/HellBridge.cs
++++ b/mod/BossPilot/Campaign/HellBridge.cs
+@@ -345,6 +345,7 @@
+                     Result = "fail: no runway row with lava at its far end";
+                     return;
+                 }
++                if (!dirt && !inHell && !Stocked(p)) return;
+                 nextX = Origin + Dir;
+                 GoToRow();
+                 break;
+@@ -1532,6 +1533,52 @@
+ 
+     private static bool IsRope(int x, int y) => Main.tile[x, y].HasTile && Main.tileRope[Main.tile[x, y].TileType];
+ 
++    private static int Platforms(Player p) => p.inventory.Take(58).Where(IsPlatformItem).Sum(it => it.stack);
++    private Step supply;
++    private int loggedCrafts;
++
++    // Both passes, plus shaft landings and repairs. Recheck the bag after each real craft/dig.
++    private bool Stocked(Player p)
++    {
++        if (supply != null)
++        {
++            if (supply.Result == null) supply.Control(p);
++            while (loggedCrafts < supply.Crafted.Count) Crafted.Add(supply.Crafted[loggedCrafts++]);
++            if (supply.Result == null) return false;
++            if (supply.Result != "success") { Result = supply.Result; return false; }
++            supply = null;
++        }
++        int cells = Plan.X1 - Plan.X0 + 1 - WofRow.LaidCells(Plan);
++        if (cells == 0 || p.Center.Y / 16f >= Main.UnderworldLayer) return true;
++        int held = Platforms(p), need = cells + 192 - held;
++        int target = need - Bag.Count(p, ItemID.StoneBlock);
++        if (need <= 0 || held >= 128 && Bag.Count(p, ItemID.DirtBlock) >= target) return true;
++
++        // ChopTask also picks up biome woods. Only hand-crafted platforms from actual spare wood.
++        foreach (Recipe r in Main.recipe.Take(Recipe.numRecipes))
++        {
++            if (r.Disabled || !IsPlatformItem(r.createItem) || r.createItem.stack != 2 || r.requiredTile.Any(t => t >= 0)
++                || r.requiredItem.Count != 1 || r.requiredItem[0].stack != 1) continue;
++            int wood = r.requiredItem[0].type, platform = r.createItem.type;
++            if (!RecipeGroup.recipeGroups[RecipeGroupID.Wood].ContainsItem(wood)) continue;
++            int spare = Bag.Count(p, wood) - (wood == ItemID.Wood ? 80 : 0);
++            if (spare <= 0) continue;
++            supply = new CraftTask([platform], Bag.Count(p, platform) + Math.Min(need, 2 * spare), false);
++            break;
++        }
++        if (supply == null)
++        {
++            if (Bag.Count(p, ItemID.DirtBlock) >= target) return true;
++            supply = new DigTask(ItemID.DirtBlock, target);
++        }
++        loggedCrafts = 0;
++        supply.Nav.Threats = Nav.Threats;
++        supply.Nav.Log = Nav.Log;
++        supply.Combat = Combat;
++        supply.Start(p);
++        return false;
++    }
++
+     private static bool Platform(int x, int y) => Main.tile[x, y].HasTile && TileID.Sets.Platforms[Main.tile[x, y].TileType];
+ 
+     /// <summary>First row at or under y with a solid tile in either shaft column (platforms and rope fall through), at most `stop`.</summary>
+@@ -1853,6 +1900,13 @@
+             return;
+         }
+         int slot = dirt ? Bag.FindBlock(p) : Bag.Find(p, IsPlatformItem);
++        // Keep platforms for the hunt 30 tiles in from the doll. Plain dirt and stone are also valid row cells.
++        if (!dirt && (slot < 0 || Math.Abs(nextX - Plan.ThrowX) > 98 && Platforms(p) <= 128))
++        {
++            int fill = Bag.Find(p, it => it.type == ItemID.DirtBlock);
++            if (fill < 0) fill = Bag.Find(p, it => it.type == ItemID.StoneBlock);
++            if (fill >= 0) slot = fill;
++        }
+         if (slot < 0)
+         {
+             Result = $"fail: {(dirt ? "dirt" : "platforms")} ran out at x {nextX}";
+@@ -1972,7 +2026,8 @@
+     }
+     private readonly System.Collections.Generic.HashSet<Point> left = [];
+ 
+-    public override bool UsesItem => phase is Phase.Extend or Phase.Go;
++    public override bool UsesItem => supply?.UsesItem ?? (phase is Phase.Extend or Phase.Go);
++    public override Navigator WalkNav => supply?.WalkNav ?? Nav;
+     // On the dirt row in hell the pilot dodges (Burning Spheres were rf2's top cause, 943 of ~4000 damage, most at a pilot
+     // standing to lay a cell); the evasive search keeps off lava and lands on the laid row.
+     public override bool HoldStill => phase == Phase.Extend && !(dirt && inHell);

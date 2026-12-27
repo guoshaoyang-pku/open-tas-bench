@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TASBench · 游戏录像与轨迹馆</title>
+<style>
+:root{color-scheme:light;--ink:#111827;--muted:#4b5563;--a:#0f766e;--a-soft:#f0fdfa;--a-line:#99f6e4;--yellow:#b45309;--y-soft:#fffbeb;--edge:#e5e7eb;--pane:#f8fafc;--frame:#f3f4f6;--bg:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(94%,1520px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--a)}
+a:focus-visible,input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+header,nav,.line,footer,.actions,.filters,.stats,.playbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+header,.line,footer{justify-content:space-between}
+header{padding:12px 0;column-gap:14px;border-bottom:1px solid var(--edge);font-size:14px;position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px)}
+.brand{display:flex;min-height:40px;align-items:center;gap:9px;font-weight:700;font-size:17px;letter-spacing:-.01em;color:var(--ink)}
+.mark{display:inline-flex;align-items:center;gap:3px}
+.mark i{width:4px;height:18px;transform:skewX(-20deg);background:var(--a)}
+.mark i:first-child{height:11px}
+.mark i:last-child{height:14px}
+nav,footer,.stats{color:var(--muted);font-size:14px}
+#nav{margin-left:auto;gap:4px 16px}
+#nav a{display:flex;align-items:center;min-height:38px;color:var(--muted)}
+#nav a:hover{color:var(--ink)}
+#nav a:first-child{color:var(--ink);font-weight:600}
+.coming-tag{display:inline-flex;align-items:center;padding:1px 6px;margin-left:5px;border-radius:999px;font-size:11px;font-weight:650;color:var(--a);background:var(--a-soft);border:1px solid var(--a-line);line-height:1.4}
+.playbar{gap:6px}
+#filmLink{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;border-radius:999px;background:var(--a-soft);color:var(--a);border:1px solid var(--a-line);font-weight:600;font-size:13px;white-space:nowrap}
+#filmLink:hover{background:#ccfbf1}
+#filmLink::before,.movie::before{content:"";border:4px solid transparent;border-left:7px solid currentColor;border-right:0}
+#shortcuts{display:none}
+section{margin:28px 0 42px;scroll-margin:76px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-weight:650;letter-spacing:-.02em;line-height:1.3;color:var(--ink)}
+h1{font-size:clamp(22px,2.2vw,30px)}
+h2{font-size:clamp(19px,1.8vw,24px)}
+h3{font-size:16px}
+.line{margin-bottom:14px}
+.line>a,.actions a{color:var(--a);font-size:14px}
+.actions a:hover,.line>a:hover,footer a:hover{text-decoration:underline}
+p,.sub,small{color:var(--muted)}
+small,.sub{font-size:13px}
+.stats b{font-size:15px;color:var(--ink);font-weight:650}
+.intro-bar{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;margin-bottom:16px}
+.intro-sub{font-size:14px;color:var(--muted)}
+.frame{position:relative;display:flex;justify-content:center;align-items:center;width:100%;aspect-ratio:16/9;background:var(--frame);overflow:hidden;border-radius:8px;border:1px solid var(--edge)}
+.frame img,.frame video{display:block;width:100%;height:100%;object-fit:contain;min-width:0;background:var(--frame)}
+.frame video{background:#0f172a}
+.seqbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(17,24,39,.1);pointer-events:none}
+.seqbar i{display:block;height:100%;width:0;background:var(--a);transition:width .18s linear}
+.seqnum{position:absolute;right:8px;bottom:8px;padding:1px 6px;border-radius:4px;background:rgba(255,255,255,.92);color:var(--ink);border:1px solid var(--edge);font-size:11px;font-weight:600;line-height:1.5;pointer-events:none}
+.seqtag{position:absolute;left:8px;top:8px;padding:1px 6px;border-radius:4px;background:rgba(255,255,255,.92);color:var(--a);border:1px solid var(--a-line);font-size:11px;font-weight:600;line-height:1.5;pointer-events:none}
+.sharp{image-rendering:pixelated}
+#tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+article{min-width:0;display:flex;flex-direction:column;scroll-margin:76px}
+article,#shortcuts a{--track:var(--a)}
+.track-card{display:flex;flex-direction:column;gap:10px;flex:1}
+.track-card .frame{background:var(--frame)}
+.track-link{display:grid;gap:5px;align-content:start}
+.track-link:hover h3,.meta-link:hover h3,.scene-link:hover h3{color:var(--a)}
+.eyebrow{font-size:12px;font-weight:600;line-height:1.4;color:var(--muted);letter-spacing:.02em}
+.text{display:grid;gap:4px;align-content:start}
+.text p{font-size:14px;line-height:1.55;color:var(--muted)}
+.text h3{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;font-size:18px}
+.text strong{font-size:13px;font-weight:600;color:var(--a)}
+.actions{padding-top:6px;gap:4px 12px;align-content:start}
+.actions a{display:inline-flex;align-items:center;min-height:36px;color:var(--muted);font-size:13px}
+.actions a:first-child{font-weight:600;color:var(--a)}
+.actions a:hover{color:var(--ink)}
+#pool{background:var(--pane);border:1px solid var(--edge);display:block;color:var(--ink);overflow:visible}
+#pool text{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+#films,#plays,#experiments,#duel,#cinema{border-top:1px solid var(--edge);padding-top:24px}
+#featured{margin-top:20px}
+#films>.line{justify-content:flex-start;gap:10px 14px}
+#filmCount{margin-left:auto}
+#genres span{font-size:12px;margin-left:4px;color:var(--muted)}
+#genres button[aria-pressed=true] span{color:rgba(255,255,255,.85)}
+#reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px 18px}
+#reels .scene{gap:8px;align-content:start}
+#reels .scene-meta{display:grid;gap:4px}
+#reels h3{font-size:16px;text-wrap:pretty}
+#reels p{color:var(--muted);font-size:13px;line-height:1.5}
+#reels p span{display:inline-block;vertical-align:top;max-width:100%}
+#reels .line{margin:2px 0 0;gap:4px 8px}
+.movie,.caution{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:1px 7px;border-radius:4px;font-weight:500}
+.movie{color:var(--a);background:var(--a-soft);border:1px solid var(--a-line)}
+.caution{color:var(--yellow);background:var(--y-soft);border:1px solid #fde68a}
+.badge{display:inline-flex;align-items:center;font-size:12px;color:var(--muted);padding:1px 6px;border-radius:4px;background:var(--pane);border:1px solid var(--edge)}
+#racer,#battle{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,1fr);gap:clamp(20px,3vw,42px);align-items:center}
+#racer h3,#battle h3{font-size:clamp(20px,2vw,26px);margin:5px 0 10px}
+#racer .sub,#battle .sub{margin-top:8px}
+#racer p,#battle p{max-width:56ch}
+.yes{color:var(--a)}
+.speed{font-size:17px;font-weight:650;margin:12px 0 4px;color:var(--ink)}
+input,button,select{font:inherit;font-size:13px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);padding:6px 11px;border-radius:7px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:#9ca3af;background:var(--pane)}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}
+#autoToggle[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+.shelf{position:sticky;top:62px;z-index:5;background:rgba(255,255,255,.97);padding:9px 0;gap:4px 16px;border-bottom:1px solid var(--edge);margin-bottom:14px}
+.shelf h2{margin-right:auto}
+.shelf a{display:flex;align-items:center;min-height:36px;font-size:13px;color:var(--muted)}
+.shelf a:hover{color:var(--a)}
+main:not(:has(#duel:not([hidden]))) .shelf a[href="#duel"]{display:none}
+#scope:not(:empty){margin-bottom:10px}
+.choices{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.choices button,.filters button,.filters input{min-height:38px;padding:5px 11px}
+#filters{display:flex;gap:10px 14px;flex-wrap:wrap;margin-bottom:12px}
+.filters{flex:1 1 360px;gap:6px}
+.filters input{min-width:0;flex:1 1 0%;font-size:14px;background:var(--pane)}
+.filters input::placeholder{color:#6b7280}
+#filmsOnly{font-weight:550}
+#filmsOnly::before{content:"";display:inline-block;border:4px solid transparent;border-left:7px solid currentColor;border-right:0;margin-right:5px}
+#clear{color:var(--muted)}
+#filters:focus{outline:none}
+#filters:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+#count{text-wrap:pretty;margin-bottom:6px}
+#cinema :is(.scene,input,button,#filters){scroll-margin-top:120px}
+#lineup{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:22px 18px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px 16px}
+.scene{display:flex;flex-direction:column;gap:7px;min-width:0;overflow-wrap:anywhere}
+.scene-link,.meta-link{display:grid;gap:5px;min-width:0}
+.scene h3{font-size:16px;text-wrap:pretty}
+.scene p{font-size:13px;line-height:1.5;color:var(--muted)}
+.scene .line{margin:2px 0 0;gap:4px 8px;font-size:12px;color:var(--muted)}
+.scene .line small:last-child{margin-left:auto}
+#duet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#duet figcaption{font-size:13px;margin-top:6px;color:var(--muted)}
+#none{padding:24px 0}
+footer{border-top:1px solid var(--edge);padding:20px 0 36px;margin-top:24px}
+footer p{max-width:80ch;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:1050px){
+ #films>.line{display:grid;grid-template-columns:1fr;gap:8px}
+ #filmCount{margin-left:0}
+ #tracks{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:825px){
+ #racer,#battle{grid-template-columns:1fr;gap:14px}
+ #nav{margin-left:0;width:100%;gap:2px 14px}
+ header{position:static}
+ .shelf{top:0}
+ #cinema :is(.scene,input,button,#filters){scroll-margin-top:70px}
+}
+@media(max-width:600px){
+ body{font-size:14px}
+ main,header,footer{width:92%}
+ #tracks,#reels,#duet{grid-template-columns:1fr}
+ #grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:20px}
+ .choices button{padding:5px 8px;font-size:12px}
+ .filters button,.filters input{min-height:42px}
+ .playbar{width:100%;justify-content:space-between}
+ #filmLink{margin-left:auto}
+ .shelf a span{display:none}
+ #shortcuts{display:flex;justify-content:space-between;gap:6px;margin:0 0 12px}
+ #shortcuts a{display:flex;align-items:center;justify-content:center;flex:1;min-height:36px;font-size:12px;font-weight:600;color:var(--a);background:var(--a-soft);border:1px solid var(--a-line);border-radius:6px}
+}
+</style></head>
+<body>
+<header>
+<a class="brand" href="showcase.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TASBench</a>
+<div class="playbar">
+<a id="filmLink" href="#films" hidden></a>
+<button id="autoToggle" aria-pressed="true" title="自动播放可视区域内的视频和静帧轨迹">自动播放：开</button>
+<select id="fpsSelect" aria-label="静帧轨迹播放帧率">
+<option value="1">1 fps</option>
+<option value="2" selected>2 fps</option>
+<option value="4">4 fps</option>
+</select>
+</div>
+<nav id="nav"><a href="#featured">精选赛道</a><a href="#films">游戏录像</a><a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a><a href="report.html">论文<span class="coming-tag">Coming</span></a></nav>
+</header>
+<main>
+<section id="featured">
+<div class="intro-bar">
+<h1>精选赛道</h1>
+<div class="stats" id="stats"></div>
+</div>
+<p class="intro-sub" style="margin:-8px 0 16px">白底极简展示页 · 三条精选赛道与全部游戏录像均支持可视区域自动播放（有 MP4 放静音录像，其余按低帧率循环原帧）。</p>
+<nav id="shortcuts" aria-label="直达精选赛道"></nav>
+<div id="tracks"></div>
+</section>
+<section id="films" hidden>
+<div class="line"><h2>游戏录像墙</h2><span id="filmCount" class="sub" role="status"></span></div>
+<div class="line"><div class="choices" id="genres" role="group" aria-label="按玩法筛选游戏录像"></div></div>
+<div id="reels"></div>
+</section>
+<section id="plays" hidden><div class="line"><h2>赛车与竞速</h2><div class="stats" id="racingCount"></div></div><div id="racer"></div></section>
+<section id="experiments" hidden><div class="line"><h2>弹射与物理实验</h2><span class="sub">独立实验 · 未入榜</span></div><div id="lineup"></div></section>
+<section id="cinema"><div class="line shelf"><h2>全部游戏轨迹</h2>
+<a href="#films">录像墙 ↑</a><a href="#filters">筛选</a><a href="#duel" id="duelLink" hidden><span>场地</span>对照</a><a href="native.html"><span>逐帧</span>回放馆 ↗</a></div>
+<p class="sub" id="scope"></p>
+<div id="filters" tabindex="-1">
+<div class="choices" id="categories" role="group" aria-label="画面分类"></div>
+<div class="filters">
+<input id="search" type="search" placeholder="搜索游戏、Boss 或玩法" aria-label="搜索游戏、Boss 或玩法" autocomplete="off">
+<button id="filmsOnly" aria-pressed="false" aria-controls="grid">只看 MP4</button>
+<button id="clear">重置</button>
+</div></div>
+<div class="line"><p id="count" class="sub" role="status"></p></div><div id="grid"></div><p id="none" hidden>没有匹配的画面。请调整条件或点「重置」。</p></section>
+<section id="duel" hidden><div class="line"><h2>同一个 Boss，换一组平台</h2><a href="compare.html">对照两场战斗 ↗</a></div><div id="battle"></div></section>
+</main>
+<footer><p>榜单复跑、独立试炼与仓内微环境可视化分别标注。所有录像均为静音 H.264；无 MP4 卡片使用真实采样原帧低帧率自动循环。</p><nav id="foot"><a href="coverage.json">覆盖统计</a><a href="native-catalog.json">媒体清单</a></nav></footer>
+<script>
+const data=/*COLLECTION*/null;
+const $=id=>document.getElementById(id),has=p=>data.pages.includes(p),fmt=n=>n.toLocaleString('zh-CN');
+const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x};
+function link(href,text,cls){const a=el('a',text,cls);a.href=href;return a}
+
+// Global auto-play controller (muted inline MP4 + low-FPS frame-sequence loops)
+let autoPlay=true,seqFps=2;
+const MAX_PLAYING_VIDEOS=6;
+const visibleVideos=new Set(),visibleSeqs=new Set(),activeVideos=new Set();
+const allVideos=[],allSeqs=[];
+const hasIO=typeof IntersectionObserver==='function';
+
+function syncVideoPlayback(){
+ for(const v of Array.from(activeVideos)){
+  if(!autoPlay||!visibleVideos.has(v)||document.hidden){
+   v.pause?.();activeVideos.delete(v)
+  }
+ }
+ if(!autoPlay||document.hidden)return;
+ for(const v of visibleVideos){
+  if(activeVideos.size>=MAX_PLAYING_VIDEOS)break;
+  if(activeVideos.has(v))continue;
+  if(!v.getAttribute('src')&&v.dataset.src){v.src=v.dataset.src;v.load?.()}
+  activeVideos.add(v);
+  const p=v.play?.();if(p&&p.catch)p.catch(()=>activeVideos.delete(v))
+ }
+}
+
+const videoIO=hasIO?new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting} of entries){
+  if(isIntersecting){
+   if(!target.getAttribute('src')&&target.dataset.src){target.src=target.dataset.src}
+   visibleVideos.add(target)
+  }else{
+   visibleVideos.delete(target)
+  }
+ }
+ syncVideoPlayback()
+},{rootMargin:'120px 0px',threshold:0.08}):null;
+
+const imgIO=hasIO?new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting} of entries){
+  if(isIntersecting){
+   imgIO.unobserve(target);
+   if(target.dataset.src){target.src=target.dataset.src;delete target.dataset.src}
+  }
+ }
+},{rootMargin:'180px 0px'}):null;
+
+const seqIO=hasIO?new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting} of entries){
+  const rec=target._seqRec;if(!rec)continue;
+  if(isIntersecting){
+   visibleSeqs.add(rec);
+   if(rec.img.dataset.src){rec.img.src=rec.img.dataset.src;delete rec.img.dataset.src}
+  }else visibleSeqs.delete(rec)
+ }
+},{rootMargin:'120px 0px',threshold:0.05}):null;
+
+let seqTimer=null;
+function tickSeqs(){
+ if(!autoPlay||document.hidden)return;
+ let n=0;
+ for(const rec of visibleSeqs){
+  if(n>=24)break;
+  n++;
+  rec.idx=(rec.idx+1)%rec.frames.length;
+  const next=rec.frames[rec.idx];
+  rec.img.src=next;
+  if(rec.bar)rec.bar.style.width=((rec.idx+1)/rec.frames.length*100)+'%';
+  if(rec.num)rec.num.textContent=(rec.idx+1)+'/'+rec.frames.length;
+  const ahead=rec.frames[(rec.idx+1)%rec.frames.length];
+  if(!rec.warm.has(ahead)&&rec.warm.size<16){
+   const pre=new Image();pre.src=ahead;rec.warm.add(ahead)
+  }
+ }
+}
+function resetSeqTimer(){
+ if(seqTimer)clearInterval(seqTimer);
+ seqTimer=null;
+ if(autoPlay&&typeof setInterval==='function')seqTimer=setInterval(tickSeqs,Math.max(120,Math.round(1000/seqFps)))
+}
+resetSeqTimer();
+
+$('autoToggle').onclick=()=>{
+ autoPlay=!autoPlay;
+ $('autoToggle').setAttribute('aria-pressed',String(autoPlay));
+ $('autoToggle').textContent=autoPlay?'自动播放：开':'自动播放：关';
+ syncVideoPlayback();
+ resetSeqTimer()
+};
+$('fpsSelect').onchange=()=>{
+ seqFps=Number($('fpsSelect').value)||2;
+ resetSeqTimer()
+};
+if(typeof document.addEventListener==='function'){
+ document.addEventListener('visibilitychange',()=>{syncVideoPlayback()});
+}
+
+function shot(src,alt,eager=false){
+ const f=el('div',undefined,'frame'),im=el('img');im.alt=alt;
+ if(!imgIO||eager&&!document.images.length)im.src=src;else{im.dataset.src=src;imgIO.observe(im)}
+ im.loading=eager?'eager':'lazy';if(src&&src.includes('/q1k3/'))im.className='sharp';f.append(im);return f
+}
+
+function videoBox(src,poster,label){
+ const f=el('div',undefined,'frame'),v=el('video');
+ v.muted=true;v.playsInline=true;v.loop=true;v.controls=true;v.preload='none';
+ v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('loop','');v.setAttribute('controls','');
+ v.setAttribute('aria-label',label||'游戏无声录像');
+ if(poster)v.poster=poster;
+ v.dataset.src=src;
+ allVideos.push(v);
+ if(videoIO)videoIO.observe(v);
+ else v.src=src;
+ f.append(v);return f
+}
+
+function seqBox(frames,poster,alt){
+ const f=el('div',undefined,'frame'),im=el('img');im.alt=alt||'';
+ const list=Array.isArray(frames)&&frames.length?frames:(poster?[poster]:[]);
+ const start=poster?Math.max(0,list.indexOf(poster)):0;
+ const initial=list[start]||poster||'';
+ if(!imgIO)im.src=initial;else{im.dataset.src=initial;imgIO.observe(im)}
+ im.loading='lazy';if(initial.includes('/q1k3/'))im.className='sharp';
+ f.append(im);
+ if(list.length>1){
+  const bar=el('div',undefined,'seqbar'),fill=el('i');
+  fill.style.width=((start+1)/list.length*100)+'%';bar.append(fill);
+  const num=el('span',(start+1)+'/'+list.length,'seqnum');
+  const tag=el('span','轨迹循环','seqtag');
+  f.append(bar,num,tag);
+  const rec={img:im,frames:list,idx:start,bar:fill,num,warm:new Set([initial])};
+  f._seqRec=rec;allSeqs.push(rec);
+  if(seqIO)seqIO.observe(f);
+ }
+ return f
+}
+
+function actions(parent,links){
+ const act=el('div',undefined,'actions');
+ for(const [url,text] of links)if(url)act.append(link(url,text));if(act.childElementCount)parent.append(act)
+}
+function count(id,v,label){const s=el('span');s.append(el('b',fmt(v)),' '+label);$(id).append(s)}
+function feature(label,title,caption,media,href,links,highlight){
+ const article=el('article'),box=el('div',undefined,'track-card'),tlink=link(href,undefined,'track-link'),copy=el('div',undefined,'text');
+ article.id='track-'+($('tracks').childElementCount+1);
+ $('shortcuts').append(link('#'+article.id,label.slice(0,2)+' '+title));
+ const heading=el('h3',title);if(highlight)heading.append(' ',el('strong',highlight));
+ copy.append(el('span',label,'eyebrow'),heading,el('p',caption));
+ tlink.append(copy);box.append(media,tlink);article.append(box);actions(article,links);$('tracks').append(article)
+}
+function timeline(pair){
+ const [a,b]=pair,max=Math.max(a.tick_cs,b.tick_cs);
+ const root=document.createElementNS('http://www.w3.org/2000/svg','svg');
+ root.id='pool';root.setAttribute('viewBox','0 0 432 243');root.setAttribute('class','frame');root.setAttribute('role','img');
+ root.setAttribute('aria-label','泳池六炮的发射时刻，横轴为秒，同一时刻的炮弹纵向堆叠。');
+ function mark(tag,attrs,text){const m=document.createElementNS(root.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))m.setAttribute(k,v);if(text!==undefined)m.textContent=text;root.append(m)}
+ const x=t=>22+384*t/max;
+ function txt(x,y,s,size=13,fill='#374151',anchor='start'){mark('text',{x,y,fill,'font-size':size,'text-anchor':anchor},s)}
+ txt(20,27,'玉米加农炮 / 发射时刻',15,'#111827');txt(409,27,'每格 1 炮',12,'#6b7280','end');
+ for(let s=0;s<=Math.floor(max/100);s+=10){
+  const left=x(s*100);mark('line',{x1:left,x2:left,y1:64,y2:204,stroke:'#d1d5db','stroke-dasharray':'3 4'});txt(left,225,s+'s',12,'#6b7280','middle')
+ }
+ pair.forEach((r,i)=>{
+  const y=106+i*94,c=i?'#d97706':'#0f766e',bins=new Map();
+  txt(20,y-50,i?'临场反应':'定时发射',15,c);txt(410,y-50,r.cob_shots+' 炮 · 消灭 '+r.kills+'/'+r.total_spawned+' · 损失 '+r.plants_lost+' 株',13,'#1f2937','end');
+  mark('line',{x1:22,y1:y,x2:x(r.tick_cs),y2:y,stroke:'#9ca3af'});
+  r.shots.forEach(t=>{const k=Math.round(x(t)/4),n=bins.get(k)||0;bins.set(k,n+1);mark('rect',{x:x(t)-3.3,y:y-7-n*7,width:7,height:5.7,rx:1.3,fill:c})})
+ });
+ const start=x(a.shots[0]),end=x(b.shots[0]);
+ if(end>start){
+  mark('path',{d:'M'+start+' 116v8H'+end+'v-8',fill:'none',stroke:'#b45309','stroke-width':1.6});
+  const delta=((b.shots[0]-a.shots[0])/100).toFixed(2);
+  txt(end+9,128,'首炮提前 '+delta+' 秒',14,'#b45309');
+  root.setAttribute('aria-label',root.getAttribute('aria-label')+'定时发射比临场反应早 '+delta+' 秒开炮。')
+ }
+ return root
+}
+
+const board=data.gallery,other=data.independent,clips=data.trials?.clips||[],tot=data.trials?.totals;
+const nativeUrl=c=>'native.html#'+c.id,ownUrl=c=>'independent.html#'+c.id,trialUrl=c=>'arena.html?clip='+c.key;
+const official=k=>clips.find(c=>c.key===k);
+if(has('archive'))$('foot').append(link('archive.html','早期审计'));
+count('stats',data.environments,'个榜单环境');count('stats',data.total,'条成绩');
+count('stats',board.length+other.length+clips.length,'组可视化游戏');
+if(clips.length)count('stats',clips.length,'场独立试炼');
+
+const saved=history.state?.showcase||{};
+const kinds={racing:'竞速',platform:'平台跳跃',shooter:'射击与弹幕',tiles:'数字与方块',board:'棋类对弈',spatial:'空间解谜',logic:'逻辑解谜',adventure:'地牢冒险',strategy:'塔防策略',arcade:'街机',physics:'物理体育',tabletop:'桌游卡牌',rhythm:'节奏',independent:'独立录像'};
+const searchable=s=>String(s||'').toLowerCase().replace(/(^|[^0-9.,])0\s*(?:次\s*)?(死亡|碰撞|受击)/g,'$1零$2');
+const limited=c=>!c.verified||c.coverage!=='game'||['continued','assisted'].includes(c.basis);
+function statusLabel(c){
+ if(c.coverage==='prefix')return c.verified?'仅前段实机':'仅前段 · 摘要未对齐';
+ if(c.coverage==='diagram')return '上游物理图';
+ if(!c.verified)return '历史摘要未对齐';
+ return ({solution:'解答展开',continued:'赛后续算',assisted:'适配器代操作'})[c.basis]||'复跑摘要一致'
+}
+
+// Section 1: Video-first wall (all playable silent MP4s from board + independent)
+const boardFilms=board.filter(c=>c.film&&c.movie);
+const otherFilms=other.filter(c=>c.film&&c.movie);
+const allFilms=[
+ ...boardFilms.map(c=>({id:c.id,title:c.title,result:c.result,genre:c.genre,discipline:c.discipline,image:c.image,movie:c.movie,url:nativeUrl(c),label:statusLabel(c),caution:limited(c),prefix:c.coverage==='prefix'})),
+ ...otherFilms.map(c=>({id:c.id,title:c.title,result:c.description,genre:c.track==='pvz'?'PvZ 模拟渲染':c.track==='physics'?'物理实验':c.track==='racing'?'竞速':'I Wanna 独立',discipline:'independent',image:c.image,movie:c.movie,url:ownUrl(c),label:c.scope,caution:false,prefix:false})),
+ ...clips.slice(0,6).map(c=>({id:'terr-'+c.key,title:'泰拉瑞亚 · '+c.title,result:c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?(c.hits?'获胜':'无伤获胜'):c.result==='death'?'阵亡':'未击败')+' · 受击 '+c.hits+' 次',genre:'泰拉瑞亚 Boss',discipline:'terraria',image:c.image,movie:'fights/'+c.key+'.mp4',url:trialUrl(c),label:'独立试炼',caution:false,prefix:false}))
+];
+if(allFilms.length){
+ $('films').hidden=$('filmLink').hidden=false;
+ $('filmLink').textContent='录像 '+fmt(allFilms.length)+' 段';
+ const genres=$('genres');
+ const labels={...kinds,terraria:'泰拉瑞亚',deathless:'零死亡',graze:'擦弹',clean:'零碰撞'};
+ const matches=(c,key)=>!key||(kinds[key]?c.discipline===key:!c.caution&&searchable(c.result).includes(labels[key]));
+ const choices=Object.keys(labels).filter(key=>allFilms.some(c=>matches(c,key))&&!allFilms.every(c=>matches(c,key)));
+ function selectFilms(key){
+  const shown=allFilms.filter((c,i)=>{
+   const item=$('reels').children[i];item.hidden=!matches(c,key);return !item.hidden
+  });
+  for(const b of genres.children)b.setAttribute('aria-pressed',b.value===key);
+  const partial=shown.filter(c=>c.prefix).length;
+  $('filmCount').textContent=shown.length+' 段静音 MP4'+(partial?'（'+partial+' 段仅录开头）':'')+' · 可视区自动播放';
+ }
+ if(choices.length)for(const key of ['',...choices]){
+  const button=el('button',labels[key]||'全部');button.value=key;
+  button.append(el('span',' '+fmt(allFilms.filter(c=>matches(c,key)).length)));
+  button.onclick=()=>selectFilms(key);genres.append(button)
+ }
+ for(const c of allFilms){
+  const art=el('article',undefined,'scene');
+  const box=videoBox(c.movie,c.image,c.title+' · 无声录像');
+  const mlink=link(c.url,undefined,'meta-link');
+  const r=el('div',undefined,'line');
+  r.append(el('small',c.genre,'movie'),el('small',c.label,c.caution?'caution':'badge'));
+  const score=el('p');
+  for(const part of String(c.result).split(/\s*·\s*/)){
+   if(score.childNodes.length)score.append(' · ');
+   score.append(el('span',part))
+  }
+  mlink.append(el('h3',c.title),score,r);
+  art.append(box,mlink);$('reels').append(art)
+ }
+ selectFilms(choices.includes(saved.genre)?saved.genre:'')
+}
+
+// Section 2: Featured three tracks (video or auto-playing sequence where available)
+const terr=official('eol_daytime-offset')||official('eol_daytime')||clips[0];
+if(terr){
+ const title='泰拉瑞亚',win=terr.result==='victory';
+ const result=terr.seconds.toFixed(2)+' 秒'+(win?(terr.hits?'获胜':'无伤获胜'):terr.result==='death'?'阵亡':'未击败');
+ const story=terr.title+'，'+(terr.custom?'自定义场地。':'官方场地。')+'逐帧查看走位、受击与弹幕空隙。';
+ feature('01 独立试炼 · '+tot.bosses+' 种 Boss',title,story,videoBox('fights/'+terr.key+'.mp4',terr.image,terr.title+' · 泰拉瑞亚 Boss 录像'),trialUrl(terr),
+ [[trialUrl(terr),'看战斗录像 ↗'],[has('compare')&&official('df_ocean_night')&&official('df_ocean_night-offset')&&'#duel','两种场地对照'],[has('editor')&&'editor.html','定制场地'],[has('progression')&&'progression.html','流程首杀']],result)
+}
+const iw=board.find(c=>c.game==='ext_iwanna_aiwana')||board.find(c=>c.game.includes('iwanna')),demo=other.find(c=>c.id==='iwanna-local');
+const dual=other.find(c=>c.id==='dual-stars'),finale=other.find(c=>c.id==='dual-stars-13');
+const deep=other.find(c=>c.id==='aiwana-deep-794')||other.find(c=>c.id==='aiwana-deep-812')||other.find(c=>c.id==='aiwana-deep-clear');
+const pv=other.find(c=>c.id==='pvz-pool-endless-peak')||other.find(c=>c.track==='pvz'&&c.movie)||other.find(c=>c.track==='pvz');
+if(data.pool||pv){
+ const w=data.pool?.[0],b=data.pool?.[1];
+ const href=has('pvz')?'pvz.html':'leaderboard.html#env=pvz_rhythm_micro';
+ const copy=pv?pv.description:('泳池六炮，定时策略发射 '+w.cob_shots+' 炮，临场反应发射 '+b.cob_shots+' 炮。');
+ const media=pv?(pv.movie?videoBox(pv.movie,pv.image,pv.title):seqBox(pv.frames,pv.image,pv.title)):timeline(data.pool);
+ const pvBadge=pv&&pv.id==='pvz-pool-endless-peak'?'20 波 · 消灭 653/653 只':(w?'消灭 '+w.kills+'/'+w.total_spawned+' 只':'');
+ feature('02 '+(pv?pv.scope:'微环境时序 · 模拟渲染待导入'),'植物大战僵尸',copy,media,pv?ownUrl(pv):href,
+ [[pv&&ownUrl(pv),'查看渲染录像 ↗'],[href,has('pvz')?'对照两套时序 ↗':'查看节奏操作 ↗'],['pvz.html','布阵策略']],pvBadge)
+}
+if(iw||demo||dual){
+ const node=deep||dual||iw||demo,href=node===deep?ownUrl(deep):dual?ownUrl(dual):iw?nativeUrl(iw):ownUrl(demo);
+ const title=node===deep?'Deep 794 帧录像':dual?'双星试炼':'Aiwana 通关';
+ const story=node===deep?deep.description:dual?'双星试炼困难模式，14 关零死亡。':iw?iw.description:demo.description;
+ const media=node.movie?videoBox(node.movie,node.image,node.title):seqBox(node.frames,node.image,node.title);
+ feature('03 '+(node.scope||('原生复跑 · '+node.genre)),'I Wanna 系列',story,media,href,
+ [[href,title+' ↗'],[dual&&ownUrl(dual),'双星全程'],[iw&&nativeUrl(iw),'Aiwana 通关'],[demo&&ownUrl(demo),'米哈游版']],node===deep?'15.88 秒零死亡':dual?'14 关零死亡':'')
+}
+if($('tracks').childElementCount<2)$('featured').hidden=true;
+
+// Section 3: Racing spotlight
+const race=board.find(c=>c.id==='night-rally')||board.find(c=>c.discipline==='racing');
+if(race){
+ $('plays').hidden=false;
+ for(const [v,k]of [[data.race.envs,'个环境'],[data.race.levels,'个关卡标识'],[data.race.runs,'条成绩']])count('racingCount',v,k);
+ const media=race.movie?videoBox(race.movie,race.image,race.title):seqBox(race.frames,race.image,race.title);
+ const note=el('div');note.append(el('span',race.genre,'eyebrow'),el('h3',race.title),el('p',race.description),el('div',race.result,'speed'),el('div',statusLabel(race),limited(race)?'sub caution':'sub yes'));
+ actions(note,[[data.race.rally&&'rally-compare.html',data.race.sub60?'59.992 秒候选 · 双屏对照 ↗':'同里程对照两条路线 ↗'],[nativeUrl(race),race.film?'看赛道录像 ↗':'看赛道 ↗'],[has('racing')&&'racing.html','竞速专题'],[has('splits')&&'splits.html','导入分段'],[data.race.candidates>0&&has('racing')&&'racing.html#revised',data.race.candidates+' 条新路线'],['#cinema','全部竞速画面']]);note.lastChild.lastChild.onclick=()=>setFilter('竞速');
+ $('racer').append(media,note)
+}
+
+// Section 4: Physics experiments
+for(const [key,newKey] of [['slingshot','slingshot-reversal-stills'],['garage-automatic','garage-w77-auto-254'],['garage-throw','garage-w77-throw-visible-138'],['garage-drag','garage-w77-drag-visible-108']]){
+ const c=other.find(x=>x.id===newKey)||other.find(x=>x.id===key);if(!c)continue;
+ const art=el('article',undefined,'scene');
+ const media=c.movie?videoBox(c.movie,c.image,c.title):seqBox(c.frames,c.image,c.title);
+ const mlink=link(ownUrl(c),undefined,'meta-link');
+ mlink.append(el('small',c.scope),el('h3',c.title),el('p',c.description));
+ art.append(media,mlink);$('lineup').append(art)
+}
+if($('lineup').childElementCount){
+ $('experiments').hidden=false
+}
+
+// Section 5: All games grid (every single card auto-plays MP4 or low-FPS frames!)
+const scopes=['game','prefix','diagram'].map(type=>board.filter(c=>c.coverage===type));
+const envCount=cards=>new Set(cards.map(c=>c.game)).size;
+$('scope').textContent='榜单中有 '+envCount(scopes[0])+' 个环境可看原版画面；全部 '+fmt(board.length+other.length+clips.length)+' 组游戏均支持可视区域自动播放（有 MP4 放录像，其余低帧率循环原帧）。'+
+ (boardFilms.length?' 榜单录像 '+boardFilms.length+' 段。':'')+
+ (scopes[1].length?' '+scopes[1].length+' 组仅展示前段。':'')+(scopes[2].length?' '+scopes[2].length+' 组物理图单列。':'');
+const cards=[];
+for(const c of board)cards.push({title:c.title,image:c.image,frames:c.frames,movie:c.movie,url:nativeUrl(c),info:c.result,label:statusLabel(c),film:c.film,media:c.movie?'静音 MP4':c.count+' 帧循环',group:c.coverage==='diagram'?'物理图':'入榜操作',tags:[kinds[c.discipline],c.game.includes('iwanna')?'I Wanna':''],partial:limited(c),keyword:c.genre+' '+c.game+' '+c.description});
+for(const c of other)cards.push({title:c.title,image:c.image,frames:c.frames,movie:c.movie,url:ownUrl(c),info:c.description,label:c.scope,film:c.film,media:c.movie?'静音 MP4':c.count+' 帧循环',group:'独立样例',tags:[c.track==='racing'?'竞速':c.track==='physics'?'物理实验':c.track==='pvz'?'PvZ':c.track==='iwanna'?'I Wanna':''],keyword:c.track});
+for(const c of [...clips].sort((a,b)=>Number(a.custom)-Number(b.custom)))cards.push({title:c.title+' · '+(c.custom?'自定义场':'官方场'),image:c.image,frames:[c.image],movie:'fights/'+c.key+'.mp4',url:trialUrl(c),info:c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?'获胜':c.result==='death'?'阵亡':'未击败')+' · 受击 '+c.hits+' 次',film:true,media:'静音 MP4',label:'独立试炼',group:'泰拉瑞亚',keyword:c.boss+' '+c.scenario+' Terraria'});
+const groups=['全部',...new Set(cards.flatMap(c=>[c.group,...(c.tags||[])].filter(Boolean)))],controls=new Map();
+let mode=groups.includes(saved.mode)?saved.mode:'全部',only=!!saved.only;
+$('search').value=saved.query||'';
+for(const name of groups){
+ const b=el('button',name);b.onclick=()=>{mode=name;render()};controls.set(name,b);$('categories').append(b)
+}
+document.addEventListener('click',event=>{
+ if(!event.target.closest||!event.target.closest('a[href]:not([href^="#"])'))return;
+ const genre=$('genres').querySelector('[aria-pressed=true]')?.value;
+ history.replaceState({...history.state,showcase:{genre,mode,only,query:$('search').value}},'')
+});
+function setFilter(name){mode=name;only=false;$('search').value='';render()}
+function scene(c){
+ const art=el('article',undefined,'scene');
+ const media=c.movie?videoBox(c.movie,c.image,c.title):seqBox(c.frames,c.image,c.title);
+ const mlink=link(c.url,undefined,'scene-link');
+ const r=el('div',undefined,'line');
+ r.append(el('small',c.label,c.partial?'caution':'badge'),el('small',c.media,c.movie?'movie':''));
+ mlink.append(r,el('h3',c.title),el('p',c.info));
+ art.append(media,mlink);return art
+}
+function render(){
+ const q=searchable($('search').value.trim());
+ for(const [name,b]of controls)b.setAttribute('aria-pressed',name===mode);
+ $('filmsOnly').setAttribute('aria-pressed',only);
+ const found=cards.filter(c=>(!only||c.film)&&(mode==='全部'||mode===c.group||c.tags?.includes(mode))&&
+  searchable([c.title,c.info,c.keyword,c.label,...(c.tags||[])].join(' ')).includes(q));
+ $('grid').replaceChildren(...found.map(c=>c.node??=scene(c)));$('none').hidden=!!found.length;
+ $('count').textContent=found.length+' 组画面，含 '+found.filter(c=>c.movie).length+' 段 inline MP4 与 '+found.filter(c=>!c.movie&&c.frames?.length>1).length+' 组低帧率轨迹循环。';
+}
+$('filmsOnly').onclick=()=>{only=!only;render()};
+$('clear').onclick=()=>{setFilter('全部');$('search').focus()};
+$('search').oninput=render;render();
+
+const a=official('df_ocean_night'),b=official('df_ocean_night-offset');
+if(a&&b&&has('compare')){
+ $('duel').hidden=false;$('duelLink').hidden=false;
+ const href='compare.html?clip='+b.key,pics=link(href);pics.id='duet';
+ for(const c of [a,b]){const fig=el('figure');fig.append(shot(c.image,c.title),el('figcaption',(c.custom?'自定错层':'官方三层')+' · '+c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?'获胜':c.result==='death'?'阵亡':'未获胜')));pics.append(fig)}
+ const note=el('div');note.append(el('span','场地对照 · '+tot.scenarios+' 个官方场景','eyebrow'),el('h3',a.title),el('p','两场从开战同时计时。错层场最后四次受击都来自鲨鱼龙卷，拖动时间轴对照当时的位置与剩余生命。'),el('div','每侧显示各自的真实状态，单组对照无法单独确定地形的影响。','sub'));
+ actions(note,[[href,'同步播放 ↗'],[has('editor')&&'editor.html?scenario=df_ocean_night&preset=offset','编辑这组平台']]);$('battle').append(pics,note)
+}
+</script>
+</body></html>

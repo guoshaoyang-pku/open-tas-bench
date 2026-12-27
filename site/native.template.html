@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原生回放馆 · TASBench</title>
+<style>
+:root{color-scheme:light;--bg:#ffffff;--panel:#f8fafc;--ink:#111827;--muted:#4b5563;--rule:#e5e7eb;--em:#0f766e;--em-soft:#f0fdfa;--warn:#b45309}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:10px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1512px,94vw);margin:auto;padding:14px 0 36px}
+header,nav,.row,.tools,.stats,.meta,footer,.choices,.headline{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+header,.row,footer{justify-content:space-between}
+header{padding-bottom:13px;border-bottom:1px solid var(--rule);margin-bottom:17px}
+.brand{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.06em;white-space:nowrap;color:var(--ink)}
+.brand span{color:var(--muted);padding-left:12px;border-left:1px solid var(--rule)}
+a{color:var(--em);text-decoration:none}
+a:hover{text-decoration:underline}
+nav,footer{font-size:14px}
+#nav a{color:var(--muted)}
+#nav a:hover{color:var(--em)}
+#menu,#browse{display:none}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(24px,2.45vw,34px);line-height:1.22;letter-spacing:-.025em;overflow-wrap:anywhere;color:var(--ink)}
+h2{font-size:18px;line-height:1.45;color:var(--ink)}
+small,p,footer,.sub,.stats,.meta{color:var(--muted)}
+.stats,.meta{font-size:13px;gap:6px 12px}
+.stats b{font-weight:600;color:var(--ink)}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) clamp(360px,31vw,450px);gap:clamp(18px,2vw,30px);align-items:start}
+.stage,aside{min-width:0;overflow-wrap:anywhere}
+#intro{margin-bottom:12px;gap:5px 14px}
+.headline{gap:4px 12px;align-items:baseline;flex:1}
+#summary{width:100%;gap:2px 12px}
+#result,.score{display:flex;flex-wrap:wrap;gap:1px 12px}
+#result span,.score span{max-width:100%}
+#result span+span{padding-left:12px;border-left:1px solid var(--rule)}
+#genre{font-size:14px;color:var(--muted)}
+#result{font-size:clamp(16px,1.25vw,19px);line-height:1.4;font-weight:600}
+.meta{gap:4px 12px}
+#verdict,.pick em{font-style:normal;color:var(--warn);font-weight:500}
+#verdict.verified{color:var(--em)}
+#verdict::before{content:"";display:inline-block;width:6px;height:6px;background:currentColor;border-radius:50%;margin:0 6px 2px 0}
+#board{display:inline-flex;align-items:center;gap:5px;font-size:14px}
+#board::after,.download::after{content:"↗";font-size:13px}
+#kind{color:var(--ink)}
+#kind.limited{color:var(--warn);font-weight:600}
+figure{display:flex;width:100%;aspect-ratio:16/9;max-height:max(360px,calc(100svh - 265px));background:#f3f4f6;align-items:center;justify-content:center;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+#photo,video{width:100%;height:100%;object-fit:contain;max-height:100%}
+video{background:#0f172a}
+#photo{touch-action:pan-y pinch-zoom;user-select:none}
+figure.still{aspect-ratio:auto;max-height:none}
+.still #photo{height:auto;aspect-ratio:auto 16/9;max-height:max(360px,calc(100svh - 265px))}
+.still.portrait{border:none;background:none}
+.pixel{image-rendering:pixelated}
+button,input,select{font:inherit}
+button,.download,select,input[type=search]{color:var(--ink);background:var(--bg);border:1px solid var(--rule);padding:7px 12px;border-radius:7px;font-size:14px}
+button,select{cursor:pointer}
+button:hover,select:hover,.download:hover{border-color:#9ca3af;background:var(--panel);text-decoration:none}
+button:disabled{opacity:.48;cursor:default}
+button[aria-pressed=true]{color:var(--em);border-color:var(--em);background:var(--em-soft);font-weight:600}
+:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+#movie{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;background:var(--em);color:#fff;border-color:transparent;font-weight:650}
+#movie::before{content:"";border:5px solid transparent;border-left:9px solid currentColor;border-right:0}
+#movie:hover{background:#0d9488}
+#movie[aria-pressed=true]{background:var(--ink);color:#fff}
+#movie[aria-pressed=true]::before{width:11px;height:8px;border:1.5px solid currentColor;border-radius:2px}
+#playFrames[aria-pressed=true]{background:var(--em);color:#fff;border-color:var(--em)}
+#controls{padding-top:9px;gap:6px 9px}
+.tools{gap:6px}
+.download{display:inline-flex;align-items:center;gap:4px;background:none;border-color:transparent;color:var(--em)}
+#controls .tools{flex-wrap:wrap}
+#prev::before,#next::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0}
+#prev::before{transform:rotate(135deg);margin-right:6px}
+#next::after{transform:rotate(-45deg);margin-left:6px}
+#position{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;min-width:0}
+#uncover{color:var(--em);background:none;border:0;font-size:13px;padding:6px}
+#stamp{min-width:0;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+#samples{display:flex;align-items:center;gap:10px;margin:4px 0;color:var(--muted);font-size:12px}
+#samples label{flex:none}
+#seek{display:block;accent-color:var(--em);margin:0;flex:1;min-width:0;height:24px;cursor:ew-resize}
+#stripLabel{font-size:13px;margin-top:10px;color:var(--muted)}
+#filmstrip{display:flex;overflow-x:auto;gap:7px;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:4px 0 8px}
+.shot{flex:none;width:calc((100% + 7px) / var(--visible,7) - 7px);scroll-snap-align:start;background:var(--panel);padding:3px;color:var(--muted);font-size:12px;border-radius:6px;overflow-wrap:anywhere}
+.shot img,.pick img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f3f4f6}
+.shot img{margin-bottom:3px}
+.shot[aria-pressed=true]{border-color:var(--em);box-shadow:inset 0 0 0 1px var(--em);color:var(--ink)}
+.shot:focus-visible,.pick:focus-visible{outline-offset:-2px}
+#caption{padding-top:4px;border-top:1px solid var(--rule);margin-top:10px}
+#info{margin-top:8px}
+#info>summary{display:none}
+#description{margin:7px 0;font-size:15px;max-width:92ch;color:#374151}
+#limits{font-size:14px}
+#evidence{min-width:0;max-width:100%}
+#evidence[open]{width:100%;border-radius:8px;background:var(--panel);padding:10px 15px;border:1px solid var(--rule)}
+summary{cursor:pointer;color:var(--em);width:fit-content;font-size:14px}
+#proof{font-size:13px;overflow-wrap:anywhere}
+#proof div{display:grid;grid-template-columns:94px minmax(0,1fr);gap:9px;margin-top:8px}
+#proof span{color:var(--muted)}
+code{font:12px/1.6 ui-monospace,Menlo,monospace;color:var(--ink)}
+.references{margin-top:14px}
+aside{position:sticky;top:12px;display:flex;flex-direction:column;max-height:calc(100vh - 88px)}
+aside h2{font-size:20px}
+#matches,#outside{font-size:13px}
+#outside{margin:0 0 8px}
+.stats{margin-top:3px}
+#query{width:100%;margin:11px 0 8px;background:var(--panel);padding:8px 12px}
+#query::placeholder{color:#6b7280}
+.choices{gap:6px;margin-bottom:9px}
+.choices button,.choices select{padding:6px 10px;font-size:13px;min-height:36px}
+.choices select{margin-left:auto}
+#cards{display:grid;border-bottom:1px solid var(--rule);grid-template-columns:minmax(0,1fr);gap:0;overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-width:thin}
+#cards:empty{display:none}
+.pick{position:relative;text-align:left;display:grid;grid-template-columns:32% minmax(0,1fr);align-items:center;gap:12px;width:100%;background:transparent;border:0;border-top:1px solid var(--rule);border-radius:0;padding:10px 7px}
+.pick:hover{background:var(--panel)}
+.pick[aria-pressed=true]{color:var(--ink);border-color:transparent;background:var(--em-soft);box-shadow:inset 3px 0 var(--em)}
+.pick img{border-radius:4px;border:1px solid var(--rule)}
+.pick b{display:block;font-size:15px;line-height:1.35;overflow-wrap:anywhere;color:var(--ink)}
+.pick[aria-pressed=true] b{color:var(--em)}
+.pick .score{gap:0 10px;font-size:13px;color:#374151;line-height:1.45;margin:3px 0}
+.pick .score span{display:inline-block}
+.pick small{display:flex;align-items:center;gap:1px 8px;flex-wrap:wrap;font-size:12px}
+.movieTag{display:inline-flex;align-items:center;gap:4px;color:var(--em);font-size:12px;font-weight:600;white-space:nowrap}
+.movieTag::before{content:"";border:4px solid transparent;border-left:6px solid currentColor;border-right:0}
+.alert{color:var(--warn)}
+.note{font-size:13px;margin:8px 0}
+#empty{padding:15px 0}
+#reset{background:none;border:0;color:var(--em);padding:5px;font-size:14px}
+#back,#swap{display:none}
+footer{margin-top:24px;padding-top:18px;border-top:1px solid var(--rule)}
+footer p{max-width:75ch}
+#events{font-size:13px;margin:8px 0}
+#events .tools{gap:8px}
+#segments{white-space:nowrap;text-overflow:ellipsis;padding:8px 6px;font:inherit;min-width:0;max-width:100%}
+#readings{font-size:14px;display:flex;justify-content:space-between;gap:2px 14px;flex-wrap:wrap;color:var(--em);margin-top:8px}
+#readings>span{display:flex;flex-wrap:wrap;gap:0 12px}
+#commands{color:var(--ink)}
+#timing{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+@media(max-width:1100px){
+ .workspace{grid-template-columns:minmax(0,1fr) 340px;gap:17px}
+ main{width:95vw}
+ .pick b{font-size:14px}
+ .choices button,.choices select{padding-inline:7px}
+ nav{gap:7px 12px}
+}
+@media(max-width:940px){
+ main{width:93vw;padding-top:6px}
+ header{gap:4px;padding-bottom:6px;margin-bottom:12px}
+ #menu,#browse{display:block;border:none;background:none;color:var(--em);min-height:42px;padding:5px 6px}
+ header .tools{gap:12px}
+ #menu{color:var(--muted)}
+ #nav{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-bottom:6px}
+ #nav a{padding:9px 0}
+ #nav:not(.expanded){display:none}
+ .workspace{grid-template-columns:100%;gap:8px}
+ #info>summary{display:list-item;padding:10px 0;min-height:44px}
+ #info{margin-top:0}
+ #caption{margin-top:4px;padding-top:9px}
+ aside{position:static;border-top:1px solid var(--rule);max-height:none;min-height:100vh;min-height:100svh;overflow-anchor:none}
+ #libraryHead{position:sticky;top:0;z-index:1;background:var(--bg);padding-top:6px}
+ #back,#swap{display:block;background:none;border:none;color:var(--em);min-height:44px;padding:4px 5px}
+ #swap{margin-left:auto}
+ #reset{min-height:44px}
+ #cards{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:0 16px}
+ #query{font-size:16px;min-height:44px;margin-top:7px}
+ .choices button,.choices select{font-size:14px;min-height:44px}
+ #controls .tools>*{min-height:42px;display:flex;align-items:center}
+ #seek{height:38px;margin-right:12px}
+ #stamp{font-size:13px}
+ .references a{padding:9px 0}
+ #segments,#locate,#log{min-height:44px}
+ #log{display:flex;align-items:center}
+ #evidence>summary{padding:10px 0}
+ #events{margin:3px 0 8px}
+ .pick{scroll-margin-top:235px}
+}
+@media(max-width:600px){
+ #cards{grid-template-columns:minmax(0,1fr)}
+ .brand{font-size:12px;gap:8px;letter-spacing:.04em}
+ .brand span{padding-left:8px}
+ .row{gap:5px}
+ .meta{width:100%;font-size:12px;gap:3px 9px}
+ #intro{gap:3px 8px;margin-bottom:5px}
+ #result{font-size:15px;gap:2px 9px}
+ #result span+span{padding-left:9px}
+ #movie{font-size:14px;padding:7px 10px}
+ #board{font-size:13px;min-height:44px;margin-left:auto}
+ #controls .tools>*{padding:6px 9px;font-size:13px}
+ #controls .tools{width:100%}
+ .download{margin-left:auto;background:var(--panel)}
+ #proof div{grid-template-columns:1fr;gap:3px}
+ .pick{gap:10px;grid-template-columns:33% minmax(0,1fr)}
+}
+@media(max-width:375px){
+ .brand span{display:none}
+ #nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style></head>
+<body><main>
+<header>
+<a class="brand" href="showcase.html"><b>OPEN TAS BENCH</b><span>原生回放馆</span></a>
+<div class="tools"><button id="browse" aria-controls="library">找游戏 ↓</button><button id="menu" aria-controls="nav" aria-expanded="false">导航</button></div>
+<nav id="nav" aria-label="站点导航"><a href="showcase.html">视频主页</a><a href="leaderboard.html#scores">完整成绩表</a></nav>
+</header>
+<div class="workspace">
+<section class="stage" aria-labelledby="title">
+<div class="row" id="intro">
+<div class="headline"><h1 id="title" tabindex="-1"></h1><span id="genre"></span></div>
+<button id="movie" aria-controls="stage" hidden>播放录像</button>
+<div class="row" id="summary">
+<h2 id="result"></h2>
+<div class="meta"><span id="kind"></span><span id="verdict"></span><a id="board" title="在成绩表中定位本局输入">榜单输入</a></div>
+</div>
+</div>
+<figure id="stage"><img id="photo" alt="游戏原生画面" draggable="false" fetchpriority="high"><video id="video" aria-label="本局无声录像" muted playsinline controls hidden preload="none"></video></figure>
+<div hidden id="readings">
+<span id="motion"><span id="raceTime"></span> <span id="speed"></span> <span id="road"></span> <span id="stepRange"></span></span>
+<span id="commands"><span id="inputStep"></span> <span id="throttle"></span> <span id="brake"></span> <span id="steer"></span> <span id="handbrake"></span></span>
+</div>
+<div role="alert" id="error" class="alert"></div>
+<div class="row" id="controls"><div class="tools">
+<button id="prev">上一张</button><button id="playFrames" aria-pressed="false" hidden>自动播放轨迹</button><select id="frameRate" aria-label="轨迹自动播放帧率" hidden><option value="1">1 fps</option><option value="2" selected>2 fps</option><option value="4">4 fps</option></select><button id="next">下一张</button><a class="download" id="open" target="_blank" rel="noopener">打开原图</a></div><div id="position"><output id="stamp" aria-live="off"></output><button id="uncover" aria-controls="video" hidden>隐藏控制条</button></div></div>
+<div id="samples"><label for="seek">按张选图</label><input type="range" min="0" max="1" value="0" step="1" aria-label="按张选择采样原图" id="seek"></div>
+<p id="stripLabel" hidden>采样原图 · 选图会暂停录像</p>
+<div id="filmstrip" role="group" aria-label="时间顺序截图"></div>
+<div id="events" hidden>
+<div class="tools"><label for="segments">录像事件</label><select id="segments" aria-label="录像事件"></select><button id="locate">定位并暂停</button><a id="log">逐帧采样记录 ↗</a></div>
+<small id="timing" hidden>录像包含起跑准备，比赛计时从起点开始。每帧只显示最后一步的输入。</small>
+<p id="momentNote" class="note" hidden></p>
+</div>
+<div id="caption">
+<details id="info" open><summary>挑战说明</summary><p id="description"></p><p id="limits"></p></details>
+<div class="row"><details id="evidence"><summary>本局榜单输入与验证记录</summary>
+<p class="note" id="scope"></p><div id="proof"></div>
+<nav class="references" aria-label="成绩与原始记录"><a id="record">验证记录</a><a id="movieRecord" hidden>录像验证记录</a><a href="native-catalog.json">全部媒体清单</a></nav>
+</details><button id="swap" aria-controls="library">换游戏 ↓</button></div></div>
+</section>
+<aside id="library" tabindex="-1" aria-label="回放列表">
+<div id="libraryHead">
+<div class="row">
+<div class="tools"><h2>选择回放</h2><small id="matches" role="status"></small></div>
+<div class="tools"><button id="reset" hidden>重置</button><button id="back">回到画面 ↑</button></div>
+</div>
+<div class="stats" id="stats" aria-label="符合条件的回放"></div>
+<div id="filters" role="search" aria-label="查找游戏">
+<input type="search" id="query" placeholder="搜游戏、关卡、策略或成绩" aria-label="搜索回放" aria-controls="cards" enterkeyhint="go">
+<div class="choices">
+<div class="tools" id="tabs" role="group" aria-label="按回放内容筛选"><button>不限</button><button>有录像</button><button title="仅保留榜单摘要一致的实机复跑，排除解答展开、续算、代操作、仅前段与物理图">复跑一致</button><button>仅图片</button><button>解答展开</button></div>
+<select id="group" aria-label="按玩法筛选"><option value="">全部玩法</option></select>
+</div>
+</div>
+<p id="outside" hidden></p>
+</div>
+<div id="cards"></div><p id="empty" hidden>没有匹配的回放。请换个关键词或重置筛选。</p>
+<p class="note">用左右方向键切图或逐帧查看录像。</p>
+</aside></div>
+<footer><p>每组画面对应一份榜单输入。无 MP4 的游戏默认以低帧率自动循环采样轨迹，可随时暂停。</p><span>本地离线版</span></footer>
+</main><script>
+'use strict';
+const data=/*NATIVE_MEDIA*/null;
+const $=id=>document.getElementById(id),el=(kind,text)=>{const node=document.createElement(kind);if(text!==undefined)node.textContent=text;return node};
+const set=(id,text)=>$(id).textContent=text;
+const photo=$('photo'),video=$('video'),seek=$('seek');
+const narrow=matchMedia('(max-width:940px)');
+let active=null,cursor=0,mode=0,frameTimer=null;
+const notes={arena:'泰拉瑞亚试炼',progression:'开局到首杀',editor:'定制场地',compare:'双屏对照',research:'配装实验',categories:'类别统计'};
+
+function stopFramePlay(){
+ if(frameTimer){clearInterval(frameTimer);frameTimer=null}
+ const btn=$('playFrames');
+ btn.setAttribute('aria-pressed','false');
+ btn.textContent='自动播放轨迹'
+}
+function startFramePlay(){
+ stopFramePlay();
+ if(!active||!video.hidden||active.frames.length<=1)return;
+ const fps=Number($('frameRate').value)||2;
+ const btn=$('playFrames');
+ btn.setAttribute('aria-pressed','true');
+ btn.textContent='暂停轨迹';
+ if(typeof setInterval==='function'){
+  frameTimer=setInterval(()=>{
+   if(!active||!video.hidden||document.hidden)return;
+   show((cursor+1)%active.frames.length,true,true)
+  },Math.max(120,Math.round(1000/fps)))
+ }
+}
+
+function show(k,scroll=true,fromTimer=false){
+ if(!active)return;
+ if(!fromTimer)stopFramePlay();
+ const f=active.frames;cursor=Math.min(f.length-1,Math.max(0,k));
+ const frame=f[cursor];video.pause();video.hidden=true;photo.hidden=false;$('readings').hidden=true;
+ $('stage').classList.add('still');
+ $('uncover').hidden=true;video.controls=true;
+ $('stripLabel').hidden=$('timing').hidden=true;
+ set('locate','定位到录像');
+ if(active.movie)set('movie','播放录像 '+duration(active.movie));
+ set('kind',imageKind(active)+' '+f.length+' 张');
+ $('movie').setAttribute('aria-pressed','false');
+ photo.alt=active.title+'　'+frame.text;photo.src=frame.path;photo.classList.toggle('pixel',!!active.pixel);
+ $('open').textContent=active.coverage==='diagram'?'打开物理图':'打开原图';$('open').href=frame.path;
+ $('prev').hidden=$('next').hidden=f.length===1;
+ $('playFrames').hidden=$('frameRate').hidden=f.length<=1;
+ $('prev').textContent='上一张';$('next').textContent='下一张';$('prev').disabled=cursor===0;$('next').disabled=cursor===f.length-1;
+ seek.value=cursor;seek.hidden=$('samples').hidden=f.length===1;
+ const reading=String(frame.text).replace(/\u3000/g,' ');
+ const measure=unit(active),prefix=frame.n+' · ';
+ const detail=reading.startsWith(prefix)?reading.slice(prefix.length):reading;
+ const position=reading.startsWith('第 '+frame.n+' '+measure)?reading:measure+' '+frame.n+' · '+detail;
+ set('stamp',(active.coverage==='diagram'?'物理图 ':'截图 ')+(cursor+1)+' / '+f.length+' · '+position);
+ seek.setAttribute('aria-valuetext',$('stamp').textContent);
+ const strip=$('filmstrip');
+ const previous=strip.querySelector('[tabindex="0"]'),selected=strip.children[cursor];
+ if(previous){previous.tabIndex=-1;previous.setAttribute('aria-pressed','false')}
+ selected.tabIndex=0;selected.setAttribute('aria-pressed','true');
+ if(strip.contains(document.activeElement))selected.focus({preventScroll:true});
+ if(scroll)centerShot();
+ $('error').textContent='';proof()
+}
+function centerShot(){
+ const strip=$('filmstrip');if(strip.hidden||!strip.children.length)return;
+ const width=strip.clientWidth,visible=Math.max(3,Math.round(width/(width<500?94:112)));
+ strip.style.setProperty('--visible',visible);
+ strip.scrollLeft=Math.max(0,cursor-Math.floor(visible/2))*(width+7)/visible
+}
+function proof(){
+ const dst=$('proof');dst.replaceChildren();
+ const add=(label,value)=>{const line=el('div');line.append(el('span',label),el('code',value??'未记录'));dst.append(line)};
+ add('原始输入',active.run_file);add('关卡',active.level_id);add('策略',active.agent_id);add('提交版本',active.source);
+ if(active.evidence_scope?.actual_source)add('复跑源码',active.evidence_scope.actual_source);
+ if(active.source_grade){add('来源分级',active.source_grade.label);add('分级依据',active.source_grade.reason)}
+ add('输入文件指纹',active.run_sha256);add('榜单摘要',active.determinism_hash);add('复跑摘要',active.observed_hash);
+ add(video.hidden?'原图指纹':'录像指纹',video.hidden?active.frames[cursor].sha256:active.movie.sha256)
+}
+function telemetry(i){
+ if(!active?.timeline||video.hidden)return;
+ const [step,time,speed,surface,throttle,brake,steer,hand]=active.timeline.frames[i];
+ const road={'Wet tarmac':'湿柏油','Standing water':'积水','Gravel':'碎石','Mud':'泥地','Off the road':'驶离路面'};
+ const v=x=>Math.round(100*x/127)+'%';
+ const first=(active.timeline.frames[i-1]?.[0]||0)+1;
+ set('raceTime','比赛 '+time);set('speed',speed+' km/h');set('road',road[surface]||surface);
+ set('stepRange','第 '+first+'–'+step+' 步');
+ set('inputStep','第 '+step+' 步输入');set('throttle','油门 '+v(throttle));set('brake','制动 '+v(brake));
+ set('steer','转向 '+(steer>0?'+':'')+v(steer));set('handbrake',hand?'手刹':'');
+ $('handbrake').hidden=!hand;
+ $('readings').hidden=false
+}
+function updateMomentNote(){
+ if(!active||active.timeline||!active.moments?.length){$('momentNote').hidden=true;return}
+ const m=active.moments[Number($('segments').value)];
+ if(!m){$('momentNote').hidden=true;return}
+ set('momentNote',m.note+(m.keys?.length?' · 按键：'+m.keys.join(' + '):''));
+ $('momentNote').hidden=false
+}
+function refreshTimeline(){
+ const t=active.timeline,where=$('segments');
+ $('readings').hidden=true;$('momentNote').hidden=true;where.replaceChildren();
+ if(t){
+  $('events').hidden=false;$('log').hidden=false;$('log').href=t.path;
+  for(const [n,label] of t.events){
+   const o=el('option',t.frames[n][1]+'　'+label);
+   o.value=String(n);where.append(o)
+  }
+  where.value=String(t.events.find(x=>x[1].includes('发卡弯'))?.[0]??0)
+ }else if(active.moments?.length){
+  $('events').hidden=false;$('log').hidden=true;$('timing').hidden=true;
+  active.moments.forEach((m,i)=>{
+   const o=el('option','第 '+m.tick+' 步 · '+m.label);
+   o.value=String(i);where.append(o)
+  });
+  where.value='0';updateMomentNote()
+ }else{
+  $('events').hidden=true;$('log').hidden=false
+ }
+}
+$('segments').onchange=()=>{if(!active?.timeline&&active?.moments?.length)updateMomentNote()};
+function jumpToMoment(){
+ if(active?.timeline){
+  const i=Number($('segments').value),current=active;
+  if(video.hidden)playMovie(true);
+  video.pause();
+  const locate=()=>{
+   if(current!==active||video.hidden)return;
+   video.currentTime=(i+.25)/current.movie.fps;
+  };
+  if(video.readyState>=1)locate();
+  else video.addEventListener('loadedmetadata',locate,{once:true});
+  return
+ }
+ if(!active?.moments?.length)return;
+ const m=active.moments[Number($('segments').value)],current=active;
+ if(!m)return;
+ updateMomentNote();
+ if(video.hidden)playMovie(true);
+ video.pause();
+ const locate=()=>{
+  if(current!==active||video.hidden)return;
+  video.currentTime=(m.frame+.5)/current.movie.fps;
+ };
+ if(video.readyState>=1)locate();
+ else video.addEventListener('loadedmetadata',locate,{once:true})
+}
+$('locate').onclick=jumpToMoment;
+let pendingFrame;
+function updateFromFrame(){
+ if(!active?.timeline||video.hidden||video.paused||pendingFrame!=null||!video.requestVideoFrameCallback)return;
+ pendingFrame=video.requestVideoFrameCallback((_,m)=>{
+  pendingFrame=null;
+  if(!active?.timeline||video.hidden||video.paused)return;
+  telemetry(Math.min(active.movie.frames-1,Math.round(m.mediaTime*active.movie.fps)));updateFromFrame()
+ })
+}
+video.addEventListener('playing',updateFromFrame);
+video.addEventListener('pause',()=>{
+ if(pendingFrame!=null){video.cancelVideoFrameCallback(pendingFrame);pendingFrame=null}
+});
+function movieIndex(){
+ return Math.min(active.movie.frames-1,Math.floor(video.currentTime*active.movie.fps+.00001))
+}
+function movieStamp(){
+ if(video.hidden||!active?.movie)return;
+ const {frames,fps}=active.movie;
+ if(video.paused||!video.requestVideoFrameCallback)telemetry(movieIndex());
+ set('stamp','录像帧 '+(movieIndex()+1)+' / '+frames+' · '+Number(fps.toFixed(3))+' fps')
+}
+function step(dir){
+ if(video.hidden){show(cursor+dir);return}
+ video.pause();if(!video.readyState)return;
+ const i=Math.min(active.movie.frames-1,Math.max(0,movieIndex()+dir));
+ video.currentTime=(i+.25)/active.movie.fps
+}
+function playMovie(paused=false){
+ if(!active.movie)return;
+ stopFramePlay();
+ if(!video.hidden){show(cursor);return}
+ $('error').textContent='';photo.hidden=true;video.hidden=false;seek.hidden=$('samples').hidden=true;
+ $('playFrames').hidden=$('frameRate').hidden=true;
+ $('stage').classList.remove('still');
+ $('stripLabel').hidden=active.frames.length===1;
+ $('timing').hidden=!active.timeline;
+ set('locate','定位并暂停');
+ if(video.getAttribute('src')!==active.movie.path){video.src=active.movie.path;video.load()}
+ set('kind','无声录像 '+duration(active.movie));
+ $('uncover').hidden=false;set('uncover','隐藏控制条');
+ $('movie').textContent='返回原图 '+active.frames.length+' 张';$('movie').setAttribute('aria-pressed','true');
+ $('prev').hidden=$('next').hidden=false;
+ $('filmstrip').querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false');
+ $('prev').textContent='−1 帧';$('next').textContent='+1 帧';$('prev').disabled=$('next').disabled=false;
+ $('open').href=active.movie.path;$('open').textContent='打开原片';
+ movieStamp();proof();
+ if(paused===true)return;
+ const key=active.id;
+ video.play().catch(e=>{if(active.id===key&&e.name!=='AbortError')set('error','无法开始播放，请用下方的原片链接。')})
+}
+function picture(src,pixel){
+ const i=el('img');i.alt='';i.loading='lazy';i.decoding='async';i.src=src;i.classList.toggle('pixel',!!pixel);return i
+}
+function direct(c){
+ return c.coverage==='game'&&c.verified&&(c.evidence_scope?.basis||'replay')==='replay'
+}
+function verdict(c){
+ if(c.coverage==='prefix')return c.verified?'仅前段实机 · 全程摘要来自适配器':'仅前段实机 · 全程摘要未对齐';
+ if(!c.verified)return c.observed_hash?'复跑摘要不一致':'复跑摘要待核实';
+ if(c.coverage==='diagram')return '物理图 · 计算摘要一致';
+ return ({solution:'解答展开 · 求解器输出一致',continued:'冲线后续算 · 摘要一致',assisted:'适配器代操作 · 摘要一致'})[c.evidence_scope?.basis]||'复跑与榜单摘要一致'
+}
+function duration(m){
+ const sec=Math.max(1,Math.round(m.frames/m.fps));
+ return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')
+}
+function unit(c){
+ if(c.coverage==='diagram'&&c.unit==='镜头')return '状态';
+ if(c.unit)return c.unit;
+ if(c.steps===c.frames[c.frames.length-1].n&&c.result.replace(/,/g,'').startsWith(c.steps+' 步'))return '步';
+ for(const u of ['手','步']){
+  if(c.frames.some(f=>String(f.text).startsWith('第 '+f.n+' '+u)))return u
+ }
+ return '帧'
+}
+function imageKind(c){
+ return c.coverage==='diagram'?'上游物理图':c.coverage==='prefix'?'前段原图':'采样原图'
+}
+const groups=[
+ ['竞速驾驶',/拉力|赛车|赛道|竞速|漂移|超车|计时|汽车|圈速|圈赛/],
+ ['射击弹幕',/射击|弹幕|空中拦截|突围/],
+ ['跳跃攀登',/跳跃|攀登|跑酷/],
+ ['空间解谜',/解谜|推箱|搬箱|重力|联动|引爆|成键|回溯|挡板/],
+ ['街机益智',/过街|迷宫|方块|合并|消除/],
+ ['棋类纸牌',/棋|对弈|纸牌|卡牌/],
+ ['地牢冒险',/地牢|冒险|剑术/],
+ ['塔防策略',/塔防|战略|策略/],
+ ['物理体育',/台球|弹球|足球|高尔夫|炮击|着陆|对接/]
+];
+function groupFor(c){return groups.find(([,pattern])=>pattern.test(c.genre))?.[0]||'其他玩法'}
+function normalized(s){
+ return s.normalize('NFKC').toLowerCase().replace(/[_.-]+/g,' ').replace(/零/g,'0').replace(/0\s*次?\s*死亡/g,'0死亡').trim()
+}
+function resultText(dst,result){
+ dst.replaceChildren();
+ for(const part of result.split(/\s*·\s*/))dst.append(el('span',part));
+ dst.setAttribute('aria-label',result)
+}
+function stats(matches){
+ const dst=$('stats');dst.replaceChildren();
+ const count=(n,label)=>{const x=el('span');x.append(el('b',n.toLocaleString('zh-CN')),document.createTextNode(' '+label));dst.append(x)};
+ const diagrams=matches.filter(c=>c.coverage==='diagram').reduce((n,c)=>n+c.frames.length,0);
+ count(new Set(matches.map(c=>c.game_id)).size,'个环境');
+ count(matches.filter(c=>c.movie).length,'段录像');
+ count(matches.reduce((n,c)=>n+c.frames.length,0)-diagrams,'张截图');
+ if(diagrams)count(diagrams,'张物理图')
+}
+function returnToStage(){
+ $('title').focus({preventScroll:true});window.scrollTo(0,0)
+}
+function markSelection(reveal=false){
+ if(!active)return;
+ const list=$('cards');
+ let selected;
+ for(const b of list.children){
+  const current=b.dataset.id===active.id;b.setAttribute('aria-pressed',String(current));
+  if(current)selected=b
+ }
+ $('outside').hidden=!!selected;
+ if(!selected)set('outside','当前查看的「'+active.title+'」不在筛选结果中。');
+ if(selected&&reveal&&!narrow.matches){
+  const card=selected.getBoundingClientRect(),view=list.getBoundingClientRect();
+  if(card.top<view.top)list.scrollTop+=card.top-view.top;
+  else if(card.bottom>view.bottom)list.scrollTop+=card.bottom-view.bottom
+ }
+}
+function cards(){
+ const terms=normalized($('query').value).split(/\s+/),dst=$('cards'),group=$('group').value;
+ const matches=data.cards.filter(c=>{
+  if(group&&groupFor(c)!==group)return false;
+  if((mode===1&&!c.movie)||(mode===2&&!direct(c))||(mode===3&&c.movie)||(mode===4&&c.evidence_scope?.basis!=='solution'))return false;
+  const index=normalized([c.title,c.genre,c.id,c.game_id,c.description,c.agent_id,c.level_id,c.run_file,c.result,groupFor(c),imageKind(c),c.coverage==='prefix'?'前段实机':''].join(' '));
+  return terms.every(term=>index.includes(term))
+ });
+ $('reset').hidden=!(mode||group||$('query').value);
+ dst.replaceChildren();dst.scrollTop=0;$('empty').hidden=matches.length>0;stats(matches);
+ set('matches',matches.length+' / '+data.cards.length+' 组');
+ [...$('tabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+ for(const c of matches){
+  const b=el('button');b.className='pick';b.dataset.id=c.id;
+  const text=el('div'),score=el('span'),meta=el('small');
+  score.className='score';resultText(score,c.result);
+  meta.append(el('span',c.genre),el('span',c.frames.length+' 张'));
+  if(c.movie){
+   const tag=el('span','录像 '+duration(c.movie));tag.className='movieTag';meta.append(tag)
+  }
+  if(c.coverage==='prefix'||c.coverage==='diagram')meta.append(el('em',c.coverage==='prefix'?'仅前段实机':'上游物理图'));
+  const detail=({solution:'解答展开',continued:'赛后续算',assisted:'适配器代操作'})[c.evidence_scope?.basis];
+  if(detail)meta.append(el('em',detail));
+  if(!c.verified&&c.coverage!=='prefix')meta.append(el('em',verdict(c)));
+  text.append(el('b',c.title),score,meta);
+  b.append(picture(c.frames[c.poster].path,c.pixel),text);
+  b.onclick=()=>{
+   if(location.hash==='#'+c.id)select(c);else location.hash=c.id;
+   if(narrow.matches)returnToStage();else if($('intro').getBoundingClientRect().top<0)window.scrollTo(0,0)
+  };
+  dst.append(b)
+ }
+ markSelection();
+ if(narrow.matches&&$('library').contains(document.activeElement))$('library').scrollIntoView()
+}
+function select(c){
+ if(!c)return;
+ stopFramePlay();
+ active=c;video.pause();video.removeAttribute('src');video.load();
+ set('title',c.title);document.title=c.title+' · TASBench';set('genre',c.genre);
+ resultText($('result'),c.result);
+ seek.setAttribute('aria-label',c.coverage==='diagram'?'选择物理图':'按张选择采样原图');
+ $('kind').classList.toggle('limited',c.coverage==='prefix'||c.coverage==='diagram');
+ set('scope',c.coverage==='diagram'?'上游物理图展示取样时的模拟状态。摘要核对的是榜单复跑结果。':
+  c.coverage==='prefix'?'仅展示前段实机画面。全程成绩和摘要来自榜单适配器。':
+  c.evidence_scope?.note?c.evidence_scope.note:
+  (c.movie?'采样原图和录像':'采样原图')+'对应下方这份榜单输入。摘要用于比对复跑结果，图片间隔不等。');
+ set('description',c.description);set('limits',[c.limitations,c.movie?.text].filter(Boolean).join(' '));
+ set('verdict',verdict(c));$('verdict').classList.toggle('verified',direct(c));
+ $('board').href='leaderboard.html#run='+c.id;$('record').href=c.evidence.path;
+ $('movieRecord').hidden=!c.movie?.proof;
+ if(c.movie?.proof)$('movieRecord').href=c.movie.proof.path;else $('movieRecord').removeAttribute('href');
+ $('movie').hidden=!c.movie;$('evidence').open=false;
+ if(c.movie){
+  video.setAttribute('aria-label',c.title+' · 无声录像，'+c.movie.frames+' 帧');
+ }
+ seek.max=c.frames.length-1;
+ const strip=$('filmstrip');strip.replaceChildren();strip.hidden=c.frames.length===1;
+ const frameUnit=unit(c);
+ c.frames.forEach((f,i)=>{
+  const b=el('button'),label=frameUnit+' '+f.n;
+  b.className='shot';b.tabIndex=-1;b.setAttribute('aria-pressed','false');
+  b.title=imageKind(c)+' '+(i+1)+' · '+label+' · '+f.text;b.setAttribute('aria-label',b.title);
+  b.append(picture(f.path,c.pixel),el('span',label));b.onclick=()=>show(i);strip.append(b)
+ });
+ refreshTimeline();show(c.poster);markSelection(true);
+ if(!c.movie&&c.frames.length>1)startFramePlay()
+}
+function route(){select(data.cards.find(c=>c.id===location.hash.slice(1))||data.cards[0])}
+if(data?.cards.length){
+ for(const k of data.links){const a=el('a',notes[k]);a.href=k+'.html';$('nav').append(a)}
+ const movies=data.cards.filter(c=>c.movie).length;
+ $('tabs').children[1].hidden=!movies;
+ $('tabs').children[2].hidden=data.cards.every(direct)||!data.cards.some(direct);
+ $('tabs').children[4].hidden=!data.cards.some(c=>c.evidence_scope?.basis==='solution');
+ $('tabs').children[3].hidden=!movies||movies===data.cards.length;
+ const available=new Set(data.cards.map(groupFor));
+ for(const label of [...groups.map(([label])=>label),'其他玩法']){
+  if(available.has(label))$('group').append(el('option',label))
+ }
+ $('group').hidden=available.size<2;
+ $('group').onchange=cards;
+ $('reset').onclick=()=>{mode=0;$('query').value='';$('group').value='';cards();$('query').focus()};
+ $('query').onkeydown=e=>{
+  if(e.isComposing||e.key!=='Enter')return;
+  const first=$('cards').firstElementChild;
+  if(first){first.click();if(!narrow.matches)returnToStage()}
+ };
+ $('info').open=!narrow.matches;
+ narrow.addEventListener('change',()=>{$('info').open=!narrow.matches});
+ $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',String($('nav').classList.toggle('expanded')));
+ $('swap').onclick=$('browse').onclick=()=>{$('library').scrollIntoView();$('query').focus({preventScroll:true})};
+ $('back').onclick=returnToStage;
+ let start;
+ photo.onpointerdown=e=>{if(e.isPrimary&&e.pointerType==='touch')start=e};
+ photo.onpointercancel=()=>{start=null};
+ photo.onpointerup=e=>{
+  if(!start||start.pointerId!==e.pointerId)return;
+  const dx=e.clientX-start.clientX,dy=e.clientY-start.clientY;start=null;
+  if(Math.abs(dx)>Math.max(38,Math.abs(dy)*1.6))step(dx<0?1:-1)
+ };
+ video.addEventListener('playing',()=>{video.controls=true;set('uncover','暂停看原帧')});
+ video.addEventListener('pause',()=>{if(video.controls)set('uncover','隐藏控制条')});
+ $('uncover').onclick=()=>{
+  if(video.controls)video.pause();
+  video.controls=!video.controls;
+  set('uncover',video.controls?'隐藏控制条':'恢复控制条')
+ };
+ $('playFrames').onclick=()=>{if(frameTimer)stopFramePlay();else startFramePlay()};
+ $('frameRate').onchange=()=>{if(frameTimer)startFramePlay()};
+ $('movie').onclick=()=>playMovie();$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);seek.oninput=()=>show(Number(seek.value));$('query').oninput=cards;
+ photo.onload=()=>$('stage').classList.toggle('portrait',photo.naturalWidth<photo.naturalHeight);
+ photo.onerror=()=>set('error','无法打开图片，请检查媒体目录是否完整。');
+ video.ontimeupdate=video.onseeked=video.onpause=movieStamp;
+ video.onerror=()=>{if(!video.hidden&&video.getAttribute('src'))set('error','浏览器无法读取这段录像。')};
+ [...$('tabs').children].forEach((b,i)=>b.onclick=()=>{mode=i;cards()});
+ addEventListener('hashchange',route);addEventListener('resize',centerShot);
+ addEventListener('keydown',e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey||e.isComposing||e.target.matches('input,select,video'))return;
+  if($('library').contains(e.target)&&!e.target.matches('.pick'))return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){step(e.key==='ArrowLeft'?-1:1);e.preventDefault()}
+ });
+ cards();route()
+}else set('error','请打开导出目录中的 native.html。')
+</script></body></html>

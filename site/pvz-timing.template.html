@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="media-src blob:; connect-src 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>波次与落点 · PvZ 微环境 · TASBench</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1116;--panel:#141d24;--ink:#f1f5f7;--dim:#acbdc9;--rule:#30404a;--mint:#79e4c8;--blue:#a9c2ff;--gold:#ffcf84;--red:#ff9081}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(93%,1200px);margin:auto;padding:20px 0 44px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,52px);letter-spacing:.04em;line-height:1.2;margin:6px 0 10px}h2{font-size:19px}h3{font-size:16px;color:var(--tone)}
+header,nav,.row,.legend,.controls,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+header,footer,.row{justify-content:space-between}header{padding-bottom:16px;border-bottom:1px solid var(--rule)}
+header b,.kicker,code,output,.axis{font-family:ui-monospace,Menlo,monospace}
+header b,.kicker{letter-spacing:.1em;font-size:13px}
+a,.kicker{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+p,small,footer,.legend,.muted{color:var(--dim)}nav,p,footer{font-size:14px}
+button{font:inherit;cursor:pointer;color:inherit;background:transparent;border:1px solid var(--rule);border-radius:6px;padding:7px 12px}
+button:hover{border-color:var(--mint)}button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true]{border-color:var(--mint);background:#18342f;color:var(--mint)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.intro{margin:26px 0 20px;align-items:end}
+#switcher{display:flex;gap:8px;flex-wrap:wrap}
+#story{font-size:16px;margin:12px 0 20px;color:var(--ink)}
+#story button{color:var(--mint);border:0;padding:0 3px;text-decoration:underline;text-underline-offset:4px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.search{--tone:var(--mint)}.base{--tone:var(--blue)}
+.result{border-top:2px solid var(--tone);padding:11px 0 4px}
+.result strong{font-size:25px;color:var(--tone);letter-spacing:.01em}.result strong small{color:inherit;font-size:14px}
+.result p{display:flex;flex-wrap:wrap;gap:2px 16px}
+.legend{font-size:13px;gap:7px 14px}.legend b{font-size:16px;color:var(--mint);margin-right:4px}.legend .window{color:var(--gold)}
+.legend .lost,.lost{color:var(--red)}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px 20px}
+.scroll{position:relative;overflow:auto;scrollbar-width:thin}
+#chart{position:relative;min-width:710px;margin:14px 28px 2px 80px;isolation:isolate;cursor:crosshair}
+.axis,.track{position:relative}.axis{height:25px;font-size:12px;color:var(--dim)}
+.axis span,.waves button,.band,.track label,.event,.loss,.end,.marker,#cursor{position:absolute}
+.axis span{transform:translateX(-50%);white-space:nowrap}
+.waves{height:32px}
+.waves button{top:25px;transform:translateX(-50%);padding:1px 5px;white-space:nowrap;font-size:12px;color:var(--gold);border-color:transparent}
+.band{top:50px;bottom:0;border-left:1px solid #ffc77567;background:#ffcc7e13;z-index:-1}
+.marker{top:50px;bottom:0;border-left:1px dashed #62717c77;z-index:-1}
+.track{border-top:1px solid var(--rule)}
+.track label{left:-80px;top:calc(50% - 11px);color:var(--tone);font-size:14px;font-weight:600}
+.end{top:0;bottom:0;right:0;background:repeating-linear-gradient(-45deg,#63707e22 0 1px,transparent 1px 6px);border-left:1px solid var(--rule)}
+.event{height:2px;background:var(--tone);color:var(--tone)}
+.event button,.loss{width:20px;height:20px;padding:0;position:absolute;top:1px;transform:translate(-50%,-50%);border:0;border-radius:50%;display:grid;place-items:center}
+.event button:hover,.loss:hover,.active{background:#edf6ff32;box-shadow:0 0 0 1px currentColor}
+.event button{width:min(20px,100%);grid-template-columns:0;justify-content:center}
+.event button::before{content:"";display:block;pointer-events:none;box-sizing:border-box;width:10px;height:10px;background:var(--panel);border:2px solid currentColor;border-radius:50%}
+.event .issue{left:0}.event .impact{left:100%}.event .impact::before{background:currentColor;border:0;width:10px;height:10px}
+.event .hit::before{transform:rotate(45deg);border-radius:1px}
+.event.short button::before{width:6px;height:6px}
+.loss{background:var(--panel);font:bold 20px/1 system-ui;color:var(--red)}
+#cursor{width:1px;background:var(--ink);top:50px;bottom:0;pointer-events:none;box-shadow:0 0 7px #ffffff55}
+.controls{margin:12px 0 6px;gap:8px 12px;border-top:1px solid var(--rule);padding-top:12px}
+output{font-size:20px;min-width:86px}
+input{flex:1;min-width:100px;accent-color:var(--mint);cursor:pointer}
+.controls button{font-size:13px;padding:5px 10px}
+#detail{margin-top:14px;border-top:1px solid var(--rule);padding-top:12px}
+#detail p{margin-top:6px}#detail b{color:var(--tone)}
+#detail button{font-size:13px;padding:1px 5px;color:var(--tone)}
+#context{color:var(--gold)}.note{margin:12px 0 20px}
+details{border-block:1px solid var(--rule);padding:14px 0}
+summary{cursor:pointer;font-weight:600}code{overflow-wrap:anywhere;font-size:12px}
+#proof article{min-width:0;padding-top:12px}#proof code{display:block;color:var(--dim);margin:3px 0 9px}
+footer{margin-top:16px}
+@media(max-width:760px){
+  main{width:94%;padding-top:12px}.intro{margin:16px 0}.pair{gap:12px;grid-template-columns:1fr}
+  .panel{padding:12px}.result strong{font-size:21px}.result p{gap:0 10px;font-size:13px}
+  .controls input{order:3;flex-basis:100%}.controls{gap:8px}
+  #story{font-size:15px}.legend{gap:4px 9px}.kicker{font-size:12px}
+}
+.modes{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#toggleVideo{padding-inline:8px;color:var(--mint)}
+#toggleVideo[aria-expanded=true]{border-color:var(--mint)}
+@media(min-width:540px) and (max-width:940px){
+  .intro{position:relative}
+  #toggleVideo{position:absolute;right:0;top:0}
+}
+@media(max-width:350px){#toggleVideo{padding-inline:5px;font-size:13px}}
+#reference{margin-top:12px;border-top:1px solid var(--rule);padding-top:12px}
+#reference .row{gap:6px 12px}
+#reference button{font-size:14px;min-height:40px}
+#reference p{overflow-wrap:anywhere}
+#localName{min-width:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#compare:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:10px 20px;margin-top:10px}
+#player video{display:block;width:100%;max-height:max(160px,38vh);background:#000;border-radius:6px}
+#compare .row{margin-top:6px}
+#player{margin:6px 0}
+.nudges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#reference .nudges button{padding-inline:2px;font-size:13px}
+#videoClock{font:13px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+#mark,#anchorList{color:var(--mint)}
+#anchorList{white-space:pre-line}
+#calibration,#alignment{margin-top:5px}
+#videoMessage,#alignment.warn,#calibration.warn{color:var(--gold)}
+@media(max-width:760px){
+  #compare:not([hidden]){grid-template-columns:minmax(0,1fr)}
+  #reference button{min-height:44px;padding:6px 8px}
+  #player video{max-height:max(160px,30vh)}
+  #reference .row{gap:5px}
+  #reference:not([hidden]) + .controls{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px}
+  #reference:not([hidden]) + .controls input{grid-column:1/-1;margin:0;width:100%;min-height:32px}
+  #reference:not([hidden]) + .controls button{padding:6px 2px;min-height:44px}
+}
+/* Comparison by the wave declared on the input, independent of the clock below. */
+#strategy{margin-bottom:22px;background:linear-gradient(125deg,#142529,var(--panel) 48%,#182234)}
+#strategy .legend{gap:6px 14px}
+#strategy .legend strong,.plan h3,.plan button{color:var(--tone)}
+#wavePicker{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:12px 0 16px}
+#wavePicker button{background:#0c131baa;display:grid;gap:2px;padding:6px 0;font-size:14px}
+#wavePicker [aria-pressed=true]{background:#21423e;border-color:var(--mint);color:var(--ink)}
+#wavePicker small{display:flex;justify-content:center;gap:.75em;font:13px/1.5 ui-monospace,Menlo,monospace}
+#wavePicker span{color:var(--tone)}
+#match{font-size:clamp(19px,2vw,25px);letter-spacing:.01em}
+#match span{display:inline-block;margin-left:.55em}
+#match em{font-style:normal;font-size:1.16em;color:var(--mint);white-space:nowrap}
+#gate{color:var(--gold);font-size:14px}
+#gate button{padding:4px 8px;margin-right:8px;background:#ffcf8409;border-color:#ffcf8444}
+#plans{margin:12px 0}
+.plan{min-width:0;display:grid;align-content:start;align-items:center;grid-template-columns:minmax(0,1fr) minmax(130px,32%);gap:4px 12px;border-top:2px solid var(--tone);padding-top:10px}
+.plan h3 span{white-space:nowrap;color:var(--ink);font-weight:500;margin-left:10px}
+.plan .times{display:flex;gap:6px;align-items:center;margin:8px 0 6px}
+.plan button,.entry button{padding:5px 8px;font-size:14px;background:#0c131b88;white-space:nowrap}
+.plan button.active,.entry button.active{background:#edf6ff16}
+.plan p{line-height:1.75}.plan b{color:var(--ink);font-weight:500}
+.plan .also,.plan .breaches{grid-column:1/-1}
+.plan .breaches button{margin:3px 0;color:var(--red)}
+.bars{text-align:center;display:grid;grid-template-columns:repeat(6,1fr);gap:3px;font:12px/1.5 ui-monospace,Menlo,monospace;color:var(--dim)}
+.bars span{display:flex;flex-direction:column;justify-content:end;height:80px;gap:3px;background:linear-gradient(transparent 49%,#ffffff0f 50%,transparent 51%)}
+.bars i{background:var(--tone);border-radius:2px 2px 0 0;min-height:1px}
+.bars i.empty{background:var(--rule)}
+.bars strong{color:var(--tone);font-weight:600}
+.bars small{grid-column:1/-1;font:12px/1.5 system-ui,sans-serif}
+#ledger{border-bottom:0;padding:0;font-size:14px}
+#ledgerTitle{max-width:calc(100% - 150px)}
+#toChart{float:right;font-size:14px;padding-top:10px}
+#strategy::after{content:"";display:block;clear:both}
+#ledger summary{color:var(--mint);width:fit-content;padding-top:10px}
+#ledger p{margin:8px 0}
+#records{align-items:start}
+.entry{border-top:1px solid var(--rule);padding:7px 0;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.entry b,.entry button{color:var(--tone)}
+.entry code{width:100%;color:var(--dim)}
+@media(max-width:1000px){
+ .plan{grid-template-columns:minmax(0,1fr) 110px;column-gap:6px}
+ .plan h3{font-size:15px}
+ .plan button{font-size:13px;padding:6px}
+}
+@media(max-width:760px){
+ #wavePicker{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:8px 0 12px}
+ #wavePicker button{font-size:13px;padding:3px 0}
+ #wavePicker small{font-size:12px}
+ #strategy .legend{font-size:12px;gap:4px 8px}
+ #strategy .row{gap:4px 10px}
+ #plans{margin:8px 0}
+ .plan{grid-template-columns:minmax(0,1fr) minmax(94px,28%);padding-top:7px}
+ .plan p,#gate{font-size:13px}
+ .plan .times{margin:5px 0;gap:4px}
+ .plan button,.entry button{min-height:40px;padding:4px}
+ .bars{gap:2px}.bars small{font-size:11px}
+ #ledgerTitle{font-size:13px;max-width:calc(100% - 120px)}
+ #toChart{font-size:13px}
+ #gate button{min-height:36px}
+ #match{font-size:18px}
+}
+@media(max-width:370px),(min-width:761px) and (max-width:850px){
+ .plan{grid-template-columns:minmax(0,1fr) 28%}
+ .plan h3 span{margin-left:5px}
+ .plan .times{font-size:12px}
+ .plan button{font-size:12px;padding-inline:3px}
+}
+
+@media(max-width:450px){
+ #match{font-size:17px}
+ #strategy .legend{gap:3px 6px}
+ #gate button{margin-right:5px;padding:4px 5px}
+}
+@media(max-width:360px){
+ .plan{grid-template-columns:minmax(0,1fr) 74px}
+ .bars{gap:1px;font-size:11px}
+ .plan h3{font-size:14px}
+ .plan p,#gate{font-size:12px}
+ .plan .times{gap:2px}
+ #match span{margin-left:0;display:block}
+ #ledgerTitle,#toChart{font-size:12px}
+}
+.modeRow{margin:0 0 14px;gap:8px}
+#pairs,#shortcuts{display:flex;gap:6px;flex-wrap:wrap}
+#pairs button{font-size:14px}
+#highlight:not([hidden]){display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:16px 36px;margin-bottom:18px;border-top:1px solid var(--rule);padding:18px 0 0}
+#finding{font-size:clamp(22px,2.2vw,30px);line-height:1.3}
+#finding strong{color:var(--mint);white-space:nowrap}
+#why{color:var(--ink);margin:8px 0 12px;line-height:1.7}
+#shortcuts button{font-size:14px;padding:6px 10px}
+#coverage table{width:100%;font-size:14px;text-align:center;border-spacing:4px;table-layout:fixed}
+#coverage caption{color:var(--gold);text-align:left;font-weight:600}
+#coverage th{font-weight:500;color:var(--dim)}
+#coverage th:first-child{width:94px;text-align:left}
+#coverage td{color:var(--mint);background:#173832;height:30px;font-weight:600}
+#coverage td.empty{background:var(--panel);color:var(--dim)}
+#coverage td.double{background:var(--mint);color:var(--bg)}
+#hitNote{font-size:13px;margin-bottom:10px}
+@media(max-width:850px){
+  #highlight:not([hidden]){grid-template-columns:1fr 1fr;gap:12px}
+  #shortcuts button{font-size:13px;padding-inline:6px}
+}
+@media(max-width:760px){
+  #highlight:not([hidden]){grid-template-columns:1fr;padding-top:12px;margin-bottom:12px}
+  #coverage table{font-size:13px;border-spacing:3px}
+  #coverage th:first-child{width:82px}
+  #pairs,#shortcuts{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  #shortcuts{grid-template-columns:repeat(3,1fr)}
+  #pairs button,#shortcuts button{font-size:13px;padding:4px 2px}
+  .modeRow p{font-size:13px}
+}
+#coverage td.near{color:var(--gold);background:#463421;font-weight:700}
+#shortcuts::before{content:"关键波";font-size:13px;color:var(--dim);align-self:center}
+#shortcuts{align-items:center}
+#toggleVideo{color:var(--dim);border-style:dashed}
+.plan .tactic{color:var(--ink);margin-top:4px;text-wrap:pretty}
+.tactic .lost{white-space:nowrap}
+#match span.contrast{color:var(--blue)}
+#why{text-wrap:pretty}
+#strategy{scroll-margin-top:8px}
+#wavePicker button:focus-visible{z-index:1}
+#coverage caption{line-height:1.5}
+.tactic button{padding:2px 6px}
+@media(max-width:760px){
+  #shortcuts::before{display:none}
+  #switcher button,#toggleVideo,#pairs button,#shortcuts button,#wavePicker button,nav a{min-height:44px}
+  nav a{display:flex;align-items:center}
+  .modes{width:100%;justify-content:space-between}
+  .intro{margin:12px 0 8px}
+  #strategy .legend{width:100%;font-size:13px;gap:5px 8px}
+  #wavePicker small{gap:5px}
+  .intro p{font-size:13px}
+  #finding{font-size:clamp(18px,5.2vw,22px)}
+  #match span.contrast{display:block;margin:0}
+  .tactic button{min-height:40px}
+}
+@media(max-width:414px){
+  #wavePicker{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #wavePicker button{display:flex;align-items:center;justify-content:space-evenly;font-size:13px}
+  #wavePicker small{font-size:13px}
+}
+@media(max-width:350px){
+  #shortcuts button{font-size:12px}
+  #coverage th:first-child{width:62px}
+  #wavePicker small{font-size:12px}
+}
+
+#poolStage{margin:12px 0 6px;padding:12px 14px;background:#0e171f;border:1px solid var(--rule);border-radius:10px}
+#poolStage .stageHead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin-bottom:8px}
+#poolStage .stageCtrl{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#poolStage .stageCtrl button,#poolStage .stageCtrl select{font:13px/1.3 inherit;color:var(--ink);background:#15222c;border:1px solid var(--rule);border-radius:6px;padding:4px 9px;cursor:pointer}
+#poolStage .stageCtrl button[aria-pressed=true]{border-color:var(--mint);background:#18342f;color:var(--mint)}
+#poolStage .stageMeta{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--dim)}
+#poolStage .stageNote{font-size:12px;color:var(--gold)}
+#poolCanvas{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #2b4238;background:#f4f7f0}
+</style>
+</head>
+<body>
+<main>
+<header><b>OPEN TAS BENCH</b><nav><a href="showcase.html">回到精选</a><a href="leaderboard.html#env=pvz_rhythm_micro">查看本环境榜单 ↗</a></nav></header>
+<div class="row intro">
+  <div><div class="kicker">PVZ / 植物大战僵尸 · 时序分析</div>
+  <h1>波次与落点</h1>
+  <p>原始输入复跑 · 100 Hz 微环境，非游戏客户端录像。</p></div>
+  <div class="modes">
+    <div id="switcher" role="group" aria-label="切换关卡">
+      <button data-level="0">六炮 P6</button><button data-level="1">无炮 CH6</button>
+    </div>
+    <button id="toggleVideo" aria-expanded="false" aria-controls="reference">本地视频对照</button>
+  </div>
+</div>
+<div id="challenge" hidden>
+  <div class="row modeRow">
+    <div id="pairs" role="group" aria-label="切换对照组">
+      <button data-pair="new">新候选 vs 原搜索</button>
+      <button data-pair="archive">原搜索 vs 反应基线</button>
+    </div>
+    <p>离线复验 · 新候选未入榜 · 无商业版实机画面</p>
+  </div>
+  <section id="highlight" aria-labelledby="finding">
+    <div>
+      <h2 id="finding" aria-live="polite"></h2>
+      <p id="why"></p>
+      <div id="shortcuts" role="group" aria-label="直达关键波次"></div>
+    </div>
+    <div id="coverage"></div>
+  </section>
+</div>
+<section class="panel" id="strategy" aria-labelledby="strategyTitle">
+  <div class="row">
+    <h2 id="strategyTitle">按波对比</h2>
+    <div class="legend"><span>窗内命中 / 输入</span><strong class="search" id="leftName">时序搜索</strong><strong class="base" id="rightName">反应基线</strong><span>无输入记为 —</span></div>
+  </div>
+  <div id="wavePicker" role="group" aria-label="选波次，可用左右方向键切换"></div>
+  <div class="row">
+    <h2 id="match" aria-live="polite"></h2>
+    <div id="gate"></div>
+  </div>
+  <div id="plans" class="pair"></div>
+  <p id="hitNote" hidden>柱高统计本波全部输入命中的存活目标，包含其他波次。同一目标被击中两次计两次。</p>
+  <a id="toChart" href="#timeline"></a>
+  <details id="ledger">
+    <summary id="ledgerTitle"></summary>
+    <p>按日志的 wave_index 归组，跨波生效仍属指定波次。两边都有同类操作时，比较各自第一次发出时间。序号从 1 开始，row、col、slot 保留输入原值。影响数按每次生效时扣血的目标计，可能包含其他波次。</p>
+    <div id="records" class="pair"></div>
+  </details>
+</section>
+<div class="pair" id="scores"></div>
+<p id="story"></p>
+<section id="timeline" class="panel" aria-label="双轨时序图">
+  <div class="row"><h2>同轴对照</h2>
+  <div class="legend"><span><b class="window">▧</b>命中窗口</span><span><b>○</b>发射 / 使用</span><span><b>●</b>生效</span><span><b>◆</b>窗内命中</span><span><b class="lost">×</b>漏防</span></div></div>
+  <section id="reference" aria-label="本地视频手工对照" hidden>
+    <div class="row">
+      <div>
+        <strong>手工参照，不入榜</strong> · <span id="refLevel"></span>
+        <p>仅选择你有权使用的视频。文件只在本机读取，不上传、不保存。换片、换关或切换对照组会清除标记。来源与内容未经核验，不参与复跑核对。</p>
+      </div>
+      <input id="localFile" aria-label="选择本机泳池录像" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.m4v,.webm,.mov" hidden>
+      <div class="row">
+        <button id="chooseVideo">选择本地视频</button>
+        <button id="removeVideo" hidden>移除视频</button>
+      </div>
+    </div>
+    <p id="videoMessage" role="status"></p>
+    <div id="compare" hidden>
+      <div>
+        <div class="row"><bdi id="localName"></bdi><span id="videoClock"></span></div>
+        <div id="player"></div>
+        <div class="nudges" role="group" aria-label="微调视频时间">
+          <button id="backVideo" aria-label="视频后退 0.1 秒">−0.1 秒</button>
+          <button id="fineBack" aria-label="视频后退 0.01 秒">−0.01 秒</button>
+          <button id="fineForward" aria-label="视频前进 0.01 秒">+0.01 秒</button>
+          <button id="forwardVideo" aria-label="视频前进 0.1 秒">+0.1 秒</button>
+        </div>
+      </div>
+      <div>
+        <p id="instructions"></p>
+        <div class="row">
+          <button id="mark">记为 A 点</button>
+          <button id="undoMark">撤销上个点</button>
+          <button id="linked" aria-pressed="false">双向联动</button>
+        </div>
+        <p id="anchorList" aria-live="polite"></p>
+        <p id="calibration" aria-live="polite"></p>
+        <p id="alignment"></p>
+      </div>
+    </div>
+  </section>
+  <section id="poolStage" aria-label="6×9 泳池战场实时渲染">
+    <div class="stageHead">
+      <div><strong>6×9 泳池战术画布</strong> <span class="stageNote">仓内确定性微环境可视化渲染 · 非原版客户端</span></div>
+      <div class="stageCtrl">
+        <button id="canvasTrack0" aria-pressed="true">左轨</button>
+        <button id="canvasTrack1" aria-pressed="false">右轨</button>
+        <button id="canvasPlay">▶ 播放</button>
+        <select id="canvasSpeed" aria-label="播放倍速">
+          <option value="1">1× 原速</option>
+          <option value="3" selected>3× 加速</option>
+          <option value="6">6× 加速</option>
+        </select>
+      </div>
+    </div>
+    <canvas id="poolCanvas" width="960" height="440" role="img" aria-label="6×9 泳池微环境确定性战术战场画布"></canvas>
+    <div class="row" style="margin-top:6px"><span id="canvasStats" class="stageMeta"></span><span class="stageMeta">与下方滑块、波次和事件实时同步</span></div>
+  </section>
+  <div class="controls">
+    <output id="clock" for="seek"></output>
+    <input id="seek" type="range" min="0" step="1" aria-label="按厘秒选点">
+    <button id="prev">← 上一事件</button><button id="next">下一事件 →</button>
+  </div>
+  <div class="scroll"><div id="chart"></div></div>
+  <p id="context"></p>
+  <div id="detail" class="pair" aria-live="polite"></div>
+</section>
+<p class="note">点选波次跳到出怪时刻，点选圆点或红叉查看动作与漏防。虚线标记出怪，色带标记窗口，斜纹表示该局已结束。每条连线对应一次输入，纵向错开重叠事件。仅在动作指定波次的窗口内生效且击中目标才计 1 次，击中多个目标也只计 1 次。</p>
+<details><summary>复跑依据与 SHA-256 核对</summary>
+  <p id="source"></p><div id="proof" class="pair"></div>
+</details>
+<footer><span>pvz_rhythm_micro · 时间精度 0.01 秒 · 行号从第 1 行起算</span><a href="pvz-timing.json" download>下载全部时序 JSON ↓</a></footer>
+</main>
+<script>
+"use strict";
+const data = /*PVZ_TIMING*/null;
+const $ = id => document.getElementById(id);
+const tones = ["search","base"];
+let names, selectedWave, levelIndex;
+const kinds = {cob:"玉米炮",ice_shroom:"寒冰菇",doom_shroom:"毁灭菇",cherry_bomb:"樱桃炸弹",jalapeno:"火爆辣椒"};
+const sec = t => (t / data.tick_rate_hz).toFixed(2) + " 秒";
+const waveName = i => "第 " + (i+1) + " 波";
+const status = s => s.zero_loss ? "零损通关" : s.won ? "有损通关" : "未通关";
+let level, duration, points;
+const pct = t => (100*t/duration) + "%";
+const jump = (t,label) => `<button data-t="${t}">${label}</button>`;
+// Match the additional study by identity. A missing or unrelated study leaves
+// the original four archived traces and their first-wave entry point intact.
+function alignedPairs(study) {
+  if(study?.candidates_ranked!==false || study.tick_rate_hz!==100 || study.tick_rate_hz!==data.tick_rate_hz ||
+     !Array.isArray(study.levels) || study.levels.length!==2) return null;
+  const ids = {pe_p6_cycle:"poolbest_p6_013",no_cob_ch6_ice:"poolbest_ch6_003"};
+  const result = [];
+  for(const original of data.levels) {
+    const l = study.levels.find(v=>v?.level_id===original.level_id);
+    if(!l || !ids[l.level_id] || l.rng_seed!==original.rng_seed || !Array.isArray(l.runs) || l.runs.length!==2 ||
+       !Array.isArray(l.waves) || l.waves.length!==8 || l.waves.length!==original.waves.length ||
+       !l.waves.every((w,i)=>w && ["spawn_cs","start_cs","end_cs"].every(k=>w[k]===original.waves[i][k]))) return null;
+    const candidate = l.runs.find(r=>r?.agent_id===ids[l.level_id] && r.entry_type==="offline_candidate" && r.ranked===false);
+    const archived = l.runs.find(r=>r?.agent_id==="timing_search" && r.entry_type==="archived_reference");
+    const source = original.runs.find(r=>r.agent_id==="timing_search");
+    if(!source?.run_sha256 || !candidate || !archived || archived.run_sha256!==source.run_sha256 ||
+       ![candidate,archived].every(r=>r.summary && Array.isArray(r.losses) &&
+         Array.isArray(r.actions) && r.actions.every(a=>Array.isArray(a?.live_targets)))) return null;
+    // These annotations refer to the two specified inputs, including a
+    // separate one-variable timing check on the CH6 ice action.
+    if(l.rng_seed!==42 || (l.level_id==="pe_p6_cycle"
+      ? candidate.actions.length!==13 || archived.actions.length!==13 ||
+        candidate.actions.filter(a=>a.action==="cob" && a.wave_index===7 && a.impact_cs===4687).length!==4
+      : !candidate.actions.some(a=>a.action==="ice_shroom" && a.wave_index===4 &&
+          a.impact_cs===3990 && a.live_targets.length===9) ||
+        !archived.losses.some(l=>l.tick_cs===3997 && l.row===4 && l.wave_index===2))) return null;
+    result.push({...l,runs:[candidate,archived]});
+  }
+  return result;
+}
+const pairs = alignedPairs(data.best);
+let challenge = !!pairs;
+$("challenge").hidden = !pairs;
+$("pairs").onclick = e=>{
+  const key = e.target.dataset.pair;
+  if(!pairs || !key || challenge===(key==="new")) return;
+  challenge = key==="new";
+  switchLevel(levelIndex,selectedWave);
+};
+$("shortcuts").onclick = e=>{
+  const index = e.target.dataset.wave;
+  if(index===undefined) return;
+  compareWave(+index);
+  const wave = $("wavePicker").querySelectorAll("button")[+index];
+  $("strategy").scrollIntoView({block:"start"});
+  wave.focus();
+};
+function coverage(caption,rows,ice=false) {
+  const head = Array.from({length:6},(_,i)=>`<th scope="col">${i+1} 行</th>`).join("");
+  const body = rows.map(([label,targets])=>{
+    const cells = countRows(targets).map((n,row)=>{
+      const near = ice && targets.some(t=>t.row===row && t.wave_index===2);
+      return `<td class="${near?"near":n>1?"double":n?"":"empty"}">${n}${near?"★":""}</td>`;
+    }).join("");
+    return `<tr><th scope="row">${label}</th>${cells}</tr>`;
+  }).join("");
+  return `<table><caption>${caption}</caption><thead><tr><th scope="col">${ice?"来自":"落点"}</th>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+function highlight(index) {
+  const [run,old] = level.runs;
+  let links;
+  if(index===0) {
+    const shots = run.actions.filter(a=>a.wave_index===7 && a.action==="cob");
+    const columns = [...new Set(shots.map(a=>a.col))];
+    const cells = columns.map(col=>["列 "+col.toFixed(2),shots.filter(a=>a.col===col).flatMap(a=>a.live_targets)]);
+    $("finding").innerHTML = `同样 ${run.actions.length} 次操作，<strong>快 ${sec(old.summary.tick_cs-run.summary.tick_cs)}</strong>`;
+    $("why").textContent = `两边都是 10 炮、3 次用卡。新候选第 3 波用冰省下两炮，末波四炮在 ${sec(shots[0].impact_cs)}同时落下。两列火力叠加，6 只重敌各中两炮，12 只全部清掉。`;
+    $("coverage").innerHTML = coverage("新候选第 8 波 · 各列命中次数（含重复）",cells);
+    links = [[2,"冰换双炮"],[6,"两翼补防"],[7,"四炮清场"]];
+  } else {
+    const ice = run.actions.find(a=>a.wave_index===4 && a.action==="ice_shroom");
+    const targets = ice.live_targets;
+    const cells = [...new Set(targets.map(t=>t.wave_index))].map(w=>[waveName(w),targets.filter(t=>t.wave_index===w)]);
+    $("finding").innerHTML = `第 5 波用冰，<strong>冻住三波共 ${targets.length} 只</strong>`;
+    $("why").textContent = `${sec(ice.impact_cs)}，第 3 波第 2、5 行的重敌被冻结。最近一只已到 ${Math.min(...targets.map(t=>t.x)).toFixed(3)} 列，距防线仅约 0.01 列。冻结期间，持续伤害清掉了这两只。全局损失从 ${old.losses.length} 株降至 ${run.losses.length} 株。`;
+    $("coverage").innerHTML = coverage("新候选第 5 波 · 冻结数　★ 临近防线的重敌",cells,true);
+    links = [[1,"补第 6 行"],[4,"跨波冻结"],[7,"三卡收尾"]];
+  }
+  $("shortcuts").innerHTML = links.map(([i,label])=>`<button data-wave="${i}" aria-controls="strategy">${waveName(i)} ${label}</button>`).join("");
+}
+// A late impact may fall inside a later wave's window. Attribute by the recorded
+// wave, never by the clock. Keep input order even when impacts resolve out of order.
+function forWave(index) {
+  return level.runs.map(run=>({
+    actions:run.actions.filter(a=>a.wave_index===index),
+    losses:run.losses.filter(l=>l.wave_index===index)
+  }));
+}
+function drawPicker() {
+  $("wavePicker").innerHTML = level.waves.map((w,index)=>{
+    const values = forWave(index).map(({actions})=>
+      actions.length ? actions.filter(a=>a.window_hit).length+"/"+actions.length : "—");
+    const label = values.map((v,i)=>names[i]+(v==="—"?"无输入":"窗内命中与输入 "+v)).join("，");
+    return `<button data-wave="${index}" aria-label="${waveName(index)}，${label}">${waveName(index)}
+      <small>${values.map((v,i)=>`<span class="${tones[i]}">${challenge?(i?"原":"新"):""}${v}</span>`).join("")}</small></button>`;
+  }).join("");
+}
+function countRows(actions) {
+  return Array.from({length:6},(_,row)=>actions.filter(a=>a.row===row).length);
+}
+function histogram(counts,max,kind) {
+  const bars = counts.map((n,i)=>`<span><strong>${n||""}</strong>
+    <i class="${n?"":"empty"}" style="height:${50*n/max}px"></i>${i+1}</span>`).join("");
+  return `<div class="bars" role="img" aria-label="第 1 至 6 行${kind==="live"?"命中存活目标次数":"输入次数"}为 ${counts.join("、")}">${bars}
+    <small>${kind==="live"?"各行命中次数":"各行"+(kind==="cob"?"发炮":"输入")+"次数"}</small></div>`;
+}
+function sequence(group) {
+  const [a,b] = group;
+  if(a.action!=="cob" || !b) return kinds[a.action];
+  const step = b.tick_cs-a.tick_cs;
+  if(!group.every((shot,i)=>shot.tick_cs===a.tick_cs+i*step)) return "玉米炮 × "+group.length;
+  return group.length+(step?" 炮间隔 "+sec(step):" 炮同时发射");
+}
+function plan({actions,losses},i,group,w,max,note) {
+  const first = group[0];
+  let body = `<div><h3>${names[i]}</h3><p>本波无指定输入</p></div>`;
+  if(first) {
+    const kind = first.action, counts = countRows(group);
+    const hits = challenge ? countRows(actions.flatMap(a=>a.live_targets)) : counts;
+    const rows = counts.flatMap((n,j)=>n?[j+1]:[]).join("、");
+    const cols = group.map(a=>a.col);
+    const range = [...new Set([Math.min(...cols),Math.max(...cols)])].map(c=>c.toFixed(2)).join("–");
+    const gap = first.tick_cs-w.spawn_cs;
+    const when = gap===0?"出怪同时":"出怪"+(gap<0?"前 ":"后 ")+sec(Math.abs(gap));
+    const issue = kind==="cob"?"首炮 ":"使用 ";
+    const misses = group.filter(a=>!a.affected).length;
+    const other = actions.filter(a=>a.action!==kind).map(a=>kinds[a.action]);
+    const extra = kind==="cob" && misses && group.length>1 ? "其中 "+misses+" 炮落空" : "";
+    const notes = [extra,other.length?"另有 "+other.join("、"):""].filter(Boolean);
+    body = `<div><h3>${names[i]}<span>${sequence(group)}</span></h3>
+      <div class="times">${jump(first.tick_cs,issue+sec(first.tick_cs))} → ${jump(first.impact_cs,"生效 "+sec(first.impact_cs))}</div>
+      <p><b>${when}</b> · ${outcome(first)}</p>
+      <p>${kind==="ice_shroom"?"全场 · 输入":""}第 ${rows} 行 · 列 ${range}</p></div>
+      ${histogram(hits,max,challenge?"live":kind)}
+      ${notes.length?`<p class="also">${notes.join(" · ")}</p>`:""}`;
+  }
+  if(note) body += `<p class="also tactic">${note}</p>`;
+  const times = [...new Set(losses.map(l=>l.tick_cs))];
+  if(times.length) body += `<p class="breaches"><span class="lost">漏防 ${losses.length} 株</span> ${times.map(t=>
+    jump(t,sec(t)+" · 第 "+losses.filter(l=>l.tick_cs===t).map(l=>l.row+1).join("、")+" 行")).join(" ")}</p>`;
+  return `<article class="plan ${tones[i]}">${body}</article>`;
+}
+function entries({actions},i) {
+  const list = actions.map(a=>{
+    const id = level.runs[i].actions.indexOf(a)+1;
+    const slot = a.slot===undefined?"":" · slot="+a.slot;
+    return `<div class="entry"><b>#${id} ${kinds[a.action]}</b>
+      ${jump(a.tick_cs,sec(a.tick_cs))} → ${jump(a.impact_cs,sec(a.impact_cs))}
+      <span>${outcome(a)} · 影响 ${a.affected} 只</span>
+      <code>wave_index=${a.wave_index} · row=${a.row} · col=${a.col}${slot}</code></div>`;
+  });
+  return `<article class="${tones[i]}"><h3>${names[i]}</h3>${list.join("")||"本波无指定输入"}</article>`;
+}
+function compareWave(index,at) {
+  selectedWave = index;
+  $("shortcuts").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.wave===index));
+  const w = level.waves[index], pair = forWave(index);
+  const [left,right] = pair.map(p=>p.actions);
+  // Compare the first common action type, not necessarily the first action:
+  // CH6 wave 8 starts with a cherry on just one side, then both use jalapeno.
+  const common = left.find(a=>right.some(b=>a.action===b.action));
+  const groups = pair.map(({actions})=>{
+    const kind = (common || actions[0])?.action;
+    return actions.filter(a=>a.action===kind);
+  });
+  let title;
+  if(common) {
+    const gap = groups[1][0].tick_cs-groups[0][0].tick_cs;
+    const label = common.action==="cob"?"首炮":kinds[common.action];
+    const diff = gap===0?"两边同时":names[gap>0?0:1]+"早 <em>"+sec(Math.abs(gap))+"</em>";
+    title = label+"<span>"+diff+"</span>";
+  } else if(left.length && right.length) title = "两边操作类型不同";
+  else if(left.length || right.length) title = "仅"+names[left.length?0:1]+"有指定输入";
+  else title = "两边均无指定输入";
+  const finale = challenge && levelIndex===0 && index===7;
+  const freeze = challenge && levelIndex===1 && index===4;
+  if(finale) title = `四炮清场<span class="contrast">结算 ${sec(level.runs[0].summary.tick_cs)} vs ${sec(level.runs[1].summary.tick_cs)}</span>`;
+  if(freeze) title = "寒冰菇开窗生效<span class='contrast'>原搜索第 5 行漏防</span>";
+  $("match").innerHTML = waveName(index)+" · "+title;
+  $("gate").innerHTML = jump(w.spawn_cs,"出怪 "+sec(w.spawn_cs))+"窗口 "+sec(w.start_cs)+" 至 "+sec(w.end_cs);
+  $("wavePicker").querySelectorAll("button").forEach(b=>{
+    b.setAttribute("aria-pressed",+b.dataset.wave===index);
+    b.tabIndex = +b.dataset.wave===index ? 0 : -1;
+  });
+  const max = Math.max(1,...(challenge
+    ? pair.flatMap(p=>countRows(p.actions.flatMap(a=>a.live_targets))) : groups.flatMap(countRows)));
+  let notes = [];
+  if(finale) {
+    const [run,old] = level.runs;
+    const last = Math.max(...right.map(a=>a.impact_cs));
+    notes = [
+      `首炮早 ${sec(right[0].tick_cs-left[0].tick_cs)}。四炮开窗即清，${jump(run.summary.tick_cs,sec(run.summary.tick_cs))} 结算。`,
+      `${jump(last,sec(last))} 樱桃只补到下三行。上三行各剩 1 只，靠持续伤害打到 ${jump(old.summary.tick_cs,sec(old.summary.tick_cs))} 结算。`
+    ];
+  }
+  if(freeze) {
+    const breach = level.runs[1].losses.find(l=>l.tick_cs===3997 && l.row===4);
+    notes = [
+      "单独复测 · 只推迟这次冰，39.94 秒生效仍守住。若推到 39.95 秒，第 3 波第 2 行已越线。",
+      `第 3 波的重敌在 ${jump(breach.tick_cs,sec(breach.tick_cs))} 越过第 5 行防线，<span class="lost">损失 1 株</span>。漏防按来敌归在第 3 波。`
+    ];
+  }
+  $("plans").innerHTML = pair.map((p,i)=>plan(p,i,groups[i],w,max,notes[i])).join("");
+  const count = left.length+right.length;
+  $("ledger").hidden = !count;
+  $("ledgerTitle").textContent = "本波 "+count+" 次输入与原始参数";
+  $("records").innerHTML = pair.map(entries).join("");
+  const losses = pair.flatMap(p=>p.losses.map(l=>l.tick_cs));
+  const first = groups[0][0] || groups[1][0];
+  select(at ?? first?.impact_cs ?? (losses.length?Math.min(...losses):w.spawn_cs));
+}
+$("wavePicker").onclick = e=>{
+  const button = e.target.closest("button");
+  if(button) compareWave(+button.dataset.wave);
+};
+$("wavePicker").onkeydown = e=>{
+  const i = +e.target.dataset.wave, last = level.waves.length-1;
+  const target = {ArrowLeft:Math.max(0,i-1),ArrowRight:Math.min(last,i+1),Home:0,End:last}[e.key];
+  if(target===undefined || e.altKey || e.metaKey || e.ctrlKey) return;
+  e.preventDefault();
+  $("wavePicker").querySelectorAll("button")[target].focus();
+  compareWave(target);
+};
+function score(run,i) {
+  const s = run.summary;
+  return `<article class="result ${tones[i]}"><div class="row"><h3>${names[i]} · ${status(s)}</h3>
+    <strong>${s.score} <small>分</small></strong></div><p>
+    <span>窗内命中 ${s.window_hits} 次</span><span>损失 ${s.plants_lost} 株</span>
+    <span>击杀 ${s.kills}/${s.total_spawned} 只</span><span>用时 ${sec(s.tick_cs)}</span></p></article>`;
+}
+function track(run,i) {
+  // Greedy interval packing keeps simultaneous inputs and losses individually selectable.
+  const ends = [], pad = Math.ceil(duration * 23 / 710);
+  function place(start,end) {
+    let lane = ends.findIndex(t=>t+pad<=start);
+    if(lane<0) lane = ends.length;
+    ends[lane] = end;
+    return 18 + lane*22;
+  }
+  const events = [...run.actions,...run.losses].sort((a,b)=>a.tick_cs-b.tick_cs);
+  const bars = events.map(a=>{
+    if(a.cause) {
+      const label = `${names[i]} · ${sec(a.tick_cs)} · 第 ${a.row+1} 行漏防`;
+      return `<button data-t="${a.tick_cs}" class="loss" style="left:${pct(a.tick_cs)};top:${place(a.tick_cs,a.tick_cs)}px" title="${label}" aria-label="${label}">×</button>`;
+    }
+    const name = names[i]+" · "+kinds[a.action]+" · "+waveName(a.wave_index)+" · 第 "+(a.row+1)+" 行 · 列 "+a.col.toFixed(2);
+    const point = (t,what,cls) => `<button class="${cls}" data-t="${t}" title="${name} · ${what} ${sec(t)}" aria-label="${name} · ${what} ${sec(t)}"></button>`;
+    return `<div class="event${a.impact_cs-a.tick_cs<pad/2?" short":""}" style="left:${pct(a.tick_cs)};width:${pct(a.impact_cs-a.tick_cs)};top:${place(a.tick_cs,a.impact_cs)}px">
+      ${point(a.tick_cs,"发出","issue")}${point(a.impact_cs,"生效",a.window_hit?"impact hit":"impact")}</div>`;
+  });
+  return `<div class="track ${tones[i]}" style="height:${36+22*(ends.length-1)}px"><label>${names[i]}</label>
+    <div class="end" style="left:${pct(run.summary.tick_cs)}"></div>${bars.join("")}</div>`;
+}
+function draw() {
+  let ticks = "";
+  for(let t=0;t<duration-400;t+=1000) ticks += `<span style="left:${pct(t)}">${t/100} 秒</span>`;
+  const windows = level.waves.map((w,i)=>`
+    <div class="marker" style="left:${pct(w.spawn_cs)}"></div>
+    <div class="band" style="left:${pct(w.start_cs)};width:${pct(w.end_cs-w.start_cs)}"></div>
+    <button data-wave="${i}" data-t="${w.spawn_cs}" aria-label="${waveName(i)}，跳到出怪时刻 ${sec(w.spawn_cs)}" style="left:${pct(w.spawn_cs)}" title="出怪 ${sec(w.spawn_cs)} · 窗口 ${sec(w.start_cs)} 至 ${sec(w.end_cs)}">${waveName(i)}</button>`);
+  $("chart").innerHTML = `<div class="axis">${ticks}<span style="left:100%">${sec(duration)}</span></div>
+    <div class="waves">${windows.join("")}</div>${level.runs.map(track).join("")}<div id="cursor"></div>`;
+}
+function outcome(a) {
+  return a.window_hit ? "窗内命中" : (a.in_window?"窗内":"窗外")+(a.affected?"命中":"落空");
+}
+function describe(run,i,t) {
+  const lines = [];
+  for(const a of run.actions) {
+    if(t<a.tick_cs || t>a.impact_cs) continue;
+    const aim = a.action==="ice_shroom" ? "全场" : "第 "+(a.row+1)+" 行";
+    const w = level.waves[a.wave_index];
+    lines.push(`<p><b>${kinds[a.action]}</b> · ${aim} · ${waveName(a.wave_index)}
+      <br>${jump(a.tick_cs,sec(a.tick_cs))} → ${jump(a.impact_cs,sec(a.impact_cs))} · 延迟 ${sec(a.impact_cs-a.tick_cs)}
+      <br>目标窗口 ${sec(w.start_cs)} 至 ${sec(w.end_cs)} · ${outcome(a)}，影响 ${a.affected} 只</p>`);
+  }
+  for(const l of run.losses.filter(l=>l.tick_cs===t)) {
+    lines.push(`<p><span class="lost">漏防 · 损失 1 株</span> · ${waveName(l.wave_index)} · 第 ${l.row+1} 行 · ${l.cause==="breach"?"越过防线":"爆炸"}</p>`);
+  }
+  const hits = run.actions.filter(a=>a.impact_cs<=t && a.window_hit).length;
+  const lost = run.losses.filter(l=>l.tick_cs<=t).length;
+  return `<article class="${tones[i]}"><h3>${names[i]}</h3><p>累计窗内命中 ${hits} 次 · 损失 ${lost} 株</p>
+    ${lines.join("") || (t>=run.summary.tick_cs?"<p>本局已结束</p>":"<p>此刻无待生效动作或漏防</p>")}</article>`;
+}
+function select(t,fromVideo=false) {
+  $("seek").value = t;
+  $("seek").setAttribute("aria-valuetext",sec(t));
+  if(!fromVideo) reference.timeline(t);
+  $("clock").textContent = sec(t);
+  if(typeof poolCanvasRenderer!=="undefined") poolCanvasRenderer.draw(t);
+  $("toChart").textContent = "看同轴图 "+sec(t)+" ↓";
+  $("cursor").style.left = pct(t);
+  $("prev").disabled = t<=points[0];
+  $("next").disabled = t>=points[points.length-1];
+  const wave = level.waves.findIndex(w=>w.end_cs>=t);
+  const w = level.waves[wave];
+  $("context").textContent = w ? `${t<w.spawn_cs?"即将到来 · ":""}${waveName(wave)} · 出怪 ${sec(w.spawn_cs)} · 命中窗口 ${sec(w.start_cs)} 至 ${sec(w.end_cs)}` : "所有波次的命中窗口已结束";
+  // The event detail is rebuilt on every seek. Retain keyboard focus on
+  // a corresponding time button instead of losing it to the document.
+  const focused = document.activeElement;
+  const detail = $("detail");
+  const focusIndex = focused && detail.contains(focused) ? [...detail.querySelectorAll("button")].indexOf(focused) : -1;
+  detail.innerHTML = level.runs.map((run,i)=>describe(run,i,t)).join("");
+  if(focusIndex>=0) {
+    const buttons = [...detail.querySelectorAll("button")];
+    const sameTime = buttons.find(b=>+b.dataset.t===t);
+    (buttons[focusIndex]?.dataset.t===focused.dataset.t ? buttons[focusIndex] : sameTime || $("seek")).focus();
+  }
+  $("strategy").querySelectorAll("[data-t]").forEach(b=>b.classList.toggle("active",+b.dataset.t===t));
+  $("chart").querySelectorAll("[data-t]").forEach(b=>b.classList.toggle("active",+b.dataset.t===t));
+  const scroller = $("chart").parentElement;
+  const x = $("chart").offsetLeft + $("chart").clientWidth*t/duration;
+  if(x<scroller.scrollLeft+10 || x>scroller.scrollLeft+scroller.clientWidth-10) scroller.scrollLeft=x-scroller.clientWidth/2;
+}
+function switchLevel(index,wave) {
+  levelIndex = index;
+  const next = (challenge ? pairs : data.levels)[index];
+  const changed = level !== next;
+  level = next;
+  names = challenge ? ["新候选","原搜索"] : ["时序搜索","反应基线"];
+  $("leftName").textContent = names[0];
+  $("rightName").textContent = names[1];
+  $("pairs").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.pair==="new")===challenge));
+  $("hitNote").hidden = $("highlight").hidden = !challenge;
+  if(changed) reference.levelChanged(index);
+  if(typeof poolCanvasRenderer!=="undefined") poolCanvasRenderer.levelChanged();
+  $("switcher").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.level===index));
+  duration = Math.max(...level.runs.map(r=>r.summary.tick_cs));
+  $("seek").max = duration;
+  const events = level.runs.flatMap(r=>[...r.actions.flatMap(a=>[a.tick_cs,a.impact_cs]),...r.losses.map(l=>l.tick_cs),r.summary.tick_cs]);
+  points = [...new Set([...events,...level.waves.map(w=>w.spawn_cs)])].sort((a,b)=>a-b);
+  $("scores").innerHTML = level.runs.map(score).join("");
+  const [s,b] = level.runs.map(r=>r.summary);
+  const {actions,losses} = level.runs[0];
+  if(challenge) {
+    highlight(index);
+    $("story").innerHTML = `新候选花费 ${s.sun_spent} 阳光，原搜索花费 ${b.sun_spent}。新候选在 ${jump(s.tick_cs,sec(s.tick_cs))} 结算，原搜索在 ${jump(b.tick_cs,sec(b.tick_cs))} 结算。两者相差 ${sec(b.tick_cs-s.tick_cs)}。`;
+  } else if(index===0) {
+    const first = actions[0];
+    $("story").innerHTML = `时序搜索的首轮双炮在出怪前 ${sec(level.waves[0].spawn_cs-first.tick_cs)} 发射，均在 ${jump(first.impact_cs,sec(first.impact_cs))} 命中首波窗口。反应基线全局没有一次窗内命中。`;
+  } else {
+    const last = losses[losses.length-1].tick_cs;
+    const count = losses.filter(l=>l.tick_cs===last).length;
+    $("story").innerHTML = `无炮关中，时序搜索比基线多损失 ${s.plants_lost-b.plants_lost} 株，但清掉了全部 ${s.total_spawned} 只敌人。末波在 ${jump(last,sec(last))} 同时损失了 ${count} 株。`;
+  }
+  $("source").textContent = `${level.level_id} · 种子 ${level.rng_seed} · ${challenge?"候选仅在微环境离线复验，未入榜。文件名相对于离线研究目录。":"全部 "+data.summary.verified+" 条记录的原始文件 SHA-256、环境终态 SHA-256 与结算摘要均已核对。"}`;
+  $("proof").innerHTML = level.runs.map((r,i)=>`<article class="${tones[i]}"><h3>${names[i]}${challenge?" · "+r.agent_id:""}</h3><code>${r.run_file}</code>输入文件<code>${r.run_sha256}</code>${challenge && i===0?"候选复跑终态":"榜单与复跑终态"}<code>${r.observed_hash}</code></article>`).join("");
+  draw();
+  drawPicker();
+  $("ledger").open = false;
+  compareWave(wave ?? (challenge ? (index===0?7:4) : 0));
+}
+$("switcher").onclick = e=>{if(e.target.dataset.level!==undefined) switchLevel(+e.target.dataset.level)};
+$("chart").onclick = e=>{
+  if(e.target.dataset.wave!==undefined) return compareWave(+e.target.dataset.wave,+e.target.dataset.t);
+  const rect = $("chart").getBoundingClientRect();
+  const t = e.target.dataset.t ?? Math.round((e.clientX-rect.left)/rect.width*duration);
+  select(Math.max(0,Math.min(duration,+t)));
+};
+$("strategy").onclick = $("story").onclick = $("detail").onclick = e=>{if(e.target.dataset.t!==undefined) select(+e.target.dataset.t)};
+$("seek").oninput = e=>select(+e.target.value);
+$("prev").onclick = ()=>select(points.filter(t=>t<+$("seek").value).pop() ?? 0);
+$("next").onclick = ()=>select(points.find(t=>t>+$("seek").value) ?? duration);
+
+// The file, anchors and their clock transform live only in this panel. Never edit data.
+const reference = (()=>{
+  const panel = $("reference"), picker = $("localFile"), toggle = $("toggleVideo");
+  const tick = ()=>+$("seek").value;
+  const seconds = v=>v.toFixed(3)+" 秒";
+  const signed = v=>Math.abs(v)<0.0005 ? seconds(0) : (v>0?"+":"")+seconds(v);
+  // Browsers can return a seek a microsecond short of the requested time.
+  const epsilon = 1e-6;
+  const outside = (value,start,end)=>!Number.isFinite(value) || value < start-epsilon || value > end+epsilon;
+  const shifted = v=>Math.abs(v)>0.1+epsilon;
+  const message = text=>{$("videoMessage").textContent=text};
+  let video, url, ready=false, linked=false, anchors=[], lastPosition;
+
+  // One point is ambiguous. Only two strictly increasing pairs define a clock.
+  const slope = ()=>(anchors[1].time-anchors[0].time)/(anchors[1].tick-anchors[0].tick);
+  const timeAt = t=>anchors[0].time + (t-anchors[0].tick)*slope();
+  function describeMarks() {
+    const complete = anchors.length===2;
+    $("mark").textContent = complete ? "已标两点" : anchors.length ? "记为 B 点" : "记为 A 点";
+    $("undoMark").disabled = !anchors.length;
+    $("linked").disabled = !complete;
+    $("linked").setAttribute("aria-pressed",linked);
+    $("instructions").textContent = !complete
+      ? "在下方选事件，将视频暂停在对应画面。按先后顺序标两个相距较远的点。"
+      : linked ? "选事件可定位视频，播放时游标跟随。关闭联动可另选一处核对。"
+               : "独立定位中。分别选同一事件和画面，核对下方偏差。开启联动将以时间线为准。";
+    $("anchorList").textContent = anchors.map(({tick,time},i)=>
+      (i?"B":"A")+" · "+sec(tick)+" → "+seconds(time)).join("\n");
+    const info = $("calibration");
+    info.textContent = "";
+    info.classList.toggle("warn",false);
+    if(complete) {
+      const rate = slope()*data.tick_rate_hz;
+      const drift = (anchors[1].time-anchors[0].time)-(anchors[1].tick-anchors[0].tick)/data.tick_rate_hz;
+      info.textContent = "起点偏移 "+signed(timeAt(0))+" · 每秒对应视频 "+seconds(rate);
+      if(shifted(timeAt(0))) info.classList.toggle("warn",true);
+      if(shifted(drift) || Math.abs(rate-1)>0.02+epsilon) {
+        info.textContent += "。两段时长不一致（相差 "+signed(drift)+"），请检查标记、变速或剪辑。";
+        info.classList.toggle("warn",true);
+      }
+    }
+  }
+  function report(warning="") {
+    const v = video.currentTime, t = tick();
+    $("videoClock").textContent = v.toFixed(3)+" / "+seconds(video.duration);
+    $("backVideo").disabled = $("fineBack").disabled = v<=0;
+    $("forwardVideo").disabled = $("fineForward").disabled = v>=video.duration;
+    $("mark").disabled = anchors.length===2 || video.seeking || !video.paused;
+    let text = "微环境 "+sec(t)+" · 未联动";
+    if(anchors.length===2) {
+      const target = timeAt(t), delta = v-target;
+      text = "预计视频 "+seconds(target);
+      if(t<anchors[0].tick || t>anchors[1].tick) text += "（锚点外推）";
+      if(!warning && outside(target,0,video.duration)) warning = "超出视频范围，未定位";
+      if(!warning && video.seeking) text += " · 定位中";
+      else if(!warning) {
+        text += " · 游标偏差 "+signed(delta);
+        if(shifted(delta)) warning = "偏差超过 0.1 秒，请核对画面与事件";
+      }
+    }
+    $("alignment").textContent = text+(warning?" · "+warning:"");
+    $("alignment").classList.toggle("warn",!!warning);
+  }
+  function seekVideo(v) {
+    video.pause();
+    if(outside(v,0,video.duration)) return;
+    video.currentTime = Math.max(0,Math.min(video.duration,v));
+  }
+  function timeline(t) {
+    if(!ready) return;
+    if(anchors.length) message("");
+    if(linked) {
+      seekVideo(timeAt(t));
+      // Ignore the pause/timeupdate queued by our own seek, even on an out-of-range click.
+      lastPosition = video.currentTime;
+    }
+    report();
+  }
+  function follow() {
+    if(this!==video || !ready) return;
+    const v = video.currentTime;
+    $("detail").setAttribute("aria-live",linked && !video.paused ? "off" : "polite");
+    if(linked && !video.seeking && v!==lastPosition) {
+      const t = anchors[0].tick + (v-anchors[0].time)/slope();
+      if(outside(v,timeAt(0),timeAt(duration))) {
+        lastPosition = undefined;
+        return report("超出微环境时间线，游标未跟随");
+      }
+      lastPosition = v;
+      const nearest = Math.max(0,Math.min(duration,Math.round(t)));
+      if(nearest!==tick()) select(nearest,true);
+    }
+    report();
+  }
+  function resetMarks() {
+    anchors = [];
+    linked = false;
+    lastPosition = undefined;
+    $("detail").setAttribute("aria-live","polite");
+    describeMarks();
+  }
+  function release(text="") {
+    const old = video;
+    video = null;
+    ready = false;
+    resetMarks();
+    if(old) {
+      old.pause();
+      old.removeAttribute("src");
+      old.load();
+      if(url) URL.revokeObjectURL(url);
+      url = null;
+    }
+    $("player").replaceChildren();
+    $("compare").hidden = true;
+    $("localName").title = $("localName").textContent = "";
+    $("videoClock").textContent = $("alignment").textContent = "";
+    $("removeVideo").hidden = true;
+    $("chooseVideo").textContent = "选择本地视频";
+    picker.value = "";
+    message(text);
+  }
+  function close() {
+    release();
+    panel.hidden = true;
+    toggle.setAttribute("aria-expanded",false);
+    toggle.textContent = "本地视频对照";
+  }
+  toggle.onclick = ()=>{
+    if(!panel.hidden) return close();
+    panel.hidden = false;
+    toggle.setAttribute("aria-expanded",true);
+    toggle.textContent = "关闭并清除";
+    $("chooseVideo").focus();
+  };
+  $("removeVideo").onclick = ()=>{
+    release();
+    $("chooseVideo").focus();
+  };
+  $("chooseVideo").onclick = ()=>{
+    if(video) video.pause();
+    picker.click();
+  };
+  picker.onchange = ()=>{
+    const file = picker.files[0];
+    if(!file) return;
+    if(panel.hidden) return release();
+    release();
+    if(!file.size || !/\.(mp4|m4v|mov|webm)$/i.test(file.name)) {
+      return message("请选非空的本地 MP4、M4V、MOV 或 WebM 视频。");
+    }
+    const clip = document.createElement("video");
+    video = clip;
+    clip.controls = clip.playsInline = true;
+    clip.defaultMuted = clip.muted = true;
+    clip.disableRemotePlayback = true;
+    clip.setAttribute("x-webkit-airplay","deny");
+    clip.preload = "metadata";
+    clip.setAttribute("aria-label","本地手工参照视频");
+    clip.onerror = ()=>{
+      if(video===clip) release("无法解码视频，请更换文件或格式。");
+    };
+    clip.onloadedmetadata = clip.ondurationchange = ()=>{
+      if(video!==clip || clip.readyState<1) return;
+      if(!Number.isFinite(clip.duration) || clip.duration<=0 || !clip.videoWidth) {
+        return release("缺少有效画面或时长，请更换视频。");
+      }
+      if(ready && anchors.some(a=>a.time>clip.duration)) {
+        resetMarks();
+        message("视频时长变化，锚点越界，已清除。");
+      } else if(!ready) {
+        ready = true;
+        message("");
+        $("compare").hidden = false;
+        $("localName").title = $("localName").textContent = file.name;
+      }
+      report();
+    };
+    clip.onplay = clip.onpause = clip.onseeking = clip.onseeked = clip.ontimeupdate = follow;
+    $("removeVideo").hidden = false;
+    $("chooseVideo").textContent = "更换视频";
+    message("正在读取本地视频…");
+    $("player").replaceChildren(clip);
+    try {
+      url = URL.createObjectURL(file);
+      clip.setAttribute("src",url);
+    } catch {
+      release("浏览器无法打开本地视频，请重新选择。");
+    }
+  };
+  function nudge(delta) {
+    const v = video.currentTime+delta;
+    seekVideo(Math.max(0,Math.min(video.duration,v)));
+    follow.call(video);
+  }
+  $("backVideo").onclick = ()=>nudge(-0.1);
+  $("fineBack").onclick = ()=>nudge(-0.01);
+  $("fineForward").onclick = ()=>nudge(0.01);
+  $("forwardVideo").onclick = ()=>nudge(0.1);
+  $("mark").onclick = ()=>{
+    if(!ready || anchors.length===2 || !video.paused || video.seeking) return;
+    const t = tick(), v = video.currentTime;
+    if(!Number.isInteger(t) || t<0 || t>duration || !Number.isFinite(v) || v<0 || v>video.duration) {
+      return message("时间越界，未记录锚点。");
+    }
+    if(anchors.length && (t<=anchors[0].tick || v<=anchors[0].time)) {
+      return message("顺序不一致。B 点的微环境时间和视频时间都必须晚于 A 点。");
+    }
+    anchors.push({tick:t,time:v});
+    linked = anchors.length===2;
+    lastPosition = v;
+    message("");
+    describeMarks();
+    report();
+  };
+  $("undoMark").onclick = ()=>{
+    video.pause();
+    anchors.pop();
+    linked = false;
+    message("");
+    describeMarks();
+    report();
+  };
+  $("linked").onclick = ()=>{
+    video.pause();
+    linked = !linked;
+    describeMarks();
+    timeline(tick());
+  };
+  addEventListener("pagehide",close);
+  return {timeline,levelChanged(index) {
+    $("refLevel").textContent = (index===0?"六炮 P6":"无炮 CH6")+" · "+names.join(" / ");
+    if(!video) return;
+    video.pause();
+    video.muted = true;
+    if(ready) message("对照已切换，请为当前组合重新标记。");
+    resetMarks();
+  }};
+})();
+
+// Synchronized live 6x9 Pool <canvas> battlefield renderer (original 2D vector art).
+const poolCanvasRenderer = (() => {
+  const SPECS = {"pe_p6_cycle":{"num_cobs":6,"starting_sun":1200,"sky_sun_interval_cs":750,"passive_dps_per_row":1.35,"defense_line_x":5.0,"waves":[{"spawn":420,"spawns":[[0,"gargantuar",0.033462],[1,"normal",-0.142497],[2,"bucket",-0.067491],[3,"normal",-0.083037],[4,"bucket",0.070941],[5,"gargantuar",0.042408]]},{"spawn":1021,"spawns":[[0,"normal",0.117654],[1,"jack_in_box",-0.082612],[2,"normal",-0.023423],[3,"bucket",-0.141061],[4,"jack_in_box",-0.056272],[5,"bucket",0.001607]]},{"spawn":1622,"spawns":[[0,"gargantuar",-0.113631],[1,"normal",-0.090349],[2,"bucket",0.044965],[3,"normal",0.013482],[4,"bucket",-0.083868],[5,"gargantuar",0.021424]]},{"spawn":2223,"spawns":[[0,"normal",0.092829],[1,"jack_in_box",-0.0987],[2,"normal",0.091746],[3,"bucket",0.059442],[4,"jack_in_box",-0.03195],[5,"bucket",-0.103356]]},{"spawn":2824,"spawns":[[0,"gargantuar",0.109731],[1,"normal",-0.049022],[2,"bucket",-0.122176],[3,"normal",-0.120985],[4,"bucket",0.104248],[5,"gargantuar",0.024894]]},{"spawn":3425,"spawns":[[0,"normal",0.092138],[1,"jack_in_box",0.045946],[2,"normal",0.010868],[3,"bucket",0.141935],[4,"jack_in_box",-0.024293],[5,"bucket",0.015612]]},{"spawn":4026,"spawns":[[0,"gargantuar",0.079057],[1,"normal",0.035556],[2,"bucket",0.108512],[3,"normal",0.023206],[4,"bucket",0.061372],[5,"gargantuar",-0.109002]]},{"spawn":4627,"spawns":[[0,"gargantuar",-0.081631],[0,"jack_in_box",0.35],[1,"gargantuar",-0.063184],[1,"jack_in_box",0.35],[2,"gargantuar",-0.126062],[2,"bucket",0.35],[3,"gargantuar",-0.080163],[3,"bucket",0.35],[4,"gargantuar",-0.1197],[4,"jack_in_box",0.35],[5,"gargantuar",-0.066608],[5,"jack_in_box",0.35]]}]},"no_cob_ch6_ice":{"num_cobs":0,"starting_sun":1800,"sky_sun_interval_cs":650,"passive_dps_per_row":1.55,"defense_line_x":4.8,"waves":[{"spawn":350,"spawns":[[0,"gargantuar",0.027885],[1,"bucket",-0.113997],[2,"bucket",-0.053993],[3,"bucket",-0.066429],[4,"bucket",0.056753],[5,"bucket",0.042408]]},{"spawn":1250,"spawns":[[0,"jack_in_box",0.062749],[1,"jack_in_box",-0.06609],[2,"normal",-0.018739],[3,"normal",-0.112849],[4,"jack_in_box",-0.045018],[5,"gargantuar",0.001071]]},{"spawn":2150,"spawns":[[0,"bucket",-0.113631],[1,"gargantuar",-0.060232],[2,"bucket",0.035972],[3,"bucket",0.010786],[4,"gargantuar",-0.055912],[5,"bucket",0.021424]]},{"spawn":3050,"spawns":[[0,"gargantuar",0.061886],[1,"jack_in_box",-0.07896],[2,"normal",0.073397],[3,"normal",0.047553],[4,"jack_in_box",-0.02556],[5,"jack_in_box",-0.055123]]},{"spawn":3950,"spawns":[[0,"bucket",0.109731],[1,"bucket",-0.039217],[2,"bucket",-0.097741],[3,"bucket",-0.096788],[4,"bucket",0.083399],[5,"gargantuar",0.020745]]},{"spawn":4850,"spawns":[[0,"jack_in_box",0.049141],[1,"gargantuar",0.045946],[2,"normal",0.008695],[3,"normal",0.113548],[4,"gargantuar",-0.024293],[5,"jack_in_box",0.008327]]},{"spawn":5750,"spawns":[[0,"gargantuar",0.065881],[1,"bucket",0.028445],[2,"bucket",0.08681],[3,"bucket",0.018565],[4,"bucket",0.049097],[5,"bucket",-0.109002]]},{"spawn":6650,"spawns":[[0,"gargantuar",0.0],[0,"jack_in_box",0.3],[1,"giga_gargantuar",0.05],[1,"bucket",0.3],[2,"gargantuar",0.0],[2,"bucket",0.3],[3,"gargantuar",0.05],[3,"bucket",0.3],[4,"giga_gargantuar",0.0],[4,"bucket",0.3],[5,"gargantuar",0.05],[5,"jack_in_box",0.3]]}]}};
+  const ZOMBIES = {
+    normal:{hp:270,speed:0.0022}, bucket:{hp:1370,speed:0.0022},
+    jack_in_box:{hp:500,speed:0.0044,explode_x:6.4},
+    gargantuar:{hp:3000,speed:0.0020}, giga_gargantuar:{hp:6000,speed:0.0020}
+  };
+  const INST = {
+    cherry_bomb:{cost:150,cd:5000,delay:100,rr:1,cr:1.6,dmg:1800},
+    jalapeno:{cost:125,cd:5000,delay:100,rr:0,cr:9.5,dmg:1800},
+    doom_shroom:{cost:200,cd:5000,delay:298,rr:2,cr:3.4,dmg:1800},
+    ice_shroom:{cost:150,cd:5000,delay:298,rr:6,cr:12.0,dmg:20,freeze:400,slow:2000}
+  };
+  const COB_SLOTS = [[1,1],[4,1],[2,1],[3,1],[2,3],[3,3]];
+  const COB_RECHARGE = 3475, COB_FLIGHT = 373, KF_STEP = 250;
+  const cv = $("poolCanvas"), ctx = cv && typeof cv.getContext === "function" ? cv.getContext("2d") : null;
+  let trackIdx = 0, cacheKey = "", keyframes = [], playing = false, rafId = 0, lastTs = 0, playTick = 0;
+
+  function cloneState(s) {
+    return {
+      tick:s.tick, sun:s.sun, waveIdx:s.waveIdx, kills:s.kills, total:s.total,
+      lost:s.lost, won:s.won, done:s.done,
+      cobReady:s.cobReady.slice(), instReady:{...s.instReady},
+      zombies:s.zombies.map(z=>({...z})),
+      pending:s.pending.map(p=>({...p})),
+      blasts:s.blasts.map(b=>({...b}))
+    };
+  }
+
+  function stepOnce(st, sc, sched) {
+    if(st.done) return;
+    const t = st.tick;
+    const acts = sched.get(t);
+    if(acts) {
+      for(const a of acts) {
+        if(a.action === "cob") {
+          let slot = a.slot;
+          if(slot === undefined) slot = st.cobReady.findIndex(r=>r<=t);
+          if(slot >= 0 && slot < sc.num_cobs && st.cobReady[slot] <= t) {
+            st.cobReady[slot] = t + COB_RECHARGE;
+            st.pending.push({issue:t, impact:t+COB_FLIGHT, kind:"cob", row:a.row, col:a.col, slot});
+          }
+        } else if(INST[a.action]) {
+          const sp = INST[a.action];
+          if(st.instReady[a.action] <= t && st.sun >= sp.cost) {
+            st.sun -= sp.cost;
+            st.instReady[a.action] = t + sp.cd;
+            st.pending.push({issue:t, impact:t+sp.delay, kind:a.action, row:a.row??2, col:a.col??6.5, slot:null});
+          }
+        }
+      }
+    }
+    while(st.waveIdx < sc.waves.length && sc.waves[st.waveIdx].spawn <= t) {
+      for(const [row, kind, off] of sc.waves[st.waveIdx].spawns) {
+        const zs = ZOMBIES[kind];
+        st.zombies.push({kind, row, x:8.55+off, hp:zs.hp, maxHp:zs.hp, speed:zs.speed, freeze:0, slow:0, exploded:false});
+        st.total++;
+      }
+      st.waveIdx++;
+    }
+    if(sc.sky_sun_interval_cs > 0 && t > 0 && t % sc.sky_sun_interval_cs === 0) st.sun += 25;
+    if(st.pending.length) {
+      const keep = [];
+      for(const ev of st.pending) {
+        if(ev.impact <= t) {
+          if(ev.kind === "cob") {
+            for(const z of st.zombies) if(Math.abs(z.row-ev.row)<=1 && Math.abs(z.x-ev.col)<=1.65) z.hp -= 1800;
+            st.blasts.push({kind:"cob", start:t, dur:75, row:ev.row, col:ev.col});
+          } else {
+            const sp = INST[ev.kind];
+            for(const z of st.zombies) {
+              if(Math.abs(z.row-ev.row)<=sp.rr && Math.abs(z.x-ev.col)<=sp.cr) {
+                z.hp -= sp.dmg;
+                if(ev.kind === "ice_shroom") {
+                  z.freeze = Math.max(z.freeze, sp.freeze);
+                  z.slow = Math.max(z.slow, sp.slow);
+                }
+              }
+            }
+            st.blasts.push({kind:ev.kind, start:t, dur:ev.kind==="ice_shroom"?400:90, row:ev.row, col:ev.col});
+          }
+        } else keep.push(ev);
+      }
+      st.pending = keep;
+    }
+    for(const z of st.zombies) {
+      if(z.hp <= 0) continue;
+      z.hp -= sc.passive_dps_per_row;
+      let spd = z.speed;
+      if(z.freeze > 0) { z.freeze--; spd = 0; }
+      else if(z.slow > 0) { z.slow--; spd *= 0.5; }
+      z.x -= spd;
+      if(z.kind === "jack_in_box" && !z.exploded && z.x <= 6.4) {
+        z.exploded = true; z.hp = 0; st.lost++;
+        st.blasts.push({kind:"breach", start:t, dur:80, row:z.row, col:6.4});
+      }
+      if(z.hp > 0 && z.x <= sc.defense_line_x) {
+        st.lost++;
+        st.blasts.push({kind:"breach", start:t, dur:80, row:z.row, col:sc.defense_line_x});
+        z.x = sc.defense_line_x + 0.45;
+        z.hp -= 1200;
+      }
+    }
+    const alive = [];
+    for(const z of st.zombies) { if(z.hp <= 0) st.kills++; else alive.push(z); }
+    st.zombies = alive;
+    st.blasts = st.blasts.filter(b => t <= b.start + b.dur);
+    st.tick++;
+    if(st.waveIdx >= sc.waves.length && !st.zombies.length && !st.pending.length) { st.done = true; st.won = true; }
+  }
+
+  function ensureCache() {
+    if(!level) return null;
+    const sc = SPECS[level.level_id];
+    const run = level.runs[trackIdx];
+    if(!sc || !run) return null;
+    const key = level.level_id + ":" + run.run_sha256 + ":" + trackIdx;
+    if(key === cacheKey && keyframes.length) return {sc, run};
+    cacheKey = key;
+    keyframes = [];
+    const sched = new Map();
+    for(const a of run.actions) {
+      const list = sched.get(a.tick_cs) || [];
+      list.push(a);
+      sched.set(a.tick_cs, list);
+    }
+    const st = {
+      tick:0, sun:sc.starting_sun, waveIdx:0, kills:0, total:0, lost:0, won:false, done:false,
+      cobReady:Array(sc.num_cobs).fill(0),
+      instReady:{cherry_bomb:0, jalapeno:0, doom_shroom:0, ice_shroom:0},
+      zombies:[], pending:[], blasts:[]
+    };
+    keyframes.push(cloneState(st));
+    const maxT = Math.max(duration, run.summary.tick_cs);
+    while(!st.done && st.tick < maxT) {
+      stepOnce(st, sc, sched);
+      if(st.tick % KF_STEP === 0 || st.done) keyframes.push(cloneState(st));
+    }
+    ensureCache._sched = sched;
+    return {sc, run};
+  }
+
+  function stateAt(targetTick) {
+    const info = ensureCache();
+    if(!info) return null;
+    const {sc} = info;
+    const t = Math.max(0, Math.floor(targetTick));
+    let base = keyframes[0];
+    for(const kf of keyframes) { if(kf.tick <= t) base = kf; else break; }
+    const st = cloneState(base);
+    while(!st.done && st.tick < t) stepOnce(st, sc, ensureCache._sched);
+    return {st, sc, run:info.run};
+  }
+
+  function draw(targetTick) {
+    if(!ctx || !level) return;
+    const pack = stateAt(targetTick);
+    if(!pack) return;
+    const {st, sc} = pack;
+    const W = cv.width, H = cv.height;
+    const gx0 = 64, gy0 = 26, cw = 90, ch = 64, gx1 = gx0 + 9*cw, gy1 = gy0 + 6*ch;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = "#f4f7f0";
+    ctx.fillRect(0, 0, W, H);
+    // Porch & street
+    ctx.fillStyle = "#d0b28c"; ctx.fillRect(10, gy0, gx0-12, gy1-gy0);
+    ctx.fillStyle = "#daded6"; ctx.fillRect(gx1+2, gy0, 26, gy1-gy0);
+    ctx.fillStyle = "#68707a"; ctx.fillRect(gx1+28, gy0, W-gx1-38, gy1-gy0);
+    // 6x9 tiles
+    for(let r=0; r<6; r++) {
+      const pool = (r===2 || r===3);
+      for(let c=0; c<9; c++) {
+        const x = gx0 + c*cw, y = gy0 + r*ch;
+        ctx.fillStyle = pool ? ((r+c)%2===0 ? "#2caece" : "#229ec0") : ((r+c)%2===0 ? "#7ed060" : "#6ec452");
+        ctx.fillRect(x, y, cw, ch);
+        ctx.strokeStyle = pool ? "#1c8eae" : "#60b248";
+        ctx.lineWidth = 1;
+        ctx.strokeRect(x+0.5, y+0.5, cw-1, ch-1);
+      }
+      ctx.fillStyle = "#4c341c"; ctx.font = "bold 11px ui-monospace,Menlo,monospace";
+      ctx.textAlign = "center"; ctx.fillText("R"+(r+1)+(pool?"水":""), 36, gy0+r*ch+ch/2+4);
+    }
+    for(let c=0; c<9; c++) {
+      ctx.fillStyle = "#485c4a"; ctx.font = "11px ui-monospace,Menlo,monospace";
+      ctx.textAlign = "center"; ctx.fillText("C"+(c+1), gx0+c*cw+cw/2, 17);
+    }
+    // Pool water coping & animated ripples
+    ctx.fillStyle = "#e2e8de";
+    ctx.fillRect(gx0, gy0+2*ch-2, gx1-gx0, 4);
+    ctx.fillRect(gx0, gy0+4*ch-2, gx1-gx0, 4);
+    ctx.strokeStyle = "rgba(190,244,255,0.55)"; ctx.lineWidth = 2;
+    for(let r=2; r<=3; r++) for(let i=0; i<10; i++) {
+      const wx = gx0 + 16 + ((st.tick*0.5 + i*83 + r*31) % (gx1-gx0-44));
+      const wy = gy0 + r*ch + 16 + ((i*23 + r*13) % (ch-28));
+      ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(wx+22, wy); ctx.stroke();
+    }
+    // Defense line
+    const dx = gx0 + sc.defense_line_x * cw;
+    ctx.save(); ctx.setLineDash([6,4]); ctx.strokeStyle = "#fff6b0"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(dx, gy0); ctx.lineTo(dx, gy1); ctx.stroke(); ctx.restore();
+    // Lily pads + Cobs or Winter-Melon/Gloom
+    for(let r=2; r<=3; r++) for(let c=0; c<5; c++) {
+      ctx.fillStyle = "#2ca058"; ctx.beginPath();
+      ctx.ellipse(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch+10, 34, 18, 0, 0, Math.PI*2); ctx.fill();
+    }
+    if(sc.num_cobs > 0) {
+      COB_SLOTS.slice(0, sc.num_cobs).forEach(([cr, cc], idx) => {
+        const cx = gx0 + cc*cw, cy = gy0 + (cr+0.5)*ch;
+        const rem = Math.max(0, st.cobReady[idx] - st.tick);
+        ctx.fillStyle = "#3e9e42"; ctx.beginPath(); ctx.roundRect(cx-64, cy-16, 128, 34, 10); ctx.fill();
+        ctx.fillStyle = rem===0 ? "#f6c830" : "#344430";
+        ctx.beginPath(); ctx.ellipse(cx+6, cy-4, 44, 12, 0, 0, Math.PI*2); ctx.fill();
+        if(rem===0) { ctx.fillStyle="#eb5434"; ctx.beginPath(); ctx.arc(cx+44, cy-4, 8, 0, Math.PI*2); ctx.fill(); }
+        // Radial recharge ring
+        const rx = cx-44, ry = cy-14, rad = 12;
+        ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.beginPath(); ctx.arc(rx, ry, rad, 0, Math.PI*2); ctx.fill();
+        ctx.strokeStyle = rem===0 ? "#16a34a" : "#ea8c12"; ctx.lineWidth = 3;
+        ctx.beginPath();
+        const prog = rem===0 ? 1 : 1 - Math.min(1, rem/COB_RECHARGE);
+        ctx.arc(rx, ry, rad-2, -Math.PI/2, -Math.PI/2 + Math.PI*2*prog); ctx.stroke();
+        ctx.fillStyle = rem===0 ? "#15803d" : "#9a4e0c"; ctx.font = "bold 9px ui-monospace,Menlo,monospace";
+        ctx.textAlign = "center"; ctx.fillText(rem===0 ? "C"+idx : Math.ceil(rem/100)+"s", rx, ry+3);
+      });
+      for(let r=0; r<6; r++) {
+        ctx.fillStyle = (r>=1 && r<=4) ? "#7a4cb2" : "#5cc6ee";
+        ctx.beginPath(); ctx.arc(gx0+4.5*cw, gy0+(r+0.5)*ch, 16, 0, Math.PI*2); ctx.fill();
+      }
+    } else {
+      for(let r=0; r<6; r++) {
+        for(const c of [1,2]) { ctx.fillStyle="#5cc6ee"; ctx.beginPath(); ctx.arc(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch, 15, 0, Math.PI*2); ctx.fill(); }
+        for(const c of [3,4]) { ctx.fillStyle="#7a4cb2"; ctx.beginPath(); ctx.arc(gx0+(c+0.5)*cw, gy0+(r+0.5)*ch, 16, 0, Math.PI*2); ctx.fill(); }
+      }
+    }
+    // Zombies
+    for(const z of st.zombies) {
+      const zx = gx0 + z.x * cw, zy = gy0 + (z.row+0.5)*ch;
+      const giant = z.kind.includes("garg"), chilled = z.freeze>0 || z.slow>0;
+      if(z.kind === "jack_in_box" && z.x - 6.4 < 2.0) {
+        ctx.strokeStyle = "rgba(239,68,68,0.8)"; ctx.lineWidth = 2.5;
+        ctx.beginPath(); ctx.arc(zx, zy, 24, 0, Math.PI*2); ctx.stroke();
+      }
+      ctx.fillStyle = chilled ? "#38bdf8" : (z.kind==="giga_gargantuar"?"#5c2d3e":giant?"#6a4a34":z.kind==="jack_in_box"?"#ef4444":z.kind==="bucket"?"#94a3b8":"#76563e");
+      ctx.beginPath(); ctx.roundRect(zx-(giant?16:10), zy-(giant?20:14), giant?32:20, giant?38:28, 6); ctx.fill();
+      ctx.fillStyle = chilled ? "#bae6fd" : "#94ae80";
+      ctx.beginPath(); ctx.arc(zx, zy-(giant?18:14), giant?11:8, 0, Math.PI*2); ctx.fill();
+      if(z.freeze > 0) {
+        ctx.fillStyle = "rgba(125,211,252,0.55)"; ctx.strokeStyle = "#e0f2fe"; ctx.lineWidth = 1.5;
+        ctx.fillRect(zx-16, zy+6, 32, 12); ctx.strokeRect(zx-16, zy+6, 32, 12);
+      }
+      const bw = giant ? 42 : 28, ratio = Math.max(0, Math.min(1, z.hp / z.maxHp));
+      const by = Math.max(gy0+2, zy-(giant?35:27));
+      ctx.fillStyle = "rgba(20,28,34,0.85)"; ctx.fillRect(zx-bw/2, by, bw, 5);
+      ctx.fillStyle = chilled ? "#38bdf8" : (ratio>0.5?"#22c55e":ratio>0.25?"#f59e0b":"#ef4444");
+      ctx.fillRect(zx-bw/2, by, Math.max(1, bw*ratio), 5);
+    }
+    // Pending cobs (parabolic arcs) & instants
+    for(const ev of st.pending) {
+      const tx = gx0 + (ev.col+0.5)*cw, ty = gy0 + (ev.row+0.5)*ch;
+      if(ev.kind === "cob") {
+        const [sr, scCol] = COB_SLOTS[ev.slot ?? 0];
+        const sx = gx0 + scCol*cw + 20, sy = gy0 + (sr+0.5)*ch - 8;
+        const u = Math.max(0, Math.min(1, (st.tick - ev.issue) / COB_FLIGHT));
+        const arcH = Math.min(100, Math.max(45, Math.min(sy, ty) - gy0 - 8));
+        ctx.strokeStyle = "rgba(239,68,68,0.85)"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.arc(tx, ty, 18-u*7, 0, Math.PI*2); ctx.stroke();
+        ctx.save(); ctx.setLineDash([4,4]); ctx.strokeStyle = "rgba(245,158,11,0.75)";
+        ctx.beginPath();
+        for(let k=0; k<=16; k++) {
+          const uu = k/16, px = sx+(tx-sx)*uu, py = sy+(ty-sy)*uu - 4*arcH*uu*(1-uu);
+          k ? ctx.lineTo(px, py) : ctx.moveTo(px, py);
+        }
+        ctx.stroke(); ctx.restore();
+        const mx = sx+(tx-sx)*u, my = sy+(ty-sy)*u - 4*arcH*u*(1-u);
+        ctx.fillStyle = "#facc15"; ctx.strokeStyle = "#a16207"; ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.ellipse(mx, my, 12, 7, 0, 0, Math.PI*2); ctx.fill(); ctx.stroke();
+      } else {
+        ctx.fillStyle = ev.kind==="ice_shroom"?"rgba(56,189,248,0.45)":ev.kind==="doom_shroom"?"rgba(147,51,234,0.45)":"rgba(239,68,68,0.45)";
+        ctx.beginPath(); ctx.arc(tx, ty, 22, 0, Math.PI*2); ctx.fill();
+      }
+    }
+    // Blasts & Ice-shroom frost overlay
+    for(const b of st.blasts) {
+      const u = Math.min(1, Math.max(0, st.tick - b.start) / Math.max(1, b.dur)), fade = 1 - u;
+      const bx = gx0 + (b.col+0.5)*cw, by = gy0 + (b.row+0.5)*ch;
+      if(b.kind === "ice_shroom") {
+        ctx.fillStyle = `rgba(125,211,252,${(0.30*fade).toFixed(3)})`;
+        ctx.fillRect(gx0, gy0, gx1-gx0, gy1-gy0);
+      } else if(b.kind === "jalapeno") {
+        ctx.fillStyle = `rgba(239,68,68,${(0.62*fade).toFixed(3)})`;
+        ctx.fillRect(gx0, gy0+b.row*ch+4, gx1-gx0, ch-8);
+      } else {
+        const rad = (b.kind==="doom_shroom" ? 160 : 95) * (0.25 + 0.75*u);
+        ctx.fillStyle = b.kind==="doom_shroom" ? `rgba(126,34,206,${(0.55*fade).toFixed(3)})` :
+                        b.kind==="breach" ? `rgba(220,38,38,${(0.65*fade).toFixed(3)})` :
+                        `rgba(249,115,22,${(0.58*fade).toFixed(3)})`;
+        ctx.beginPath(); ctx.ellipse(bx, by, rad, rad*0.72, 0, 0, Math.PI*2); ctx.fill();
+      }
+    }
+    $("canvasStats").textContent = `${names[trackIdx]} · 时刻 ${sec(st.tick)} · 波次 W${st.waveIdx}/8 · 阳光 ${st.sun} · 击杀 ${st.kills}/54 · 损失 ${st.lost}`;
+  }
+
+  function setPlay(on) {
+    playing = on;
+    $("canvasPlay").textContent = playing ? "⏸ 暂停" : "▶ 播放";
+    $("canvasPlay").setAttribute("aria-pressed", playing);
+    if(playing) {
+      playTick = +$("seek").value;
+      if(playTick >= duration) playTick = 0;
+      lastTs = performance.now();
+      const loop = now => {
+        if(!playing) return;
+        const dt = Math.min(0.1, (now - lastTs) / 1000);
+        lastTs = now;
+        const spd = +$("canvasSpeed").value || 3;
+        playTick = Math.min(duration, playTick + dt * data.tick_rate_hz * spd);
+        select(Math.round(playTick));
+        if(playTick >= duration) return setPlay(false);
+        rafId = requestAnimationFrame(loop);
+      };
+      rafId = requestAnimationFrame(loop);
+    } else if(rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+  }
+
+  function syncLabels() {
+    $("canvasTrack0").textContent = names[0];
+    $("canvasTrack1").textContent = names[1];
+    $("canvasTrack0").setAttribute("aria-pressed", trackIdx===0);
+    $("canvasTrack1").setAttribute("aria-pressed", trackIdx===1);
+  }
+
+  $("canvasTrack0").onclick = () => { trackIdx = 0; syncLabels(); draw(+$("seek").value); };
+  $("canvasTrack1").onclick = () => { trackIdx = 1; syncLabels(); draw(+$("seek").value); };
+  $("canvasPlay").onclick = () => setPlay(!playing);
+  return {
+    draw,
+    levelChanged() { setPlay(false); cacheKey = ""; syncLabels(); },
+    stateAt
+  };
+})();
+
+switchLevel(0);
+</script>
+</body>
+</html>

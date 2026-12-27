@@ -1,0 +1,1855 @@
+{
+  "schema_version": "1.0",
+  "suite": "tasbench-harbor-wave6",
+  "base_image": "tasbench-base:latest",
+  "task_id_prefix": "tasbench-w6-",
+  "notes": "Strictly additive Wave 6 shared-kernel Harbor v1.0 expansion covering 21 previously uncovered in-repo ext_py/ext_ts/ext_js adapters (121 new tasks) with zero temp-dir dependencies.",
+  "tasks": [
+    {
+      "task_id": "tasbench-w6-azul-ludometer-endgame-row-finish",
+      "title": "Azul (Ludometer): endgame_row_finish (seed 808)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_endgame_row_finish_tas_alphabeta_v1_seed808.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `endgame_row_finish` (seed 808) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_endgame_row_finish_baseline_greedy_v1_seed808.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-midgame-adjacency-race",
+      "title": "Azul (Ludometer): midgame_adjacency_race (seed 606)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_midgame_adjacency_race_tas_alphabeta_v1_seed606.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `midgame_adjacency_race` (seed 606) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_midgame_adjacency_race_baseline_greedy_v1_seed606.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-midgame-floor-pressure",
+      "title": "Azul (Ludometer): midgame_floor_pressure (seed 707)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_midgame_floor_pressure_tas_alphabeta_v1_seed707.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `midgame_floor_pressure` (seed 707) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_midgame_floor_pressure_baseline_greedy_v1_seed707.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-opening-seed-101",
+      "title": "Azul (Ludometer): opening_seed_101 (seed 101)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_101_tas_alphabeta_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `opening_seed_101` (seed 101) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_101_baseline_greedy_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-opening-seed-303",
+      "title": "Azul (Ludometer): opening_seed_303 (seed 303)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_303_tas_alphabeta_v1_seed303.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `opening_seed_303` (seed 303) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_303_baseline_greedy_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-opening-seed-404",
+      "title": "Azul (Ludometer): opening_seed_404 (seed 404)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_404_tas_alphabeta_v1_seed404.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `opening_seed_404` (seed 404) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_404_baseline_greedy_v1_seed404.json"
+    },
+    {
+      "task_id": "tasbench-w6-azul-ludometer-opening-seed-505",
+      "title": "Azul (Ludometer): opening_seed_505 (seed 505)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_505_tas_alphabeta_v1_seed505.json",
+      "require_solved": false,
+      "objective": "Maximize `Final score margin (P0 - P1, higher is better)` on Azul (Ludometer) level `opening_seed_505` (seed 505) via deterministic replay.",
+      "action_format": "Turn action strings `P<0|1>:<F0..F4|C>:<color>:<L1..L5|FL>`.",
+      "js_adapter": "ext_js_azul_ludometer",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_azul_ludometer_opening_seed_505_baseline_greedy_v1_seed505.json"
+    },
+    {
+      "task_id": "tasbench-w6-brickstorm-level1-seed1",
+      "title": "Brickstorm: level1_seed1 (seed 1)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_brickstorm_level1_seed1_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `brickstorm_score (higher_is_better)` on Brickstorm level `level1_seed1_tas` (seed 1) via deterministic replay.",
+      "action_format": "Timed input events `{\"tick\":N,\"action\":\"press\"|\"release\",\"control\":\"left\"|\"right\"|\"launch\"}`.",
+      "js_adapter": "ext_js_brickstorm",
+      "baseline_run": "submissions/runs/ext_js_brickstorm_level1_seed1_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-brickstorm-level2-seed42",
+      "title": "Brickstorm: level2_seed42 (seed 42)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_brickstorm_level2_seed42_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `brickstorm_score (higher_is_better)` on Brickstorm level `level2_seed42_tas` (seed 42) via deterministic replay.",
+      "action_format": "Timed input events `{\"tick\":N,\"action\":\"press\"|\"release\",\"control\":\"left\"|\"right\"|\"launch\"}`.",
+      "js_adapter": "ext_js_brickstorm",
+      "baseline_run": "submissions/runs/ext_js_brickstorm_level2_seed42_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-brickstorm-level3-seed1337",
+      "title": "Brickstorm: level3_seed1337 (seed 1337)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_brickstorm_level3_seed1337_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `brickstorm_score (higher_is_better)` on Brickstorm level `level3_seed1337_tas` (seed 1337) via deterministic replay.",
+      "action_format": "Timed input events `{\"tick\":N,\"action\":\"press\"|\"release\",\"control\":\"left\"|\"right\"|\"launch\"}`.",
+      "js_adapter": "ext_js_brickstorm",
+      "baseline_run": "submissions/runs/ext_js_brickstorm_level3_seed1337_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-brickstorm-level5-seed2026",
+      "title": "Brickstorm: level5_seed2026 (seed 2026)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_brickstorm_level5_seed2026_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `brickstorm_score (higher_is_better)` on Brickstorm level `level5_seed2026_tas` (seed 2026) via deterministic replay.",
+      "action_format": "Timed input events `{\"tick\":N,\"action\":\"press\"|\"release\",\"control\":\"left\"|\"right\"|\"launch\"}`.",
+      "js_adapter": "ext_js_brickstorm",
+      "baseline_run": "submissions/runs/ext_js_brickstorm_level5_seed2026_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-chess-engine-endgame-kqk",
+      "title": "Chess (js-chess-engine): endgame_kqk (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_chess_engine_endgame_kqk_tas_lv4.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Chess (js-chess-engine) level `endgame_kqk` (seed 20261226) via deterministic replay.",
+      "action_format": "4-character lowercase UCI chess moves (e.g. `\"e2e4\"`) per ply.",
+      "js_adapter": "ext_js_chess_engine",
+      "replay_params": {
+        "agent_id": "tas_lv4"
+      },
+      "baseline_run": "submissions/runs/ext_js_chess_engine_endgame_kqk_baseline_lv1.json"
+    },
+    {
+      "task_id": "tasbench-w6-chess-engine-endgame-lucena",
+      "title": "Chess (js-chess-engine): endgame_lucena (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_chess_engine_endgame_lucena_tas_lv4.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Chess (js-chess-engine) level `endgame_lucena` (seed 20261226) via deterministic replay.",
+      "action_format": "4-character lowercase UCI chess moves (e.g. `\"e2e4\"`) per ply.",
+      "js_adapter": "ext_js_chess_engine",
+      "replay_params": {
+        "agent_id": "tas_lv4"
+      },
+      "baseline_run": "submissions/runs/ext_js_chess_engine_endgame_lucena_baseline_lv1.json"
+    },
+    {
+      "task_id": "tasbench-w6-chess-engine-mate1-backrank",
+      "title": "Chess (js-chess-engine): mate1_backrank (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_chess_engine_mate1_backrank_tas_lv4.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Chess (js-chess-engine) level `mate1_backrank` (seed 20261226) via deterministic replay.",
+      "action_format": "4-character lowercase UCI chess moves (e.g. `\"e2e4\"`) per ply.",
+      "js_adapter": "ext_js_chess_engine",
+      "replay_params": {
+        "agent_id": "tas_lv4"
+      },
+      "baseline_run": "submissions/runs/ext_js_chess_engine_mate1_backrank_baseline_lv1.json"
+    },
+    {
+      "task_id": "tasbench-w6-chess-engine-mate2-opera",
+      "title": "Chess (js-chess-engine): mate2_opera (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_chess_engine_mate2_opera_tas_lv4.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Chess (js-chess-engine) level `mate2_opera` (seed 20261226) via deterministic replay.",
+      "action_format": "4-character lowercase UCI chess moves (e.g. `\"e2e4\"`) per ply.",
+      "js_adapter": "ext_js_chess_engine",
+      "replay_params": {
+        "agent_id": "tas_lv4"
+      },
+      "baseline_run": "submissions/runs/ext_js_chess_engine_mate2_opera_baseline_lv1.json"
+    },
+    {
+      "task_id": "tasbench-w6-chess-engine-opening-italian",
+      "title": "Chess (js-chess-engine): opening_italian (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_chess_engine_opening_italian_tas_lv4.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Chess (js-chess-engine) level `opening_italian` (seed 20261226) via deterministic replay.",
+      "action_format": "4-character lowercase UCI chess moves (e.g. `\"e2e4\"`) per ply.",
+      "js_adapter": "ext_js_chess_engine",
+      "replay_params": {
+        "agent_id": "tas_lv4"
+      },
+      "baseline_run": "submissions/runs/ext_js_chess_engine_opening_italian_baseline_lv1.json"
+    },
+    {
+      "task_id": "tasbench-w6-gta7-pursuit-s99",
+      "title": "GTA7 City Pursuit: city_pursuit_1800t_60hz (seed 99)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_gta7_tas_seed99.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (checkpoints + distance + drift + evasion - crashes)` on GTA7 City Pursuit level `city_pursuit_1800t_60hz` (seed 99) via deterministic replay.",
+      "action_format": "Per-tick driving control tokens (`W`/`C`/`S` throttle + `L`/`N`/`R` steer + optional `H` handbrake) for 1800 ticks.",
+      "js_adapter": "ext_js_gta7",
+      "baseline_run": "submissions/runs/ext_js_gta7_baseline_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-gem-swap-hard",
+      "title": "Houseki Puzzle Suite: gem_swap_hard (seed 102)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_gem_swap_hard_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Gem Swap challenge, higher better; clear bonus)` on Houseki Puzzle Suite level `gem_swap_hard` (seed 102) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_gem_swap_hard_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-gem-swap-med",
+      "title": "Houseki Puzzle Suite: gem_swap_med (seed 101)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_gem_swap_med_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Gem Swap challenge, higher better; clear bonus)` on Houseki Puzzle Suite level `gem_swap_med` (seed 101) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_gem_swap_med_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-magnetic-blocks-expert",
+      "title": "Houseki Puzzle Suite: magnetic_blocks_expert (seed 302)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_magnetic_blocks_expert_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Magnetic Blocks clear-targets, higher better)` on Houseki Puzzle Suite level `magnetic_blocks_expert` (seed 302) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_magnetic_blocks_expert_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-magnetic-blocks-int",
+      "title": "Houseki Puzzle Suite: magnetic_blocks_int (seed 301)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_magnetic_blocks_int_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Magnetic Blocks clear-targets, higher better)` on Houseki Puzzle Suite level `magnetic_blocks_int` (seed 301) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_magnetic_blocks_int_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-stone-collapse-hard",
+      "title": "Houseki Puzzle Suite: stone_collapse_hard (seed 202)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_stone_collapse_hard_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Stone Collapse clear-all, higher better)` on Houseki Puzzle Suite level `stone_collapse_hard` (seed 202) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_stone_collapse_hard_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-houseki-stone-collapse-med",
+      "title": "Houseki Puzzle Suite: stone_collapse_med (seed 201)",
+      "category": "puzzle",
+      "family": "js-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_houseki_stone_collapse_med_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `Score (Stone Collapse clear-all, higher better)` on Houseki Puzzle Suite level `stone_collapse_med` (seed 201) via deterministic replay.",
+      "action_format": "Engine-specific action objects (`swap`, paired `select`, or `left`/`right`/`rotate-clockwise`/`hard-drop`/`set-floor-override`).",
+      "js_adapter": "ext_js_houseki",
+      "baseline_run": "submissions/runs/ext_js_houseki_stone_collapse_med_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-lettermancer-max-s42",
+      "title": "Lettermancer: standard_3acts_apprentice (tas_max_score_v2, seed 42)",
+      "category": "strategy",
+      "family": "js-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_lettermancer_tas_max_score_v2_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize `Run Score (higher is better; v2 score-optimized 3-act clear, verifyRun ok)` on Lettermancer level `standard_3acts_apprentice` (seed 42) via deterministic replay.",
+      "action_format": "Lettermancer RunMachine action objects (`{\"t\":\"door\",...}`, `{\"t\":\"key\",...}`, etc.).",
+      "js_adapter": "ext_js_lettermancer",
+      "baseline_run": "submissions/runs/ext_js_lettermancer_baseline_sim75_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w6-lettermancer-max-s99",
+      "title": "Lettermancer: standard_3acts_apprentice (tas_max_score_v2, seed 99)",
+      "category": "strategy",
+      "family": "js-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_lettermancer_tas_max_score_v2_seed99.json",
+      "require_solved": false,
+      "objective": "Maximize `Run Score (higher is better; v2 score-optimized 3-act clear, verifyRun ok)` on Lettermancer level `standard_3acts_apprentice` (seed 99) via deterministic replay.",
+      "action_format": "Lettermancer RunMachine action objects (`{\"t\":\"door\",...}`, `{\"t\":\"key\",...}`, etc.).",
+      "js_adapter": "ext_js_lettermancer",
+      "baseline_run": "submissions/runs/ext_js_lettermancer_baseline_sim75_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w6-lettermancer-speed-s42",
+      "title": "Lettermancer: standard_3acts_apprentice (tas_speed_v2, seed 42)",
+      "category": "strategy",
+      "family": "js-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_lettermancer_tas_speed_v2_seed42.json",
+      "require_solved": false,
+      "objective": "Maximize `Run Score (higher is better; v2 speed-optimized 3-act clear, verifyRun ok)` on Lettermancer level `standard_3acts_apprentice` (seed 42) via deterministic replay.",
+      "action_format": "Lettermancer RunMachine action objects (`{\"t\":\"door\",...}`, `{\"t\":\"key\",...}`, etc.).",
+      "js_adapter": "ext_js_lettermancer",
+      "baseline_run": "submissions/runs/ext_js_lettermancer_baseline_sim75_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w6-lettermancer-speed-s99",
+      "title": "Lettermancer: standard_3acts_apprentice (tas_speed_v2, seed 99)",
+      "category": "strategy",
+      "family": "js-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_lettermancer_tas_speed_v2_seed99.json",
+      "require_solved": false,
+      "objective": "Maximize `Run Score (higher is better; v2 speed-optimized 3-act clear, verifyRun ok)` on Lettermancer level `standard_3acts_apprentice` (seed 99) via deterministic replay.",
+      "action_format": "Lettermancer RunMachine action objects (`{\"t\":\"door\",...}`, `{\"t\":\"key\",...}`, etc.).",
+      "js_adapter": "ext_js_lettermancer",
+      "baseline_run": "submissions/runs/ext_js_lettermancer_baseline_sim75_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-endgame-uphill-defense",
+      "title": "Mancala (Boisedude): endgame_uphill_defense (seed 808)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_endgame_uphill_defense_tas_alphabeta_id_v1_seed808.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `endgame_uphill_defense` (seed 808) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_endgame_uphill_defense_baseline_greedy_d1_v1_seed808.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-midgame-capture-trap",
+      "title": "Mancala (Boisedude): midgame_capture_trap (seed 404)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_midgame_capture_trap_tas_alphabeta_id_v1_seed404.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `midgame_capture_trap` (seed 404) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_midgame_capture_trap_baseline_greedy_d1_v1_seed404.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-midgame-extra-turn-chain",
+      "title": "Mancala (Boisedude): midgame_extra_turn_chain (seed 303)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_midgame_extra_turn_chain_tas_alphabeta_id_v1_seed303.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `midgame_extra_turn_chain` (seed 303) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_midgame_extra_turn_chain_baseline_greedy_d1_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-midgame-heavy-p1-pit",
+      "title": "Mancala (Boisedude): midgame_heavy_p1_pit (seed 606)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_midgame_heavy_p1_pit_tas_alphabeta_id_v1_seed606.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `midgame_heavy_p1_pit` (seed 606) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_midgame_heavy_p1_pit_baseline_greedy_d1_v1_seed606.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-midgame-starvation-race",
+      "title": "Mancala (Boisedude): midgame_starvation_race (seed 505)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_midgame_starvation_race_tas_alphabeta_id_v1_seed505.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `midgame_starvation_race` (seed 505) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_midgame_starvation_race_baseline_greedy_d1_v1_seed505.json"
+    },
+    {
+      "task_id": "tasbench-w6-mancala-opening-standard",
+      "title": "Mancala (Boisedude): opening_standard (seed 101)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_mancala_opening_standard_tas_alphabeta_id_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Final stone margin (P1 store - P2 store, higher is better)` on Mancala (Boisedude) level `opening_standard` (seed 101) via deterministic replay.",
+      "action_format": "Pit selection strings `\"P1:<pit>\"` or `\"P2:<pit>\"` in turn order.",
+      "js_adapter": "ext_js_mancala",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_mancala_opening_standard_baseline_greedy_d1_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-marble-race-seed101-m9-short-6m",
+      "title": "Marble Race (ThorVG): seed101_m9_short_6m (seed 101)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_marble_race_seed101_m9_short_6m_tas.json",
+      "require_solved": true,
+      "objective": "Minimize `finish_time_s (lower_is_better)` on Marble Race (ThorVG) level `seed101_m9_short_6m_tas` (seed 101) via deterministic replay.",
+      "action_format": "Release plan objects (`select_release_slot`, `release_marble`) controlling target marble slot and drop tick.",
+      "js_adapter": "ext_js_marble_race",
+      "baseline_run": "submissions/runs/ext_js_marble_race_seed101_m9_short_6m_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-marble-race-seed2026-m16-std-6m",
+      "title": "Marble Race (ThorVG): seed2026_m16_std_6m (seed 2026)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_marble_race_seed2026_m16_std_6m_tas.json",
+      "require_solved": true,
+      "objective": "Minimize `finish_time_s (lower_is_better)` on Marble Race (ThorVG) level `seed2026_m16_std_6m_tas` (seed 2026) via deterministic replay.",
+      "action_format": "Release plan objects (`select_release_slot`, `release_marble`) controlling target marble slot and drop tick.",
+      "js_adapter": "ext_js_marble_race",
+      "baseline_run": "submissions/runs/ext_js_marble_race_seed2026_m16_std_6m_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-marble-race-seed42-m6-4m",
+      "title": "Marble Race (ThorVG): seed42_m6_4m (seed 42)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_marble_race_seed42_m6_4m_tas.json",
+      "require_solved": true,
+      "objective": "Minimize `finish_time_s (lower_is_better)` on Marble Race (ThorVG) level `seed42_m6_4m_tas` (seed 42) via deterministic replay.",
+      "action_format": "Release plan objects (`select_release_slot`, `release_marble`) controlling target marble slot and drop tick.",
+      "js_adapter": "ext_js_marble_race",
+      "baseline_run": "submissions/runs/ext_js_marble_race_seed42_m6_4m_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-marble-race-seed777-m9-short-8m",
+      "title": "Marble Race (ThorVG): seed777_m9_short_8m (seed 777)",
+      "category": "arcade",
+      "family": "js-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_marble_race_seed777_m9_short_8m_tas.json",
+      "require_solved": true,
+      "objective": "Minimize `finish_time_s (lower_is_better)` on Marble Race (ThorVG) level `seed777_m9_short_8m_tas` (seed 777) via deterministic replay.",
+      "action_format": "Release plan objects (`select_release_slot`, `release_marble`) controlling target marble slot and drop tick.",
+      "js_adapter": "ext_js_marble_race",
+      "baseline_run": "submissions/runs/ext_js_marble_race_seed777_m9_short_8m_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-shogi-endgame-race",
+      "title": "Shogi (Shogi.js): endgame_race (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_shogi_endgame_race_tas_id_ab_d3.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Shogi (Shogi.js) level `endgame_race` (seed 20261226) via deterministic replay.",
+      "action_format": "USI Shogi move strings (e.g. `\"7g7f\"`, `\"5d5c+\"`, `\"G*5b\"`) per ply.",
+      "js_adapter": "ext_js_shogi",
+      "replay_params": {
+        "agent_id": "tas_id_ab_d3"
+      },
+      "baseline_run": "submissions/runs/ext_js_shogi_endgame_race_greedy_d1.json"
+    },
+    {
+      "task_id": "tasbench-w6-shogi-opening-hirate",
+      "title": "Shogi (Shogi.js): opening_hirate (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_shogi_opening_hirate_tas_id_ab_d3.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Shogi (Shogi.js) level `opening_hirate` (seed 20261226) via deterministic replay.",
+      "action_format": "USI Shogi move strings (e.g. `\"7g7f\"`, `\"5d5c+\"`, `\"G*5b\"`) per ply.",
+      "js_adapter": "ext_js_shogi",
+      "replay_params": {
+        "agent_id": "tas_id_ab_d3"
+      },
+      "baseline_run": "submissions/runs/ext_js_shogi_opening_hirate_greedy_d1.json"
+    },
+    {
+      "task_id": "tasbench-w6-shogi-tactic-rook-break",
+      "title": "Shogi (Shogi.js): tactic_rook_break (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_shogi_tactic_rook_break_tas_id_ab_d3.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Shogi (Shogi.js) level `tactic_rook_break` (seed 20261226) via deterministic replay.",
+      "action_format": "USI Shogi move strings (e.g. `\"7g7f\"`, `\"5d5c+\"`, `\"G*5b\"`) per ply.",
+      "js_adapter": "ext_js_shogi",
+      "replay_params": {
+        "agent_id": "tas_id_ab_d3"
+      },
+      "baseline_run": "submissions/runs/ext_js_shogi_tactic_rook_break_greedy_d1.json"
+    },
+    {
+      "task_id": "tasbench-w6-shogi-tsume1-gold-head",
+      "title": "Shogi (Shogi.js): tsume1_gold_head (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_shogi_tsume1_gold_head_tas_id_ab_d3.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Shogi (Shogi.js) level `tsume1_gold_head` (seed 20261226) via deterministic replay.",
+      "action_format": "USI Shogi move strings (e.g. `\"7g7f\"`, `\"5d5c+\"`, `\"G*5b\"`) per ply.",
+      "js_adapter": "ext_js_shogi",
+      "replay_params": {
+        "agent_id": "tas_id_ab_d3"
+      },
+      "baseline_run": "submissions/runs/ext_js_shogi_tsume1_gold_head_greedy_d1.json"
+    },
+    {
+      "task_id": "tasbench-w6-shogi-tsume5-rook-gold",
+      "title": "Shogi (Shogi.js): tsume5_rook_gold (seed 20261226)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_shogi_tsume5_rook_gold_tas_id_ab_d3.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (win=200-plies, draw=0, loss=-(200-plies))` on Shogi (Shogi.js) level `tsume5_rook_gold` (seed 20261226) via deterministic replay.",
+      "action_format": "USI Shogi move strings (e.g. `\"7g7f\"`, `\"5d5c+\"`, `\"G*5b\"`) per ply.",
+      "js_adapter": "ext_js_shogi",
+      "replay_params": {
+        "agent_id": "tas_id_ab_d3"
+      },
+      "baseline_run": "submissions/runs/ext_js_shogi_tsume5_rook_gold_greedy_d1.json"
+    },
+    {
+      "task_id": "tasbench-w6-table-games-mahjong-deal-01-east-r1",
+      "title": "Mahjong (table_games): mahjong_deal_01_east_r1 (seed 101)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_table_games_mahjong_deal_01_east_r1_tas_shanten_safe_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)` on Mahjong (table_games) level `mahjong_deal_01_east_r1` (seed 101) via deterministic replay.",
+      "action_format": "Seat-0 Mahjong decision strings `\"t<turn>:discard:<tile>\"` or `\"t<turn>:claim_<pong|chow>:<tile>:<yes|no>\"`.",
+      "js_adapter": "ext_js_table_games",
+      "replay_params": {
+        "agent_id": "tas_shanten_safe_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_table_games_mahjong_deal_01_east_r1_baseline_naive_discard_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-table-games-mahjong-deal-02-east-r2",
+      "title": "Mahjong (table_games): mahjong_deal_02_east_r2 (seed 202)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_table_games_mahjong_deal_02_east_r2_tas_shanten_safe_v1_seed202.json",
+      "require_solved": false,
+      "objective": "Maximize `Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)` on Mahjong (table_games) level `mahjong_deal_02_east_r2` (seed 202) via deterministic replay.",
+      "action_format": "Seat-0 Mahjong decision strings `\"t<turn>:discard:<tile>\"` or `\"t<turn>:claim_<pong|chow>:<tile>:<yes|no>\"`.",
+      "js_adapter": "ext_js_table_games",
+      "replay_params": {
+        "agent_id": "tas_shanten_safe_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_table_games_mahjong_deal_02_east_r2_baseline_naive_discard_v1_seed202.json"
+    },
+    {
+      "task_id": "tasbench-w6-table-games-mahjong-deal-03-east-r3",
+      "title": "Mahjong (table_games): mahjong_deal_03_east_r3 (seed 303)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_table_games_mahjong_deal_03_east_r3_tas_shanten_safe_v1_seed303.json",
+      "require_solved": false,
+      "objective": "Maximize `Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)` on Mahjong (table_games) level `mahjong_deal_03_east_r3` (seed 303) via deterministic replay.",
+      "action_format": "Seat-0 Mahjong decision strings `\"t<turn>:discard:<tile>\"` or `\"t<turn>:claim_<pong|chow>:<tile>:<yes|no>\"`.",
+      "js_adapter": "ext_js_table_games",
+      "replay_params": {
+        "agent_id": "tas_shanten_safe_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_table_games_mahjong_deal_03_east_r3_baseline_naive_discard_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-table-games-mahjong-deal-07-south-r3",
+      "title": "Mahjong (table_games): mahjong_deal_07_south_r3 (seed 707)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_table_games_mahjong_deal_07_south_r3_tas_shanten_safe_v1_seed707.json",
+      "require_solved": false,
+      "objective": "Maximize `Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)` on Mahjong (table_games) level `mahjong_deal_07_south_r3` (seed 707) via deterministic replay.",
+      "action_format": "Seat-0 Mahjong decision strings `\"t<turn>:discard:<tile>\"` or `\"t<turn>:claim_<pong|chow>:<tile>:<yes|no>\"`.",
+      "js_adapter": "ext_js_table_games",
+      "replay_params": {
+        "agent_id": "tas_shanten_safe_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_table_games_mahjong_deal_07_south_r3_baseline_naive_discard_v1_seed707.json"
+    },
+    {
+      "task_id": "tasbench-w6-table-games-mahjong-deal-08-south-r4",
+      "title": "Mahjong (table_games): mahjong_deal_08_south_r4 (seed 808)",
+      "category": "board",
+      "family": "js-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_js_table_games_mahjong_deal_08_south_r4_tas_shanten_safe_v1_seed808.json",
+      "require_solved": false,
+      "objective": "Maximize `Seat 0 round net score (+1000 win bonus + hand points on win, 0 on exhaustive draw, -hand points on opponent win, extra -250 on deal-in; higher is better)` on Mahjong (table_games) level `mahjong_deal_08_south_r4` (seed 808) via deterministic replay.",
+      "action_format": "Seat-0 Mahjong decision strings `\"t<turn>:discard:<tile>\"` or `\"t<turn>:claim_<pong|chow>:<tile>:<yes|no>\"`.",
+      "js_adapter": "ext_js_table_games",
+      "replay_params": {
+        "agent_id": "tas_shanten_safe_v1"
+      },
+      "baseline_run": "submissions/runs/ext_js_table_games_mahjong_deal_08_south_r4_baseline_naive_discard_v1_seed808.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-belgian-daisy-b",
+      "title": "Abalone (BoAI): belgian_daisy_b (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_belgian_daisy_b_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `belgian_daisy_b_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_belgian_daisy_b_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-belgian-daisy-w",
+      "title": "Abalone (BoAI): belgian_daisy_w (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_belgian_daisy_w_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `belgian_daisy_w_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_belgian_daisy_w_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-german-daisy-b",
+      "title": "Abalone (BoAI): german_daisy_b (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_german_daisy_b_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `german_daisy_b_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_german_daisy_b_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-german-daisy-w",
+      "title": "Abalone (BoAI): german_daisy_w (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_german_daisy_w_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `german_daisy_w_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_german_daisy_w_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-standard-default-b",
+      "title": "Abalone (BoAI): standard_default_b (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_standard_default_b_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `standard_default_b_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_standard_default_b_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-standard-default-w",
+      "title": "Abalone (BoAI): standard_default_w (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_standard_default_w_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `standard_default_w_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_standard_default_w_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-abalone-tactical-sumito-midgame",
+      "title": "Abalone (BoAI): tactical_sumito_midgame (seed 0)",
+      "category": "board",
+      "family": "python-board-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_abalone_tactical_sumito_midgame_tas.json",
+      "require_solved": false,
+      "objective": "Maximize `win_margin_score (win: 200+10*margin-plies, draw: 10*margin, loss: -200+10*margin+plies)` on Abalone (BoAI) level `tactical_sumito_midgame_tas` (seed 0) via deterministic replay.",
+      "action_format": "JSON objects `{\"ply\":N,\"player\":\"BLACK\"|\"WHITE\",\"role\":...,\"move\":\"...\",\"kind\":...,\"ejected\":bool}` per ply.",
+      "py_adapter": "ext_py_abalone",
+      "baseline_run": "submissions/runs/ext_py_abalone_tactical_sumito_midgame_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-01",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_01 (seed 6601)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_01_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_01_tas_solver` (seed 6601) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_01_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-02",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_02 (seed 6602)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_02_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_02_tas_solver` (seed 6602) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_02_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-03",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_03 (seed 6603)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_03_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_03_tas_solver` (seed 6603) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_03_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-04",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_04 (seed 6604)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_04_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_04_tas_solver` (seed 6604) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_04_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-05",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_05 (seed 6605)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_05_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_05_tas_solver` (seed 6605) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_05_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-06",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_06 (seed 6606)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_06_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_06_tas_solver` (seed 6606) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_06_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-07",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_07 (seed 6607)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_07_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_07_tas_solver` (seed 6607) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_07_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-gym-hearts-hearts-deal-08",
+      "title": "Hearts (OpenAI-Gym): hearts_deal_08 (seed 6608)",
+      "category": "card",
+      "family": "python-card-game",
+      "adapter_type": "python_ext_wave6",
+      "reference_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_08_tas_solver.json",
+      "require_solved": false,
+      "objective": "Minimize `hearts_penalty_points (lower is better; 0-26 per round; solved = lowest/tied-lowest score)` on Hearts (OpenAI-Gym) level `hearts_deal_08_tas_solver` (seed 6608) via deterministic replay.",
+      "action_format": "JSON objects for `PassCards` (`pass_cards`: 3 cards) and `PlayTrick` (`card`: legal card string).",
+      "py_adapter": "ext_py_gym_hearts",
+      "baseline_run": "submissions/runs/ext_py_gym_hearts_hearts_deal_08_baseline.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-2p-classic-s101",
+      "title": "Hanabi (TS): hanabi_2p_classic_s101 (seed 101)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_2p_classic_s101_tas_belief_tracker_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_2p_classic_s101` (seed 101) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_2p_classic_s101_baseline_naive_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-2p-classic-s303",
+      "title": "Hanabi (TS): hanabi_2p_classic_s303 (seed 303)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_2p_classic_s303_tas_belief_tracker_v1_seed303.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_2p_classic_s303` (seed 303) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_2p_classic_s303_baseline_naive_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-3p-classic-s404",
+      "title": "Hanabi (TS): hanabi_3p_classic_s404 (seed 404)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_3p_classic_s404_tas_belief_tracker_v1_seed404.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_3p_classic_s404` (seed 404) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_3p_classic_s404_baseline_naive_v1_seed404.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-3p-classic-s505",
+      "title": "Hanabi (TS): hanabi_3p_classic_s505 (seed 505)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_3p_classic_s505_tas_belief_tracker_v1_seed505.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_3p_classic_s505` (seed 505) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_3p_classic_s505_baseline_naive_v1_seed505.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-4p-classic-s707",
+      "title": "Hanabi (TS): hanabi_4p_classic_s707 (seed 707)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_4p_classic_s707_tas_belief_tracker_v1_seed707.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_4p_classic_s707` (seed 707) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_4p_classic_s707_baseline_naive_v1_seed707.json"
+    },
+    {
+      "task_id": "tasbench-w6-hanabi-hanabi-4p-classic-s808",
+      "title": "Hanabi (TS): hanabi_4p_classic_s808 (seed 808)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_hanabi_hanabi_4p_classic_s808_tas_belief_tracker_v1_seed808.json",
+      "require_solved": false,
+      "objective": "Maximize `hanabi_fireworks_score` on Hanabi (TS) level `hanabi_4p_classic_s808` (seed 808) via deterministic replay.",
+      "action_format": "Turn action strings `\"P<id>:PLAY:<idx>\"`, `\"P<id>:DISC:<idx>\"`, `\"P<id>:HINT:P<to>:C:<col>\"`, or `\"P<id>:HINT:P<to>:N:<num>\"`.",
+      "js_adapter": "ext_ts_hanabi",
+      "replay_params": {
+        "agent_id": "tas_belief_tracker_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_hanabi_hanabi_4p_classic_s808_baseline_naive_v1_seed808.json"
+    },
+    {
+      "task_id": "tasbench-w6-jsrl-jsrl-map-test-s101",
+      "title": "JSRL Roguelike: jsrl_map_test_s101 (seed 101)",
+      "category": "arcade",
+      "family": "ts-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_jsrl_jsrl_map_test_s101_tas_astar_risk_v1_seed101.json",
+      "require_solved": true,
+      "objective": "Minimize `Turns Taken` on JSRL Roguelike level `jsrl_map_test_s101` (seed 101) via deterministic replay.",
+      "action_format": "Turn action strings from `{N,S,E,W,NE,NW,SE,SW,PICKUP,WAIT}`.",
+      "js_adapter": "ext_ts_jsrl",
+      "replay_params": {
+        "agent_id": "tas_astar_risk_v1"
+      },
+      "synthetic_baseline": {
+        "agent_id": "synthetic_max_turns_unsolved",
+        "final_score": 60.0,
+        "frames_or_moves": 60
+      }
+    },
+    {
+      "task_id": "tasbench-w6-jsrl-jsrl-pillars-s303",
+      "title": "JSRL Roguelike: jsrl_pillars_s303 (seed 303)",
+      "category": "arcade",
+      "family": "ts-arcade",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_jsrl_jsrl_pillars_s303_tas_astar_risk_v1_seed303.json",
+      "require_solved": true,
+      "objective": "Minimize `Turns Taken` on JSRL Roguelike level `jsrl_pillars_s303` (seed 303) via deterministic replay.",
+      "action_format": "Turn action strings from `{N,S,E,W,NE,NW,SE,SW,PICKUP,WAIT}`.",
+      "js_adapter": "ext_ts_jsrl",
+      "replay_params": {
+        "agent_id": "tas_astar_risk_v1"
+      },
+      "synthetic_baseline": {
+        "agent_id": "synthetic_max_turns_unsolved",
+        "final_score": 100.0,
+        "frames_or_moves": 100
+      }
+    },
+    {
+      "task_id": "tasbench-w6-makruk-endgame-dual-rua-net-white",
+      "title": "Makruk Thai Chess: endgame_dual_rua_net_white (seed 107)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_endgame_dual_rua_net_white_tas_alphabeta_id_v1_seed107.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `endgame_dual_rua_net_white` (seed 107) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_endgame_dual_rua_net_white_baseline_greedy_d1_v1_seed107.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-endgame-rua-vs-minor-white",
+      "title": "Makruk Thai Chess: endgame_rua_vs_minor_white (seed 106)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_endgame_rua_vs_minor_white_tas_alphabeta_id_v1_seed106.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `endgame_rua_vs_minor_white` (seed 106) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_endgame_rua_vs_minor_white_baseline_greedy_d1_v1_seed106.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-endgame-thon-met-squeeze-white",
+      "title": "Makruk Thai Chess: endgame_thon_met_squeeze_white (seed 108)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_endgame_thon_met_squeeze_white_tas_alphabeta_id_v1_seed108.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `endgame_thon_met_squeeze_white` (seed 108) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_endgame_thon_met_squeeze_white_baseline_greedy_d1_v1_seed108.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-midgame-bia-promo-race-white",
+      "title": "Makruk Thai Chess: midgame_bia_promo_race_white (seed 104)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_midgame_bia_promo_race_white_tas_alphabeta_id_v1_seed104.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `midgame_bia_promo_race_white` (seed 104) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_midgame_bia_promo_race_white_baseline_greedy_d1_v1_seed104.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-midgame-khun-attack-black",
+      "title": "Makruk Thai Chess: midgame_khun_attack_black (seed 105)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_midgame_khun_attack_black_tas_alphabeta_id_v1_seed105.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `midgame_khun_attack_black` (seed 105) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_midgame_khun_attack_black_baseline_greedy_d1_v1_seed105.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-midgame-ma-tactics-white",
+      "title": "Makruk Thai Chess: midgame_ma_tactics_white (seed 103)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_midgame_ma_tactics_white_tas_alphabeta_id_v1_seed103.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `midgame_ma_tactics_white` (seed 103) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_midgame_ma_tactics_white_baseline_greedy_d1_v1_seed103.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-opening-met-advance-black",
+      "title": "Makruk Thai Chess: opening_met_advance_black (seed 102)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_opening_met_advance_black_tas_alphabeta_id_v1_seed102.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `opening_met_advance_black` (seed 102) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_opening_met_advance_black_baseline_greedy_d1_v1_seed102.json"
+    },
+    {
+      "task_id": "tasbench-w6-makruk-opening-standard-white",
+      "title": "Makruk Thai Chess: opening_standard_white (seed 101)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_makruk_opening_standard_white_tas_alphabeta_id_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Makruk Thai Chess level `opening_standard_white` (seed 101) via deterministic replay.",
+      "action_format": "Move strings `\"<w|b>:<from>-><to>[=<promo>]\"` per ply.",
+      "js_adapter": "ext_ts_makruk",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_makruk_opening_standard_white_baseline_greedy_d1_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-citadel-s606",
+      "title": "Moku Graph Puzzle: graph_citadel_s606 (seed 606)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_citadel_s606_tas_optimal_bfs_v1_seed606.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_citadel_s606` (seed 606) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_citadel_s606_baseline_greedy_dfs_v1_seed606.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-dual-switch-s404",
+      "title": "Moku Graph Puzzle: graph_dual_switch_s404 (seed 404)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_dual_switch_s404_tas_optimal_bfs_v1_seed404.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_dual_switch_s404` (seed 404) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_dual_switch_s404_baseline_greedy_dfs_v1_seed404.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-gate-s101",
+      "title": "Moku Graph Puzzle: graph_gate_s101 (seed 101)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_gate_s101_tas_optimal_bfs_v1_seed101.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_gate_s101` (seed 101) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_gate_s101_baseline_greedy_dfs_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-labyrinth-s707",
+      "title": "Moku Graph Puzzle: graph_labyrinth_s707 (seed 707)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_labyrinth_s707_tas_optimal_bfs_v1_seed707.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_labyrinth_s707` (seed 707) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_labyrinth_s707_baseline_greedy_dfs_v1_seed707.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-nexus-s808",
+      "title": "Moku Graph Puzzle: graph_nexus_s808 (seed 808)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_nexus_s808_tas_optimal_bfs_v1_seed808.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_nexus_s808` (seed 808) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_nexus_s808_baseline_greedy_dfs_v1_seed808.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-switch-lock-s303",
+      "title": "Moku Graph Puzzle: graph_switch_lock_s303 (seed 303)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_switch_lock_s303_tas_optimal_bfs_v1_seed303.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_switch_lock_s303` (seed 303) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_switch_lock_s303_baseline_greedy_dfs_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-twin-keys-s202",
+      "title": "Moku Graph Puzzle: graph_twin_keys_s202 (seed 202)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_twin_keys_s202_tas_optimal_bfs_v1_seed202.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_twin_keys_s202` (seed 202) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_twin_keys_s202_baseline_greedy_dfs_v1_seed202.json"
+    },
+    {
+      "task_id": "tasbench-w6-moku-puzzle-graph-vault-loop-s505",
+      "title": "Moku Graph Puzzle: graph_vault_loop_s505 (seed 505)",
+      "category": "puzzle",
+      "family": "ts-puzzle",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_moku_puzzle_graph_vault_loop_s505_tas_optimal_bfs_v1_seed505.json",
+      "require_solved": true,
+      "objective": "Minimize `Graph Edge Commits` on Moku Graph Puzzle level `graph_vault_loop_s505` (seed 505) via deterministic replay.",
+      "action_format": "Graph edge commit strings `\"n<u>--to_<v>-->n<v>\"`.",
+      "js_adapter": "ext_ts_moku_puzzle",
+      "replay_params": {
+        "agent_id": "tas_optimal_bfs_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_moku_puzzle_graph_vault_loop_s505_baseline_greedy_dfs_v1_seed505.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s1001",
+      "title": "FreeCell (Parlour): freecell_classic_s1001 (seed 1001)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s1001_tas_solver_bestfirst_v1_seed1001.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s1001` (seed 1001) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s1001_baseline_greedy_v1_seed1001.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s1337",
+      "title": "FreeCell (Parlour): freecell_classic_s1337 (seed 1337)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s1337_tas_solver_bestfirst_v1_seed1337.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s1337` (seed 1337) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s1337_baseline_greedy_v1_seed1337.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s2026",
+      "title": "FreeCell (Parlour): freecell_classic_s2026 (seed 2026)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s2026_tas_solver_bestfirst_v1_seed2026.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s2026` (seed 2026) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s2026_baseline_greedy_v1_seed2026.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s4242",
+      "title": "FreeCell (Parlour): freecell_classic_s4242 (seed 4242)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s4242_tas_solver_bestfirst_v1_seed4242.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s4242` (seed 4242) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s4242_baseline_greedy_v1_seed4242.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s7777",
+      "title": "FreeCell (Parlour): freecell_classic_s7777 (seed 7777)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s7777_tas_solver_bestfirst_v1_seed7777.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s7777` (seed 7777) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s7777_baseline_greedy_v1_seed7777.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-classic-s9001",
+      "title": "FreeCell (Parlour): freecell_classic_s9001 (seed 9001)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_classic_s9001_tas_solver_bestfirst_v1_seed9001.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_classic_s9001` (seed 9001) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_classic_s9001_baseline_greedy_v1_seed9001.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-relaxed-s3141",
+      "title": "FreeCell (Parlour): freecell_relaxed_s3141 (seed 3141)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_relaxed_s3141_tas_solver_bestfirst_v1_seed3141.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_relaxed_s3141` (seed 3141) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_relaxed_s3141_baseline_greedy_v1_seed3141.json"
+    },
+    {
+      "task_id": "tasbench-w6-parlour-freecell-relaxed-s8888",
+      "title": "FreeCell (Parlour): freecell_relaxed_s8888 (seed 8888)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_parlour_freecell_relaxed_s8888_tas_solver_bestfirst_v1_seed8888.json",
+      "require_solved": true,
+      "objective": "Maximize `Foundation Cards` on FreeCell (Parlour) level `freecell_relaxed_s8888` (seed 8888) via deterministic replay.",
+      "action_format": "FreeCell move strings (`t2f:c<N>`, `c2f:<N>`, `t2c:c<N>-><M>`, `c2t:<N>->c<M>`, `t2t:c<N>[<card>]->c<M>`, etc.).",
+      "js_adapter": "ext_ts_parlour",
+      "replay_params": {
+        "agent_id": "tas_solver_bestfirst_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_parlour_freecell_relaxed_s8888_baseline_greedy_v1_seed8888.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-classic-53-seat0",
+      "title": "Patchwork (Outsidedata): classic_53_seat0 (seed 1001)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_classic_53_seat0_tas_alphabeta_v1_seed1001.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `classic_53_seat0` (seed 1001) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_classic_53_seat0_baseline_greedy_v1_seed1001.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-classic-53-seat1",
+      "title": "Patchwork (Outsidedata): classic_53_seat1 (seed 1002)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_classic_53_seat1_tas_alphabeta_v1_seed1002.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `classic_53_seat1` (seed 1002) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_classic_53_seat1_baseline_greedy_v1_seed1002.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-compact-7x7-race",
+      "title": "Patchwork (Outsidedata): compact_7x7_race (seed 5006)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_compact_7x7_race_tas_alphabeta_v1_seed5006.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `compact_7x7_race` (seed 5006) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_compact_7x7_race_baseline_greedy_v1_seed5006.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-economy-income-rich",
+      "title": "Patchwork (Outsidedata): economy_income_rich (seed 3004)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_economy_income_rich_tas_alphabeta_v1_seed3004.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `economy_income_rich` (seed 3004) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_economy_income_rich_baseline_greedy_v1_seed3004.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-marathon-60-deep",
+      "title": "Patchwork (Outsidedata): marathon_60_deep (seed 7008)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_marathon_60_deep_tas_alphabeta_v1_seed7008.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `marathon_60_deep` (seed 7008) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_marathon_60_deep_baseline_greedy_v1_seed7008.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-scarce-leather-duel",
+      "title": "Patchwork (Outsidedata): scarce_leather_duel (seed 6007)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_scarce_leather_duel_tas_alphabeta_v1_seed6007.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `scarce_leather_duel` (seed 6007) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_scarce_leather_duel_baseline_greedy_v1_seed6007.json"
+    },
+    {
+      "task_id": "tasbench-w6-patchwork-sprint-36-tempo",
+      "title": "Patchwork (Outsidedata): sprint_36_tempo (seed 2003)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_patchwork_sprint_36_tempo_tas_alphabeta_v1_seed2003.json",
+      "require_solved": false,
+      "objective": "Maximize `Patchwork score margin (agent_score - opponent_score; higher is better, positive = win)` on Patchwork (Outsidedata) level `sprint_36_tempo` (seed 2003) via deterministic replay.",
+      "action_format": "Turn strings `\"P<0|1>:buy:<slot>#<tileId>@<r>,<c>r<orient>\"` or `\"P<0|1>:pass-><pos>\"`.",
+      "js_adapter": "ext_ts_patchwork",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_patchwork_sprint_36_tempo_baseline_greedy_v1_seed2003.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-2p-seat0-seed101",
+      "title": "Simple Catan: catan_2p_seat0_seed101 (seed 101)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat0_seed101_tas_ev_lookahead_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_2p_seat0_seed101` (seed 101) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat0_seed101_baseline_greedy_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-2p-seat0-seed303",
+      "title": "Simple Catan: catan_2p_seat0_seed303 (seed 303)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat0_seed303_tas_ev_lookahead_v1_seed303.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_2p_seat0_seed303` (seed 303) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat0_seed303_baseline_greedy_v1_seed303.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-2p-seat1-seed404",
+      "title": "Simple Catan: catan_2p_seat1_seed404 (seed 404)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat1_seed404_tas_ev_lookahead_v1_seed404.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_2p_seat1_seed404` (seed 404) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_2p_seat1_seed404_baseline_greedy_v1_seed404.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-3p-seat0-seed505",
+      "title": "Simple Catan: catan_3p_seat0_seed505 (seed 505)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_3p_seat0_seed505_tas_ev_lookahead_v1_seed505.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_3p_seat0_seed505` (seed 505) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_3p_seat0_seed505_baseline_greedy_v1_seed505.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-3p-seat2-seed606",
+      "title": "Simple Catan: catan_3p_seat2_seed606 (seed 606)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_3p_seat2_seed606_tas_ev_lookahead_v1_seed606.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_3p_seat2_seed606` (seed 606) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_3p_seat2_seed606_baseline_greedy_v1_seed606.json"
+    },
+    {
+      "task_id": "tasbench-w6-simple-catan-catan-4p-seat1-seed707",
+      "title": "Simple Catan: catan_4p_seat1_seed707 (seed 707)",
+      "category": "strategy",
+      "family": "ts-strategy",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_simple_catan_catan_4p_seat1_seed707_tas_ev_lookahead_v1_seed707.json",
+      "require_solved": false,
+      "objective": "Maximize `Catan outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus VP margin*50, speed bonus on win, and pip production margin; higher is better)` on Simple Catan level `catan_4p_seat1_seed707` (seed 707) via deterministic replay.",
+      "action_format": "Color-prefixed Catan action strings (`\"R:S:<node>\"`, `\"R:R:<edge>\"`, `\"R:C:<node>\"`, `\"R:T:<g>><r>@<ratio>\"`, `\"R:ROLL\"`, `\"R:END\"`).",
+      "js_adapter": "ext_ts_simple_catan",
+      "replay_params": {
+        "agent_id": "tas_ev_lookahead_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_simple_catan_catan_4p_seat1_seed707_baseline_greedy_v1_seed707.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-brandubh-7x7-attacker-opening",
+      "title": "Hnefatafl / Brandubh / Tablut: brandubh_7x7_attacker_opening (seed 102)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_attacker_opening_tas_alphabeta_id_v1_seed102.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `brandubh_7x7_attacker_opening` (seed 102) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_attacker_opening_baseline_greedy_d1_v1_seed102.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-brandubh-7x7-capture-hunt-attacker",
+      "title": "Hnefatafl / Brandubh / Tablut: brandubh_7x7_capture_hunt_attacker (seed 104)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_capture_hunt_attacker_tas_alphabeta_id_v1_seed104.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `brandubh_7x7_capture_hunt_attacker` (seed 104) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_capture_hunt_attacker_baseline_greedy_d1_v1_seed104.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-brandubh-7x7-defender-opening",
+      "title": "Hnefatafl / Brandubh / Tablut: brandubh_7x7_defender_opening (seed 101)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_defender_opening_tas_alphabeta_id_v1_seed101.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `brandubh_7x7_defender_opening` (seed 101) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_defender_opening_baseline_greedy_d1_v1_seed101.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-brandubh-7x7-edge-escape-tactical",
+      "title": "Hnefatafl / Brandubh / Tablut: brandubh_7x7_edge_escape_tactical (seed 103)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_edge_escape_tactical_tas_alphabeta_id_v1_seed103.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `brandubh_7x7_edge_escape_tactical` (seed 103) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_brandubh_7x7_edge_escape_tactical_baseline_greedy_d1_v1_seed103.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-hnefatafl-11x11-defender-midgame",
+      "title": "Hnefatafl / Brandubh / Tablut: hnefatafl_11x11_defender_midgame (seed 301)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_hnefatafl_11x11_defender_midgame_tas_alphabeta_id_v1_seed301.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `hnefatafl_11x11_defender_midgame` (seed 301) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_hnefatafl_11x11_defender_midgame_baseline_greedy_d1_v1_seed301.json"
+    },
+    {
+      "task_id": "tasbench-w6-tafl-tablut-9x9-attacker-tactical",
+      "title": "Hnefatafl / Brandubh / Tablut: tablut_9x9_attacker_tactical (seed 202)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_tablut_9x9_attacker_tactical_tas_alphabeta_id_v1_seed202.json",
+      "require_solved": true,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `tablut_9x9_attacker_tactical` (seed 202) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "synthetic_baseline": {
+        "agent_id": "synthetic_draw_baseline",
+        "final_score": 0.0,
+        "frames_or_moves": 40
+      }
+    },
+    {
+      "task_id": "tasbench-w6-tafl-tablut-9x9-defender-edge-escape",
+      "title": "Hnefatafl / Brandubh / Tablut: tablut_9x9_defender_edge_escape (seed 201)",
+      "category": "board",
+      "family": "ts-board-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_tafl_tablut_9x9_defender_edge_escape_tas_alphabeta_id_v1_seed201.json",
+      "require_solved": false,
+      "objective": "Maximize `Outcome score (+1000 win bonus, -1000 loss penalty, 0 draw, plus ply & material margin; higher is better)` on Hnefatafl / Brandubh / Tablut level `tablut_9x9_defender_edge_escape` (seed 201) via deterministic replay.",
+      "action_format": "Move strings `\"<A|D>:<r1>,<c1>-><r2>,<c2>\"` per ply.",
+      "js_adapter": "ext_ts_tafl",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_tafl_tablut_9x9_defender_edge_escape_baseline_greedy_d1_v1_seed201.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-3p-sprint-s2026",
+      "title": "Take 6 (6 nimmt!): take6_3p_sprint_s2026 (seed 2026)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_3p_sprint_s2026_tas_expected_penalty_v1_seed2026.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_3p_sprint_s2026` (seed 2026) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_3p_sprint_s2026_baseline_naive_lowest_v1_seed2026.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-4p-short-s5150",
+      "title": "Take 6 (6 nimmt!): take6_4p_short_s5150 (seed 5150)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_4p_short_s5150_tas_expected_penalty_v1_seed5150.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_4p_short_s5150` (seed 5150) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_4p_short_s5150_baseline_naive_lowest_v1_seed5150.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-4p-std-s1001",
+      "title": "Take 6 (6 nimmt!): take6_4p_std_s1001 (seed 1001)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_4p_std_s1001_tas_expected_penalty_v1_seed1001.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_4p_std_s1001` (seed 1001) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_4p_std_s1001_baseline_naive_lowest_v1_seed1001.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-4p-std-s1337",
+      "title": "Take 6 (6 nimmt!): take6_4p_std_s1337 (seed 1337)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_4p_std_s1337_tas_expected_penalty_v1_seed1337.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_4p_std_s1337` (seed 1337) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_4p_std_s1337_baseline_naive_lowest_v1_seed1337.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-5p-crowd-s3042",
+      "title": "Take 6 (6 nimmt!): take6_5p_crowd_s3042 (seed 3042)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_5p_crowd_s3042_tas_expected_penalty_v1_seed3042.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_5p_crowd_s3042` (seed 3042) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_5p_crowd_s3042_baseline_naive_lowest_v1_seed3042.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-6p-chaos-s4096",
+      "title": "Take 6 (6 nimmt!): take6_6p_chaos_s4096 (seed 4096)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_6p_chaos_s4096_tas_expected_penalty_v1_seed4096.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_6p_chaos_s4096` (seed 4096) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_6p_chaos_s4096_baseline_naive_lowest_v1_seed4096.json"
+    },
+    {
+      "task_id": "tasbench-w6-take6-take6-6p-endure-s9001",
+      "title": "Take 6 (6 nimmt!): take6_6p_endure_s9001 (seed 9001)",
+      "category": "card",
+      "family": "ts-card-game",
+      "adapter_type": "js_node_wave6",
+      "reference_run": "submissions/runs/ext_ts_take6_take6_6p_endure_s9001_tas_expected_penalty_v1_seed9001.json",
+      "require_solved": false,
+      "objective": "Minimize `Bullhead Points` on Take 6 (6 nimmt!) level `take6_6p_endure_s9001` (seed 9001) via deterministic replay.",
+      "action_format": "Seat-0 decision strings `\"choose:c<card_num>\"` or `\"place:r<row_idx>\"`.",
+      "js_adapter": "ext_ts_take6",
+      "replay_params": {
+        "agent_id": "tas_expected_penalty_v1"
+      },
+      "baseline_run": "submissions/runs/ext_ts_take6_take6_6p_endure_s9001_baseline_naive_lowest_v1_seed9001.json"
+    }
+  ]
+}

@@ -1,0 +1,3306 @@
+{
+  "schema_version": "1.0",
+  "suite_name": "tasbench-harbor",
+  "base_image": "tasbench-base:latest",
+  "tasks": [
+    {
+      "task_id": "tasbench-2048-standard",
+      "title": "2048 Standard 4x4 Score Optimization",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.env_2048",
+      "env_class": "Env2048",
+      "baseline_run": "submissions/runs/2048__standard-4x4__random_baseline.json",
+      "reference_run": "submissions/runs/2048__standard-4x4__expectimax_corner_d2.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of direction strings in `{\"U\", \"D\", \"L\", \"R\"}` (one per move).",
+      "objective": "Maximize final merge score on the deterministic 4x4 2048 board (seed 42)."
+    },
+    {
+      "task_id": "tasbench-sokoban-microban-01",
+      "title": "Sokoban Microban-01 Shortest Push Path",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.env_sokoban",
+      "env_class": "EnvSokoban",
+      "baseline_run": "submissions/runs/sokoban__microban-01__greedy_baseline.json",
+      "reference_run": "submissions/runs/sokoban__microban-01__bfs_shortest_path.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of step direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all boxes onto goals on Microban-01 in as few moves as possible (lower score is better)."
+    },
+    {
+      "task_id": "tasbench-flappy-60hz",
+      "title": "Flappy 60 Hz Gap Pilot",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.env_flappy",
+      "env_class": "EnvFlappy",
+      "baseline_run": "submissions/runs/flappy-60hz__classic-60hz__periodic_flap_baseline.json",
+      "reference_run": "submissions/runs/flappy-60hz__classic-60hz__lookahead_gap_pilot.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 1,
+        "non_empty": true
+      },
+      "action_format": "List of integers `0` (coast) or `1` (flap) at 60 Hz (up to 3,600 ticks).",
+      "objective": "Clear as many deterministic pipes as possible at 60 Hz (seed 7)."
+    },
+    {
+      "task_id": "tasbench-pvz-rhythm-pe-p6",
+      "title": "PvZ Rhythm Micro PE P6 Cob Cycle",
+      "category": "tactics-rhythm",
+      "adapter_type": "python_micro",
+      "micro_handler": "pvz_rhythm_micro",
+      "baseline_run": "submissions/runs/pvz_rhythm_pe_p6_cycle__baseline_reactive_seed42.json",
+      "reference_run": "submissions/runs/pvz_rhythm_pe_p6_cycle__timing_search_seed42.json",
+      "require_solved": true,
+      "action_format": "List of timed event dicts `{tick_cs, action, row, col, [slot], [wave_index]}` (`action` in `cob|ice_shroom|doom_shroom|cherry_bomb|jalapeno`).",
+      "objective": "Survive the 100 Hz Pool Endless P6 cycle with zero plant/lawnmower loss and high window-hit timing score."
+    },
+    {
+      "task_id": "tasbench-pvz-micro-day-wave",
+      "title": "PvZ Micro Day Wave Defense",
+      "category": "tactics-realtime",
+      "adapter_type": "python_micro",
+      "micro_handler": "pvz_micro",
+      "baseline_run": "submissions/runs/pvz_day_wave__baseline_peashooter_seed42.json",
+      "reference_run": "submissions/runs/pvz_day_wave__scripted_tactical_seed42.json",
+      "require_solved": true,
+      "action_format": "List of placement dicts `{tick, plant, row, col}` (`plant` in `sunflower|peashooter|snow_pea|wall_nut|potato_mine|cherry_bomb`, `0<=row<5`, `0<=col<9`).",
+      "objective": "Clear all Day Wave zombie waves while maximizing remaining sun and minimizing plant losses."
+    },
+    {
+      "task_id": "tasbench-tetris-sprint-40",
+      "title": "Tetris 40-Line Sprint Placement Optimization",
+      "category": "arcade-puzzle",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tetris",
+      "env_class": "TetrisEnv",
+      "baseline_run": "submissions/runs/tetris_baseline_agent_seed42.json",
+      "reference_run": "submissions/runs/tetris_heuristic_pd_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "rot_cw",
+          "rot_ccw",
+          "soft_drop",
+          "hard_drop",
+          "hold",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of input tokens in `{\"left\", \"right\", \"rot_cw\", \"rot_ccw\", \"soft_drop\", \"hard_drop\", \"hold\", \"noop\"}`.",
+      "objective": "Maximize 7-bag Tetris sprint score and clear 40 lines cleanly without topping out (seed 42)."
+    },
+    {
+      "task_id": "tasbench-minesweeper-beginner",
+      "title": "Minesweeper Beginner 3BV/IOE Clear",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.minesweeper",
+      "env_class": "MinesweeperEnv",
+      "baseline_run": "submissions/runs/minesweeper_beginner_s42_random_safe_baseline.json",
+      "reference_run": "submissions/runs/minesweeper_beginner_s42_constraint_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "tagged_coord",
+        "tags": [
+          "reveal",
+          "flag",
+          "chord"
+        ],
+        "max_row": 9,
+        "max_col": 9,
+        "non_empty": true
+      },
+      "action_format": "List of `[op, row, col]` triples with `op` in `{\"reveal\", \"flag\", \"chord\"}` and `0<=row,col<9`.",
+      "objective": "Clear the 9x9 deterministic Minesweeper board (seed 42) while maximizing IOE (3BV / clicks)."
+    },
+    {
+      "task_id": "tasbench-ricochet-robots-01",
+      "title": "Ricochet Robots Level-01 Optimal Move Count",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.ricochet_robots",
+      "env_class": "RicochetRobotsEnv",
+      "baseline_run": "submissions/runs/ricochet_robots_rr-level-01_greedy_baseline.json",
+      "reference_run": "submissions/runs/ricochet_robots_rr-level-01_bfs_optimal_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "robot_dir",
+        "num_robots": 4,
+        "dirs": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[robot_idx, dir]` pairs with `robot_idx` in `0..3` and `dir` in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Slide the target robot onto the goal cell in the minimum number of moves (lower is better)."
+    },
+    {
+      "task_id": "tasbench-nonogram-10x10",
+      "title": "Nonogram 10x10 Exact Deduction",
+      "category": "logic-deduction",
+      "adapter_type": "python_micro",
+      "micro_handler": "nonogram",
+      "baseline_run": "submissions/runs/nonogram_puzzle_10x10_random_baseline.json",
+      "reference_run": "submissions/runs/nonogram_puzzle_10x10_line_constraint_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col, val]` triples with `0<=row,col<10` and `val` in `{0, 1}`.",
+      "objective": "Deduce all 100 cells of the 10x10 Nonogram with zero errors."
+    },
+    {
+      "task_id": "tasbench-game-of-life-gun",
+      "title": "Conway's Game of Life Target Glider Synthesis",
+      "category": "cellular-automata",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.game_of_life_gun",
+      "env_class": "GameOfLifeGunEnv",
+      "baseline_run": "submissions/runs/batchm_game_of_life_gun_static_blocks_baseline.json",
+      "reference_run": "submissions/runs/batchm_game_of_life_gun_glider_synthesis_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "gol_gun",
+        "grid_size": 24,
+        "non_empty": true
+      },
+      "action_format": "List of `[\"place\", r, c]` (within launch zone) followed by `[\"tick\"]` commands.",
+      "objective": "Synthesize a glider payload within the cell budget to maximize live-cell hits in the distant target zone."
+    },
+    {
+      "task_id": "tasbench-celeste-summit",
+      "title": "Celeste Micro 3-Room Summit Speedrun",
+      "category": "platformer-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.celeste_micro",
+      "env_class": "CelesteMicroEnv",
+      "baseline_run": "submissions/runs/batchj_celeste_micro_walk_jump_baseline.json",
+      "reference_run": "submissions/runs/batchj_celeste_micro_beam_search_tas_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "celeste_str",
+        "non_empty": true
+      },
+      "action_format": "List of frame action strings composed of `L,R,U,D,J,G,X` joined by `+` (e.g. `\"R+J\"`, `\"R+D\"`, `\"L+G+U\"`, or `\"\"`).",
+      "objective": "Clear all 3 rooms of summit-3rooms using jump/dash/wall-grab tech in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-iwanna-spike-corridor",
+      "title": "I Wanna Micro 120 Hz Spike Corridor TAS",
+      "category": "platformer-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.iwanna_micro",
+      "env_class": "IwannaMicroEnv",
+      "baseline_run": "submissions/runs/iwanna_stage-1-spike-corridor__naive_baseline.json",
+      "reference_run": "submissions/runs/iwanna_stage-1-spike-corridor__beam_search_tas.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 15,
+        "non_empty": true
+      },
+      "action_format": "List of 4-bit integer bitmasks (`0..15`: bit0=Left, bit1=Right, bit2=JumpHold, bit3=JumpPress) at 120 Hz.",
+      "objective": "Clear stage-1-spike-corridor at 120 Hz in the fewest frames without dying (lower is better)."
+    },
+    {
+      "task_id": "tasbench-touhou-lunatic",
+      "title": "Touhou Micro Stage-1 Lunatic Graze TAS",
+      "category": "bullet-hell-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.touhou_micro",
+      "env_class": "TouhouMicroEnv",
+      "baseline_run": "submissions/runs/batchk_touhou_micro_blind_weave_baseline.json",
+      "reference_run": "submissions/runs/batchk_touhou_micro_graze_lookahead_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "touhou_str",
+        "non_empty": true
+      },
+      "action_format": "List of directional tokens (`STAY|U|D|L|R|UL|UR|DL|DR`), optionally prefixed with `F_` for focus mode.",
+      "objective": "Survive deterministic Lunatic bullet patterns while maximizing graze + survival score."
+    },
+    {
+      "task_id": "tasbench-ddnet-hook-course",
+      "title": "DDNet Hook Micro Gap-Course Speedrun",
+      "category": "physics-movement-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.ddnet_hook_micro",
+      "env_class": "DdnetHookMicroEnv",
+      "baseline_run": "submissions/runs/batchl_ddnet_hook_micro_walk_jump_baseline.json",
+      "reference_run": "submissions/runs/batchl_ddnet_hook_micro_hook_swing_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[move_x, jump, hook]` integer triples (`move_x in -1..1`, `jump in 0..1`, `hook in 0..2`).",
+      "objective": "Swing across the spike pits with the grapple hook and reach the finish gate in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-drift-race-hairpin",
+      "title": "Drift Race 2D Hairpin 1-Lap Time Trial",
+      "category": "racing-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.drift_race_2d",
+      "env_class": "DriftRace2DEnv",
+      "baseline_run": "submissions/runs/batchl_drift_race_2d_cruise_no_drift_baseline.json",
+      "reference_run": "submissions/runs/batchl_drift_race_2d_apex_drift_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[throttle, steer, drift]` integer triples (`throttle in 0..1`, `steer in -1..1`, `drift in 0..1`).",
+      "objective": "Complete 1 lap of the hairpin circuit using apex drifting in the fewest ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-clash-ranged-swarm",
+      "title": "Clash Perfect Micro Zero-Damage Ranged Defense",
+      "category": "tactics-rare-solution",
+      "adapter_type": "python_micro",
+      "micro_handler": "clash_perfect_micro",
+      "baseline_run": "submissions/runs/bonus_clash_perfect_ranged_vs_swarm_naive_bruteforce_baseline.json",
+      "reference_run": "submissions/runs/bonus_clash_perfect_ranged_vs_swarm_coarse_to_fine_prior_solver.json",
+      "require_solved": true,
+      "action_format": "Single-element list `[{\"tick\": int, \"card\": \"princess_analog\", \"x\": int, \"y\": int}]` at 20 Hz.",
+      "objective": "Find an exact tile + tick deployment that eliminates the bat swarm with 0 tower damage (score = 1000.0)."
+    },
+    {
+      "task_id": "tasbench-rhythm-4k-140bpm",
+      "title": "Rhythm 4K 140 BPM Full-Combo Timing",
+      "category": "rhythm-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.rhythm_4k",
+      "env_class": "Rhythm4KEnv",
+      "baseline_run": "submissions/runs/batchk_rhythm_4k_late_tap_baseline.json",
+      "reference_run": "submissions/runs/batchk_rhythm_4k_exact_tick_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 15,
+        "non_empty": true
+      },
+      "action_format": "List of 4-lane bitmask integers (`0..15`) one per tick.",
+      "objective": "Maximize judgement accuracy and combo score across the 140 BPM 4-key chart."
+    },
+    {
+      "task_id": "tasbench-js-alvenze-sokoban",
+      "title": "JS Alvenze Sokoban Level-05 Move-Optimal Clear",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_alvenze_sokoban",
+      "baseline_run": "submissions/runs/ext_js_alvenze_sokoban_level_05_detour_3box_baseline_alvenze_push_optimal.json",
+      "reference_run": "submissions/runs/ext_js_alvenze_sokoban_level_05_detour_3box_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of direction strings in `{\"U\", \"D\", \"L\", \"R\"}` replayed on the Node.js `ext_js_alvenze_sokoban` kernel.",
+      "objective": "Solve `level_05_detour_3box` in minimal total moves (score = `10000 - total_moves` when solved)."
+    },
+    {
+      "task_id": "tasbench-js-ariless-roguelike",
+      "title": "JS Ariless Roguelike Bloodmage vs Necromancer",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ariless_roguelike",
+      "baseline_run": "submissions/runs/ext_js_ariless_roguelike_baseline_first_card_greedy_bloodmage_vs_necromancer_seed42.json",
+      "reference_run": "submissions/runs/ext_js_ariless_roguelike_tas_beam_planner_bloodmage_vs_necromancer_seed42.json",
+      "require_solved": true,
+      "action_format": "List of card action strings (`\"<card_id>\"`, `\"<card_id>@<enemy_id>\"`, or `\"END\"`) replayed on the Node.js `ext_js_ariless_roguelike` kernel.",
+      "objective": "Defeat the Necromancer (seed 42) while maximizing remaining hero HP and minimizing turn count."
+    },
+    {
+      "task_id": "tasbench-js-gravity-switch",
+      "title": "JS GravitySwitch 120 Hz Level-08 Speedrun",
+      "category": "js-platformer-tas",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_gravity_switch",
+      "baseline_run": "submissions/runs/ext_js_gravity_switch_level_08_over_the_pillar_baseline_authored_solution.json",
+      "reference_run": "submissions/runs/ext_js_gravity_switch_level_08_over_the_pillar_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of scheduled gravity flips formatted as `\"tick=<int> dir=<up|down|left|right>\"` at 120 Hz.",
+      "objective": "Clear `level_08_over_the_pillar` in minimal simulated time (ms, lower is better) on the Node.js GravitySwitch engine."
+    },
+    {
+      "task_id": "tasbench-asteroids-wave1",
+      "title": "Asteroids Micro Wave-1 Lead-Aim Survival",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.asteroids_micro",
+      "env_class": "AsteroidsMicroEnv",
+      "baseline_run": "submissions/runs/asteroids_micro_spin_shoot_baseline_seed42.json",
+      "reference_run": "submissions/runs/asteroids_micro_lead_aim_evade_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "thrust",
+          "fire",
+          "thrust_fire",
+          "left_fire",
+          "right_fire",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"left\",\"right\",\"thrust\",\"fire\",\"thrust_fire\",\"left_fire\",\"right_fire\",\"noop\"}`.",
+      "objective": "Clear asteroid fragments on wave-1 while dodging collisions to maximize score (seed 42)."
+    },
+    {
+      "task_id": "tasbench-bhop-1d-corridor",
+      "title": "Bhop 1D Air-Strafe Corridor Speedrun",
+      "category": "physics-movement-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.bhop_1d",
+      "env_class": "Bhop1DEnv",
+      "baseline_run": "submissions/runs/batchl_bhop_1d_plain_run_baseline.json",
+      "reference_run": "submissions/runs/batchl_bhop_1d_airstrafe_bhop_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[jump, strafe, yaw_delta]` integer triples (`jump in 0..1`, `strafe in -1..1`, `yaw_delta in -1..1`).",
+      "objective": "Traverse the 120-unit bunnyhop corridor using air-strafing in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-billiards-rack-3balls",
+      "title": "Billiards Micro 3-Ball Minimum Strokes",
+      "category": "physics-precision",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.billiards_micro",
+      "env_class": "BilliardsMicroEnv",
+      "baseline_run": "submissions/runs/batchj_billiards_micro_naive_aim_baseline.json",
+      "reference_run": "submissions/runs/batchj_billiards_micro_ghost_ball_search_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "-?\\d+(?:\\.\\d+)?:-?\\d+(?:\\.\\d+)?",
+        "non_empty": true
+      },
+      "action_format": "List of `\"<angle_deg>:<power>\"` shot strings.",
+      "objective": "Pocket all 3 object balls without scratching in as few strokes as possible (lower is better)."
+    },
+    {
+      "task_id": "tasbench-bomberman-arena",
+      "title": "Bomberman Micro 11x9 Safe Arena Clear",
+      "category": "arcade-tactics",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.bomberman_micro",
+      "env_class": "BombermanMicroEnv",
+      "baseline_run": "submissions/runs/batchg_bomberman_micro_random_walk_bomb_baseline_seed42.json",
+      "reference_run": "submissions/runs/batchg_bomberman_micro_safe_bfs_bomber_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "up",
+          "down",
+          "left",
+          "right",
+          "bomb",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"up\",\"down\",\"left\",\"right\",\"bomb\",\"noop\"}`.",
+      "objective": "Eliminate enemies and destructible bricks safely in the 11x9 Bomberman arena (seed 42)."
+    },
+    {
+      "task_id": "tasbench-breakout-classic",
+      "title": "Breakout Classic 5x10 Brick Clear",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.breakout",
+      "env_class": "BreakoutEnv",
+      "baseline_run": "submissions/runs/breakout_track_ball_baseline_seed42.json",
+      "reference_run": "submissions/runs/breakout_intercept_angle_agent_seed42.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "L",
+          "N",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of paddle commands in `{\"L\",\"N\",\"R\"}`.",
+      "objective": "Clear the 5x10 deterministic Breakout brick wall with high efficiency and zero life loss (seed 42)."
+    },
+    {
+      "task_id": "tasbench-centipede-field",
+      "title": "Centipede Micro 15x18 Target Clear",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.centipede_micro",
+      "env_class": "CentipedeMicroEnv",
+      "baseline_run": "submissions/runs/batchg_centipede_micro_sweep_fire_baseline_seed42.json",
+      "reference_run": "submissions/runs/batchg_centipede_micro_target_clear_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "up",
+          "down",
+          "fire",
+          "left_fire",
+          "right_fire",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"left\",\"right\",\"up\",\"down\",\"fire\",\"left_fire\",\"right_fire\",\"noop\"}`.",
+      "objective": "Maximize score clearing centipede segments and mushrooms on the 15x18 field (seed 42)."
+    },
+    {
+      "task_id": "tasbench-checkers-endgame-6x6",
+      "title": "Checkers Micro 6x6 Endgame Alpha-Beta Win",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.checkers_micro",
+      "env_class": "CheckersMicroEnv",
+      "baseline_run": "submissions/runs/batchi_checkers_micro_random_baseline.json",
+      "reference_run": "submissions/runs/batchi_checkers_micro_alphabeta_agent.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "[0-5],[0-5](?:->[0-5],[0-5])+",
+        "non_empty": true
+      },
+      "action_format": "List of move path strings `\"r0,c0->r1,c1[->r2,c2...]\"` on the 6x6 board.",
+      "objective": "Win the deterministic 6x6 checkers endgame rapidly with maximum material margin (seed 42)."
+    },
+    {
+      "task_id": "tasbench-connect4-standard",
+      "title": "Connect4 6x7 Deterministic Win vs Fixed Opponent",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.connect4",
+      "env_class": "Connect4Env",
+      "baseline_run": "submissions/runs/connect4_standard_6x7_random_baseline.json",
+      "reference_run": "submissions/runs/connect4_standard_6x7_alphabeta_agent.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 6,
+        "non_empty": true
+      },
+      "action_format": "List of column indices in `0..6`.",
+      "objective": "Defeat the deterministic Connect4 opponent on the standard 6x7 board in minimal moves (seed 42)."
+    },
+    {
+      "task_id": "tasbench-falling-sand-offset-bin",
+      "title": "Falling Sand Micro Ramp Routing",
+      "category": "physics-puzzle",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.falling_sand_micro",
+      "env_class": "FallingSandMicroEnv",
+      "baseline_run": "submissions/runs/batchl_falling_sand_micro_noop_baseline.json",
+      "reference_run": "submissions/runs/batchl_falling_sand_micro_ramp_router_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            19
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[op, x, y]` triples (`op`: 0=wait, 1=place deflector, 2=remove; `0<=x<24`, `0<=y<20`).",
+      "objective": "Place deflector blocks to funnel all 40 falling sand grains into the offset target bin."
+    },
+    {
+      "task_id": "tasbench-flappy-multi-seed",
+      "title": "Flappy Multi-Seed 5-Seed Pipe Suite",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.flappy_multi_seed",
+      "env_class": "FlappyMultiSeedEnv",
+      "baseline_run": "submissions/runs/batchj_flappy_multi_seed_periodic_flap_baseline.json",
+      "reference_run": "submissions/runs/batchj_flappy_multi_seed_adaptive_lookahead_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 1,
+        "non_empty": true
+      },
+      "action_format": "List of integers `0` (coast) or `1` (flap) concatenated across the 5-seed suite.",
+      "objective": "Maximize cumulative pipes cleared across all 5 deterministic Flappy seeds."
+    },
+    {
+      "task_id": "tasbench-frogger-highway-river",
+      "title": "Frogger Micro 13x9 Timing Crossing",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.frogger_micro",
+      "env_class": "FroggerMicroEnv",
+      "baseline_run": "submissions/runs/batchg_frogger_micro_rush_up_baseline_seed42.json",
+      "reference_run": "submissions/runs/batchg_frogger_micro_bfs_timing_solver_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "up",
+          "down",
+          "left",
+          "right",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"up\",\"down\",\"left\",\"right\",\"noop\"}`.",
+      "objective": "Cross highway traffic and river logs to reach the goal bank in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-galaga-formation",
+      "title": "Galaga Micro 3x6 Formation Dive-Dodge",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.galaga_micro",
+      "env_class": "GalagaMicroEnv",
+      "baseline_run": "submissions/runs/batchg_galaga_micro_sweep_baseline_seed42.json",
+      "reference_run": "submissions/runs/batchg_galaga_micro_dodge_dive_aim_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "fire",
+          "left_fire",
+          "right_fire",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"left\",\"right\",\"fire\",\"left_fire\",\"right_fire\",\"noop\"}`.",
+      "objective": "Destroy diving Galaga formation enemies while evading fire to maximize score (seed 42)."
+    },
+    {
+      "task_id": "tasbench-hashi-bridges-7x7",
+      "title": "Hashi Bridges 7x7 Constraint Deduction",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.hashi_bridges",
+      "env_class": "HashiBridgesEnv",
+      "baseline_run": "submissions/runs/batchh_hashi_bridges_classic_7x7_greedy_edge_order_baseline.json",
+      "reference_run": "submissions/runs/batchh_hashi_bridges_classic_7x7_constraint_backtrack_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[edge_index, bridge_count]` pairs (`0<=edge_index<19`, `bridge_count in 0..2`).",
+      "objective": "Connect all islands on the 7x7 Hashiwokakero grid with zero crossings and minimal moves."
+    },
+    {
+      "task_id": "tasbench-hex-5x5-standard",
+      "title": "Hex 5x5 Deterministic Connection Win",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.hex_5x5",
+      "env_class": "Hex5x5Env",
+      "baseline_run": "submissions/runs/batchi_hex_5x5_random_baseline.json",
+      "reference_run": "submissions/runs/batchi_hex_5x5_alphabeta_agent.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 24,
+        "non_empty": true
+      },
+      "action_format": "List of flattened cell indices `r * 5 + c` in `0..24`.",
+      "objective": "Connect opposite edges on the 5x5 Hex board faster than the deterministic opponent (seed 42)."
+    },
+    {
+      "task_id": "tasbench-ice-maze-01",
+      "title": "Ice Maze Level-01 Shortest Slide Path",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.ice_maze",
+      "env_class": "IceMazeEnv",
+      "baseline_run": "submissions/runs/ice_maze_ice-01_greedy_baseline.json",
+      "reference_run": "submissions/runs/ice_maze_ice-01_bfs_optimal_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of slide directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "objective": "Slide across frictionless ice on ice-01 to reach the goal in minimal moves (lower is better)."
+    },
+    {
+      "task_id": "tasbench-kakuro-micro-5x5",
+      "title": "Kakuro Micro 5x5 Exact Arithmetic Deduction",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.kakuro_micro",
+      "env_class": "KakuroMicroEnv",
+      "baseline_run": "submissions/runs/batchh_kakuro_micro_micro_5x5_greedy_first_fit_baseline.json",
+      "reference_run": "submissions/runs/batchh_kakuro_micro_micro_5x5_constraint_backtrack_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col, digit]` triples (`0<=row,col<5`, `digit in 1..9`).",
+      "objective": "Solve the 5x5 Kakuro cross-sum puzzle with zero clue violations and minimal moves."
+    },
+    {
+      "task_id": "tasbench-klotski-heng-dao-li-ma",
+      "title": "Klotski Heng-Dao-Li-Ma 116-Move Optimal Escape",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.klotski",
+      "env_class": "KlotskiEnv",
+      "baseline_run": "submissions/runs/klotski_heng-dao-li-ma_random_baseline.json",
+      "reference_run": "submissions/runs/klotski_heng-dao-li-ma_bfs_optimal_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "robot_dir",
+        "num_robots": 10,
+        "dirs": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[piece_idx, dir]` pairs (`piece_idx in 0..9`, `dir in {\"U\",\"D\",\"L\",\"R\"}`).",
+      "objective": "Escape the 2x2 Cao Cao block on Heng-Dao-Li-Ma in minimal single-step slides (lower is better)."
+    },
+    {
+      "task_id": "tasbench-life-opt-methuselah",
+      "title": "Game of Life Methuselah Population Optimization",
+      "category": "cellular-automata",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.life_opt",
+      "env_class": "LifeOptEnv",
+      "baseline_run": "submissions/runs/life_opt_box6x6-k8-t50_s19_random_seed_baseline.json",
+      "reference_run": "submissions/runs/life_opt_box6x6-k8-t50_s19_hillclimb_methuselah_agent.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "gol_gun",
+        "grid_size": 20,
+        "non_empty": true
+      },
+      "action_format": "List of `[\"place\", r, c]` (in 6x6 center box) followed by `[\"tick\"]` commands.",
+      "objective": "Place up to 8 live cells inside the 6x6 seed box to maximize cumulative population over 50 ticks."
+    },
+    {
+      "task_id": "tasbench-lights-out-5x5",
+      "title": "Lights Out 5x5 GF(2) Minimum Presses",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.lights_out",
+      "env_class": "EnvLightsOut",
+      "baseline_run": "submissions/runs/lights_out__standard-5x5__naive_chase_lights.json",
+      "reference_run": "submissions/runs/lights_out__standard-5x5__gf2_min_press.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 24,
+        "non_empty": true
+      },
+      "action_format": "List of flattened toggle cell indices `r * 5 + c` in `0..24`.",
+      "objective": "Extinguish all lights on the 5x5 Lights Out board in the minimum number of presses (lower is better)."
+    },
+    {
+      "task_id": "tasbench-lunar-lander-mare",
+      "title": "Lunar Lander Micro Fuel-Optimal Touchdown",
+      "category": "physics-precision",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.lunar_lander_micro",
+      "env_class": "LunarLanderMicroEnv",
+      "baseline_run": "submissions/runs/lunar_lander_micro_hover_baseline_seed42.json",
+      "reference_run": "submissions/runs/lunar_lander_micro_pd_fuel_opt_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "N",
+          "M",
+          "L",
+          "R",
+          "ML",
+          "MR"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of thruster tokens in `{\"N\",\"M\",\"L\",\"R\",\"ML\",\"MR\"}`.",
+      "objective": "Land softly on the Mare Tranquillitatis pad while maximizing remaining fuel score (seed 42)."
+    },
+    {
+      "task_id": "tasbench-mancala-kalah",
+      "title": "Mancala Kalah 6x4 Stone Margin Optimization",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.mancala",
+      "env_class": "MancalaEnv",
+      "baseline_run": "submissions/runs/batchi_mancala_random_baseline.json",
+      "reference_run": "submissions/runs/batchi_mancala_alphabeta_agent.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 5,
+        "non_empty": true
+      },
+      "action_format": "List of player pit indices in `0..5`.",
+      "objective": "Maximize final store stone margin against the deterministic Kalah opponent (seed 42)."
+    },
+    {
+      "task_id": "tasbench-mastermind-seed0",
+      "title": "Mastermind Minimax Code-Breaking",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.mastermind",
+      "env_class": "EnvMastermind",
+      "baseline_run": "submissions/runs/mastermind__seed-0__random_guess_baseline.json",
+      "reference_run": "submissions/runs/mastermind__seed-0__knuth_minimax_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of 4-peg color guesses `[c0, c1, c2, c3]` with each peg in `0..5`.",
+      "objective": "Crack the hidden 4-peg Mastermind code in the fewest guesses (lower is better)."
+    },
+    {
+      "task_id": "tasbench-match3-classic-8x8",
+      "title": "Match-3 Classic 8x8 Cascade Optimization",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.match3",
+      "env_class": "Match3Env",
+      "baseline_run": "submissions/runs/match3_classic-8x8_s42_random_valid_baseline.json",
+      "reference_run": "submissions/runs/match3_classic-8x8_s42_greedy_cascade_agent.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "tagged_ints",
+        "tags": [
+          "swap"
+        ],
+        "bounds": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[\"swap\", r1, c1, r2, c2]` commands on the 8x8 gem grid.",
+      "objective": "Maximize cascade clear score over 30 deterministic Match-3 swaps (seed 42)."
+    },
+    {
+      "task_id": "tasbench-minesweeper-multi-seed",
+      "title": "Minesweeper 10-Seed No-Guess Suite Clear",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.minesweeper_multi_seed",
+      "env_class": "MinesweeperMultiSeedEnv",
+      "baseline_run": "submissions/runs/batchm_minesweeper_multi_seed_naive_row_sweep_baseline.json",
+      "reference_run": "submissions/runs/batchm_minesweeper_multi_seed_constraint_logic_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "tagged_coord",
+        "tags": [
+          "reveal",
+          "flag",
+          "chord"
+        ],
+        "max_row": 9,
+        "max_col": 9,
+        "non_empty": true
+      },
+      "action_format": "List of `[op, row, col]` triples (`op in {\"reveal\",\"flag\",\"chord\"}`, `0<=row,col<9`).",
+      "objective": "Clear all 10 deterministic no-guess 9x9 Minesweeper boards consecutively."
+    },
+    {
+      "task_id": "tasbench-minigolf-tour-3holes",
+      "title": "MiniGolf 2D 3-Hole Bank-Shot Tour",
+      "category": "physics-precision",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.minigolf_2d",
+      "env_class": "MiniGolf2DEnv",
+      "baseline_run": "submissions/runs/minigolf_2d_straight_baseline_seed42.json",
+      "reference_run": "submissions/runs/minigolf_2d_bankshot_search_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "-?\\d+(?:\\.\\d+)?:-?\\d+(?:\\.\\d+)?",
+        "non_empty": true
+      },
+      "action_format": "List of `\"<angle_deg>:<power>\"` putt strings across the 3-hole course.",
+      "objective": "Complete all 3 MiniGolf holes using bank shots in minimal total strokes (lower is better)."
+    },
+    {
+      "task_id": "tasbench-net-pipes-5x5",
+      "title": "Net Pipes 5x5 Rotation Graph Solver",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.net_pipes",
+      "env_class": "NetPipesEnv",
+      "baseline_run": "submissions/runs/net_pipes_grid_5x5_random_baseline.json",
+      "reference_run": "submissions/runs/net_pipes_grid_5x5_constraint_dfs_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col]` tile rotation coordinates (`0<=row,col<5`).",
+      "objective": "Rotate all 5x5 network pipes into a single leak-free spanning tree in minimal rotations."
+    },
+    {
+      "task_id": "tasbench-nim-graph-state-a",
+      "title": "Nim Graph State-A Sprague-Grundy Optimal Play",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.nim_graph",
+      "env_class": "EnvNimGraph",
+      "baseline_run": "submissions/runs/nim_graph__state-a__random_legal_baseline.json",
+      "reference_run": "submissions/runs/nim_graph__state-a__sprague_grundy_optimal.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[heap_idx, take_count]` pairs (`heap_idx in 0..2`, `take_count >= 1`).",
+      "objective": "Play optimal Sprague-Grundy Nim moves to win state-a against the deterministic opponent."
+    },
+    {
+      "task_id": "tasbench-npuzzle-4x4",
+      "title": "15-Puzzle Standard 4x4 IDA* Optimal Solve",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.npuzzle",
+      "env_class": "EnvNPuzzle",
+      "baseline_run": "submissions/runs/npuzzle__standard-4x4__greedy_baseline.json",
+      "reference_run": "submissions/runs/npuzzle__standard-4x4__ida_star_mlc.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of blank-slide directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "objective": "Restore the scrambled 4x4 15-puzzle (seed 42) in minimal moves (lower is better)."
+    },
+    {
+      "task_id": "tasbench-othello-8x8",
+      "title": "Othello 8x8 Disc Margin Optimization",
+      "category": "board-strategy",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.othello",
+      "env_class": "OthelloEnv",
+      "baseline_run": "submissions/runs/othello_standard-8x8_s0_random_baseline.json",
+      "reference_run": "submissions/runs/othello_standard-8x8_s0_alphabeta_agent.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col]` move coordinates (`0<=row,col<8`).",
+      "objective": "Maximize final disc differential on the standard 8x8 Othello board vs fixed opponent."
+    },
+    {
+      "task_id": "tasbench-pacman-micro",
+      "title": "Pac-Man Micro 11x13 Pellet & Ghost Escape",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.pacman_micro",
+      "env_class": "PacmanMicroEnv",
+      "baseline_run": "submissions/runs/pacman_micro_micro-11x13_s7_random_baseline.json",
+      "reference_run": "submissions/runs/pacman_micro_micro-11x13_s7_bfs_escape_agent.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of movement directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "objective": "Maximize pellet and survival score in the deterministic 11x13 Pac-Man maze (seed 7)."
+    },
+    {
+      "task_id": "tasbench-panel-attack-6x12",
+      "title": "Panel Attack Micro 6x12 Chain Score",
+      "category": "arcade-puzzle",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.panel_attack_micro",
+      "env_class": "PanelAttackMicroEnv",
+      "baseline_run": "submissions/runs/panel_attack_micro_chain_heuristic_agent_seed42.json",
+      "reference_run": "submissions/runs/panel_attack_micro_random_baseline_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "up",
+          "down",
+          "swap",
+          "raise",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"left\",\"right\",\"up\",\"down\",\"swap\",\"raise\",\"noop\"}`.",
+      "objective": "Maximize panel clear and combo score on the 6x12 Panel Attack board (seed 42)."
+    },
+    {
+      "task_id": "tasbench-pendulum-cart-waypoints",
+      "title": "Pendulum Cart 4-Waypoint Discrete LQR Control",
+      "category": "physics-precision",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.pendulum_cart",
+      "env_class": "PendulumCartEnv",
+      "baseline_run": "submissions/runs/batchj_pendulum_cart_sign_angle_baseline.json",
+      "reference_run": "submissions/runs/batchj_pendulum_cart_lqr_discrete_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_range",
+        "min": -1,
+        "max": 1,
+        "non_empty": true
+      },
+      "action_format": "List of discrete cart force commands in `{-1, 0, 1}` over 500 ticks.",
+      "objective": "Balance the inverted pendulum while tracking all 4 target waypoints for maximum score."
+    },
+    {
+      "task_id": "tasbench-picross-15x15-crown",
+      "title": "Picross 15x15 Crown Exact Deduction",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.picross_15x15",
+      "env_class": "Picross15x15Env",
+      "baseline_run": "submissions/runs/batchh_picross_15x15_crown_15x15_naive_row_left_pack_baseline.json",
+      "reference_run": "submissions/runs/batchh_picross_15x15_crown_15x15_line_constraint_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col, val]` triples (`0<=row,col<15`, `val in {0,1}`).",
+      "objective": "Solve the 15x15 Crown Picross puzzle with zero errors and minimal fill moves."
+    },
+    {
+      "task_id": "tasbench-pong-micro-first7",
+      "title": "Pong Micro First-to-7 Spin Rally",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.pong_micro",
+      "env_class": "PongMicroEnv",
+      "baseline_run": "submissions/runs/pong_micro_follow_baseline_seed42.json",
+      "reference_run": "submissions/runs/pong_micro_intercept_spin_agent_seed42.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "up",
+          "down",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of paddle commands in `{\"up\",\"down\",\"noop\"}`.",
+      "objective": "Win the deterministic first-to-7 Pong match with maximum point differential (seed 42)."
+    },
+    {
+      "task_id": "tasbench-roguelike-crypt",
+      "title": "Roguelike Micro 11x9 Crypt Shortest Clear",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.roguelike_micro",
+      "env_class": "RoguelikeMicroEnv",
+      "baseline_run": "submissions/runs/batchk_roguelike_micro_naive_key_bfs_baseline.json",
+      "reference_run": "submissions/runs/batchk_roguelike_micro_astar_dungeon_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of grid step directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "objective": "Collect the key, survive crypt enemies, and escape in minimal turns (lower is better)."
+    },
+    {
+      "task_id": "tasbench-shapez-factory-200t",
+      "title": "Shapez Micro 200-Tick Factory Throughput",
+      "category": "tactics-optimization",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.shapez_micro",
+      "env_class": "EnvShapezMicro",
+      "baseline_run": "submissions/runs/shapez_micro__factory-200t__naive_route_baseline.json",
+      "reference_run": "submissions/runs/shapez_micro__factory-200t__balanced_layout_agent.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "(?:TICK|BUILD:(?:BELT|CUTTER|ROTATOR|MERGER):\\d+:\\d+:[NESW])",
+        "non_empty": true
+      },
+      "action_format": "List of `\"BUILD:<BELT|CUTTER|ROTATOR|MERGER>:<x>:<y>:<N|E|S|W>\"` or `\"TICK\"` commands.",
+      "objective": "Build a high-throughput cutting/rotation pipeline to maximize HALF_N shapes delivered in 200 ticks."
+    },
+    {
+      "task_id": "tasbench-slitherlink-6x6",
+      "title": "Slitherlink 6x6 Single-Loop Deduction",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.slitherlink",
+      "env_class": "SlitherlinkEnv",
+      "baseline_run": "submissions/runs/batchh_slitherlink_classic_6x6_greedy_clue_fill_baseline.json",
+      "reference_run": "submissions/runs/batchh_slitherlink_classic_6x6_constraint_backtrack_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "tagged_ints",
+        "tags": [
+          "h",
+          "v"
+        ],
+        "bounds": [
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[orient, r, c, val]` tuples (`orient in {\"h\",\"v\"}`, `0<=r,c<=6`, `val in {0,1}`).",
+      "objective": "Form the unique valid closed loop on the 6x6 Slitherlink grid with minimal edge toggles."
+    },
+    {
+      "task_id": "tasbench-space-invaders-grid",
+      "title": "Space Invaders Micro 8x4 Formation Clear",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.space_invaders_micro",
+      "env_class": "SpaceInvadersMicroEnv",
+      "baseline_run": "submissions/runs/space_invaders_micro_sweep_baseline_seed42.json",
+      "reference_run": "submissions/runs/space_invaders_micro_safe_column_aim_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "fire",
+          "left_fire",
+          "right_fire",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of tokens in `{\"left\",\"right\",\"fire\",\"left_fire\",\"right_fire\",\"noop\"}`.",
+      "objective": "Clear all 32 invaders in the 8x4 formation without taking lethal hits (seed 42)."
+    },
+    {
+      "task_id": "tasbench-sudoku-hard-9x9",
+      "title": "Sudoku Hard 9x9 Exact Constraint Solve",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.sudoku",
+      "env_class": "SudokuEnv",
+      "baseline_run": "submissions/runs/sudoku_hard_9x9_naive_fill_baseline.json",
+      "reference_run": "submissions/runs/sudoku_hard_9x9_constraint_backtrack_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[row, col, digit]` triples (`0<=row,col<9`, `digit in 1..9`).",
+      "objective": "Solve the hard 9x9 Sudoku puzzle with zero rule conflicts and minimal placements."
+    },
+    {
+      "task_id": "tasbench-tetris-multi-seed",
+      "title": "Tetris Multi-Seed 5-Seed 40-Line Suite",
+      "category": "arcade-puzzle",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tetris_multi_seed",
+      "env_class": "TetrisMultiSeedEnv",
+      "baseline_run": "submissions/runs/batchm_tetris_multi_seed_random_placement_baseline.json",
+      "reference_run": "submissions/runs/batchm_tetris_multi_seed_pd_heuristic_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "left",
+          "right",
+          "rot_cw",
+          "rot_ccw",
+          "soft_drop",
+          "hard_drop",
+          "hold",
+          "noop"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of Tetris input tokens across the 5-seed sprint suite.",
+      "objective": "Maximize lines cleared across the 5-seed deterministic 40-line Tetris suite."
+    },
+    {
+      "task_id": "tasbench-tower-defense-lane",
+      "title": "Tower Defense Micro 8x5 4-Wave Economy",
+      "category": "tactics-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tower_defense_micro",
+      "env_class": "TowerDefenseMicroEnv",
+      "baseline_run": "submissions/runs/batchk_tower_defense_micro_single_archer_baseline.json",
+      "reference_run": "submissions/runs/batchk_tower_defense_micro_choke_upgrade_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "(?:NOOP|BUILD:[a-z_]+:\\d+:\\d+|UPGRADE:\\d+:\\d+|SELL:\\d+:\\d+)",
+        "non_empty": true
+      },
+      "action_format": "List of `\"BUILD:<kind>:<x>:<y>\"`, `\"UPGRADE:<x>:<y>\"`, `\"SELL:<x>:<y>\"`, or `\"NOOP\"` commands.",
+      "objective": "Defend all 4 enemy waves on lane-8x5-w4 with zero leaks and high remaining economy score."
+    },
+    {
+      "task_id": "tasbench-tower-of-hanoi-7d",
+      "title": "Tower of Hanoi 3-Peg 7-Disk Optimal Transfers",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tower_of_hanoi",
+      "env_class": "TowerOfHanoiEnv",
+      "baseline_run": "submissions/runs/tower_of_hanoi_hanoi-3p-7d_recursive_legal_random.json",
+      "reference_run": "submissions/runs/tower_of_hanoi_hanoi-3p-7d_optimal_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of `[src_peg, dst_peg]` transfers (`src_peg, dst_peg in 0..2`).",
+      "objective": "Transfer all 7 disks from peg 0 to peg 2 in the minimum 127 legal moves (lower is better)."
+    },
+    {
+      "task_id": "tasbench-tower-stack-60hz",
+      "title": "Tower Stack 60 Hz Phase-Lock Timing",
+      "category": "rhythm-tas",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tower_stack",
+      "env_class": "TowerStackEnv",
+      "baseline_run": "submissions/runs/tower_stack_naive_center_baseline_seed42.json",
+      "reference_run": "submissions/runs/tower_stack_phase_lock_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "N",
+          "D"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of 60 Hz tokens in `{\"N\" (wait), \"D\" (drop)}`.",
+      "objective": "Time swinging block releases at 60 Hz for center-aligned perfect stacks (seed 42)."
+    },
+    {
+      "task_id": "tasbench-trex-runner-60hz",
+      "title": "T-Rex Runner 60 Hz Desert Endurance",
+      "category": "arcade-realtime",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.trex_runner",
+      "env_class": "TRexRunnerEnv",
+      "baseline_run": "submissions/runs/trex_runner_periodic_jump_baseline_seed42.json",
+      "reference_run": "submissions/runs/trex_runner_lookahead_timing_agent_seed42.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "N",
+          "J",
+          "D"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of 60 Hz commands in `{\"N\" (run), \"J\" (jump), \"D\" (duck)}`.",
+      "objective": "Survive cacti and pterodactyls at 60 Hz to maximize desert distance score (seed 42)."
+    },
+    {
+      "task_id": "tasbench-tsp-grid-14",
+      "title": "TSP Grid-14 Shortest Tour Optimization",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.tsp_grid",
+      "env_class": "EnvTSPGrid",
+      "baseline_run": "submissions/runs/tsp_grid__grid-14__nearest_neighbor_baseline.json",
+      "reference_run": "submissions/runs/tsp_grid__grid-14__two_opt_sa_solver.json",
+      "require_solved": false,
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 13,
+        "non_empty": true
+      },
+      "action_format": "List of 14 distinct city indices in `0..13` specifying the tour order.",
+      "objective": "Find the shortest Euclidean Hamiltonian cycle over the 14 deterministic cities (lower is better)."
+    },
+    {
+      "task_id": "tasbench-water-jug-3jug",
+      "title": "Water Jug 8-5-3 Target-4 Optimal Pours",
+      "category": "combinatorial-search",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.water_jug",
+      "env_class": "WaterJugEnv",
+      "baseline_run": "submissions/runs/water_jug_jug-3-8-5-3-4_random_baseline.json",
+      "reference_run": "submissions/runs/water_jug_jug-3-8-5-3-4_bfs_optimal_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "water_jug",
+        "num_jugs": 3,
+        "non_empty": true
+      },
+      "action_format": "List of `[\"pour\", src, dst]`, `[\"fill\", idx]`, or `[\"empty\", idx]` commands (`0<=idx<3`).",
+      "objective": "Measure exactly 4 liters using jugs of capacity (8, 5, 3) in minimal pours (lower is better)."
+    },
+    {
+      "task_id": "tasbench-wordle-5-suite",
+      "title": "Wordle-5 12-Word Entropy Deduction Suite",
+      "category": "logic-deduction",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.wordle_5",
+      "env_class": "Wordle5Env",
+      "baseline_run": "submissions/runs/batchi_wordle_5_random_baseline.json",
+      "reference_run": "submissions/runs/batchi_wordle_5_entropy_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_regex",
+        "pattern": "[a-z]{5}",
+        "non_empty": true
+      },
+      "action_format": "List of lowercase 5-letter English guess words across the 12-word suite.",
+      "objective": "Solve all 12 hidden 5-letter target words in minimal total guesses (lower is better)."
+    },
+    {
+      "task_id": "tasbench-pvz-micro-last-stand",
+      "title": "PvZ Micro Last Stand Economy Defense",
+      "category": "tactics-realtime",
+      "adapter_type": "python_micro",
+      "micro_handler": "pvz_micro",
+      "baseline_run": "submissions/runs/pvz_last_stand__baseline_peashooter_seed42.json",
+      "reference_run": "submissions/runs/pvz_last_stand__scripted_tactical_seed42.json",
+      "require_solved": true,
+      "action_format": "List of placement dicts `{tick, plant, row, col}` (`0<=row<5`, `0<=col<9`).",
+      "objective": "Survive the Last Stand assault on a fixed sun budget with high remaining sun and zero breaches."
+    },
+    {
+      "task_id": "tasbench-pvz-rhythm-no-cob-ice",
+      "title": "PvZ Rhythm Micro No-Cob CH6 Ice Timing",
+      "category": "tactics-rhythm",
+      "adapter_type": "python_micro",
+      "micro_handler": "pvz_rhythm_micro",
+      "baseline_run": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__baseline_reactive_seed42.json",
+      "reference_run": "submissions/runs/pvz_rhythm_no_cob_ch6_ice__timing_search_seed42.json",
+      "require_solved": true,
+      "action_format": "List of timed event dicts `{tick_cs, action, row, col}` at 100 Hz.",
+      "objective": "Clear the No-Cob CH6 Ice-Shroom rhythm cycle at 100 Hz with high window-hit timing score."
+    },
+    {
+      "task_id": "tasbench-clash-melee-hole",
+      "title": "Clash Perfect Micro Melee Non-Contiguous Hole",
+      "category": "tactics-rare-solution",
+      "adapter_type": "python_micro",
+      "micro_handler": "clash_perfect_micro",
+      "baseline_run": "submissions/runs/bonus_clash_perfect_melee_noncontiguous_hole_naive_bruteforce_baseline.json",
+      "reference_run": "submissions/runs/bonus_clash_perfect_melee_noncontiguous_hole_coarse_to_fine_prior_solver.json",
+      "require_solved": true,
+      "action_format": "Single-element list `[{\"tick\": int, \"card\": \"lumberjack_analog\", \"x\": int, \"y\": int}]` at 20 Hz.",
+      "objective": "Find a zero-damage tile + tick deployment eliminating the threat cleanly (score = 1000.0)."
+    },
+    {
+      "task_id": "tasbench-clash-runner-combo",
+      "title": "Clash Perfect Micro Two-Card Runner Combo",
+      "category": "tactics-rare-solution",
+      "adapter_type": "python_micro",
+      "micro_handler": "clash_perfect_micro",
+      "baseline_run": "submissions/runs/bonus_clash_perfect_runner_two_card_combo_naive_bruteforce_baseline.json",
+      "reference_run": "submissions/runs/bonus_clash_perfect_runner_two_card_combo_coarse_to_fine_prior_solver.json",
+      "require_solved": true,
+      "action_format": "Two-element list of timed `{tick, card, x, y}` dicts (`cannon_analog` + `snowball_reset_analog`).",
+      "objective": "Execute a synchronized 2-card defensive combo with 0 tower damage (score = 1000.0)."
+    },
+    {
+      "task_id": "tasbench-js-hatetris-standard",
+      "title": "JS HATETRIS Adversarial 10x20 Line Clears",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_hatetris",
+      "baseline_run": "submissions/runs/ext_js_hatetris_baseline_greedy_seed0.json",
+      "reference_run": "submissions/runs/ext_js_hatetris_tas_beam_search_v4_seed0.json",
+      "require_solved": false,
+      "action_format": "List of input characters in `{\"L\",\"R\",\"U\",\"D\"}` replayed on the Node.js `ext_js_hatetris` engine.",
+      "objective": "Maximize cleared lines against the adversarial HATETRIS piece generator (well 10x20, bar 4)."
+    },
+    {
+      "task_id": "tasbench-js-celeste-lite-canopy",
+      "title": "JS Celeste-Lite Canopy Room 60 Hz Speedrun",
+      "category": "js-platformer-tas",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_celeste_lite",
+      "baseline_run": "submissions/runs/ext_js_celeste_lite_canopy.json",
+      "reference_run": "submissions/runs/ext_js_celeste_lite_v2_canopy.json",
+      "require_solved": true,
+      "action_format": "List of frame input strings composed of `L,R,U,D,J,X,C,G` (or `\"\"`) at 60 Hz.",
+      "objective": "Clear the `canopy` room on `ext_js_celeste_lite` in minimal 60 Hz frames (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-flappy-remix-100",
+      "title": "JS Flappy-Remix 100-Pipe Clear",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_flappy_remix",
+      "baseline_run": "submissions/runs/ext_js_flappy_remix_baseline_s42.json",
+      "reference_run": "submissions/runs/ext_js_flappy_remix_tas_s42.json",
+      "require_solved": true,
+      "action_format": "List of scheduled flap dicts `{\"tick\": int, \"action\": \"flap\"}` on `ext_js_flappy_remix`.",
+      "objective": "Clear all 100 deterministic pipes on `ext_js_flappy_remix` (seed 42) with zero deaths."
+    },
+    {
+      "task_id": "tasbench-js-golf-2d-hole2",
+      "title": "JS Golf-2D Edge-Links-2 Hole-in-One",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_golf_2d_demo",
+      "baseline_run": "submissions/runs/ext_js_golf_2d_demo_edge-links-2_baseline.json",
+      "reference_run": "submissions/runs/ext_js_golf_2d_demo_edge-links-2_tas.json",
+      "require_solved": true,
+      "action_format": "List of shot dicts `{\"angle\": float, \"power\": float}` (`0 <= power <= 1`).",
+      "objective": "Sink the ball on `edge-links-2` in minimal strokes (lower is better; 1 = hole-in-one)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-10x10",
+      "title": "JS Bridges 10x10 Hard 22-Island Solve",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges",
+      "baseline_run": "submissions/runs/ext_js_bridges_bridges_10x10_i22_hard_s606_baseline_greedy_forced_v1_seed606.json",
+      "reference_run": "submissions/runs/ext_js_bridges_bridges_10x10_i22_hard_s606_tas_exact_csp_bt_v1_seed606.json",
+      "require_solved": true,
+      "action_format": "List of bridge edit strings `\"B:<u_id>-<v_id>:<count>\"` (`count in 0..2`).",
+      "objective": "Connect all 22 islands on `bridges_10x10_i22_hard_s606` with minimal bridge edits (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-ruleshift-w2l1",
+      "title": "JS RuleShift World-2 Level-1 Optimal Moves",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ruleshift",
+      "baseline_run": "submissions/runs/ext_js_ruleshift_w2-l1_baseline_greedy_direct_seed100003.json",
+      "reference_run": "submissions/runs/ext_js_ruleshift_w2-l1_tas_rule_aware_astar_seed100003.json",
+      "require_solved": true,
+      "action_format": "List of commands in `{\"UP\",\"DOWN\",\"LEFT\",\"RIGHT\",\"RESPAWN\"}`.",
+      "objective": "Reach the goal on `w2-l1` while respecting dynamic rule triggers in minimal actions (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-supaplex-portals",
+      "title": "JS Supaplex Level-06 Portals 20 Hz Speedrun",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_supaplex",
+      "baseline_run": "submissions/runs/ext_js_supaplex_level_06_portals_baseline_greedy.json",
+      "reference_run": "submissions/runs/ext_js_supaplex_level_06_portals_tas_astar_optimal.json",
+      "require_solved": true,
+      "action_format": "List of 20 Hz direction tokens in `{\"U\",\"D\",\"L\",\"R\",\"N\"}`.",
+      "objective": "Collect required infotrons and clear `level_06_portals` in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-universal-picross-20x20",
+      "title": "JS Universal Picross 20x20 Cthulhu Min-Stroke",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_universal_picross",
+      "baseline_run": "submissions/runs/ext_js_universal_picross_cthulhu_20x20_baseline_line_logic.json",
+      "reference_run": "submissions/runs/ext_js_universal_picross_cthulhu_20x20_tas_csp_min_stroke.json",
+      "require_solved": true,
+      "action_format": "List of paint strokes `\"H r c1 c2\"`, `\"V c r1 r2\"`, or `\"F r c\"`.",
+      "objective": "Paint the exact 20x20 `cthulhu_20x20` Picross solution in minimal strokes (`10000 - strokes`)."
+    },
+    {
+      "task_id": "tasbench-js-redux-tetris-500p",
+      "title": "JS Redux-Tetris 500-Piece Score Marathon",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_redux_tetris",
+      "baseline_run": "submissions/runs/ext_js_redux_tetris_baseline_greedy_1ply_seed42.json",
+      "reference_run": "submissions/runs/ext_js_redux_tetris_tas_beam32_well_seed42.json",
+      "require_solved": false,
+      "action_format": "List of tokens in `{\"T\" (tick), \"L\", \"R\", \"U\" (rotate), \"D\" (drop)}`.",
+      "objective": "Maximize marathon score over 500 pieces on the deterministic `ext_js_redux_tetris` reducer (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-sokobun-detour",
+      "title": "JS Sokobun Detour-Corner Move-Optimal Clear",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_sokobun",
+      "baseline_run": "submissions/runs/ext_js_sokobun_lvl_03_detour_corner_baseline_greedy_push_bfs.json",
+      "reference_run": "submissions/runs/ext_js_sokobun_lvl_03_detour_corner_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of direction characters in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "objective": "Solve `lvl_03_detour_corner` on `ext_js_sokobun` in minimal moves (`10000 - total_moves`)."
+    },
+    {
+      "task_id": "tasbench-js-triqui-airjump",
+      "title": "JS Triqui Engine Air-Jump 120 Hz Speedrun",
+      "category": "js-platformer-tas",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_triqui_engine",
+      "baseline_run": "submissions/runs/ext_js_triqui_engine_airjump_baseline_scripted_seed42.json",
+      "reference_run": "submissions/runs/ext_js_triqui_engine_airjump_tas_beam_astar_seed42.json",
+      "require_solved": true,
+      "action_format": "List of 120 Hz input strings (`\"_\"` or combinations of `L,R,U,D,J,X`).",
+      "objective": "Climb the `triqui_airjump` room at 120 Hz and land on the top platform in minimal ticks (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-pirate-cup-3lap",
+      "title": "JS Pirate Cup 4-Player 3-Lap Race Win",
+      "category": "js-racing-strategy",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_pirate_cup",
+      "baseline_run": "submissions/runs/ext_js_pirate_cup_baseline_ai_racer_seed42.json",
+      "reference_run": "submissions/runs/ext_js_pirate_cup_tas_beam_flog_seed42.json",
+      "require_solved": true,
+      "action_format": "List of Player-1 turn commands (`SUBMIT:<spd>`, `MOVE:<dir>`, `FLOG:<0|1>`, `PASS`, `END_TURN`, etc.).",
+      "objective": "Win the 4-player 3-lap Pirate Cup race (seed 42) in minimal turns (lower is better)."
+    },
+    {
+      "task_id": "tasbench-js-star-defender-3waves",
+      "title": "JS Star Defender 3-Wave Zero-Death Clear",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_star_defender",
+      "baseline_run": "submissions/runs/ext_js_star_defender_baseline_noop_seed42.json",
+      "reference_run": "submissions/runs/ext_js_star_defender_tas_high_score_seed42.json",
+      "require_solved": true,
+      "action_format": "List of 60 Hz action tokens in `{\".\",\"L\",\"R\",\"F\",\"LF\",\"RF\"}`.",
+      "objective": "Clear 3 medium-difficulty Star Defender waves (seed 42) while maximizing score."
+    },
+    {
+      "task_id": "tasbench-js-speedy-bird-100",
+      "title": "JS Speedy Bird 100-Pipe 60 Hz Clear",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_speedy_bird",
+      "baseline_run": "submissions/runs/ext_js_speedy_bird_baseline_s42.json",
+      "reference_run": "submissions/runs/ext_js_speedy_bird_tas_s42.json",
+      "require_solved": true,
+      "action_format": "List of scheduled flap dicts `{\"tick\": int, \"action\": \"flap\"}` on `ext_js_speedy_bird`.",
+      "objective": "Clear 100 deterministic pipes on `ext_js_speedy_bird` (seed 42) without crashing."
+    },
+    {
+      "task_id": "tasbench-js-web-game-td-scurve",
+      "title": "JS Web Game TD S-Curve 10-Wave Defense",
+      "category": "js-tactics-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_web_game_td",
+      "baseline_run": "submissions/runs/ext_js_web_game_td_lv2_scurve_baseline_greedy_archer.json",
+      "reference_run": "submissions/runs/ext_js_web_game_td_lv2_scurve_tas_beam_upgrade_v1.json",
+      "require_solved": true,
+      "action_format": "List of timed action dicts `{tick, type, [towerType], [x], [y]}` (`placeTower|upgradeTower|sellTower|startNextWave`).",
+      "objective": "Clear all 10 waves on `lv2_scurve` (seed 20260492) without losing all lives."
+    },
+    {
+      "task_id": "tasbench-sokoban-ext-level-01",
+      "title": "Sokoban level_01 Optimal Clear",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.sokoban",
+      "env_class": "SokobanEnv",
+      "baseline_run": "submissions/runs/sokoban_level_01_random_baseline.json",
+      "reference_run": "submissions/runs/sokoban_level_01_bfs_astar_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of step direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all boxes onto goals on Sokoban `level_01` (seed 42) to maximize clear score."
+    },
+    {
+      "task_id": "tasbench-sokoban-ext-level-02",
+      "title": "Sokoban level_02 Optimal Clear",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.sokoban",
+      "env_class": "SokobanEnv",
+      "baseline_run": "submissions/runs/sokoban_level_02_random_baseline.json",
+      "reference_run": "submissions/runs/sokoban_level_02_bfs_astar_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of step direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all boxes onto goals on Sokoban `level_02` (seed 42) to maximize clear score."
+    },
+    {
+      "task_id": "tasbench-sokoban-ext-level-03",
+      "title": "Sokoban level_03 Optimal Clear",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.sokoban",
+      "env_class": "SokobanEnv",
+      "baseline_run": "submissions/runs/sokoban_level_03_random_baseline.json",
+      "reference_run": "submissions/runs/sokoban_level_03_bfs_astar_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of step direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all boxes onto goals on Sokoban `level_03` (seed 42) to maximize clear score."
+    },
+    {
+      "task_id": "tasbench-sokoban-ext-level-04",
+      "title": "Sokoban level_04 Optimal Clear",
+      "category": "puzzle-turn-based",
+      "adapter_type": "python_base_env",
+      "env_module": "harness.envs.sokoban",
+      "env_class": "SokobanEnv",
+      "baseline_run": "submissions/runs/sokoban_level_04_random_baseline.json",
+      "reference_run": "submissions/runs/sokoban_level_04_bfs_astar_solver.json",
+      "require_solved": true,
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      },
+      "action_format": "List of step direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all boxes onto goals on Sokoban `level_04` (seed 42) to maximize clear score."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-easy-01-direct-gate",
+      "title": "Py Klotski (aschmied): easy_01_direct_gate",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_easy_01_direct_gate_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_easy_01_direct_gate_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `easy_01_direct_gate` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-easy-02-narrow-corridor",
+      "title": "Py Klotski (aschmied): easy_02_narrow_corridor",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_easy_02_narrow_corridor_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_easy_02_narrow_corridor_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `easy_02_narrow_corridor` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-expert-01-century",
+      "title": "Py Klotski (aschmied): expert_01_century",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_expert_01_century_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_expert_01_century_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `expert_01_century` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-hard-01-upstream-classic",
+      "title": "Py Klotski (aschmied): hard_01_upstream_classic",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_hard_01_upstream_classic_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_hard_01_upstream_classic_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `hard_01_upstream_classic` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-hard-02-heng-dao-li-ma",
+      "title": "Py Klotski (aschmied): hard_02_heng_dao_li_ma",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_hard_02_heng_dao_li_ma_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_hard_02_heng_dao_li_ma_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `hard_02_heng_dao_li_ma` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-hard-03-zhi-hui-ruo-ding",
+      "title": "Py Klotski (aschmied): hard_03_zhi_hui_ruo_ding",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_hard_03_zhi_hui_ruo_ding_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_hard_03_zhi_hui_ruo_ding_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `hard_03_zhi_hui_ruo_ding` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-medium-01-twin-pillars",
+      "title": "Py Klotski (aschmied): medium_01_twin_pillars",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_medium_01_twin_pillars_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_medium_01_twin_pillars_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `medium_01_twin_pillars` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-aschmied-klotski-medium-02-crossway-lock",
+      "title": "Py Klotski (aschmied): medium_02_crossway_lock",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_aschmied_klotski",
+      "baseline_run": "submissions/runs/ext_py_aschmied_klotski_medium_02_crossway_lock_baseline.json",
+      "reference_run": "submissions/runs/ext_py_aschmied_klotski_medium_02_crossway_lock_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of piece-slide strings `\"p<id>:<U|D|L|R>\"` on the 4x5 Klotski board.",
+      "objective": "Slide the 2x2 target block to the bottom-center exit in minimal moves (lower is better). Level: `medium_02_crossway_lock` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-rhdzmota-minesweeper-hard-02-16x16-48m",
+      "title": "Py Minesweeper (rhdzmota): hard_02_16x16_48m",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_rhdzmota_minesweeper",
+      "baseline_run": "submissions/runs/ext_py_rhdzmota_minesweeper_hard_02_16x16_48m_baseline.json",
+      "reference_run": "submissions/runs/ext_py_rhdzmota_minesweeper_hard_02_16x16_48m_tas_opt.json",
+      "require_solved": true,
+      "action_format": "List of `[op, row, col]` triples with `op` in `{\"R\", \"F\", \"U\"}`.",
+      "objective": "Reveal all safe cells on the deterministic Minesweeper board without hitting a mine. Level: `hard_02_16x16_48m` (seed 808)."
+    },
+    {
+      "task_id": "tasbench-py-minesweeper-cash-classic-8x8-m10-s303",
+      "title": "Py Minesweeper (cash): classic_8x8_m10_s303",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_minesweeper_cash",
+      "baseline_run": "submissions/runs/ext_py_minesweeper_cash_classic_8x8_m10_s303_baseline.json",
+      "reference_run": "submissions/runs/ext_py_minesweeper_cash_classic_8x8_m10_s303_tas.json",
+      "require_solved": false,
+      "action_format": "List of `{\"x\": int, \"y\": int}` cell-reveal dicts.",
+      "objective": "Maximize revealed safe cells and clear the deterministic Minesweeper board cleanly. Level: `classic_8x8_m10_s303` (seed 303)."
+    },
+    {
+      "task_id": "tasbench-py-minesweeper-cash-dense-8x8-m14-s404",
+      "title": "Py Minesweeper (cash): dense_8x8_m14_s404",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_minesweeper_cash",
+      "baseline_run": "submissions/runs/ext_py_minesweeper_cash_dense_8x8_m14_s404_baseline.json",
+      "reference_run": "submissions/runs/ext_py_minesweeper_cash_dense_8x8_m14_s404_tas.json",
+      "require_solved": false,
+      "action_format": "List of `{\"x\": int, \"y\": int}` cell-reveal dicts.",
+      "objective": "Maximize revealed safe cells and clear the deterministic Minesweeper board cleanly. Level: `dense_8x8_m14_s404` (seed 404)."
+    },
+    {
+      "task_id": "tasbench-py-minesweeper-cash-hard-12x12-m26-s808",
+      "title": "Py Minesweeper (cash): hard_12x12_m26_s808",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_minesweeper_cash",
+      "baseline_run": "submissions/runs/ext_py_minesweeper_cash_hard_12x12_m26_s808_baseline.json",
+      "reference_run": "submissions/runs/ext_py_minesweeper_cash_hard_12x12_m26_s808_tas.json",
+      "require_solved": false,
+      "action_format": "List of `{\"x\": int, \"y\": int}` cell-reveal dicts.",
+      "objective": "Maximize revealed safe cells and clear the deterministic Minesweeper board cleanly. Level: `hard_12x12_m26_s808` (seed 808)."
+    },
+    {
+      "task_id": "tasbench-py-minesweeper-cash-medium-10x10-m18-s606",
+      "title": "Py Minesweeper (cash): medium_10x10_m18_s606",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_minesweeper_cash",
+      "baseline_run": "submissions/runs/ext_py_minesweeper_cash_medium_10x10_m18_s606_baseline.json",
+      "reference_run": "submissions/runs/ext_py_minesweeper_cash_medium_10x10_m18_s606_tas.json",
+      "require_solved": false,
+      "action_format": "List of `{\"x\": int, \"y\": int}` cell-reveal dicts.",
+      "objective": "Maximize revealed safe cells and clear the deterministic Minesweeper board cleanly. Level: `medium_10x10_m18_s606` (seed 606)."
+    },
+    {
+      "task_id": "tasbench-py-minesweeper-cash-small-7x7-m8-s202",
+      "title": "Py Minesweeper (cash): small_7x7_m8_s202",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_minesweeper_cash",
+      "baseline_run": "submissions/runs/ext_py_minesweeper_cash_small_7x7_m8_s202_baseline.json",
+      "reference_run": "submissions/runs/ext_py_minesweeper_cash_small_7x7_m8_s202_tas.json",
+      "require_solved": false,
+      "action_format": "List of `{\"x\": int, \"y\": int}` cell-reveal dicts.",
+      "objective": "Maximize revealed safe cells and clear the deterministic Minesweeper board cleanly. Level: `small_7x7_m8_s202` (seed 202)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-early-28peg",
+      "title": "Py Peg Solitaire (English Cross): early_28peg",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_early_28peg_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_early_28peg_tas.json",
+      "require_solved": true,
+      "action_format": "List of jump dicts `{\"from\": int, \"over\": int, \"to\": int}` on the 33-hole English board.",
+      "objective": "Minimize remaining pegs on the English Cross board (1 peg in center hole = solved). Level: `early_28peg` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-english-cross-full-32peg",
+      "title": "Py Peg Solitaire (English Cross): english_cross_full_32peg",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_english_cross_full_32peg_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_english_cross_full_32peg_tas.json",
+      "require_solved": true,
+      "action_format": "List of jump dicts `{\"from\": int, \"over\": int, \"to\": int}` on the 33-hole English board.",
+      "objective": "Minimize remaining pegs on the English Cross board (1 peg in center hole = solved). Level: `english_cross_full_32peg` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-midgame-20peg",
+      "title": "Py Peg Solitaire (English Cross): midgame_20peg",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_midgame_20peg_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_midgame_20peg_tas.json",
+      "require_solved": true,
+      "action_format": "List of jump dicts `{\"from\": int, \"over\": int, \"to\": int}` on the 33-hole English board.",
+      "objective": "Minimize remaining pegs on the English Cross board (1 peg in center hole = solved). Level: `midgame_20peg` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-midgame-24peg",
+      "title": "Py Peg Solitaire (English Cross): midgame_24peg",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_midgame_24peg_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_midgame_24peg_tas.json",
+      "require_solved": true,
+      "action_format": "List of jump dicts `{\"from\": int, \"over\": int, \"to\": int}` on the 33-hole English board.",
+      "objective": "Minimize remaining pegs on the English Cross board (1 peg in center hole = solved). Level: `midgame_24peg` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-asymmetric-11",
+      "title": "Py Peg Solitaire AI: asymmetric_11",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_asymmetric_11_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_asymmetric_11_tas.json",
+      "require_solved": true,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `asymmetric_11` (seed 703)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-diamond-8",
+      "title": "Py Peg Solitaire AI: diamond_8",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_diamond_8_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_diamond_8_tas.json",
+      "require_solved": true,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `diamond_8` (seed 702)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-french-t-15",
+      "title": "Py Peg Solitaire AI: french_t_15",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_french_t_15_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_french_t_15_tas.json",
+      "require_solved": true,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `french_t_15` (seed 705)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-mini-6",
+      "title": "Py Peg Solitaire AI: mini_6",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_mini_6_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_mini_6_tas.json",
+      "require_solved": true,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `mini_6` (seed 701)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-standard-french-36",
+      "title": "Py Peg Solitaire AI: standard_french_36",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_standard_french_36_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_standard_french_36_tas.json",
+      "require_solved": false,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `standard_french_36` (seed 708)."
+    },
+    {
+      "task_id": "tasbench-py-peg-solitaire-ai-twin-wing-19",
+      "title": "Py Peg Solitaire AI: twin_wing_19",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_peg_solitaire_ai",
+      "baseline_run": "submissions/runs/ext_py_peg_solitaire_ai_twin_wing_19_baseline.json",
+      "reference_run": "submissions/runs/ext_py_peg_solitaire_ai_twin_wing_19_tas.json",
+      "require_solved": true,
+      "action_format": "List of indexed jump dicts `{\"i\": int, \"from\": [r, c], \"over\": [r, c], \"to\": [r, c], \"dir\": \"N|S|E|W\"}`.",
+      "objective": "Reach the target peg configuration to earn the +1000 solve bonus plus pegs removed. Level: `twin_wing_19` (seed 707)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-easy-s42",
+      "title": "Py Kakuro Sum-Crossword: easy_s42",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_easy_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_easy_s42_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `easy_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-easy-s99",
+      "title": "Py Kakuro Sum-Crossword: easy_s99",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_easy_s99_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_easy_s99_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `easy_s99` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-hard-s42",
+      "title": "Py Kakuro Sum-Crossword: hard_s42",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_hard_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_hard_s42_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `hard_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-hard-s99",
+      "title": "Py Kakuro Sum-Crossword: hard_s99",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_hard_s99_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_hard_s99_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `hard_s99` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-medium-s42",
+      "title": "Py Kakuro Sum-Crossword: medium_s42",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_medium_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_medium_s42_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `medium_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-kakuro-medium-s99",
+      "title": "Py Kakuro Sum-Crossword: medium_s99",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_kakuro",
+      "baseline_run": "submissions/runs/ext_py_kakuro_medium_s99_baseline.json",
+      "reference_run": "submissions/runs/ext_py_kakuro_medium_s99_tas.json",
+      "require_solved": true,
+      "action_format": "List of digit placement dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": 1..9, ...}`.",
+      "objective": "Fill every Kakuro cell satisfying all horizontal/vertical sum and uniqueness clues. Level: `medium_s99` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-py-klotski-solver-classic-hengdaolima-116",
+      "title": "Py Klotski Solver (4x5): classic_hengdaolima_116",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_klotski_solver",
+      "baseline_run": "submissions/runs/ext_py_klotski_solver_classic_hengdaolima_116_baseline.json",
+      "reference_run": "submissions/runs/ext_py_klotski_solver_classic_hengdaolima_116_tas.json",
+      "require_solved": true,
+      "action_format": "List of slide dicts `{\"from\": [r, c], \"to\": [r, c], \"dir\": \"U|D|L|R\"}`.",
+      "objective": "Slide the 2x2 General piece to the bottom exit in minimal single-unit moves (lower is better). Level: `classic_hengdaolima_116` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-klotski-solver-custom-02-open-36",
+      "title": "Py Klotski Solver (4x5): custom_02_open_36",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_klotski_solver",
+      "baseline_run": "submissions/runs/ext_py_klotski_solver_custom_02_open_36_baseline.json",
+      "reference_run": "submissions/runs/ext_py_klotski_solver_custom_02_open_36_tas.json",
+      "require_solved": true,
+      "action_format": "List of slide dicts `{\"from\": [r, c], \"to\": [r, c], \"dir\": \"U|D|L|R\"}`.",
+      "objective": "Slide the 2x2 General piece to the bottom exit in minimal single-unit moves (lower is better). Level: `custom_02_open_36` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-klotski-solver-custom-03-med-44",
+      "title": "Py Klotski Solver (4x5): custom_03_med_44",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_klotski_solver",
+      "baseline_run": "submissions/runs/ext_py_klotski_solver_custom_03_med_44_baseline.json",
+      "reference_run": "submissions/runs/ext_py_klotski_solver_custom_03_med_44_tas.json",
+      "require_solved": true,
+      "action_format": "List of slide dicts `{\"from\": [r, c], \"to\": [r, c], \"dir\": \"U|D|L|R\"}`.",
+      "objective": "Slide the 2x2 General piece to the bottom exit in minimal single-unit moves (lower is better). Level: `custom_03_med_44` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-klotski-solver-custom-05-hard-131",
+      "title": "Py Klotski Solver (4x5): custom_05_hard_131",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_klotski_solver",
+      "baseline_run": "submissions/runs/ext_py_klotski_solver_custom_05_hard_131_baseline.json",
+      "reference_run": "submissions/runs/ext_py_klotski_solver_custom_05_hard_131_tas.json",
+      "require_solved": true,
+      "action_format": "List of slide dicts `{\"from\": [r, c], \"to\": [r, c], \"dir\": \"U|D|L|R\"}`.",
+      "objective": "Slide the 2x2 General piece to the bottom exit in minimal single-unit moves (lower is better). Level: `custom_05_hard_131` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-klotski-solver-custom-13-corridor-82",
+      "title": "Py Klotski Solver (4x5): custom_13_corridor_82",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_klotski_solver",
+      "baseline_run": "submissions/runs/ext_py_klotski_solver_custom_13_corridor_82_baseline.json",
+      "reference_run": "submissions/runs/ext_py_klotski_solver_custom_13_corridor_82_tas.json",
+      "require_solved": true,
+      "action_format": "List of slide dicts `{\"from\": [r, c], \"to\": [r, c], \"dir\": \"U|D|L|R\"}`.",
+      "objective": "Slide the 2x2 General piece to the bottom exit in minimal single-unit moves (lower is better). Level: `custom_13_corridor_82` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-nonogram-shinbatsu-diag-checker-6x6",
+      "title": "Py Nonogram (shinbatsu): diag_checker_6x6",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonogram_shinbatsu",
+      "baseline_run": "submissions/runs/ext_py_nonogram_shinbatsu_diag_checker_6x6_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonogram_shinbatsu_diag_checker_6x6_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"#|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `diag_checker_6x6` (seed 1303)."
+    },
+    {
+      "task_id": "tasbench-py-nonogram-shinbatsu-lighthouse-12x12",
+      "title": "Py Nonogram (shinbatsu): lighthouse_12x12",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonogram_shinbatsu",
+      "baseline_run": "submissions/runs/ext_py_nonogram_shinbatsu_lighthouse_12x12_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonogram_shinbatsu_lighthouse_12x12_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"#|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `lighthouse_12x12` (seed 1707)."
+    },
+    {
+      "task_id": "tasbench-py-nonogram-shinbatsu-smile-8x8",
+      "title": "Py Nonogram (shinbatsu): smile_8x8",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonogram_shinbatsu",
+      "baseline_run": "submissions/runs/ext_py_nonogram_shinbatsu_smile_8x8_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonogram_shinbatsu_smile_8x8_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"#|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `smile_8x8` (seed 1505)."
+    },
+    {
+      "task_id": "tasbench-py-nonogram-shinbatsu-upstream-20x20",
+      "title": "Py Nonogram (shinbatsu): upstream_20x20",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonogram_shinbatsu",
+      "baseline_run": "submissions/runs/ext_py_nonogram_shinbatsu_upstream_20x20_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonogram_shinbatsu_upstream_20x20_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"#|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `upstream_20x20` (seed 1808)."
+    },
+    {
+      "task_id": "tasbench-py-nonogram-shinbatsu-windmill-10x10",
+      "title": "Py Nonogram (shinbatsu): windmill_10x10",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonogram_shinbatsu",
+      "baseline_run": "submissions/runs/ext_py_nonogram_shinbatsu_windmill_10x10_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonogram_shinbatsu_windmill_10x10_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"#|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `windmill_10x10` (seed 1606)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-anchor-9x9",
+      "title": "Py Nonograms (bbukaty): anchor_9x9",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_anchor_9x9_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_anchor_9x9_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `anchor_9x9` (seed 606)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-cat-10x10",
+      "title": "Py Nonograms (bbukaty): cat_10x10",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_cat_10x10_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_cat_10x10_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `cat_10x10` (seed 707)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-checker-6x6",
+      "title": "Py Nonograms (bbukaty): checker_6x6",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_checker_6x6_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_checker_6x6_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `checker_6x6` (seed 202)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-diamond-7x7",
+      "title": "Py Nonograms (bbukaty): diamond_7x7",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_diamond_7x7_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_diamond_7x7_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `diamond_7x7` (seed 303)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-house-8x8",
+      "title": "Py Nonograms (bbukaty): house_8x8",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_house_8x8_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_house_8x8_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `house_8x8` (seed 505)."
+    },
+    {
+      "task_id": "tasbench-py-nonograms-bbukaty-spiral-12x12",
+      "title": "Py Nonograms (bbukaty): spiral_12x12",
+      "category": "py-logic-deduction",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_nonograms_bbukaty",
+      "baseline_run": "submissions/runs/ext_py_nonograms_bbukaty_spiral_12x12_baseline.json",
+      "reference_run": "submissions/runs/ext_py_nonograms_bbukaty_spiral_12x12_tas.json",
+      "require_solved": true,
+      "action_format": "List of cell resolution dicts `{\"i\": int, \"r\": int, \"c\": int, \"value\": \"O|X\", ...}`.",
+      "objective": "Resolve all cells matching the row and column Nonogram clues to earn the +1000 solve bonus. Level: `spiral_12x12` (seed 808)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-expert-01-d40",
+      "title": "Py 15-Puzzle (milan): expert_01_d40",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_expert_01_d40_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_expert_01_d40_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `expert_01_d40` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-expert-02-d44",
+      "title": "Py 15-Puzzle (milan): expert_02_d44",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_expert_02_d44_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_expert_02_d44_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `expert_02_d44` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-hard-01-d28",
+      "title": "Py 15-Puzzle (milan): hard_01_d28",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_hard_01_d28_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_hard_01_d28_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `hard_01_d28` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-hard-02-d34",
+      "title": "Py 15-Puzzle (milan): hard_02_d34",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_hard_02_d34_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_hard_02_d34_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `hard_02_d34` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-medium-01-d16",
+      "title": "Py 15-Puzzle (milan): medium_01_d16",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_medium_01_d16_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_medium_01_d16_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `medium_01_d16` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-15puzzle-milan-medium-02-d22",
+      "title": "Py 15-Puzzle (milan): medium_02_d22",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_15puzzle_milan",
+      "baseline_run": "submissions/runs/ext_py_15puzzle_milan_medium_02_d22_baseline.json",
+      "reference_run": "submissions/runs/ext_py_15puzzle_milan_medium_02_d22_tas_idastar.json",
+      "require_solved": true,
+      "action_format": "List of blank-slide direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Restore the 4x4 15-puzzle to goal order in minimal moves (lower is better). Level: `medium_02_d22` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-py-gliderkite-puzzle15-corner-twist-12",
+      "title": "Py 15-Puzzle (gliderkite): corner_twist_12",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_gliderkite_puzzle15",
+      "baseline_run": "submissions/runs/ext_py_gliderkite_puzzle15_corner_twist_12_baseline.json",
+      "reference_run": "submissions/runs/ext_py_gliderkite_puzzle15_corner_twist_12_tas.json",
+      "require_solved": true,
+      "action_format": "List of tile-slide dicts `{\"i\": int, \"tile\": int, \"from_idx\": int, \"to_idx\": int}`.",
+      "objective": "Solve the 4x4 15-puzzle in minimal moves to maximize `1000 - moves`. Level: `corner_twist_12` (seed 303)."
+    },
+    {
+      "task_id": "tasbench-py-gliderkite-puzzle15-cross-swap-20",
+      "title": "Py 15-Puzzle (gliderkite): cross_swap_20",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_gliderkite_puzzle15",
+      "baseline_run": "submissions/runs/ext_py_gliderkite_puzzle15_cross_swap_20_baseline.json",
+      "reference_run": "submissions/runs/ext_py_gliderkite_puzzle15_cross_swap_20_tas.json",
+      "require_solved": true,
+      "action_format": "List of tile-slide dicts `{\"i\": int, \"tile\": int, \"from_idx\": int, \"to_idx\": int}`.",
+      "objective": "Solve the 4x4 15-puzzle in minimal moves to maximize `1000 - moves`. Level: `cross_swap_20` (seed 505)."
+    },
+    {
+      "task_id": "tasbench-py-gliderkite-puzzle15-deep-walk-26",
+      "title": "Py 15-Puzzle (gliderkite): deep_walk_26",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_gliderkite_puzzle15",
+      "baseline_run": "submissions/runs/ext_py_gliderkite_puzzle15_deep_walk_26_baseline.json",
+      "reference_run": "submissions/runs/ext_py_gliderkite_puzzle15_deep_walk_26_tas.json",
+      "require_solved": true,
+      "action_format": "List of tile-slide dicts `{\"i\": int, \"tile\": int, \"from_idx\": int, \"to_idx\": int}`.",
+      "objective": "Solve the 4x4 15-puzzle in minimal moves to maximize `1000 - moves`. Level: `deep_walk_26` (seed 606)."
+    },
+    {
+      "task_id": "tasbench-py-gliderkite-puzzle15-full-mix-46",
+      "title": "Py 15-Puzzle (gliderkite): full_mix_46",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_gliderkite_puzzle15",
+      "baseline_run": "submissions/runs/ext_py_gliderkite_puzzle15_full_mix_46_baseline.json",
+      "reference_run": "submissions/runs/ext_py_gliderkite_puzzle15_full_mix_46_tas.json",
+      "require_solved": true,
+      "action_format": "List of tile-slide dicts `{\"i\": int, \"tile\": int, \"from_idx\": int, \"to_idx\": int}`.",
+      "objective": "Solve the 4x4 15-puzzle in minimal moves to maximize `1000 - moves`. Level: `full_mix_46` (seed 808)."
+    },
+    {
+      "task_id": "tasbench-py-gliderkite-puzzle15-twisted-rows-34",
+      "title": "Py 15-Puzzle (gliderkite): twisted_rows_34",
+      "category": "py-combinatorial-search",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_gliderkite_puzzle15",
+      "baseline_run": "submissions/runs/ext_py_gliderkite_puzzle15_twisted_rows_34_baseline.json",
+      "reference_run": "submissions/runs/ext_py_gliderkite_puzzle15_twisted_rows_34_tas.json",
+      "require_solved": true,
+      "action_format": "List of tile-slide dicts `{\"i\": int, \"tile\": int, \"from_idx\": int, \"to_idx\": int}`.",
+      "objective": "Solve the 4x4 15-puzzle in minimal moves to maximize `1000 - moves`. Level: `twisted_rows_34` (seed 707)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s03-bank-one-cushion",
+      "title": "Py 2D Exact-Collision Billiards: s03_bank_one_cushion",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s03_bank_one_cushion_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s03_bank_one_cushion_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s03_bank_one_cushion` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s04-bumper-baffle",
+      "title": "Py 2D Exact-Collision Billiards: s04_bumper_baffle",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s04_bumper_baffle_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s04_bumper_baffle_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s04_bumper_baffle` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s05-combo-two-ball",
+      "title": "Py 2D Exact-Collision Billiards: s05_combo_two_ball",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s05_combo_two_ball_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s05_combo_two_ball_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s05_combo_two_ball` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s06-cluster-multi-pot",
+      "title": "Py 2D Exact-Collision Billiards: s06_cluster_multi_pot",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s06_cluster_multi_pot_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s06_cluster_multi_pot_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s06_cluster_multi_pot` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s07-double-baffle-gauntlet",
+      "title": "Py 2D Exact-Collision Billiards: s07_double_baffle_gauntlet",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s07_double_baffle_gauntlet_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s07_double_baffle_gauntlet_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s07_double_baffle_gauntlet` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-py-billiards-s08-six-ball-spread",
+      "title": "Py 2D Exact-Collision Billiards: s08_six_ball_spread",
+      "category": "py-physics-precision",
+      "adapter_type": "python_ext",
+      "py_adapter": "ext_py_billiards",
+      "baseline_run": "submissions/runs/ext_py_billiards_s08_six_ball_spread_baseline_straight_line_seed42.json",
+      "reference_run": "submissions/runs/ext_py_billiards_s08_six_ball_spread_tas_coarse_to_fine_seed42.json",
+      "require_solved": false,
+      "action_format": "List of shot dicts `{\"angle_rad\": float, \"speed\": float}`.",
+      "objective": "Pot target balls with exact-collision 2D billiards physics while avoiding scratches. Level: `s08_six_ball_spread` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-rusheng-nonogram-easy-5x5-b",
+      "title": "JS Rusheng Nonogram: easy_5x5_b",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_rusheng_nonogram",
+      "baseline_run": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_b_baseline_row_runs.json",
+      "reference_run": "submissions/runs/ext_js_rusheng_nonogram_easy_5x5_b_tas_konig_min_stroke.json",
+      "require_solved": true,
+      "action_format": "List of paint stroke strings `\"H r c1 c2\"`, `\"V c r1 r2\"`, or `\"F r c\"`.",
+      "objective": "Solve the Nonogram puzzle with zero mistakes in minimal strokes (`10000 - strokes`). Level: `easy_5x5_b` (seed 102)."
+    },
+    {
+      "task_id": "tasbench-js-rusheng-nonogram-exp-20x20-a",
+      "title": "JS Rusheng Nonogram: exp_20x20_a",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_rusheng_nonogram",
+      "baseline_run": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_a_baseline_row_runs.json",
+      "reference_run": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_a_tas_konig_min_stroke.json",
+      "require_solved": true,
+      "action_format": "List of paint stroke strings `\"H r c1 c2\"`, `\"V c r1 r2\"`, or `\"F r c\"`.",
+      "objective": "Solve the Nonogram puzzle with zero mistakes in minimal strokes (`10000 - strokes`). Level: `exp_20x20_a` (seed 401)."
+    },
+    {
+      "task_id": "tasbench-js-rusheng-nonogram-exp-20x20-b",
+      "title": "JS Rusheng Nonogram: exp_20x20_b",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_rusheng_nonogram",
+      "baseline_run": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_b_baseline_row_runs.json",
+      "reference_run": "submissions/runs/ext_js_rusheng_nonogram_exp_20x20_b_tas_konig_min_stroke.json",
+      "require_solved": true,
+      "action_format": "List of paint stroke strings `\"H r c1 c2\"`, `\"V c r1 r2\"`, or `\"F r c\"`.",
+      "objective": "Solve the Nonogram puzzle with zero mistakes in minimal strokes (`10000 - strokes`). Level: `exp_20x20_b` (seed 402)."
+    },
+    {
+      "task_id": "tasbench-js-rusheng-nonogram-hard-15x15-a",
+      "title": "JS Rusheng Nonogram: hard_15x15_a",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_rusheng_nonogram",
+      "baseline_run": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_a_baseline_row_runs.json",
+      "reference_run": "submissions/runs/ext_js_rusheng_nonogram_hard_15x15_a_tas_konig_min_stroke.json",
+      "require_solved": true,
+      "action_format": "List of paint stroke strings `\"H r c1 c2\"`, `\"V c r1 r2\"`, or `\"F r c\"`.",
+      "objective": "Solve the Nonogram puzzle with zero mistakes in minimal strokes (`10000 - strokes`). Level: `hard_15x15_a` (seed 301)."
+    },
+    {
+      "task_id": "tasbench-js-fantasy-td-default-s42",
+      "title": "JS Fantasy Tower Defense: default_s42",
+      "category": "js-tactics-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_fantasy_td",
+      "baseline_run": "submissions/runs/ext_js_fantasy_td_default_s42_baseline_default_bot_seed42.json",
+      "reference_run": "submissions/runs/ext_js_fantasy_td_default_s42_tas_spawn_speedrun_seed42.json",
+      "require_solved": true,
+      "action_format": "List of timed command dicts `{\"t\": int, \"cmd\": {\"type\": ..., ...}}` at 60 Hz.",
+      "objective": "Clear all 10 isometric tower-defense waves with high score and minimal leaks. Level: `default_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-fantasy-td-default-s99",
+      "title": "JS Fantasy Tower Defense: default_s99",
+      "category": "js-tactics-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_fantasy_td",
+      "baseline_run": "submissions/runs/ext_js_fantasy_td_default_s99_baseline_default_bot_seed99.json",
+      "reference_run": "submissions/runs/ext_js_fantasy_td_default_s99_tas_spawn_speedrun_seed99.json",
+      "require_solved": true,
+      "action_format": "List of timed command dicts `{\"t\": int, \"cmd\": {\"type\": ..., ...}}` at 60 Hz.",
+      "objective": "Clear all 10 isometric tower-defense waves with high score and minimal leaks. Level: `default_s99` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-roguefut-seed-101-442",
+      "title": "JS RogueFut Career Tactics: seed_101_442",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguefut",
+      "baseline_run": "submissions/runs/ext_js_roguefut_seed_101_442_baseline_greedy_first.json",
+      "reference_run": "submissions/runs/ext_js_roguefut_seed_101_442_tas_combo_optimizer.json",
+      "require_solved": false,
+      "action_format": "List of tactical decision dicts `{\"tipo\": str, ...}` across a 4-division career.",
+      "objective": "Maximize career score across divisions via formation, draft, and match tactics. Level: `seed_101_442` (seed 101)."
+    },
+    {
+      "task_id": "tasbench-js-roguefut-seed-202-433",
+      "title": "JS RogueFut Career Tactics: seed_202_433",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguefut",
+      "baseline_run": "submissions/runs/ext_js_roguefut_seed_202_433_baseline_greedy_first.json",
+      "reference_run": "submissions/runs/ext_js_roguefut_seed_202_433_tas_combo_optimizer.json",
+      "require_solved": false,
+      "action_format": "List of tactical decision dicts `{\"tipo\": str, ...}` across a 4-division career.",
+      "objective": "Maximize career score across divisions via formation, draft, and match tactics. Level: `seed_202_433` (seed 202)."
+    },
+    {
+      "task_id": "tasbench-js-roguefut-seed-303-352",
+      "title": "JS RogueFut Career Tactics: seed_303_352",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguefut",
+      "baseline_run": "submissions/runs/ext_js_roguefut_seed_303_352_baseline_greedy_first.json",
+      "reference_run": "submissions/runs/ext_js_roguefut_seed_303_352_tas_combo_optimizer.json",
+      "require_solved": false,
+      "action_format": "List of tactical decision dicts `{\"tipo\": str, ...}` across a 4-division career.",
+      "objective": "Maximize career score across divisions via formation, draft, and match tactics. Level: `seed_303_352` (seed 303)."
+    },
+    {
+      "task_id": "tasbench-js-roguefut-seed-404-532",
+      "title": "JS RogueFut Career Tactics: seed_404_532",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguefut",
+      "baseline_run": "submissions/runs/ext_js_roguefut_seed_404_532_baseline_greedy_first.json",
+      "reference_run": "submissions/runs/ext_js_roguefut_seed_404_532_tas_combo_optimizer.json",
+      "require_solved": false,
+      "action_format": "List of tactical decision dicts `{\"tipo\": str, ...}` across a 4-division career.",
+      "objective": "Maximize career score across divisions via formation, draft, and match tactics. Level: `seed_404_532` (seed 404)."
+    },
+    {
+      "task_id": "tasbench-js-sokosolve-example-7x7",
+      "title": "JS Sokosolve Sokoban: example_7x7",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_sokosolve",
+      "baseline_run": "submissions/runs/ext_js_sokosolve_example_7x7_baseline_upstream_gbfs.json",
+      "reference_run": "submissions/runs/ext_js_sokosolve_example_7x7_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all crates onto goals in minimal moves (`10000 - total_moves`). Level: `example_7x7` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-sokosolve-tests-4x4-04",
+      "title": "JS Sokosolve Sokoban: tests_4x4_04",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_sokosolve",
+      "baseline_run": "submissions/runs/ext_js_sokosolve_tests_4x4_04_baseline_upstream_gbfs.json",
+      "reference_run": "submissions/runs/ext_js_sokosolve_tests_4x4_04_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all crates onto goals in minimal moves (`10000 - total_moves`). Level: `tests_4x4_04` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-sokosolve-tests-7x7-02",
+      "title": "JS Sokosolve Sokoban: tests_7x7_02",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_sokosolve",
+      "baseline_run": "submissions/runs/ext_js_sokosolve_tests_7x7_02_baseline_upstream_gbfs.json",
+      "reference_run": "submissions/runs/ext_js_sokosolve_tests_7x7_02_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all crates onto goals in minimal moves (`10000 - total_moves`). Level: `tests_7x7_02` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-sokosolve-tests-7x7-04",
+      "title": "JS Sokosolve Sokoban: tests_7x7_04",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_sokosolve",
+      "baseline_run": "submissions/runs/ext_js_sokosolve_tests_7x7_04_baseline_upstream_gbfs.json",
+      "reference_run": "submissions/runs/ext_js_sokosolve_tests_7x7_04_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Push all crates onto goals in minimal moves (`10000 - total_moves`). Level: `tests_7x7_04` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-soksol-level-03-corridor-shuffle",
+      "title": "JS Soksol Sokoban: level_03_corridor_shuffle",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_soksol",
+      "baseline_run": "submissions/runs/ext_js_soksol_level_03_corridor_shuffle_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_soksol_level_03_corridor_shuffle_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban board in minimal moves (`10000 - total_moves`). Level: `level_03_corridor_shuffle` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-soksol-level-05-fenster-input",
+      "title": "JS Soksol Sokoban: level_05_fenster_input",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_soksol",
+      "baseline_run": "submissions/runs/ext_js_soksol_level_05_fenster_input_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_soksol_level_05_fenster_input_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban board in minimal moves (`10000 - total_moves`). Level: `level_05_fenster_input` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-soksol-level-06-three-box-vault",
+      "title": "JS Soksol Sokoban: level_06_three_box_vault",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_soksol",
+      "baseline_run": "submissions/runs/ext_js_soksol_level_06_three_box_vault_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_soksol_level_06_three_box_vault_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban board in minimal moves (`10000 - total_moves`). Level: `level_06_three_box_vault` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-soksol-level-07-four-box-cross",
+      "title": "JS Soksol Sokoban: level_07_four_box_cross",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_soksol",
+      "baseline_run": "submissions/runs/ext_js_soksol_level_07_four_box_cross_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_soksol_level_07_four_box_cross_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban board in minimal moves (`10000 - total_moves`). Level: `level_07_four_box_cross` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-ch3cocooh-sokoban-level-01-upstream-1",
+      "title": "JS Ch3cocooh Sokoban: level_01_upstream_1",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ch3cocooh_sokoban",
+      "baseline_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_01_upstream_1_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_01_upstream_1_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban level in minimal moves (`10000 - total_moves`). Level: `level_01_upstream_1` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-ch3cocooh-sokoban-level-03-l-corridor",
+      "title": "JS Ch3cocooh Sokoban: level_03_l_corridor",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ch3cocooh_sokoban",
+      "baseline_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_03_l_corridor_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_03_l_corridor_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban level in minimal moves (`10000 - total_moves`). Level: `level_03_l_corridor` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-ch3cocooh-sokoban-level-05-three-box-chamber",
+      "title": "JS Ch3cocooh Sokoban: level_05_three_box_chamber",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ch3cocooh_sokoban",
+      "baseline_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_05_three_box_chamber_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_05_three_box_chamber_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban level in minimal moves (`10000 - total_moves`). Level: `level_05_three_box_chamber` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-ch3cocooh-sokoban-level-06-three-box-switchback",
+      "title": "JS Ch3cocooh Sokoban: level_06_three_box_switchback",
+      "category": "js-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ch3cocooh_sokoban",
+      "baseline_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_06_three_box_switchback_baseline_push_macro_w3.json",
+      "reference_run": "submissions/runs/ext_js_ch3cocooh_sokoban_level_06_three_box_switchback_tas_astar_move_optimal.json",
+      "require_solved": true,
+      "action_format": "List of single-letter direction strings in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "objective": "Solve the Sokoban level in minimal moves (`10000 - total_moves`). Level: `level_06_three_box_switchback` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-solver-bs-10x10-i18-med-p7",
+      "title": "JS Bridges Solver (Hashi): bs_10x10_i18_med_p7",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges_solver",
+      "baseline_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i18_med_p7_baseline_single_pass_forced_v1_seed1007.json",
+      "reference_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i18_med_p7_tas_upstream_bridges_solver_v1_seed1007.json",
+      "require_solved": true,
+      "action_format": "List of bridge dicts `{\"r1\": int, \"c1\": int, \"r2\": int, \"c2\": int, \"count\": 0..2}`.",
+      "objective": "Connect all islands with valid non-crossing bridges in minimal edits (lower is better). Level: `bs_10x10_i18_med_p7` (seed 1007)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-solver-bs-10x10-i22-norm-p30",
+      "title": "JS Bridges Solver (Hashi): bs_10x10_i22_norm_p30",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges_solver",
+      "baseline_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i22_norm_p30_baseline_single_pass_forced_v1_seed1030.json",
+      "reference_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i22_norm_p30_tas_upstream_bridges_solver_v1_seed1030.json",
+      "require_solved": true,
+      "action_format": "List of bridge dicts `{\"r1\": int, \"c1\": int, \"r2\": int, \"c2\": int, \"count\": 0..2}`.",
+      "objective": "Connect all islands with valid non-crossing bridges in minimal edits (lower is better). Level: `bs_10x10_i22_norm_p30` (seed 1030)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-solver-bs-10x10-i24-hard-p6",
+      "title": "JS Bridges Solver (Hashi): bs_10x10_i24_hard_p6",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges_solver",
+      "baseline_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i24_hard_p6_baseline_single_pass_forced_v1_seed1006.json",
+      "reference_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i24_hard_p6_tas_upstream_bridges_solver_v1_seed1006.json",
+      "require_solved": true,
+      "action_format": "List of bridge dicts `{\"r1\": int, \"c1\": int, \"r2\": int, \"c2\": int, \"count\": 0..2}`.",
+      "objective": "Connect all islands with valid non-crossing bridges in minimal edits (lower is better). Level: `bs_10x10_i24_hard_p6` (seed 1006)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-solver-bs-10x10-i37-vhard-p35",
+      "title": "JS Bridges Solver (Hashi): bs_10x10_i37_vhard_p35",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges_solver",
+      "baseline_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i37_vhard_p35_baseline_single_pass_forced_v1_seed1035.json",
+      "reference_run": "submissions/runs/ext_js_bridges_solver_bs_10x10_i37_vhard_p35_tas_upstream_bridges_solver_v1_seed1035.json",
+      "require_solved": true,
+      "action_format": "List of bridge dicts `{\"r1\": int, \"c1\": int, \"r2\": int, \"c2\": int, \"count\": 0..2}`.",
+      "objective": "Connect all islands with valid non-crossing bridges in minimal edits (lower is better). Level: `bs_10x10_i37_vhard_p35` (seed 1035)."
+    },
+    {
+      "task_id": "tasbench-js-bridges-solver-bs-15x15-i41-hard-p8",
+      "title": "JS Bridges Solver (Hashi): bs_15x15_i41_hard_p8",
+      "category": "js-logic-deduction",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_bridges_solver",
+      "baseline_run": "submissions/runs/ext_js_bridges_solver_bs_15x15_i41_hard_p8_baseline_single_pass_forced_v1_seed1008.json",
+      "reference_run": "submissions/runs/ext_js_bridges_solver_bs_15x15_i41_hard_p8_tas_upstream_bridges_solver_v1_seed1008.json",
+      "require_solved": true,
+      "action_format": "List of bridge dicts `{\"r1\": int, \"c1\": int, \"r2\": int, \"c2\": int, \"count\": 0..2}`.",
+      "objective": "Connect all islands with valid non-crossing bridges in minimal edits (lower is better). Level: `bs_15x15_i41_hard_p8` (seed 1008)."
+    },
+    {
+      "task_id": "tasbench-js-simple-tetris-dev-matrix-500p-s42",
+      "title": "JS Simple Tetris 500-Piece: dev_matrix_500p (seed 42)",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_simple_tetris",
+      "baseline_run": "submissions/runs/ext_js_simple_tetris_baseline_greedy_1ply_seed42.json",
+      "reference_run": "submissions/runs/ext_js_simple_tetris_tas_v2_bucket_well_seed42.json",
+      "require_solved": false,
+      "action_format": "List of single-char input tokens in `{\"L\",\"R\",\"U\",\"D\",\"T\",\"K\",\"W\",\"S\",\"H\"}`.",
+      "objective": "Maximize classic Tetris line-clear score over 500 pieces. Level: `dev_matrix_500p` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-simple-tetris-dev-matrix-500p-s99",
+      "title": "JS Simple Tetris 500-Piece: dev_matrix_500p (seed 99)",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_simple_tetris",
+      "baseline_run": "submissions/runs/ext_js_simple_tetris_baseline_greedy_1ply_seed99.json",
+      "reference_run": "submissions/runs/ext_js_simple_tetris_tas_v2_bucket_well_seed99.json",
+      "require_solved": false,
+      "action_format": "List of single-char input tokens in `{\"L\",\"R\",\"U\",\"D\",\"T\",\"K\",\"W\",\"S\",\"H\"}`.",
+      "objective": "Maximize classic Tetris line-clear score over 500 pieces. Level: `dev_matrix_500p` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-ts-tetris-classic-300p-s42",
+      "title": "JS TS-Tetris 300-Piece Guideline: classic_300p (seed 42)",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ts_tetris",
+      "baseline_run": "submissions/runs/ext_js_ts_tetris_baseline_greedy_1ply_seed42.json",
+      "reference_run": "submissions/runs/ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed42.json",
+      "require_solved": false,
+      "action_format": "List of input tokens in `{\"L\",\"R\",\"W\",\"C\",\"H\",\"K\",\"D\",\"S\",\"T\",\"N\"}`.",
+      "objective": "Maximize guideline Tetris score (B2B/combo/T-spin/PC) over 300 pieces. Level: `classic_300p` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-ts-tetris-classic-300p-s99",
+      "title": "JS TS-Tetris 300-Piece Guideline: classic_300p (seed 99)",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ts_tetris",
+      "baseline_run": "submissions/runs/ext_js_ts_tetris_baseline_greedy_1ply_seed99.json",
+      "reference_run": "submissions/runs/ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed99.json",
+      "require_solved": false,
+      "action_format": "List of input tokens in `{\"L\",\"R\",\"W\",\"C\",\"H\",\"K\",\"D\",\"S\",\"T\",\"N\"}`.",
+      "objective": "Maximize guideline Tetris score (B2B/combo/T-spin/PC) over 300 pieces. Level: `classic_300p` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-ts-tetris-classic-300p-s1337",
+      "title": "JS TS-Tetris 300-Piece Guideline: classic_300p (seed 1337)",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_ts_tetris",
+      "baseline_run": "submissions/runs/ext_js_ts_tetris_baseline_greedy_1ply_seed1337.json",
+      "reference_run": "submissions/runs/ext_js_ts_tetris_tas_v2_cpp_beam6000_tspin_pc_seed1337.json",
+      "require_solved": false,
+      "action_format": "List of input tokens in `{\"L\",\"R\",\"W\",\"C\",\"H\",\"K\",\"D\",\"S\",\"T\",\"N\"}`.",
+      "objective": "Maximize guideline Tetris score (B2B/combo/T-spin/PC) over 300 pieces. Level: `classic_300p` (seed 1337)."
+    },
+    {
+      "task_id": "tasbench-js-kaiju-pinball-city-90s-s42",
+      "title": "JS Kaiju Pinball 90s: city-90s (seed 42)",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_kaiju_pinball",
+      "baseline_run": "submissions/runs/ext_js_kaiju_pinball_city-90s_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_js_kaiju_pinball_city-90s_s42_tas_v2.json",
+      "require_solved": false,
+      "action_format": "List of per-tick integer input bitmasks (`0..15`) at 120 Hz.",
+      "objective": "Maximize 90-second deterministic Kaiju Pinball score. Level: `city-90s` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-kaiju-pinball-city-90s-s99",
+      "title": "JS Kaiju Pinball 90s: city-90s (seed 99)",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_kaiju_pinball",
+      "baseline_run": "submissions/runs/ext_js_kaiju_pinball_city-90s_s99_baseline.json",
+      "reference_run": "submissions/runs/ext_js_kaiju_pinball_city-90s_s99_tas_v2.json",
+      "require_solved": false,
+      "action_format": "List of per-tick integer input bitmasks (`0..15`) at 120 Hz.",
+      "objective": "Maximize 90-second deterministic Kaiju Pinball score. Level: `city-90s` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-jev-flight-combat-intercept-seed42",
+      "title": "JS JEV 3D Flight Combat: intercept_seed42",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_jev_flight_combat",
+      "baseline_run": "submissions/runs/ext_js_jev_flight_combat_baseline_intercept_seed42.json",
+      "reference_run": "submissions/runs/ext_js_jev_flight_combat_tas_intercept_seed42.json",
+      "require_solved": true,
+      "action_format": "List of 7-element control vectors `[pitch_or_turn, throttle, ..., fire, afterburner]`.",
+      "objective": "Intercept and eliminate all hostile targets in minimal ticks (lower is better). Level: `intercept_seed42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-jev-flight-combat-intercept-seed7",
+      "title": "JS JEV 3D Flight Combat: intercept_seed7",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_jev_flight_combat",
+      "baseline_run": "submissions/runs/ext_js_jev_flight_combat_baseline_intercept_seed7.json",
+      "reference_run": "submissions/runs/ext_js_jev_flight_combat_tas_intercept_seed7.json",
+      "require_solved": true,
+      "action_format": "List of 7-element control vectors `[pitch_or_turn, throttle, ..., fire, afterburner]`.",
+      "objective": "Intercept and eliminate all hostile targets in minimal ticks (lower is better). Level: `intercept_seed7` (seed 7)."
+    },
+    {
+      "task_id": "tasbench-js-pinertia-aim-target-s42",
+      "title": "JS Pinertia Physics Pinball: aim_target_s42",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_pinertia",
+      "baseline_run": "submissions/runs/ext_js_pinertia_aim_target_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_js_pinertia_aim_target_s42_tas.json",
+      "require_solved": false,
+      "action_format": "List of timed actuator dicts `{\"step\": int, \"id\": str, \"on\": bool}`.",
+      "objective": "Optimize flipper timing on the Pinertia physics table. Level: `aim_target_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-pinertia-tiny-table-s1337",
+      "title": "JS Pinertia Physics Pinball: tiny_table_s1337",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_pinertia",
+      "baseline_run": "submissions/runs/ext_js_pinertia_tiny_table_s1337_baseline.json",
+      "reference_run": "submissions/runs/ext_js_pinertia_tiny_table_s1337_tas_v2.json",
+      "require_solved": false,
+      "action_format": "List of timed actuator dicts `{\"step\": int, \"id\": str, \"on\": bool}`.",
+      "objective": "Optimize flipper timing on the Pinertia physics table. Level: `tiny_table_s1337` (seed 1337)."
+    },
+    {
+      "task_id": "tasbench-js-pinertia-tiny-table-s42",
+      "title": "JS Pinertia Physics Pinball: tiny_table_s42",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_pinertia",
+      "baseline_run": "submissions/runs/ext_js_pinertia_tiny_table_s42_baseline.json",
+      "reference_run": "submissions/runs/ext_js_pinertia_tiny_table_s42_tas_v2.json",
+      "require_solved": false,
+      "action_format": "List of timed actuator dicts `{\"step\": int, \"id\": str, \"on\": bool}`.",
+      "objective": "Optimize flipper timing on the Pinertia physics table. Level: `tiny_table_s42` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-pinertia-tiny-table-s99",
+      "title": "JS Pinertia Physics Pinball: tiny_table_s99",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_pinertia",
+      "baseline_run": "submissions/runs/ext_js_pinertia_tiny_table_s99_baseline.json",
+      "reference_run": "submissions/runs/ext_js_pinertia_tiny_table_s99_tas_v2.json",
+      "require_solved": false,
+      "action_format": "List of timed actuator dicts `{\"step\": int, \"id\": str, \"on\": bool}`.",
+      "objective": "Optimize flipper timing on the Pinertia physics table. Level: `tiny_table_s99` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-pin-rescue-l2",
+      "title": "JS Karakuri Physics Contraption: pin_rescue_l2",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_pin_rescue_l2_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_pin_rescue_l2_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `pin_rescue_l2` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-pin-rescue-l3",
+      "title": "JS Karakuri Physics Contraption: pin_rescue_l3",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_pin_rescue_l3_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_pin_rescue_l3_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `pin_rescue_l3` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-pin-rescue-l4",
+      "title": "JS Karakuri Physics Contraption: pin_rescue_l4",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_pin_rescue_l4_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_pin_rescue_l4_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `pin_rescue_l4` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-pin-rescue-l5",
+      "title": "JS Karakuri Physics Contraption: pin_rescue_l5",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_pin_rescue_l5_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_pin_rescue_l5_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `pin_rescue_l5` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-rope-cut-l2",
+      "title": "JS Karakuri Physics Contraption: rope_cut_l2",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_rope_cut_l2_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_rope_cut_l2_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `rope_cut_l2` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-karakuri-rope-cut-l3",
+      "title": "JS Karakuri Physics Contraption: rope_cut_l3",
+      "category": "js-physics-precision",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_karakuri",
+      "baseline_run": "submissions/runs/ext_js_karakuri_rope_cut_l3_baseline_authored.json",
+      "reference_run": "submissions/runs/ext_js_karakuri_rope_cut_l3_tas_timing_search.json",
+      "require_solved": true,
+      "action_format": "List of timed commands `\"tick=<t> cut rope=<r> link=<l>\"` or `\"tick=<t> pull pin=<p>\"`.",
+      "objective": "Solve the Karakuri physics puzzle in minimal ticks (lower is better). Level: `rope_cut_l3` (seed 0)."
+    },
+    {
+      "task_id": "tasbench-js-voxel-dungeon-endless-120s-s42",
+      "title": "JS Voxel Dungeon 120s Endless: endless_120s (seed 42)",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_voxel_dungeon",
+      "baseline_run": "submissions/runs/ext_js_voxel_dungeon_endless_120s_baseline_greedy_seed42.json",
+      "reference_run": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed42.json",
+      "require_solved": false,
+      "action_format": "List of 60 Hz frame input strings composed of `[.UDLRWASDFX]`.",
+      "objective": "Maximize composite dungeon score (`floor*1000 + kills*100 + gold`) over 120 seconds. Level: `endless_120s` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-voxel-dungeon-endless-120s-s99",
+      "title": "JS Voxel Dungeon 120s Endless: endless_120s (seed 99)",
+      "category": "js-arcade-realtime",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_voxel_dungeon",
+      "baseline_run": "submissions/runs/ext_js_voxel_dungeon_endless_120s_baseline_greedy_seed99.json",
+      "reference_run": "submissions/runs/ext_js_voxel_dungeon_endless_120s_tas_astar_combat_seed99.json",
+      "require_solved": false,
+      "action_format": "List of 60 Hz frame input strings composed of `[.UDLRWASDFX]`.",
+      "objective": "Maximize composite dungeon score (`floor*1000 + kills*100 + gold`) over 120 seconds. Level: `endless_120s` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-tetrisai-leeyiyuan-alternating-parity-80p-t28",
+      "title": "JS TetrisAI Line-Clear: alternating_parity_80p_t28",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_tetrisai_leeyiyuan",
+      "baseline_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_baseline_greedy_flat_alternating_parity_80p_t28.json",
+      "reference_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_tas_upstream_ai_2ply_alternating_parity_80p_t28.json",
+      "require_solved": false,
+      "action_format": "List of piece commands in `{\"L\", \"R\", \"ROT\", \"DROP\"}`.",
+      "objective": "Maximize lines cleared over the deterministic piece sequence. Level: `alternating_parity_80p_t28` (seed 808)."
+    },
+    {
+      "task_id": "tasbench-js-tetrisai-leeyiyuan-bag7-balanced-40p-t12",
+      "title": "JS TetrisAI Line-Clear: bag7_balanced_40p_t12",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_tetrisai_leeyiyuan",
+      "baseline_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_baseline_greedy_flat_bag7_balanced_40p_t12.json",
+      "reference_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_tas_upstream_ai_2ply_bag7_balanced_40p_t12.json",
+      "require_solved": false,
+      "action_format": "List of piece commands in `{\"L\", \"R\", \"ROT\", \"DROP\"}`.",
+      "objective": "Maximize lines cleared over the deterministic piece sequence. Level: `bag7_balanced_40p_t12` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-tetrisai-leeyiyuan-bag7-balanced-60p-t20",
+      "title": "JS TetrisAI Line-Clear: bag7_balanced_60p_t20",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_tetrisai_leeyiyuan",
+      "baseline_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_baseline_greedy_flat_bag7_balanced_60p_t20.json",
+      "reference_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_tas_upstream_ai_2ply_bag7_balanced_60p_t20.json",
+      "require_solved": false,
+      "action_format": "List of piece commands in `{\"L\", \"R\", \"ROT\", \"DROP\"}`.",
+      "objective": "Maximize lines cleared over the deterministic piece sequence. Level: `bag7_balanced_60p_t20` (seed 1337)."
+    },
+    {
+      "task_id": "tasbench-js-tetrisai-leeyiyuan-bag7-marathon-100p-t36",
+      "title": "JS TetrisAI Line-Clear: bag7_marathon_100p_t36",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_tetrisai_leeyiyuan",
+      "baseline_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_baseline_greedy_flat_bag7_marathon_100p_t36.json",
+      "reference_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_tas_upstream_ai_2ply_bag7_marathon_100p_t36.json",
+      "require_solved": false,
+      "action_format": "List of piece commands in `{\"L\", \"R\", \"ROT\", \"DROP\"}`.",
+      "objective": "Maximize lines cleared over the deterministic piece sequence. Level: `bag7_marathon_100p_t36` (seed 2026)."
+    },
+    {
+      "task_id": "tasbench-js-tetrisai-leeyiyuan-i-drought-60p-t16",
+      "title": "JS TetrisAI Line-Clear: i_drought_60p_t16",
+      "category": "js-arcade-puzzle",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_tetrisai_leeyiyuan",
+      "baseline_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_baseline_greedy_flat_i_drought_60p_t16.json",
+      "reference_run": "submissions/runs/ext_js_tetrisai_leeyiyuan_tas_upstream_ai_2ply_i_drought_60p_t16.json",
+      "require_solved": false,
+      "action_format": "List of piece commands in `{\"L\", \"R\", \"ROT\", \"DROP\"}`.",
+      "objective": "Maximize lines cleared over the deterministic piece sequence. Level: `i_drought_60p_t16` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-roguelite-core-demo-4map-normal-s42",
+      "title": "JS Roguelite Core 4-Map Run: demo_4map_normal (seed 42)",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguelite_core",
+      "baseline_run": "submissions/runs/ext_js_roguelite_core_baseline_upstream_greedy_seed42.json",
+      "reference_run": "submissions/runs/ext_js_roguelite_core_tas_beam48_combat_opt_seed42.json",
+      "require_solved": false,
+      "action_format": "List of action tokens (`\"U|D|L|R\"` or `\"<PREFIX>:<arg>\"`).",
+      "objective": "Maximize 4-map roguelite run score across battles, evolutions, and navigation. Level: `demo_4map_normal` (seed 42)."
+    },
+    {
+      "task_id": "tasbench-js-roguelite-core-demo-4map-normal-s99",
+      "title": "JS Roguelite Core 4-Map Run: demo_4map_normal (seed 99)",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguelite_core",
+      "baseline_run": "submissions/runs/ext_js_roguelite_core_baseline_upstream_greedy_seed99.json",
+      "reference_run": "submissions/runs/ext_js_roguelite_core_tas_beam48_combat_opt_seed99.json",
+      "require_solved": false,
+      "action_format": "List of action tokens (`\"U|D|L|R\"` or `\"<PREFIX>:<arg>\"`).",
+      "objective": "Maximize 4-map roguelite run score across battles, evolutions, and navigation. Level: `demo_4map_normal` (seed 99)."
+    },
+    {
+      "task_id": "tasbench-js-roguelite-core-demo-4map-normal-s101",
+      "title": "JS Roguelite Core 4-Map Run: demo_4map_normal (seed 101)",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguelite_core",
+      "baseline_run": "submissions/runs/ext_js_roguelite_core_baseline_upstream_greedy_seed101.json",
+      "reference_run": "submissions/runs/ext_js_roguelite_core_tas_beam48_combat_opt_seed101.json",
+      "require_solved": false,
+      "action_format": "List of action tokens (`\"U|D|L|R\"` or `\"<PREFIX>:<arg>\"`).",
+      "objective": "Maximize 4-map roguelite run score across battles, evolutions, and navigation. Level: `demo_4map_normal` (seed 101)."
+    },
+    {
+      "task_id": "tasbench-js-roguelite-core-demo-4map-normal-s512",
+      "title": "JS Roguelite Core 4-Map Run: demo_4map_normal (seed 512)",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguelite_core",
+      "baseline_run": "submissions/runs/ext_js_roguelite_core_baseline_upstream_greedy_seed512.json",
+      "reference_run": "submissions/runs/ext_js_roguelite_core_tas_beam48_combat_opt_seed512.json",
+      "require_solved": false,
+      "action_format": "List of action tokens (`\"U|D|L|R\"` or `\"<PREFIX>:<arg>\"`).",
+      "objective": "Maximize 4-map roguelite run score across battles, evolutions, and navigation. Level: `demo_4map_normal` (seed 512)."
+    },
+    {
+      "task_id": "tasbench-js-roguelite-core-demo-4map-normal-s1337",
+      "title": "JS Roguelite Core 4-Map Run: demo_4map_normal (seed 1337)",
+      "category": "js-tactics-roguelike",
+      "adapter_type": "js_node",
+      "js_adapter": "ext_js_roguelite_core",
+      "baseline_run": "submissions/runs/ext_js_roguelite_core_baseline_upstream_greedy_seed1337.json",
+      "reference_run": "submissions/runs/ext_js_roguelite_core_tas_beam48_combat_opt_seed1337.json",
+      "require_solved": false,
+      "action_format": "List of action tokens (`\"U|D|L|R\"` or `\"<PREFIX>:<arg>\"`).",
+      "objective": "Maximize 4-map roguelite run score across battles, evolutions, and navigation. Level: `demo_4map_normal` (seed 1337)."
+    }
+  ]
+}

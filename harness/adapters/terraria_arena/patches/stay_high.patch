@@ -1,0 +1,73 @@
+--- a/mod/BossPilot/Bosses/Deerclops.cs
++++ b/mod/BossPilot/Bosses/Deerclops.cs
+@@ -37,6 +37,8 @@
+     private FightContext ctxSeen;
+     private float bridgeFeet, homeX, halfSpan;
+     private Vector2 deerC;
++    private bool singleDeck;
++    private float turnLeftAt, turnRightAt;
+ 
+     // stage_default (around Skeletron/Queen Bee, hellstone available): Molten Fury + Hellfire
+     // Arrows, fossil armor (ranged), boots/bottle/balloon/horseshoe/anklet, 400 HP and the
+@@ -144,6 +146,14 @@
+         Threats.AddStrays(f, n => n.type == NPCID.Deerclops);
+ 
+         planner.Plan(p, Errand.With(Objective, Detour));
++        // Emergency braking is an input, never a position or velocity correction.
++        // A predicted hit can short-circuit Planner.Evaluate before its edge cost.
++        if (singleDeck && p.position.Y + p.height <= bridgeFeet + 8f
++            && (p.Center.X <= turnRightAt || p.Center.X >= turnLeftAt))
++        {
++            p.controlRight = p.Center.X < homeX;
++            p.controlLeft = p.Center.X > homeX;
++        }
+         if (d != null) gunner.Fire(p, gunner.Lead(p.Center, d.Center, d.velocity), true);
+         else gunner.Fire(p, p.Center, false);
+         if (ctx.Tick % 120 == 0) TraceState(p, ctx, d);
+@@ -156,10 +166,28 @@
+     private void Begin(Player p, FightContext ctx)
+     {
+         ctxSeen = ctx;
++        // Single-row campaign bridge: even a short Down tap can strand us below it.
++        // The plan instance is shared across fights. Restore defaults elsewhere.
++        singleDeck = ctx.Scenario.Name == "campaign_deerclops" && ctx.Scenario.Arena == "bridge";
++        planner.AllowDown = !singleDeck;
+         planner.Grid = ArenaGrid.Capture(ctx.Site, 110, 70, 40);
+         bridgeFeet = BridgeRow(ctx.Site, ctx.Scenario) * 16;
+         homeX = ctx.Site.X * 16 + 8;
+         halfSpan = (ctx.Scenario.Arena == "natural" ? NaturalHalf : 60) * 16 - 48;
++        if (singleDeck)
++        {
++            // Only the central +/-60 tiles are promised, regardless of tower side.
++            // Turn even sooner for a gap. Leave 14 tiles for inertia and knockback.
++            int rowY = BridgeRow(ctx.Site, ctx.Scenario);
++            int Runway(int sign)
++            {
++                int n = 0;
++                while (n < 60 && planner.Grid.Standable(ctx.Site.X + sign * (n + 1), rowY)) n++;
++                return Math.Max(0, n - 14);
++            }
++            turnRightAt = homeX - 16f * Runway(-1);
++            turnLeftAt = homeX + 16f * Runway(1);
++        }
+         gunner.Configure(p);
+         gunner.Shots = 0;
+         HitStats.Hits = 0;
+@@ -205,10 +233,15 @@
+         // Below the standing row Deerclops can spike: strongly prefer climbing back.
+         float below = s.Pos.Y + 42f - bridgeFeet;
+         if (below > 8f) c += 6000f + 10f * below;
+-        float dx = Math.Abs(x - deerC.X);
++        // SkyBridge measures high ground only in the middle +/-30 tiles.
++        // Lure it there. Bound BOTH chase terms without changing the real shot
++        // target, attack prediction, or lateral freedom to dodge shadow hands.
++        Vector2 goal = deerC;
++        if (singleDeck) goal.X = Math.Clamp(goal.X, homeX - 14f * 16f, homeX + 14f * 16f);
++        float dx = Math.Abs(x - goal.X);
+         if (dx > 40f) c += 0.004f * (dx - 40f) * (dx - 40f);
+         // Beyond 450 px for 30 ticks it turns dontTakeDamage; jumping high wastes shots.
+-        float dist = Vector2.Distance(s.Pos + new Vector2(10f, 21f), deerC);
++        float dist = Vector2.Distance(s.Pos + new Vector2(10f, 21f), goal);
+         if (dist > 400f) c += 0.05f * (dist - 400f) * (dist - 400f);
+         float edge = Math.Abs(x - homeX) - halfSpan;
+         if (edge > 0f) c += 400f + 2f * edge * edge;

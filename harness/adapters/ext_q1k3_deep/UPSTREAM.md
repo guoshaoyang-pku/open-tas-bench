@@ -35,7 +35,7 @@ Both probes ran with `0` page errors, `0` console errors, and `0` HTTP errors. N
 ## Reproducing
 
 ```bash
-NODE_PATH=/Users/guoshaoyang/.npm/_npx/4b4c857f6efdfb61/node_modules node harness/adapters/ext_q1k3_deep/run_and_verify.mjs
+NODE_PATH="$(npm root -g)" node harness/adapters/ext_q1k3_deep/run_and_verify.mjs
 python3 scripts/validate_submission.py
 ```
 

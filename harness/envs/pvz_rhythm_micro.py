@@ -97,6 +97,11 @@ ZOMBIES: dict[str, dict[str, Any]] = {
     "jack_in_box": {"hp": 500, "speed_cs": 0.0044, "threat": 4.0, "explode_x": 6.4},
     "gargantuar": {"hp": 3000, "speed_cs": 0.0020, "threat": 5.0},
     "giga_gargantuar": {"hp": 6000, "speed_cs": 0.0020, "threat": 7.5},
+    "zomboni": {"hp": 1350, "speed_cs": 0.0028, "threat": 4.5, "ice_trail": True},
+    "football": {"hp": 1670, "speed_cs": 0.0046, "threat": 3.5},
+    "ladder": {"hp": 500, "ladder_hp": 500, "speed_cs": 0.0036, "threat": 3.0},
+    "balloon": {"hp": 270, "speed_cs": 0.0034, "threat": 3.2, "airborne": True},
+    "dolphin": {"hp": 500, "speed_cs": 0.0052, "threat": 3.8, "pool_only": True},
 }
 
 
@@ -238,6 +243,106 @@ def get_scenario(level_id: str, seed: int = 42) -> RhythmScenario:
             waves=waves,
         )
 
+    if level_id == "pe_endless_peak_20w":
+        # High-flag Peak Survival Endless: Pool 8-Cob (泳池八炮 P6), full 20-wave flag cycle
+        # Flag 1 at Wave 10 (w=9), Final Huge Wave at Wave 20 (w=19), 650+ total zombies
+        waves = []
+        land_rows = (0, 1, 4, 5)
+        pool_rows = (2, 3)
+        all_rows = (0, 1, 2, 3, 4, 5)
+
+        # Authentic P6/8-Cob wave cadence: 601 cs regular rhythm with Ice-stall wave extensions
+        # after Ice-control waves (w=4, w=8, w=13, w=18) so 4 cob pairs cycle cleanly on 3475 cs recharge.
+        cur_tick = 420
+        for w in range(20):
+            if w > 0:
+                if w in (5, 9, 13, 19):
+                    cur_tick += 1080
+                else:
+                    cur_tick += 601
+            st = cur_tick
+            is_flag = w in (9, 19)
+            spawns: list[tuple[int, str, float]] = []
+
+            def add_group(kind: str, count: int, rows: tuple[int, ...], x_lo: float, x_hi: float) -> None:
+                for i in range(count):
+                    r = rows[(w * 3 + i + rng.randrange(len(rows))) % len(rows)]
+                    spawns.append((r, kind, round(rng.uniform(x_lo, x_hi), 3)))
+
+            if w == 9:
+                # Wave 10: Flag 1 Huge Wave (60 zombies)
+                add_group("giga_gargantuar", 6, land_rows, -0.05, 0.55)
+                add_group("gargantuar", 6, land_rows, -0.10, 0.60)
+                add_group("zomboni", 6, land_rows, -0.15, 0.50)
+                add_group("football", 8, land_rows, -0.20, 0.65)
+                add_group("jack_in_box", 6, land_rows, -0.10, 0.55)
+                add_group("ladder", 6, land_rows, -0.15, 0.60)
+                add_group("balloon", 6, all_rows, -0.10, 0.65)
+                add_group("dolphin", 8, pool_rows, -0.20, 0.65)
+                add_group("bucket", 5, all_rows, -0.15, 0.70)
+                add_group("normal", 3, all_rows, -0.15, 0.70)
+            elif w == 19:
+                # Wave 20: Final Huge Wave (72 zombies)
+                add_group("giga_gargantuar", 8, land_rows, -0.05, 0.55)
+                add_group("gargantuar", 8, land_rows, -0.10, 0.60)
+                add_group("zomboni", 6, land_rows, -0.15, 0.50)
+                add_group("football", 10, land_rows, -0.20, 0.65)
+                add_group("jack_in_box", 8, land_rows, -0.10, 0.55)
+                add_group("ladder", 6, land_rows, -0.15, 0.60)
+                add_group("balloon", 6, all_rows, -0.10, 0.65)
+                add_group("dolphin", 10, pool_rows, -0.20, 0.65)
+                add_group("bucket", 6, all_rows, -0.15, 0.70)
+                add_group("normal", 4, all_rows, -0.15, 0.70)
+            else:
+                # Escalating Peak Endless regular waves: 24 -> 28 -> 30 -> 33 zombies
+                tier = 0 if w < 4 else (1 if w < 9 else (2 if w < 14 else 3))
+                giga_n = (1, 2, 3, 4)[tier]
+                garg_n = (2, 2, 3, 3)[tier]
+                zomb_n = (2, 3, 3, 3)[tier]
+                foot_n = (3, 4, 4, 4)[tier]
+                jack_n = (2, 3, 3, 4)[tier]
+                ladd_n = (2, 2, 3, 3)[tier]
+                ball_n = (2, 2, 2, 3)[tier]
+                dolp_n = (4, 4, 4, 4)[tier]
+                buck_n = (4, 4, 3, 3)[tier]
+                norm_n = (2, 2, 2, 2)[tier]
+
+                add_group("giga_gargantuar", giga_n, land_rows, -0.05, 0.50)
+                add_group("gargantuar", garg_n, land_rows, -0.10, 0.55)
+                add_group("zomboni", zomb_n, land_rows, -0.15, 0.45)
+                add_group("football", foot_n, land_rows, -0.18, 0.60)
+                add_group("jack_in_box", jack_n, land_rows, -0.10, 0.50)
+                add_group("ladder", ladd_n, land_rows, -0.15, 0.55)
+                add_group("balloon", ball_n, all_rows, -0.10, 0.60)
+                add_group("dolphin", dolp_n, pool_rows, -0.18, 0.60)
+                add_group("bucket", buck_n, all_rows, -0.15, 0.65)
+                add_group("normal", norm_n, all_rows, -0.15, 0.65)
+
+            waves.append(
+                WaveSpec(
+                    wave_index=w,
+                    spawn_tick=st,
+                    window_start=st + 60,
+                    window_end=st + 240,
+                    is_flag=is_flag,
+                    spawns=spawns,
+                )
+            )
+
+        return RhythmScenario(
+            level_id="pe_endless_peak_20w",
+            proposition_ids=["prop_pe_8_cob", "prop_rhythm_p6_p5_p4", "prop_peak_endless_20w", "prop_zero_loss"],
+            rhythm_label="P6/8-Cob",
+            num_cobs=8,
+            starting_sun=2400,
+            sky_sun_interval_cs=600,
+            passive_dps_per_row=1.55,  # Winter Melons + Gloom-shrooms + Spikerocks sustained board DPS
+            passive_slow_per_row=True,  # Winter Melons apply continuous chill slow
+            defense_line_x=5.0,
+            max_ticks=cur_tick + 3200,
+            waves=waves,
+        )
+
     raise ValueError(f"Unknown rhythm scenario: {level_id}")
 
 
@@ -356,11 +461,69 @@ class PvZRhythmMicroEnv:
             if abs(z.row - ev.row) <= spec["row_radius"] and abs(z.x - ev.col) <= spec["col_radius"]:
                 z.hp -= spec["dmg"]
                 hit_any = True
-                if ev.kind == "ice_shroom":
+                if ev.kind == "ice_shroom" and z.kind != "zomboni":
                     z.freeze_cs = max(z.freeze_cs, spec["freeze_cs"])
                     z.slow_cs = max(z.slow_cs, spec["slow_cs"])
         if hit_any and in_window:
             self.window_hits += 1
+
+    def get_causal_state(self, tick: int | None = None) -> dict[str, Any]:
+        """Return strictly causal, history-only observation masking all waves with spawn_tick > tick."""
+        obs_tick = self.tick if tick is None else int(tick)
+        observed_waves = [
+            {
+                "wave_index": w.wave_index,
+                "spawn_tick": w.spawn_tick,
+                "window_start": w.window_start,
+                "window_end": w.window_end,
+                "is_flag": w.is_flag,
+                "spawn_count": len(w.spawns),
+            }
+            for w in self.scenario.waves
+            if w.spawn_tick <= obs_tick
+        ]
+        observed_wave_ids = {w["wave_index"] for w in observed_waves}
+        return {
+            "level_id": self.scenario.level_id,
+            "rhythm_label": self.scenario.rhythm_label,
+            "tick_cs": obs_tick,
+            "sun": self.sun,
+            "defense_line_x": self.scenario.defense_line_x,
+            "num_cobs": self.scenario.num_cobs,
+            "cob_cooldowns_cs": [max(0, ready - obs_tick) for ready in self.cob_ready_at],
+            "instant_cooldowns_cs": {k: max(0, ready - obs_tick) for k, ready in self.instant_ready_at.items()},
+            "observed_waves": observed_waves,
+            "observed_wave_count": len(observed_waves),
+            "live_zombies": [
+                {
+                    "wave_index": z.wave_index,
+                    "kind": z.kind,
+                    "row": z.row,
+                    "x": round(z.x, 4),
+                    "hp": round(z.hp, 2),
+                    "freeze_cs": z.freeze_cs,
+                    "slow_cs": z.slow_cs,
+                }
+                for z in self.zombies
+                if z.hp > 0 and z.wave_index in observed_wave_ids
+            ],
+            "pending_impacts": [
+                {
+                    "impact_tick": ev.impact_tick,
+                    "kind": ev.kind,
+                    "row": ev.row,
+                    "col": ev.col,
+                    "wave_index": ev.wave_index,
+                }
+                for ev in self.pending
+            ],
+            "kills": self.kills,
+            "total_spawned": self.total_spawned,
+            "plants_lost": self.plants_lost,
+            "lawnmowers_lost": self.lawnmowers_lost,
+            "done": self.done,
+            "won": self.won,
+        }
 
     def step(self, actions: list[dict[str, Any]] | None = None) -> None:
         if self.done:
@@ -381,7 +544,7 @@ class PvZRhythmMicroEnv:
                             kind=zkind,
                             row=row,
                             x=8.55 + x_off,
-                            hp=float(zs["hp"]),
+                            hp=float(zs["hp"] + zs.get("ladder_hp", 0)),
                             speed_cs=zs["speed_cs"],
                         )
                     )
@@ -416,7 +579,7 @@ class PvZRhythmMicroEnv:
             if z.hp <= 0:
                 continue
             z.hp -= self.scenario.passive_dps_per_row
-            if self.scenario.passive_slow_per_row and z.x <= 8.8:
+            if self.scenario.passive_slow_per_row and z.x <= 8.8 and z.kind != "zomboni":
                 z.slow_cs = max(z.slow_cs, 200)
 
             if z.freeze_cs > 0:
@@ -571,6 +734,112 @@ def _build_schedule_plan(
         t = max(0, int(tick))
         plan.setdefault(t, []).append(act)
 
+    if scenario.level_id == "pe_endless_peak_20w":
+        # Pool 8-Cob (泳池八炮 P6) rhythm: 4 cob pairs + Ice/Ash control waves + Flag Huge Wave bursts
+        cob_ready = [0] * scenario.num_cobs
+        ice_ready = 0
+        doom_ready = 0
+        cherry_ready = 0
+        jala_ready = 0
+
+        def schedule_cob_pair(launch_t: int, aim_col: float, wave_i: int) -> int:
+            fired = 0
+            for target_row in (1, 4):
+                slot = next((i for i, r in enumerate(cob_ready) if r <= launch_t), None)
+                if slot is not None:
+                    add(
+                        launch_t,
+                        {
+                            "action": "cob",
+                            "slot": slot,
+                            "row": target_row,
+                            "col": round(aim_col, 2),
+                            "wave_index": wave_i,
+                        },
+                    )
+                    cob_ready[slot] = launch_t + COB_RECHARGE_CS
+                    fired += 1
+            return fired
+
+        ice_waves = {4, 12}
+        ash_waves = {8, 18}
+        for w in scenario.waves:
+            target_impact = w.spawn_tick + impact_offset_cs
+            launch_tick = max(0, target_impact - COB_FLIGHT_CS)
+
+            if w.wave_index in ice_waves:
+                # Ice-shroom full-board freeze + Cherry/Jalapeno clear to stall wave timer and align cob cycles
+                ice_tick = max(0, w.spawn_tick + ice_lead_offset_cs - ICE_WAKE_DELAY_CS)
+                if ice_tick >= ice_ready:
+                    add(ice_tick, {"action": "ice_shroom", "row": 2, "col": 6.5, "wave_index": w.wave_index})
+                    ice_ready = ice_tick + ICE_COOLDOWN_CS
+                ch_tick = max(0, w.spawn_tick + impact_offset_cs + 10 - CHERRY_FUSE_CS)
+                if ch_tick >= cherry_ready:
+                    add(ch_tick, {"action": "cherry_bomb", "row": 1, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                    cherry_ready = ch_tick + CHERRY_COOLDOWN_CS
+                jl_tick = max(0, w.spawn_tick + impact_offset_cs + 20 - JALAPENO_FUSE_CS)
+                if jl_tick >= jala_ready:
+                    add(jl_tick, {"action": "jalapeno", "row": 5, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                    jala_ready = jl_tick + JALAPENO_COOLDOWN_CS
+                continue
+
+            if w.wave_index in ash_waves:
+                # Pre-flag wave: fire a cob pair if >=4 cobs are ready, otherwise conserve Pair 3 for the Flag Huge Wave
+                ready_now = sum(1 for r in cob_ready if r <= launch_tick)
+                if ready_now >= 4:
+                    schedule_cob_pair(launch_tick, col_aim, w.wave_index)
+                else:
+                    # Half-salvo + reactive ash backup while keeping Pair 3 primed for Flag Huge Wave
+                    slot = next((i for i, r in enumerate(cob_ready) if r <= launch_tick), None)
+                    if slot is not None:
+                        add(
+                            launch_tick,
+                            {"action": "cob", "slot": slot, "row": 1, "col": round(col_aim, 2), "wave_index": w.wave_index},
+                        )
+                        cob_ready[slot] = launch_tick + COB_RECHARGE_CS
+                    ch_tick = max(0, w.spawn_tick + impact_offset_cs + 10 - CHERRY_FUSE_CS)
+                    if ch_tick >= cherry_ready:
+                        add(ch_tick, {"action": "cherry_bomb", "row": 4, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                        cherry_ready = ch_tick + CHERRY_COOLDOWN_CS
+                    jl_tick = max(0, w.spawn_tick + impact_offset_cs + 20 - JALAPENO_FUSE_CS)
+                    if jl_tick >= jala_ready:
+                        add(jl_tick, {"action": "jalapeno", "row": 5, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                        jala_ready = jl_tick + JALAPENO_COOLDOWN_CS
+                continue
+
+            fired = schedule_cob_pair(launch_tick, col_aim, w.wave_index)
+
+            if w.is_flag:
+                # Huge Flag Waves (Wave 10 & Wave 20): Double-Cob + Ice (W20) + Doom + Cherry/Jalapeno + follow-up Double-Cob
+                ice_tick = max(0, w.spawn_tick + ice_lead_offset_cs - ICE_WAKE_DELAY_CS)
+                if ice_tick >= ice_ready:
+                    add(ice_tick, {"action": "ice_shroom", "row": 2, "col": 6.5, "wave_index": w.wave_index})
+                    ice_ready = ice_tick + ICE_COOLDOWN_CS
+                doom_tick = max(0, w.spawn_tick + impact_offset_cs + 35 - DOOM_WAKE_DELAY_CS)
+                if doom_tick >= doom_ready:
+                    add(doom_tick, {"action": "doom_shroom", "row": 2, "col": round(col_aim - 0.2, 2), "wave_index": w.wave_index})
+                    doom_ready = doom_tick + DOOM_COOLDOWN_CS
+                ch_tick = max(0, w.spawn_tick + impact_offset_cs + 15 - CHERRY_FUSE_CS)
+                if ch_tick >= cherry_ready:
+                    add(ch_tick, {"action": "cherry_bomb", "row": 4, "col": round(col_aim - 0.1, 2), "wave_index": w.wave_index})
+                    cherry_ready = ch_tick + CHERRY_COOLDOWN_CS
+                jl_tick = max(0, w.spawn_tick + impact_offset_cs + 25 - JALAPENO_FUSE_CS)
+                if jl_tick >= jala_ready:
+                    add(jl_tick, {"action": "jalapeno", "row": 0, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                    jala_ready = jl_tick + JALAPENO_COOLDOWN_CS
+                # Follow-up synchronized double-cob salvo to finish Flag Wave Giga-Gargantuars
+                followup_launch = max(0, w.spawn_tick + 780 - COB_FLIGHT_CS)
+                schedule_cob_pair(followup_launch, max(6.6, col_aim - 0.8), w.wave_index)
+            elif fired < 2:
+                ice_tick = max(0, w.spawn_tick + ice_lead_offset_cs - ICE_WAKE_DELAY_CS)
+                if ice_tick >= ice_ready:
+                    add(ice_tick, {"action": "ice_shroom", "row": 2, "col": 6.5, "wave_index": w.wave_index})
+                    ice_ready = ice_tick + ICE_COOLDOWN_CS
+                ch_tick = max(0, w.spawn_tick + impact_offset_cs + 10 - CHERRY_FUSE_CS)
+                if ch_tick >= cherry_ready:
+                    add(ch_tick, {"action": "cherry_bomb", "row": 1, "col": round(col_aim, 2), "wave_index": w.wave_index})
+                    cherry_ready = ch_tick + CHERRY_COOLDOWN_CS
+        return plan
     if scenario.num_cobs > 0:
         # P6-style paired cob rhythm with 3475 cs recharge tracking
         cob_ready = [0] * scenario.num_cobs

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Build self-contained flagship site/index.html with:
-- 219 curated games, 8 frameworks, 13 closed-client repos, PvZ1/PvZ2 specs & 37 propositions
+- Curated games, frameworks, closed-client repos and PvZ1/PvZ2 specs
 - Two completely separate scoring axes across Leaderboard, Game Gallery, and rubric bar:
   1) 含金量 (S/A/B/C, 0-100): game-intrinsic spectacle (35%) + difficulty (35%) + non-trivialness (30%)
   2) 完成进度 / 工程状态: independent badge/column (烟雾通过 / 已适配 / 双跑校验 / 入榜 / 剧场上线)
-- 6 genuine animated HTML5 <canvas> Replay Theater payloads extracted from real run JSONs
+- Illustrative Replay Theater examples extracted from run JSONs
 - Zero fabricated scores or human WRs; zero external broken image URLs
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -33,6 +34,7 @@ THEATER_RUN_FILES = {
 }
 
 sys.path.insert(0, str(ROOT))
+from scripts.audit_replay_identity import double_run_field
 
 
 def classify_engine(entry: dict[str, Any]) -> str:
@@ -656,7 +658,7 @@ def compute_engineering(entry: dict[str, Any]) -> dict[str, Any]:
     engine_type = classify_engine(entry)
     h = entry.get("determinism_hash") or ""
     sha_valid = bool(SHA256_RE.match(h))
-    dbl = bool(entry.get("verified_double_run")) and sha_valid
+    dbl = entry.get("verified_double_run") is True and sha_valid
     rf = entry.get("run_file") or ""
     has_theater = rf in THEATER_RUN_FILES
 
@@ -1016,7 +1018,7 @@ def build_theater_data() -> dict[str, Any]:
     return theater
 
 
-def main() -> None:
+def build(native_dir: Path | None = None) -> None:
     games = json.loads((DATA / "games.json").read_text(encoding="utf-8"))
     frameworks = json.loads((DATA / "frameworks.json").read_text(encoding="utf-8"))
     meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
@@ -1041,18 +1043,22 @@ def main() -> None:
     previews: dict[str, Any] = {}
 
     for e in leaderboard.get("entries", []):
+        rf = ROOT / e["run_file"]
+        d = json.loads(rf.read_text(encoding="utf-8")) if rf.is_file() else {}
+        # Ranking imports used to default absent flags to True. Display only explicit evidence.
+        evidence = double_run_field(d)
+        e["verified_double_run"] = bool(evidence)
         p = compute_prestige(e)
         eng = compute_engineering(e)
         e["prestige"] = p
+        eng["source_field"] = evidence
         e["engineering"] = eng
         tier_counts[p["tier"]] = tier_counts.get(p["tier"], 0) + 1
         eng_status_counts[eng["label"]] = eng_status_counts.get(eng["label"], 0) + 1
         engine_counts[eng["engine_type"]] = engine_counts.get(eng["engine_type"], 0) + 1
 
-        rf = ROOT / e["run_file"]
-        if not rf.exists():
+        if not d:
             continue
-        d = json.loads(rf.read_text(encoding="utf-8"))
         acts = d.get("actions", [])
         compact_acts = [a if isinstance(a, (str, int, float, bool)) else json.dumps(a, separators=(",", ":")) for a in acts[:MAX_PREVIEW_ACTIONS]]
         previews[e["run_file"]] = {
@@ -1081,6 +1087,17 @@ def main() -> None:
 
     theater = build_theater_data()
 
+    local = {}
+    output = SITE / "index.html"
+    if native_dir is not None:
+        if __package__:
+            from .native_replays import publish
+        else:
+            from native_replays import publish
+        local["native_media"] = publish(native_dir, leaderboard["entries"])
+        local["has_collection"] = (native_dir / "collection.json").is_file()
+        local["has_categories"] = (native_dir / "categories.html").is_file()
+        output = native_dir / "leaderboard.html"
     payload = json.dumps(
         {
             "games": games,
@@ -1091,6 +1108,7 @@ def main() -> None:
             "leaderboard": leaderboard,
             "previews": previews,
             "theater": theater,
+            **local,
         },
         ensure_ascii=False,
         separators=(",", ":"),
@@ -1102,15 +1120,22 @@ def main() -> None:
         raise RuntimeError(f"Marker not found in site/template.html: {marker}")
 
     out = template.replace(marker, payload, 1)
-    (SITE / "index.html").write_text(out, encoding="utf-8")
+    output.write_text(out, encoding="utf-8")
     print(
-        f"Built site/index.html ({len(out):,} bytes) | "
+        f"Built {output.name} ({len(out.encode('utf-8')):,} bytes) | "
         f"{len(games)} games | {len(frameworks)} frameworks | "
         f"{closed_client.get('total_repos', 0)} closed-client repos | "
         f"{len(leaderboard.get('entries', []))} runs across {leaderboard.get('total_envs', 0)} envs | "
         f"LB Tiers={tier_counts} | EngStatus={eng_status_counts} | "
         f"GameTiers={game_tier_counts} | Theater={list(theater.keys())}"
     )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Build the site or an offline copy with local game footage.")
+    parser.add_argument("--native-dir", type=Path,
+                        help="Existing directory with native-catalog.json. Leaves the regular site untouched.")
+    build(parser.parse_args().native_dir)
 
 
 if __name__ == "__main__":

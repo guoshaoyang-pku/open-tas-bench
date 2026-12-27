@@ -1,0 +1,56 @@
+\section{Benchmark Corpus and Taxonomy}
+\label{sec:taxonomy}
+
+TASBench organizes executable game optimization tasks across three nested layers: a curated \emph{open-source game catalog} for provenance and licensing governance, a multi-runtime \emph{environment and trajectory archive} for reproducible baselines, and the \emph{Harbor v1.0 task suite} (Section~\ref{sec:harbor}) for isolated agent evaluation.
+
+\paragraph{Catalog and license governance.}
+The repository indexes 328 open-source games totaling 310,238 GitHub stars (live-enriched via repository APIs).
+Every catalog entry carries an explicit \texttt{license\_tier} tag: 195 \texttt{permissive} (59.5\%; MIT, BSD, Apache-2.0, ISC, zlib, CC0, and compatible licenses), 86 \texttt{copyleft} (26.2\%; GPL, LGPL, AGPL, MPL, and CC-BY-SA), 26 \texttt{asset\_restricted} (7.9\%; open-source engines requiring external proprietary assets), and 21 \texttt{unlicensed} (6.4\%; cataloged for research awareness only, never vendored).
+Commercial closed-source titles and proprietary SDK forks are excluded explicitly from the benchmark.
+Whenever third-party engine files are shared inside \texttt{harbor/runtime/vendor/}, TASBench includes only verified permissive repositories (MIT or Apache-2.0) alongside verbatim \texttt{LICENSE} texts and pinned commit SHA provenance records.
+
+\paragraph{Multi-runtime environment coverage and horizon spectrum.}
+Across Python, Node.js (JavaScript/TypeScript), PuzzleScript, and C/C++, TASBench maintains 644 deterministic environments and 5,097 archived action-tape runs.
+Every archived run carries \texttt{verified\_double\_run = true} and a SHA-256 \texttt{determinism\_hash} (5,097/5,097, 100.0\%).
+By agent tier recorded in the leaderboard archive, these runs comprise 2,308 solver trajectories, 2,203 baselines, 283 untiered records, 185 TAS records, 36 agent records, 24 \texttt{tas\_optimal}, 24 \texttt{tas\_search}, 8 \texttt{exact}, 8 \texttt{intermediate}, 8 \texttt{tas\_solver}, 6 \texttt{scripted}, 2 \texttt{heuristic}, 1 \texttt{search\_agent}, and 1 \texttt{scripted\_agent}.
+
+Figure~\ref{fig:horizons}(a) illustrates the horizon diversity across the 4,911 non-empty action tapes (186 baseline runs record 0 actions).
+Turn-based and $\le 1$\,Hz environments account for 3,110 non-empty runs, while real-time loops spanning 10\,Hz to 240\,Hz account for 1,801 runs.
+Overall action-tape length spans five orders of magnitude: minimum 0, p10 = 4, p25 = 11, median = 40, p75 = 135, p90 = 1,275, p95 = 3,600, p99 = 12,488, mean = 772.7, and maximum = 232,773 steps/ticks.
+This range tests both exact short-horizon combinatorial deduction (e.g., Sokoban, Nonogram, Pentomino, Hex, Chess tactics) and sustained closed-loop frame-level timing (e.g., 60\,Hz platformers, 120\,Hz rally racing, and bullet-hell survival).
+
+\begin{table}[t]
+\centering
+\caption{Distribution of TASBench environments, verified double-run archive trajectories, and Harbor v1.0 tasks across all 13 gameplay disciplines.}
+\label{tab:taxonomy}
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l r r r r}
+\toprule
+\textbf{Discipline} & \textbf{Envs (644)} & \textbf{Runs (5,097)} & \textbf{Harbor (849)} & \textbf{Share (\%)} \\
+\midrule
+Logic \& Deduction    & 104 & 1,148 & 190 & 22.4 \\
+Board Games           &  80 &   949 & 167 & 19.7 \\
+Spatial \& Sokoban    & 133 &   944 & 140 & 16.5 \\
+Tabletop \& Cards     &  27 &   403 &  75 &  8.8 \\
+Arcade                &  67 &   244 &  58 &  6.8 \\
+Tiles \& Merging      &  39 &   228 &  38 &  4.5 \\
+Physics \& Sports     &  30 &   267 &  37 &  4.4 \\
+Strategy \& TD        &  22 &    92 &  31 &  3.7 \\
+Platforming           &  31 &   189 &  31 &  3.7 \\
+Shooters \& Survival  &  53 &   245 &  30 &  3.5 \\
+Dungeon \& RPG        &  22 &   137 &  24 &  2.8 \\
+Racing \& Driving     &  24 &   166 &  21 &  2.5 \\
+Rhythm                &  12 &    85 &   7 &  0.8 \\
+\midrule
+\textbf{Total}        & \textbf{644} & \textbf{5,097} & \textbf{849} & \textbf{100.0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig4_horizons_visuals.pdf}
+\caption{Horizon spectrum and visual verification coverage. (a) Log-scale distribution of verified action-tape lengths across the 4,911 non-empty runs of the 5,097-run archive, separated into turn-based ($\le 1$\,Hz) and real-time ($>1$ to 240\,Hz) regimes. (b) Native-client replay video coverage across the 254 board-level showcase cards (246/254 = 96.9\%) plus 10 online independent showcase videos, with all 8 blocked board cards itemized by forensic cause.}
+\label{fig:horizons}
+\end{figure}

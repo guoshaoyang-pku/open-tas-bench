@@ -1,0 +1,47 @@
+\section{Verification Protocol and Runtime Forensics}
+\label{sec:forensics}
+
+\paragraph{Double-run SHA-256 verification contract.}
+Self-reported rewards and single-pass simulations cannot detect hidden PRNG seeding, uninitialized memory, wall-clock calls, or non-deterministic hash iteration.
+For every candidate artifact \texttt{/app/solution.json}, TASBench's shared verifier checks schema conformance (\texttt{schema\_version}, \texttt{game\_id}, \texttt{level\_id}, \texttt{rng\_seed}, and typed \texttt{actions}), replays the sequence \emph{twice} from a fresh environment reset, and requires bit-identical SHA-256 state digests ($\text{hash}_1 = \text{hash}_2$).
+Only deterministic replays are scored into \texttt{/logs/verifier/reward.txt} $\in [0, 1]$ alongside a structured \texttt{report.json} containing the digest, final score, baseline score, reference score, and diagnostic errors.
+Missing files, malformed JSON, schema violations, corrupted actions, and non-deterministic replays strictly emit \texttt{0.000000}.
+
+\paragraph{Visual provenance and native-client video pipeline.}
+To allow researchers and spectators to inspect trajectories rather than trusting raw scalar logs, TASBench pairs 252 of its 849 Harbor tasks with native showcase links (243 linking directly to auto-playing MP4 videos).
+On the public showcase gallery, \textbf{246 of 254 board cards (96.9\%)} carry silent H.264 \texttt{yuv420p} \texttt{+faststart} replay videos captured directly from unmodified upstream clients (HTML5 Canvas, WebGL/Three.js, Pixi.js, Pygame, Crisp C11 draw streams, and PTY-rendered Rogue~5.4.4 via \texttt{xterm.js}) under dual-pass frame-hash parity.
+Ten additional independent videos run online, including four 2D tactical Plants vs.\ Zombies (PvZ) micro-environment renders drawn with original procedural vector graphics and explicitly labeled as non-original-client visualizations (no commercial sprites or audio are distributed).
+Total online site size is 613.55\,MB with zero missing references and zero files exceeding 25\,MB.
+
+\paragraph{Empirical floating-point and determinism forensics.}
+While building pixel-verified videos and portable C/C++ Harbor tasks, strict parity verification exposed genuine cross-runtime divergence phenomena rooted in IEEE-754 transcendental rounding \citep{goldberg1991what}, compiler instruction ordering, and browser timing.
+Rather than silently relaxing tolerances or substituting synthetic graphics, TASBench excludes each affected artifact from strict MP4/Harbor claims and records its root cause (Table~\ref{tab:forensics}).
+
+\begin{table}[t]
+\centering
+\caption{Forensic audit of artifacts excluded from strict cross-runtime MP4 replay or Harbor packaging during parity verification. Affected showcase cards still auto-play via verified still-frame sequences.}
+\label{tab:forensics}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{P{3.15cm} P{3.05cm} P{2.10cm} L}
+\toprule
+\textbf{Artifact / Game} & \textbf{Failure Class} & \textbf{Affected Layer} & \textbf{Verified Root Cause} \\
+\midrule
+\texttt{thor-marble-race} & Cross-V8 1-ULP trig drift & Showcase MP4 & Diverges between x64 Node~v22.24.0 and arm64 Node~v26.3.0 / Chromium~1260 \\
+\texttt{neon-pinball} & Cross-V8 1-ULP trig drift & Showcase MP4 & 1-ULP transcendental drift breaks exact \texttt{determinism\_hash} parity \\
+\texttt{fallstar-pinball} & Cross-V8 1-ULP \texttt{atan2} drift & Showcase MP4 & \texttt{Math.atan2} rounding drift vs.\ x64 Node~v22.24.0 baseline hash \\
+\texttt{rainbowball-2} & Node vs.\ Chromium \texttt{atan2} & Showcase MP4 & 1-ULP divergence at tick 701 between Node~v26 and Chromium~1260 \\
+\texttt{mini-rts-rush-seed99} & Node vs.\ Chromium \texttt{atan2} & Showcase MP4 & $5 \times 10^{-13}$ angle offset on AI seat~1, unit~50 breaks exact hash \\
+\texttt{scenoco-spline-race} & Missing external kernel & Showcase MP4 & Unverified native replay; missing \texttt{@scenoco/kernel} package \\
+\texttt{scenoco-tiny-bastion} & Missing external kernel & Showcase MP4 & Unverified native replay; missing \texttt{@scenoco/kernel} package \\
+\texttt{typejoy-impossible} & CSS animation non-det. & Showcase MP4 & Dual Chromium runs differ pixel-wise from CSS animation scheduling \\
+\texttt{libroguelike/bsp\_doors} & Cross-compiler FNV-1a & Harbor \texttt{ncpp} & x86\_64 GCC vs.\ arm64 Clang mismatch (\texttt{d1024ff...} vs.\ \texttt{9f619d...}) \\
+\texttt{tatham-magnets} & Wall-clock stdout leak & Harbor \texttt{flagship} & Solver prints \texttt{(seed <time(NULL)>)}, breaking cross-second hash parity \\
+37 \texttt{ext-ps-hard-*} & Unsolved frontier runs & Harbor \texttt{ps} & All archived runs are \texttt{budget\_exceeded} (\texttt{final\_score = 0}); excluded \\
+\texttt{ext\_iwanna\_*} (2) & Custom non-OSI license & Harbor \texttt{flagship} & Non-permissive engine license blocks vendoring into shared vendor dir \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+These findings carry direct methodological relevance for agent benchmarks: even pure JavaScript simulations that pass single-machine determinism checks can diverge across V8 minor versions or CPU ISAs after hundreds of frames.
+TASBench records the exact engine SHA, runtime family, and hash scope (\texttt{game}, \texttt{prefix}, \texttt{continued}, or \texttt{diagram}) alongside every archived artifact so downstream evaluations interpret parity claims accurately.

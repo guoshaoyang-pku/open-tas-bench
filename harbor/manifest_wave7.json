@@ -1,0 +1,2669 @@
+{
+  "schema_version": "1.0",
+  "suite_name": "tasbench-harbor-wave7",
+  "base_image": "tasbench-base:latest",
+  "description": "Strictly additive Wave 7 Harbor v1.0 scale expansion adding newly covered zero-temp-dir in-repo Python/JS adapters plus non-duplicate multi-level runs from verified pure in-repo engines.",
+  "tasks": [
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-dups-1656",
+      "title": "CorpNewt Mastermind (mm_4p6c_dups_1656)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_dups_1656 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_1656_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_1656_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_dups_1656",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-dups-3632",
+      "title": "CorpNewt Mastermind (mm_4p6c_dups_3632)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_dups_3632 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_3632_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_3632_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_dups_3632",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-dups-5535",
+      "title": "CorpNewt Mastermind (mm_4p6c_dups_5535)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_dups_5535 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_5535_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_5535_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_dups_5535",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-dups-6426",
+      "title": "CorpNewt Mastermind (mm_4p6c_dups_6426)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_dups_6426 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_6426_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_6426_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_dups_6426",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-dups-6666",
+      "title": "CorpNewt Mastermind (mm_4p6c_dups_6666)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_dups_6666 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_6666_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_dups_6666_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_dups_6666",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-hard-4165",
+      "title": "CorpNewt Mastermind (mm_4p6c_hard_4165)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_hard_4165 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_hard_4165_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_hard_4165_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_hard_4165",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-hard-6543",
+      "title": "CorpNewt Mastermind (mm_4p6c_hard_6543)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_hard_6543 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_hard_6543_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_hard_6543_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_hard_6543",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-corpnewt-mm-mm-4p6c-unique-5264",
+      "title": "CorpNewt Mastermind (mm_4p6c_unique_5264)",
+      "objective": "Deduce the 4-peg secret code in mm_4p6c_unique_5264 in minimum guesses using unmodified upstream Mastermind.check_guess.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_corpnewt_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_unique_5264_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_corpnewt_mastermind_mm_4p6c_unique_5264_baseline.json",
+      "replay_params": {
+        "scenario_id": "mm_4p6c_unique_5264",
+        "policy": "tas_solver"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[c1,c2,c3,c4],\"black\":b,\"white\":w,\"feedback\":\"bBwW\"}` (or 4-int guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-mastermind-classic-4p-6c-dups-high",
+      "title": "Python Mastermind (classic_4p_6c_dups_high)",
+      "objective": "Crack the hidden Mastermind code in classic_4p_6c_dups_high in minimum guesses via unmodified upstream MastermindGameUtils.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_high_tas.json",
+      "baseline_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_high_baseline.json",
+      "replay_params": {
+        "scenario_id": "classic_4p_6c_dups_high",
+        "policy": "tas"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[...],\"feedback\":\"...\"}` (or integer guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-mastermind-classic-4p-6c-dups-mixed",
+      "title": "Python Mastermind (classic_4p_6c_dups_mixed)",
+      "objective": "Crack the hidden Mastermind code in classic_4p_6c_dups_mixed in minimum guesses via unmodified upstream MastermindGameUtils.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_mixed_tas.json",
+      "baseline_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_mixed_baseline.json",
+      "replay_params": {
+        "scenario_id": "classic_4p_6c_dups_mixed",
+        "policy": "tas"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[...],\"feedback\":\"...\"}` (or integer guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-mastermind-classic-4p-6c-dups-quad",
+      "title": "Python Mastermind (classic_4p_6c_dups_quad)",
+      "objective": "Crack the hidden Mastermind code in classic_4p_6c_dups_quad in minimum guesses via unmodified upstream MastermindGameUtils.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_quad_tas.json",
+      "baseline_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_quad_baseline.json",
+      "replay_params": {
+        "scenario_id": "classic_4p_6c_dups_quad",
+        "policy": "tas"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[...],\"feedback\":\"...\"}` (or integer guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-mastermind-classic-4p-6c-dups-triple",
+      "title": "Python Mastermind (classic_4p_6c_dups_triple)",
+      "objective": "Crack the hidden Mastermind code in classic_4p_6c_dups_triple in minimum guesses via unmodified upstream MastermindGameUtils.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_triple_tas.json",
+      "baseline_run": "submissions/runs/ext_py_mastermind_classic_4p_6c_dups_triple_baseline.json",
+      "replay_params": {
+        "scenario_id": "classic_4p_6c_dups_triple",
+        "policy": "tas"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[...],\"feedback\":\"...\"}` (or integer guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-py-mastermind-hard-5p-6c-dups",
+      "title": "Python Mastermind (hard_5p_6c_dups)",
+      "objective": "Crack the hidden Mastermind code in hard_5p_6c_dups in minimum guesses via unmodified upstream MastermindGameUtils.",
+      "adapter_type": "python_ext_wave7",
+      "py_adapter": "ext_py_mastermind",
+      "family": "python-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_mastermind_hard_5p_6c_dups_tas.json",
+      "baseline_run": "submissions/runs/ext_py_mastermind_hard_5p_6c_dups_baseline.json",
+      "replay_params": {
+        "scenario_id": "hard_5p_6c_dups",
+        "policy": "tas"
+      },
+      "action_format": "JSON list of turn dicts `{\"turn\":k,\"guess\":[...],\"feedback\":\"...\"}` (or integer guess arrays)."
+    },
+    {
+      "task_id": "tasbench-w7-js-sidescroller-breakfast",
+      "title": "Canvas Sidescroller (breakfast_table)",
+      "objective": "Speedrun the breakfast_table platformer stage with zero deaths in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_canvas_sidescroller",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_canvas_sidescroller_tas_breakfast_table.json",
+      "action_format": "Per-tick input strings composed of `L`, `R`, `J`, `N`, `.` (e.g. `\"R\"`, `\"RJ\"`).",
+      "synthetic_baseline": {
+        "agent_id": "baseline_timeout",
+        "final_score": 1200.0,
+        "frames_or_moves": 1200
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-claude-game-fresh-s42",
+      "title": "Claude Game Fresh Survival (seed 42)",
+      "objective": "Maximize survival wave score on fresh_survival (seed 42) via timed upgrades and speed boosts.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_claude_game",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_claude_game_fresh_survival_tas_s42.json",
+      "action_format": "Timed command dicts `{\"frame\":tick,\"op\":\"upgrade\"|\"speed_boost\",\"type\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_claude_game_fresh_survival_baseline_s42.json",
+      "replay_params": {
+        "scenario_key": "fresh_survival"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-claude-game-prestige-s42",
+      "title": "Claude Game Prestige Wave 10 (seed 42)",
+      "objective": "Clear wave 10 on prestige_wave10 (seed 42) in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_claude_game",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_claude_game_prestige_wave10_tas_s42.json",
+      "action_format": "Timed command dicts `{\"frame\":tick,\"op\":\"upgrade\"|\"speed_boost\",\"type\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_claude_game_prestige_wave10_baseline_s42.json",
+      "replay_params": {
+        "scenario_key": "prestige_wave10"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-claude-game-fresh-s99",
+      "title": "Claude Game Fresh Survival (seed 99)",
+      "objective": "Maximize survival wave score on fresh_survival (seed 99) via timed upgrades and speed boosts.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_claude_game",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_claude_game_fresh_survival_tas_s99.json",
+      "action_format": "Timed command dicts `{\"frame\":tick,\"op\":\"upgrade\"|\"speed_boost\",\"type\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_claude_game_fresh_survival_baseline_s99.json",
+      "replay_params": {
+        "scenario_key": "fresh_survival"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-claude-game-prestige-s99",
+      "title": "Claude Game Prestige Wave 10 (seed 99)",
+      "objective": "Clear wave 10 on prestige_wave10 (seed 99) in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_claude_game",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_claude_game_prestige_wave10_tas_s99.json",
+      "action_format": "Timed command dicts `{\"frame\":tick,\"op\":\"upgrade\"|\"speed_boost\",\"type\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_claude_game_prestige_wave10_baseline_s99.json",
+      "replay_params": {
+        "scenario_key": "prestige_wave10"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-dead-signal-zombies-s42",
+      "title": "Dead Signal Zombies Extraction (seed 42)",
+      "objective": "Complete exclusion_zone_extraction (seed 42) with high headshot/kill extraction score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_dead_signal_zombies",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_dead_signal_zombies_tas_v5_seed42.json",
+      "action_format": "Per-tick 3-int arrays `[bitmask, aim_dx, aim_dy]` at 60 Hz.",
+      "baseline_run": "submissions/runs/ext_js_dead_signal_zombies_baseline_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-dead-signal-zombies-s99",
+      "title": "Dead Signal Zombies Extraction (seed 99)",
+      "objective": "Complete exclusion_zone_extraction (seed 99) with high headshot/kill extraction score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_dead_signal_zombies",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_dead_signal_zombies_tas_v5_seed99.json",
+      "action_format": "Per-tick 3-int arrays `[bitmask, aim_dx, aim_dy]` at 60 Hz.",
+      "baseline_run": "submissions/runs/ext_js_dead_signal_zombies_baseline_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-aggro-vs-wall",
+      "title": "Epica Cartas (aggro_vs_wall)",
+      "objective": "Win the aggro_vs_wall card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_aggro_vs_wall_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_aggro_vs_wall_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-boss-phased",
+      "title": "Epica Cartas (boss_phased)",
+      "objective": "Win the boss_phased card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_boss_phased_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_boss_phased_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-mirror-tempo",
+      "title": "Epica Cartas (mirror_tempo)",
+      "objective": "Win the mirror_tempo card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_mirror_tempo_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_mirror_tempo_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-relic-control",
+      "title": "Epica Cartas (relic_control)",
+      "objective": "Win the relic_control card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_relic_control_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_relic_control_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-shadow-ambush",
+      "title": "Epica Cartas (shadow_ambush)",
+      "objective": "Win the shadow_ambush card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_shadow_ambush_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_shadow_ambush_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-epica-cartas-siege-comeback",
+      "title": "Epica Cartas (siege_comeback)",
+      "objective": "Win the siege_comeback card duel with maximum remaining HP and minimum turns.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_epica_cartas",
+      "family": "js-card-game",
+      "category": "card-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_epica_cartas_siege_comeback_tas.json",
+      "action_format": "List of turn action dicts `{\"step\":i,\"turn\":t,\"actor\":0|1,\"phase\":\"...\",\"action\":{\"tipo\":\"...\",...}}`.",
+      "baseline_run": "submissions/runs/ext_js_epica_cartas_siege_comeback_baseline.json",
+      "replay_params": {
+        "agent_id": "tas_beam_lookahead_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-grimsheet-s42",
+      "title": "Grimsheet 6-Level Dungeon (seed 42)",
+      "objective": "Clear all 6 spreadsheet dungeon levels (seed 42) maximizing HP, ink, and efficiency score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_grimsheet",
+      "family": "js-puzzle",
+      "category": "logic-deduction",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_grimsheet_dungeon_all_6_tas_beam_formula_v2_seed42.json",
+      "action_format": "Encoded command strings `\"<level>:<OP>:<payload>\"` (e.g. `\"01-the-corridor:MOVE:E\"`).",
+      "baseline_run": "submissions/runs/ext_js_grimsheet_dungeon_all_6_baseline_greedy_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-grimsheet-s99",
+      "title": "Grimsheet 6-Level Dungeon (seed 99)",
+      "objective": "Clear all 6 spreadsheet dungeon levels (seed 99) maximizing HP, ink, and efficiency score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_grimsheet",
+      "family": "js-puzzle",
+      "category": "logic-deduction",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_grimsheet_dungeon_all_6_tas_beam_formula_v2_seed99.json",
+      "action_format": "Encoded command strings `\"<level>:<OP>:<payload>\"` (e.g. `\"01-the-corridor:MOVE:E\"`).",
+      "baseline_run": "submissions/runs/ext_js_grimsheet_dungeon_all_6_baseline_greedy_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-lumen-s42",
+      "title": "Hayao Lumen 6x6 (seed 42)",
+      "objective": "Solve the 6x6 Lumen light-beam puzzle (seed 42) with maximum exact-clear score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_lumen_tas_exact_solver_seed42.json",
+      "action_format": "List of integer cell indices `0..35` to toggle.",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_lumen_baseline_noop_seed42.json",
+      "replay_params": {
+        "subgame": "lumen"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-lumen-s99",
+      "title": "Hayao Lumen 6x6 (seed 99)",
+      "objective": "Solve the 6x6 Lumen light-beam puzzle (seed 99) beating greedy baseline score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-puzzle",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_lumen_tas_exact_solver_seed99.json",
+      "action_format": "List of integer cell indices `0..35` to toggle.",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_lumen_baseline_greedy_seed99.json",
+      "replay_params": {
+        "subgame": "lumen"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-small-flame-s42",
+      "title": "Hayao Small Flame (seed 42)",
+      "objective": "Clear nightshaft_0death_gold_fast (seed 42) with maximum speed/gold score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_small_flame_tas_fast_gold_seed42.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_small_flame_builtin_bot_seed42.json",
+      "replay_params": {
+        "subgame": "small_flame"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-sokoban-s42",
+      "title": "Hayao Sokoban 3-Level (seed 42)",
+      "objective": "Solve all 3 Hayao Sokoban stages (seed 42) in minimum moves.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_sokoban_tas_bfs_min_moves_seed42.json",
+      "action_format": "List of integer directions `0..3`.",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_sokoban_baseline_greedy_seed42.json",
+      "replay_params": {
+        "subgame": "sokoban"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-small-flame-s99",
+      "title": "Hayao Small Flame (seed 99)",
+      "objective": "Clear nightshaft_0death_gold_fast (seed 99) with maximum speed/gold score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_small_flame_tas_fast_gold_seed99.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_small_flame_builtin_bot_seed99.json",
+      "replay_params": {
+        "subgame": "small_flame"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-hayao-sokoban-s99",
+      "title": "Hayao Sokoban 3-Level (seed 99)",
+      "objective": "Solve all 3 Hayao Sokoban stages (seed 99) in minimum moves.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_hayao_js",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_hayao_js_sokoban_tas_bfs_min_moves_seed99.json",
+      "action_format": "List of integer directions `0..3`.",
+      "baseline_run": "submissions/runs/ext_js_hayao_js_sokoban_baseline_greedy_seed99.json",
+      "replay_params": {
+        "subgame": "sokoban"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-platformer-s42",
+      "title": "iioEngine Platformer (seed 42)",
+      "objective": "Collect coins and reach the flag on iioEngine Platformer (seed 42) for maximum score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_iioengine_platformer_tas_speed_coins_seed42.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_iioengine_platformer_builtin_autopilot_seed42.json",
+      "replay_params": {
+        "subgame": "platformer"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-scrollshooter-s42",
+      "title": "iioEngine Scroll Shooter (seed 42)",
+      "objective": "Maximize 60-second intercept score on iioEngine Scroll Shooter (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_iioengine_scrollshooter_tas_intercept_seed42.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_iioengine_scrollshooter_builtin_autopilot_seed42.json",
+      "replay_params": {
+        "subgame": "scrollshooter"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-platformer-s99",
+      "title": "iioEngine Platformer (seed 99)",
+      "objective": "Collect coins and reach the flag on iioEngine Platformer (seed 99) for maximum score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_iioengine_platformer_tas_speed_coins_seed99.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_iioengine_platformer_builtin_autopilot_seed99.json",
+      "replay_params": {
+        "subgame": "platformer"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-scrollshooter-s99",
+      "title": "iioEngine Scroll Shooter (seed 99)",
+      "objective": "Maximize 60-second intercept score on iioEngine Scroll Shooter (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_iioengine_scrollshooter_tas_intercept_seed99.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_iioengine_scrollshooter_builtin_autopilot_seed99.json",
+      "replay_params": {
+        "subgame": "scrollshooter"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-racer-s42",
+      "title": "iioEngine 3-Lap Racer (seed 42)",
+      "objective": "Complete 3 laps through traffic on iioEngine Racer (seed 42) maximizing finish score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_iioengine_racer_tas_optimal_line_seed42.json",
+      "action_format": "Per-tick integer steering/throttle bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_iioengine_racer_baseline_noop_seed42.json",
+      "replay_params": {
+        "subgame": "racer"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-iioengine-racer-s99",
+      "title": "iioEngine 3-Lap Racer (seed 99)",
+      "objective": "Complete 3 laps through traffic on iioEngine Racer (seed 99) maximizing finish score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_iioengine",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_iioengine_racer_tas_optimal_line_seed99.json",
+      "action_format": "Per-tick integer steering/throttle bitmasks (`0..63`).",
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 9000
+      },
+      "replay_params": {
+        "subgame": "racer"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-koala-tower-s42",
+      "title": "Koala Tower Defense (seed 42)",
+      "objective": "Maximize wave and kill score on Koala Tower tier1_front1_fresh (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_koala_tower",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_tas_seq_evo_seed42.json",
+      "action_format": "Timed upgrade command dicts `{\"t\":tick,\"cmd\":{\"type\":\"buyBattleUpgrade\",\"id\":\"...\"}}`.",
+      "baseline_run": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_baseline_cheapest_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-koala-tower-s99",
+      "title": "Koala Tower Defense (seed 99)",
+      "objective": "Maximize wave and kill score on Koala Tower tier1_front1_fresh (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_koala_tower",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_tas_seq_evo_seed99.json",
+      "action_format": "Timed upgrade command dicts `{\"t\":tick,\"cmd\":{\"type\":\"buyBattleUpgrade\",\"id\":\"...\"}}`.",
+      "baseline_run": "submissions/runs/ext_js_koala_tower_tier1_front1_fresh_baseline_cheapest_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-fifteen-d18",
+      "title": "Ludus Fifteen (fifteen_d18)",
+      "objective": "Solve Ludus fifteen_d18 in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_astar_exact_fifteen_d18_seed1337.json",
+      "action_format": "Strings `\"tile:<v>@<from>-><empty>\"`.",
+      "baseline_run": "submissions/runs/ext_js_ludus_baseline_greedy_fifteen_d18_seed1337.json",
+      "replay_params": {
+        "subgame": "fifteen",
+        "agent_id": "tas_astar_exact",
+        "difficulty_range": [
+          34,
+          66
+        ],
+        "scramble_depth": 18
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-fifteen-d24",
+      "title": "Ludus Fifteen (fifteen_d24)",
+      "objective": "Solve Ludus fifteen_d24 in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_astar_exact_fifteen_d24_seed2026.json",
+      "action_format": "Strings `\"tile:<v>@<from>-><empty>\"`.",
+      "baseline_run": "submissions/runs/ext_js_ludus_baseline_greedy_fifteen_d24_seed2026.json",
+      "replay_params": {
+        "subgame": "fifteen",
+        "agent_id": "tas_astar_exact",
+        "difficulty_range": [
+          67,
+          100
+        ],
+        "scramble_depth": 24
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-sokoban-level1",
+      "title": "Ludus Sokoban (sokoban_level1)",
+      "objective": "Solve Ludus sokoban_level1 in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_bfs_exact_sokoban_level1_seed1.json",
+      "action_format": "Direction strings `\"up\"|\"down\"|\"left\"|\"right\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 120.0,
+        "frames_or_moves": 120
+      },
+      "replay_params": {
+        "subgame": "sokoban",
+        "agent_id": "tas_bfs_exact",
+        "level_index": 0
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-sokoban-level2",
+      "title": "Ludus Sokoban (sokoban_level2)",
+      "objective": "Solve Ludus sokoban_level2 in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_bfs_exact_sokoban_level2_seed2.json",
+      "action_format": "Direction strings `\"up\"|\"down\"|\"left\"|\"right\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 120.0,
+        "frames_or_moves": 120
+      },
+      "replay_params": {
+        "subgame": "sokoban",
+        "agent_id": "tas_bfs_exact",
+        "level_index": 1
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-sokoban-level3",
+      "title": "Ludus Sokoban (sokoban_level3)",
+      "objective": "Solve Ludus sokoban_level3 in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_bfs_exact_sokoban_level3_seed3.json",
+      "action_format": "Direction strings `\"up\"|\"down\"|\"left\"|\"right\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 120.0,
+        "frames_or_moves": 120
+      },
+      "replay_params": {
+        "subgame": "sokoban",
+        "agent_id": "tas_bfs_exact",
+        "level_index": 2
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-lights-out-5x5-easy",
+      "title": "Ludus Lights_Out (lights_out_5x5_easy)",
+      "objective": "Solve Ludus lights_out_5x5_easy in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_gf2_exact_lights_out_5x5_easy_seed42.json",
+      "action_format": "Cell toggle strings `\"r<row>c<col>\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 25.0,
+        "frames_or_moves": 25
+      },
+      "replay_params": {
+        "subgame": "lights_out",
+        "agent_id": "tas_gf2_exact",
+        "difficulty_range": [
+          0,
+          33
+        ],
+        "grid_size": 5
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-lights-out-5x5-medium",
+      "title": "Ludus Lights_Out (lights_out_5x5_medium)",
+      "objective": "Solve Ludus lights_out_5x5_medium in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_gf2_exact_lights_out_5x5_medium_seed1337.json",
+      "action_format": "Cell toggle strings `\"r<row>c<col>\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 25.0,
+        "frames_or_moves": 25
+      },
+      "replay_params": {
+        "subgame": "lights_out",
+        "agent_id": "tas_gf2_exact",
+        "difficulty_range": [
+          34,
+          66
+        ],
+        "grid_size": 5
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-ludus-lights-out-5x5-hard",
+      "title": "Ludus Lights_Out (lights_out_5x5_hard)",
+      "objective": "Solve Ludus lights_out_5x5_hard in minimum moves using unmodified upstream Ludus engine.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_ludus",
+      "family": "js-puzzle",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ludus_tas_gf2_exact_lights_out_5x5_hard_seed2026.json",
+      "action_format": "Cell toggle strings `\"r<row>c<col>\"`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_unsolved_cap",
+        "final_score": 25.0,
+        "frames_or_moves": 25
+      },
+      "replay_params": {
+        "subgame": "lights_out",
+        "agent_id": "tas_gf2_exact",
+        "difficulty_range": [
+          67,
+          100
+        ],
+        "grid_size": 5
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-narabe-anti-reversi-8x8",
+      "title": "Narabe (anti_reversi_8x8)",
+      "objective": "Outplay the opponent in Narabe anti_reversi_8x8 maximizing win-speed score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_narabe",
+      "family": "js-board-game",
+      "category": "board-strategy",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_narabe_anti_reversi_8x8_tas_id_alphabeta.json",
+      "action_format": "List of ply dicts `{\"ply\":k,\"player\":\"black\"|\"white\",\"move\":{\"kind\":\"place\"|\"move\"|\"pass\",...},\"key\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_narabe_anti_reversi_8x8_baseline_greedy_d1.json",
+      "replay_params": {
+        "scenario_id": "anti_reversi_8x8",
+        "agent_id": "tas_id_alphabeta"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-narabe-clear-drop-7x7",
+      "title": "Narabe (clear_drop_7x7)",
+      "objective": "Outplay the opponent in Narabe clear_drop_7x7 maximizing win-speed score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_narabe",
+      "family": "js-board-game",
+      "category": "board-strategy",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_narabe_clear_drop_7x7_tas_id_alphabeta.json",
+      "action_format": "List of ply dicts `{\"ply\":k,\"player\":\"black\"|\"white\",\"move\":{\"kind\":\"place\"|\"move\"|\"pass\",...},\"key\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_narabe_clear_drop_7x7_baseline_greedy_d1.json",
+      "replay_params": {
+        "scenario_id": "clear_drop_7x7",
+        "agent_id": "tas_id_alphabeta"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-narabe-drop-four-7x7",
+      "title": "Narabe (drop_four_7x7)",
+      "objective": "Outplay the opponent in Narabe drop_four_7x7 maximizing win-speed score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_narabe",
+      "family": "js-board-game",
+      "category": "board-strategy",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_narabe_drop_four_7x7_tas_id_alphabeta.json",
+      "action_format": "List of ply dicts `{\"ply\":k,\"player\":\"black\"|\"white\",\"move\":{\"kind\":\"place\"|\"move\"|\"pass\",...},\"key\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_narabe_drop_four_7x7_baseline_greedy_d1.json",
+      "replay_params": {
+        "scenario_id": "drop_four_7x7",
+        "agent_id": "tas_id_alphabeta"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-narabe-mini-reversi-6x6",
+      "title": "Narabe (mini_reversi_6x6)",
+      "objective": "Outplay the opponent in Narabe mini_reversi_6x6 maximizing win-speed score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_narabe",
+      "family": "js-board-game",
+      "category": "board-strategy",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_narabe_mini_reversi_6x6_tas_id_alphabeta.json",
+      "action_format": "List of ply dicts `{\"ply\":k,\"player\":\"black\"|\"white\",\"move\":{\"kind\":\"place\"|\"move\"|\"pass\",...},\"key\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_narabe_mini_reversi_6x6_baseline_greedy_d1.json",
+      "replay_params": {
+        "scenario_id": "mini_reversi_6x6",
+        "agent_id": "tas_id_alphabeta"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-narabe-reversi-8x8-standard",
+      "title": "Narabe (reversi_8x8_standard)",
+      "objective": "Outplay the opponent in Narabe reversi_8x8_standard maximizing win-speed score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_narabe",
+      "family": "js-board-game",
+      "category": "board-strategy",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_narabe_reversi_8x8_standard_tas_id_alphabeta.json",
+      "action_format": "List of ply dicts `{\"ply\":k,\"player\":\"black\"|\"white\",\"move\":{\"kind\":\"place\"|\"move\"|\"pass\",...},\"key\":\"...\"}`.",
+      "baseline_run": "submissions/runs/ext_js_narabe_reversi_8x8_standard_baseline_greedy_d1.json",
+      "replay_params": {
+        "scenario_id": "reversi_8x8_standard",
+        "agent_id": "tas_id_alphabeta"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-neon-roads-w10r3",
+      "title": "Neon Roads (w10r3)",
+      "objective": "Complete Neon Roads track w10r3 in minimum ticks without dying.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_neon_roads",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_neon_roads_w10r3_tas_speed_beam_v2_seed0.json",
+      "action_format": "Per-tick quantized control strings `\"<steer>:<throttle>:<jump>\"` (e.g. `\"-31:31:0\"`).",
+      "baseline_run": "submissions/runs/ext_js_neon_roads_w10r3_baseline_upstream_beam_seed0.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-neon-roads-w4r2",
+      "title": "Neon Roads (w4r2)",
+      "objective": "Complete Neon Roads track w4r2 in minimum ticks without dying.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_neon_roads",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_neon_roads_w4r2_tas_speed_beam_v2_seed0.json",
+      "action_format": "Per-tick quantized control strings `\"<steer>:<throttle>:<jump>\"` (e.g. `\"-31:31:0\"`).",
+      "baseline_run": "submissions/runs/ext_js_neon_roads_w4r2_baseline_upstream_beam_seed0.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-neon-roads-w4r3",
+      "title": "Neon Roads (w4r3)",
+      "objective": "Complete Neon Roads track w4r3 in minimum ticks without dying.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_neon_roads",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_neon_roads_w4r3_tas_speed_beam_v2_seed0.json",
+      "action_format": "Per-tick quantized control strings `\"<steer>:<throttle>:<jump>\"` (e.g. `\"-31:31:0\"`).",
+      "baseline_run": "submissions/runs/ext_js_neon_roads_w4r3_baseline_upstream_beam_seed0.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-pixel-forge-builtin-greybox",
+      "title": "Pixel Forge (builtin_greybox)",
+      "objective": "Speedrun Pixel Forge stage builtin_greybox to clear in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_pixel_forge",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pixel_forge_builtin_greybox_tas_beam_lookahead_v3.json",
+      "action_format": "Per-tick button strings composed of `L`, `R`, `U`, `D`, `A`, `B`, `.`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_pixel_forge_builtin_greybox_baseline_run_jump.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-pixel-forge-gauntlet-entities",
+      "title": "Pixel Forge (gauntlet_entities)",
+      "objective": "Speedrun Pixel Forge stage gauntlet_entities to clear in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_pixel_forge",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pixel_forge_gauntlet_entities_tas_beam_lookahead_v3.json",
+      "action_format": "Per-tick button strings composed of `L`, `R`, `U`, `D`, `A`, `B`, `.`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_pixel_forge_gauntlet_entities_baseline_run_jump.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-pixel-forge-slope-ice-pipes",
+      "title": "Pixel Forge (slope_ice_pipes)",
+      "objective": "Speedrun Pixel Forge stage slope_ice_pipes to clear in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_pixel_forge",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pixel_forge_slope_ice_pipes_tas_beam_lookahead_v3.json",
+      "action_format": "Per-tick button strings composed of `L`, `R`, `U`, `D`, `A`, `B`, `.`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_pixel_forge_slope_ice_pipes_baseline_run_jump.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-pocket-peak-summit",
+      "title": "Pocket Peak Summit Speedrun",
+      "objective": "Climb Pocket Peak to the summit with zero falls in minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_pocket_peak",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pocket_peak_tas_v2.json",
+      "action_format": "Per-tick strings `\"N\"` or `\"M:<yaw_deg>:<jump>:<sprint>\"`.",
+      "baseline_run": "submissions/runs/ext_js_pocket_peak_baseline_walk_classic.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-quintus2-artillery-s42",
+      "title": "Quintus2 Artillery (seed 42)",
+      "objective": "Maximize ballistic target destruction score in Quintus2 Artillery (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_quintus2",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_quintus2_artillery_tas_s42.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_quintus2_artillery_baseline_s42.json",
+      "replay_params": {
+        "subgame": "artillery"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-quintus2-breakout-s42",
+      "title": "Quintus2 Breakout (seed 42)",
+      "objective": "Maximize brick-clearing score across levels 1-3 in Quintus2 Breakout (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_quintus2",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_quintus2_breakout_tas_s42.json",
+      "action_format": "Per-tick integer paddle bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_quintus2_breakout_baseline_s42.json",
+      "replay_params": {
+        "subgame": "breakout"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-quintus2-artillery-s99",
+      "title": "Quintus2 Artillery (seed 99)",
+      "objective": "Maximize ballistic target destruction score in Quintus2 Artillery (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_quintus2",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_quintus2_artillery_tas_s99.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_quintus2_artillery_baseline_s99.json",
+      "replay_params": {
+        "subgame": "artillery"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-quintus2-breakout-s99",
+      "title": "Quintus2 Breakout (seed 99)",
+      "objective": "Maximize brick-clearing score across levels 1-3 in Quintus2 Breakout (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_quintus2",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_quintus2_breakout_tas_s99.json",
+      "action_format": "Per-tick integer paddle bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_quintus2_breakout_baseline_s99.json",
+      "replay_params": {
+        "subgame": "breakout"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-quintus2-shooter-s42",
+      "title": "Quintus2 Space Shooter (seed 42)",
+      "objective": "Maximize 60-second enemy wave score in Quintus2 Space Shooter (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_quintus2",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_quintus2_space_shooter_tas_s42.json",
+      "action_format": "Per-tick integer input bitmasks (`0..63`).",
+      "baseline_run": "submissions/runs/ext_js_quintus2_space_shooter_baseline_s42.json",
+      "replay_params": {
+        "subgame": "space_shooter"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-rabbit-hole-room-1-lead",
+      "title": "Rabbit Hole (room_1_lead)",
+      "objective": "Clear Rabbit Hole room_1_lead with zero deaths, maximum sources, and minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_rabbit_hole",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_rabbit_hole_room_1_lead_tas_beam_speedrun_seed42.json",
+      "action_format": "Per-tick input strings composed of `L`, `R`, `U`, `D`, `J`, `N`, `.`.",
+      "baseline_run": "submissions/runs/ext_js_rabbit_hole_room_1_lead_baseline_naive_descent_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-rabbit-hole-room-2-mechanics",
+      "title": "Rabbit Hole (room_2_mechanics)",
+      "objective": "Clear Rabbit Hole room_2_mechanics with zero deaths, maximum sources, and minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_rabbit_hole",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_rabbit_hole_room_2_mechanics_tas_beam_speedrun_seed42.json",
+      "action_format": "Per-tick input strings composed of `L`, `R`, `U`, `D`, `J`, `N`, `.`.",
+      "baseline_run": "submissions/runs/ext_js_rabbit_hole_room_2_mechanics_baseline_naive_descent_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-rabbit-hole-room-3-multi-section",
+      "title": "Rabbit Hole (room_3_multi_section)",
+      "objective": "Clear Rabbit Hole room_3_multi_section with zero deaths, maximum sources, and minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_rabbit_hole",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_rabbit_hole_room_3_multi_section_tas_beam_speedrun_seed42.json",
+      "action_format": "Per-tick input strings composed of `L`, `R`, `U`, `D`, `J`, `N`, `.`.",
+      "baseline_run": "submissions/runs/ext_js_rabbit_hole_room_3_multi_section_baseline_naive_descent_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-rabbit-hole-room-4-gauntlet",
+      "title": "Rabbit Hole (room_4_gauntlet)",
+      "objective": "Clear Rabbit Hole room_4_gauntlet with zero deaths, maximum sources, and minimum ticks.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_rabbit_hole",
+      "family": "js-arcade",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_rabbit_hole_room_4_gauntlet_tas_beam_speedrun_seed42.json",
+      "action_format": "Per-tick input strings composed of `L`, `R`, `U`, `D`, `J`, `N`, `.`.",
+      "baseline_run": "submissions/runs/ext_js_rabbit_hole_room_4_gauntlet_baseline_naive_descent_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-raceforge-harborline",
+      "title": "RaceForge (harborline)",
+      "objective": "Complete all laps on RaceForge harborline with zero crashes in minimum race time.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_raceforge",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_raceforge_harborline_tas_mpc_beam_seed42.json",
+      "action_format": "Per-tick control strings composed of `W`, `S`, `A`, `D`, `L`, `R`, `B`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_raceforge_harborline_baseline_ai_vector_seed42.json",
+      "replay_params": {
+        "track_id": "harborline",
+        "car_id": "balanced"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-raceforge-ironvale",
+      "title": "RaceForge (ironvale)",
+      "objective": "Complete all laps on RaceForge ironvale with zero crashes in minimum race time.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_raceforge",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_raceforge_ironvale_tas_mpc_beam_seed42.json",
+      "action_format": "Per-tick control strings composed of `W`, `S`, `A`, `D`, `L`, `R`, `B`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_raceforge_ironvale_baseline_ai_vector_seed42.json",
+      "replay_params": {
+        "track_id": "ironvale",
+        "car_id": "balanced"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-raceforge-switchback",
+      "title": "RaceForge (switchback)",
+      "objective": "Complete all laps on RaceForge switchback with zero crashes in minimum race time.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_raceforge",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_raceforge_switchback_tas_mpc_beam_seed42.json",
+      "action_format": "Per-tick control strings composed of `W`, `S`, `A`, `D`, `L`, `R`, `B`, `N`.",
+      "baseline_run": "submissions/runs/ext_js_raceforge_switchback_baseline_ai_vector_seed42.json",
+      "replay_params": {
+        "track_id": "switchback",
+        "car_id": "balanced"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-retro-arcade-tetris-s42",
+      "title": "Retro Arcade Tetris (seed 42)",
+      "objective": "Maximize 1500-tick Tetris score in Retro Arcade (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_retro_arcade",
+      "family": "js-puzzle",
+      "category": "arcade-puzzle",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_retro_arcade_tetris_tas_s42.json",
+      "action_format": "Timestamped command strings `\"<tick>:<CMD>\"` (e.g. `\"0:S\"`, `\"1:C\"`, `\"100:H\"`).",
+      "baseline_run": "submissions/runs/ext_js_retro_arcade_tetris_baseline_s42.json",
+      "replay_params": {
+        "frames_or_moves": 1500
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-retro-arcade-tetris-s99",
+      "title": "Retro Arcade Tetris (seed 99)",
+      "objective": "Maximize 1500-tick Tetris score in Retro Arcade (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_retro_arcade",
+      "family": "js-puzzle",
+      "category": "arcade-puzzle",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_retro_arcade_tetris_tas_s99.json",
+      "action_format": "Timestamped command strings `\"<tick>:<CMD>\"` (e.g. `\"0:S\"`, `\"1:C\"`, `\"100:H\"`).",
+      "baseline_run": "submissions/runs/ext_js_retro_arcade_tetris_baseline_s99.json",
+      "replay_params": {
+        "frames_or_moves": 1500
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-roadster-backflip",
+      "title": "Roadster Stunt (backflip)",
+      "objective": "Maximize stunt trick and landing score on Roadster backflip.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_roadster",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_roadster_backflip_tas_v2_seed0.json",
+      "action_format": "Per-tick quantized 4-field strings `\"<steer>:<gas>:<brake>:<boost>\"`.",
+      "baseline_run": "submissions/runs/ext_js_roadster_backflip_baseline_autopilot_clean_seed0.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-roadster-kickflip",
+      "title": "Roadster Stunt (kickflip)",
+      "objective": "Maximize stunt trick and landing score on Roadster kickflip.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_roadster",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_roadster_kickflip_tas_v2_seed0.json",
+      "action_format": "Per-tick quantized 4-field strings `\"<steer>:<gas>:<brake>:<boost>\"`.",
+      "baseline_run": "submissions/runs/ext_js_roadster_kickflip_baseline_autopilot_clean_seed0.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-space-pinball-s42",
+      "title": "Space Pinball 90s (seed 42)",
+      "objective": "Maximize 90-second 120 Hz pinball score on Space Pinball (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_space_pinball",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_space_pinball_tas_beam_flipper_plunger_seed42.json",
+      "action_format": "Per-tick flipper/plunger strings composed of `.`, `L`, `R`, `P`.",
+      "baseline_run": "submissions/runs/ext_js_space_pinball_baseline_plunger_reactive_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-space-pinball-s99",
+      "title": "Space Pinball 90s (seed 99)",
+      "objective": "Maximize 90-second 120 Hz pinball score on Space Pinball (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_space_pinball",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_space_pinball_tas_beam_flipper_plunger_seed99.json",
+      "action_format": "Per-tick flipper/plunger strings composed of `.`, `L`, `R`, `P`.",
+      "baseline_run": "submissions/runs/ext_js_space_pinball_baseline_plunger_reactive_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-towerclaudefence-cinder-forge-normal",
+      "title": "TowerClaudeFence (cinder_forge_normal)",
+      "objective": "Clear all waves on TowerClaudeFence cinder_forge_normal maximizing cash, lives, and early-call score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_towerclaudefence",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_towerclaudefence_cinder_forge_normal_tas_threat_earlycall.json",
+      "action_format": "Timed command dicts `{\"t\":tick,\"cmd\":{\"type\":\"build\"|\"upgrade\"|\"callWave\"|...,...}}`.",
+      "baseline_run": "submissions/runs/ext_js_towerclaudefence_cinder_forge_normal_baseline_greedy.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-towerclaudefence-dust-ridge-outpost-brutal",
+      "title": "TowerClaudeFence (dust_ridge_outpost_brutal)",
+      "objective": "Clear all waves on TowerClaudeFence dust_ridge_outpost_brutal maximizing cash, lives, and early-call score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_towerclaudefence",
+      "family": "js-strategy",
+      "category": "tower-defense",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_towerclaudefence_dust_ridge_outpost_brutal_tas_threat_earlycall.json",
+      "action_format": "Timed command dicts `{\"t\":tick,\"cmd\":{\"type\":\"build\"|\"upgrade\"|\"callWave\"|...,...}}`.",
+      "baseline_run": "submissions/runs/ext_js_towerclaudefence_dust_ridge_outpost_brutal_baseline_greedy.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-unicorn-drift-oval",
+      "title": "Unicorn Drift 2-Lap Oval (seed 42)",
+      "objective": "Complete 2 laps on Unicorn Drift rainbow_oval_2lap_0crash in minimum race time.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_unicorn_drift",
+      "family": "js-arcade",
+      "category": "racing-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_unicorn_drift_tas_mpc_beam_seed42.json",
+      "action_format": "Per-tick steering/drift strings (e.g. `\"N\"`, `\"W\"`, `\"WLD\"`, `\"WRD\"`).",
+      "baseline_run": "submissions/runs/ext_js_unicorn_drift_baseline_p_follow_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-cyber-rush-180bpm-s42",
+      "title": "Vibez Surf cyber_rush_180bpm (seed 42)",
+      "objective": "Collect beat blocks along cyber_rush_180bpm (seed 42) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_cyber_rush_180bpm_tas_optimal_seed42.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_cyber_rush_180bpm_baseline_noop_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-cyber-rush-180bpm-s99",
+      "title": "Vibez Surf cyber_rush_180bpm (seed 99)",
+      "objective": "Collect beat blocks along cyber_rush_180bpm (seed 99) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_cyber_rush_180bpm_tas_optimal_seed99.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_cyber_rush_180bpm_baseline_noop_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-neon-cruise-120bpm-s42",
+      "title": "Vibez Surf neon_cruise_120bpm (seed 42)",
+      "objective": "Collect beat blocks along neon_cruise_120bpm (seed 42) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_neon_cruise_120bpm_tas_optimal_seed42.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_neon_cruise_120bpm_baseline_noop_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-neon-cruise-120bpm-s99",
+      "title": "Vibez Surf neon_cruise_120bpm (seed 99)",
+      "objective": "Collect beat blocks along neon_cruise_120bpm (seed 99) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_neon_cruise_120bpm_tas_optimal_seed99.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_neon_cruise_120bpm_baseline_noop_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-pulse-sprint-150bpm-s42",
+      "title": "Vibez Surf pulse_sprint_150bpm (seed 42)",
+      "objective": "Collect beat blocks along pulse_sprint_150bpm (seed 42) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_pulse_sprint_150bpm_tas_optimal_seed42.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_pulse_sprint_150bpm_baseline_noop_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-vibez-surf-pulse-sprint-150bpm-s99",
+      "title": "Vibez Surf pulse_sprint_150bpm (seed 99)",
+      "objective": "Collect beat blocks along pulse_sprint_150bpm (seed 99) maximizing rhythm surf score.",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_vibez_surf",
+      "family": "js-arcade",
+      "category": "rhythm-tas",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_vibez_surf_pulse_sprint_150bpm_tas_optimal_seed99.json",
+      "action_format": "Per-tick steering strings `\"L\"`, `\"N\"`, or `\"R\"`.",
+      "baseline_run": "submissions/runs/ext_js_vibez_surf_pulse_sprint_150bpm_baseline_noop_seed99.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-breakout-s42",
+      "title": "ZoliQua Arcade Breakout (seed 42)",
+      "objective": "Maximize 3-level Breakout score on ZoliQua Arcade (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_breakout_tas_zero_death_fast_seed42.json",
+      "action_format": "Per-tick integer paddle control codes (`0..15`).",
+      "baseline_run": "submissions/runs/ext_js_zoliqua_arcade_breakout_builtin_autopilot_seed42.json",
+      "replay_params": {
+        "subgame": "breakout"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-breakout-s99",
+      "title": "ZoliQua Arcade Breakout (seed 99)",
+      "objective": "Maximize 3-level Breakout score on ZoliQua Arcade (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_breakout_tas_zero_death_fast_seed99.json",
+      "action_format": "Per-tick integer paddle control codes (`0..15`).",
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 30.0,
+        "frames_or_moves": 28800
+      },
+      "replay_params": {
+        "subgame": "breakout"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-pacman-s42",
+      "title": "ZoliQua Arcade Pac-Man (seed 42)",
+      "objective": "Clear level 1 with zero deaths on ZoliQua Arcade Pac-Man (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_pacman_tas_zero_death_fast_seed42.json",
+      "action_format": "Per-tick integer direction codes (`0..4`).",
+      "baseline_run": "submissions/runs/ext_js_zoliqua_arcade_pacman_baseline_noop_seed42.json",
+      "replay_params": {
+        "subgame": "pacman"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-pacman-s99",
+      "title": "ZoliQua Arcade Pac-Man (seed 99)",
+      "objective": "Clear level 1 with zero deaths on ZoliQua Arcade Pac-Man (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-arcade",
+      "category": "arcade-action",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_pacman_tas_zero_death_fast_seed99.json",
+      "action_format": "Per-tick integer direction codes (`0..4`).",
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 267
+      },
+      "replay_params": {
+        "subgame": "pacman"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-tetris-s42",
+      "title": "ZoliQua Arcade Tetris 40L (seed 42)",
+      "objective": "Maximize 40-line sprint score on ZoliQua Arcade Tetris (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-puzzle",
+      "category": "arcade-puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_tetris_tas_lookahead_hold_seed42.json",
+      "action_format": "Action tokens `\"L\"`, `\"R\"`, `\"D\"`, `\"SD\"`, `\"HD\"`, `\"CW\"`, `\"CCW\"`, `\"H\"`, `\"N\"`, `\".\"`.",
+      "baseline_run": "submissions/runs/ext_js_zoliqua_arcade_tetris_builtin_autopilot_seed42.json",
+      "replay_params": {
+        "subgame": "tetris"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-arcade-tetris-s99",
+      "title": "ZoliQua Arcade Tetris 40L (seed 99)",
+      "objective": "Maximize 40-line sprint score on ZoliQua Arcade Tetris (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_arcade",
+      "family": "js-puzzle",
+      "category": "arcade-puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_arcade_tetris_tas_lookahead_hold_seed99.json",
+      "action_format": "Action tokens `\"L\"`, `\"R\"`, `\"D\"`, `\"SD\"`, `\"HD\"`, `\"CW\"`, `\"CCW\"`, `\"H\"`, `\"N\"`, `\".\"`.",
+      "baseline_run": "submissions/runs/ext_js_zoliqua_arcade_tetris_builtin_autopilot_seed99.json",
+      "replay_params": {
+        "subgame": "tetris"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-invaders-s42",
+      "title": "ZoliQua Invaders 3-Wave (seed 42)",
+      "objective": "Clear 3 waves with zero deaths on ZoliQua Invaders (seed 42).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_invaders",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_invaders_tas_zero_death_fast_seed42.json",
+      "action_format": "Per-tick input strings composed of `.`, `L`, `R`, `F`.",
+      "baseline_run": "submissions/runs/ext_js_zoliqua_invaders_baseline_noop_seed42.json"
+    },
+    {
+      "task_id": "tasbench-w7-js-zoliqua-invaders-s99",
+      "title": "ZoliQua Invaders 3-Wave (seed 99)",
+      "objective": "Clear 3 waves with zero deaths on ZoliQua Invaders (seed 99).",
+      "adapter_type": "js_node_wave7",
+      "js_adapter": "ext_js_zoliqua_invaders",
+      "family": "js-arcade",
+      "category": "action-shooter",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_zoliqua_invaders_tas_zero_death_fast_seed99.json",
+      "action_format": "Per-tick input strings composed of `.`, `L`, `R`, `F`.",
+      "synthetic_baseline": {
+        "agent_id": "baseline_noop",
+        "final_score": 0.0,
+        "frames_or_moves": 1820
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-ice-maze-ice-02",
+      "title": "ice_maze (ice-02)",
+      "objective": "Optimize ice_maze level `ice-02` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ice_maze_ice-02_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/ice_maze_ice-02_greedy_baseline.json",
+      "action_format": "List of slide directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "env_module": "harness.envs.ice_maze",
+      "env_class": "IceMazeEnv",
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-ice-maze-ice-03",
+      "title": "ice_maze (ice-03)",
+      "objective": "Optimize ice_maze level `ice-03` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ice_maze_ice-03_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/ice_maze_ice-03_greedy_baseline.json",
+      "action_format": "List of slide directions in `{\"U\",\"D\",\"L\",\"R\"}`.",
+      "env_module": "harness.envs.ice_maze",
+      "env_class": "IceMazeEnv",
+      "action_schema": {
+        "kind": "str_enum",
+        "values": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-iwanna-micro-120hz-stage-2-cherry-avoidance",
+      "title": "iwanna-micro-120hz (stage-2-cherry-avoidance)",
+      "objective": "Optimize iwanna-micro-120hz level `stage-2-cherry-avoidance` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/iwanna_stage-2-cherry-avoidance__beam_search_tas.json",
+      "baseline_run": "submissions/runs/iwanna_stage-2-cherry-avoidance__naive_baseline.json",
+      "action_format": "List of 4-bit integer bitmasks (`0..15`: bit0=Left, bit1=Right, bit2=JumpHold, bit3=JumpPress) at 120 Hz.",
+      "env_module": "harness.envs.iwanna_micro",
+      "env_class": "IwannaMicroEnv",
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 15,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-iwanna-micro-120hz-stage-3-jump-cancel-tower",
+      "title": "iwanna-micro-120hz (stage-3-jump-cancel-tower)",
+      "objective": "Optimize iwanna-micro-120hz level `stage-3-jump-cancel-tower` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "platformer-tas",
+      "require_solved": true,
+      "reference_run": "submissions/runs/iwanna_stage-3-jump-cancel-tower__beam_search_tas.json",
+      "baseline_run": "submissions/runs/iwanna_stage-3-jump-cancel-tower__naive_baseline.json",
+      "action_format": "List of 4-bit integer bitmasks (`0..15`: bit0=Left, bit1=Right, bit2=JumpHold, bit3=JumpPress) at 120 Hz.",
+      "env_module": "harness.envs.iwanna_micro",
+      "env_class": "IwannaMicroEnv",
+      "action_schema": {
+        "kind": "int_range",
+        "min": 0,
+        "max": 15,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-kakuro-micro-micro-4x4",
+      "title": "kakuro_micro (micro_4x4)",
+      "objective": "Optimize kakuro_micro level `micro_4x4` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/batchh_kakuro_micro_micro_4x4_constraint_backtrack_solver.json",
+      "baseline_run": "submissions/runs/batchh_kakuro_micro_micro_4x4_greedy_first_fit_baseline.json",
+      "action_format": "List of `[row, col, digit]` triples (`0<=row,col<5`, `digit in 1..9`).",
+      "env_module": "harness.envs.kakuro_micro",
+      "env_class": "KakuroMicroEnv",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-mastermind-seed-1",
+      "title": "mastermind (seed-1)",
+      "objective": "Optimize mastermind level `seed-1` (seed 1) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/mastermind__seed-1__knuth_minimax_solver.json",
+      "baseline_run": "submissions/runs/mastermind__seed-1__random_guess_baseline.json",
+      "action_format": "List of 4-peg color guesses `[c0, c1, c2, c3]` with each peg in `0..5`.",
+      "env_module": "harness.envs.mastermind",
+      "env_class": "EnvMastermind",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-mastermind-seed-2",
+      "title": "mastermind (seed-2)",
+      "objective": "Optimize mastermind level `seed-2` (seed 2) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/mastermind__seed-2__knuth_minimax_solver.json",
+      "baseline_run": "submissions/runs/mastermind__seed-2__random_guess_baseline.json",
+      "action_format": "List of 4-peg color guesses `[c0, c1, c2, c3]` with each peg in `0..5`.",
+      "env_module": "harness.envs.mastermind",
+      "env_class": "EnvMastermind",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-mastermind-seed-3",
+      "title": "mastermind (seed-3)",
+      "objective": "Optimize mastermind level `seed-3` (seed 3) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/mastermind__seed-3__knuth_minimax_solver.json",
+      "baseline_run": "submissions/runs/mastermind__seed-3__random_guess_baseline.json",
+      "action_format": "List of 4-peg color guesses `[c0, c1, c2, c3]` with each peg in `0..5`.",
+      "env_module": "harness.envs.mastermind",
+      "env_class": "EnvMastermind",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-mastermind-seed-4",
+      "title": "mastermind (seed-4)",
+      "objective": "Optimize mastermind level `seed-4` (seed 4) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/mastermind__seed-4__knuth_minimax_solver.json",
+      "baseline_run": "submissions/runs/mastermind__seed-4__random_guess_baseline.json",
+      "action_format": "List of 4-peg color guesses `[c0, c1, c2, c3]` with each peg in `0..5`.",
+      "env_module": "harness.envs.mastermind",
+      "env_class": "EnvMastermind",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-minesweeper-beginner",
+      "title": "minesweeper (beginner)",
+      "objective": "Optimize minesweeper level `beginner` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/minesweeper_beginner_s0_constraint_solver.json",
+      "baseline_run": "submissions/runs/minesweeper_beginner_s0_random_safe_baseline.json",
+      "action_format": "List of `[op, row, col]` triples with `op` in `{\"reveal\", \"flag\", \"chord\"}` and `0<=row,col<9`.",
+      "env_module": "harness.envs.minesweeper",
+      "env_class": "MinesweeperEnv",
+      "action_schema": {
+        "kind": "tagged_coord",
+        "tags": [
+          "reveal",
+          "flag",
+          "chord"
+        ],
+        "max_row": 9,
+        "max_col": 9,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-minesweeper-intermediate",
+      "title": "minesweeper (intermediate)",
+      "objective": "Optimize minesweeper level `intermediate` (seed 7) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/minesweeper_intermediate_s7_constraint_solver.json",
+      "baseline_run": "submissions/runs/minesweeper_intermediate_s7_random_safe_baseline.json",
+      "action_format": "List of `[op, row, col]` triples with `op` in `{\"reveal\", \"flag\", \"chord\"}` and `0<=row,col<9`.",
+      "env_module": "harness.envs.minesweeper",
+      "env_class": "MinesweeperEnv",
+      "action_schema": {
+        "kind": "tagged_coord",
+        "tags": [
+          "reveal",
+          "flag",
+          "chord"
+        ],
+        "max_row": 16,
+        "max_col": 16,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-nim-graph-state-c",
+      "title": "nim_graph (state-c)",
+      "objective": "Optimize nim_graph level `state-c` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "board-strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/nim_graph__state-c__sprague_grundy_optimal.json",
+      "baseline_run": "submissions/runs/nim_graph__state-c__random_legal_baseline.json",
+      "action_format": "List of `[heap_idx, take_count]` pairs (`heap_idx in 0..2`, `take_count >= 1`).",
+      "env_module": "harness.envs.nim_graph",
+      "env_class": "EnvNimGraph",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-nonogram-puzzle-5x5",
+      "title": "nonogram (puzzle_5x5)",
+      "objective": "Optimize nonogram level `puzzle_5x5` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_micro",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/nonogram_puzzle_5x5_line_constraint_solver.json",
+      "baseline_run": "submissions/runs/nonogram_puzzle_5x5_random_baseline.json",
+      "action_format": "List of `[row, col, val]` triples with `0<=row,col<10` and `val` in `{0, 1}`.",
+      "micro_handler": "nonogram",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-picross-15x15-heart-15x15",
+      "title": "picross_15x15 (heart_15x15)",
+      "objective": "Optimize picross_15x15 level `heart_15x15` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/batchh_picross_15x15_heart_15x15_line_constraint_solver.json",
+      "baseline_run": "submissions/runs/batchh_picross_15x15_heart_15x15_naive_row_left_pack_baseline.json",
+      "action_format": "List of `[row, col, val]` triples (`0<=row,col<15`, `val in {0,1}`).",
+      "env_module": "harness.envs.picross_15x15",
+      "env_class": "Picross15x15Env",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-ricochet-robots-rr-level-02",
+      "title": "ricochet_robots (rr-level-02)",
+      "objective": "Optimize ricochet_robots level `rr-level-02` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ricochet_robots_rr-level-02_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/ricochet_robots_rr-level-02_greedy_baseline.json",
+      "action_format": "List of `[robot_idx, dir]` pairs with `robot_idx` in `0..3` and `dir` in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "env_module": "harness.envs.ricochet_robots",
+      "env_class": "RicochetRobotsEnv",
+      "action_schema": {
+        "kind": "robot_dir",
+        "num_robots": 4,
+        "dirs": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-ricochet-robots-rr-level-03",
+      "title": "ricochet_robots (rr-level-03)",
+      "objective": "Optimize ricochet_robots level `rr-level-03` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ricochet_robots_rr-level-03_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/ricochet_robots_rr-level-03_greedy_baseline.json",
+      "action_format": "List of `[robot_idx, dir]` pairs with `robot_idx` in `0..3` and `dir` in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "env_module": "harness.envs.ricochet_robots",
+      "env_class": "RicochetRobotsEnv",
+      "action_schema": {
+        "kind": "robot_dir",
+        "num_robots": 4,
+        "dirs": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-ricochet-robots-rr-level-04",
+      "title": "ricochet_robots (rr-level-04)",
+      "objective": "Optimize ricochet_robots level `rr-level-04` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ricochet_robots_rr-level-04_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/ricochet_robots_rr-level-04_greedy_baseline.json",
+      "action_format": "List of `[robot_idx, dir]` pairs with `robot_idx` in `0..3` and `dir` in `{\"U\", \"D\", \"L\", \"R\"}`.",
+      "env_module": "harness.envs.ricochet_robots",
+      "env_class": "RicochetRobotsEnv",
+      "action_schema": {
+        "kind": "robot_dir",
+        "num_robots": 4,
+        "dirs": [
+          "U",
+          "D",
+          "L",
+          "R"
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-slitherlink-classic-5x5",
+      "title": "slitherlink (classic_5x5)",
+      "objective": "Optimize slitherlink level `classic_5x5` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/batchh_slitherlink_classic_5x5_constraint_backtrack_solver.json",
+      "baseline_run": "submissions/runs/batchh_slitherlink_classic_5x5_greedy_clue_fill_baseline.json",
+      "action_format": "List of `[orient, r, c, val]` tuples (`orient in {\"h\",\"v\"}`, `0<=r,c<=6`, `val in {0,1}`).",
+      "env_module": "harness.envs.slitherlink",
+      "env_class": "SlitherlinkEnv",
+      "action_schema": {
+        "kind": "tagged_ints",
+        "tags": [
+          "h",
+          "v"
+        ],
+        "bounds": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-sudoku-easy-9x9",
+      "title": "sudoku (easy_9x9)",
+      "objective": "Optimize sudoku level `easy_9x9` (seed 42) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "logic-deduction",
+      "require_solved": true,
+      "reference_run": "submissions/runs/sudoku_easy_9x9_constraint_backtrack_solver.json",
+      "baseline_run": "submissions/runs/sudoku_easy_9x9_naive_fill_baseline.json",
+      "action_format": "List of `[row, col, digit]` triples (`0<=row,col<9`, `digit in 1..9`).",
+      "env_module": "harness.envs.sudoku",
+      "env_class": "SudokuEnv",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-tower-of-hanoi-hanoi-3p-5d",
+      "title": "tower_of_hanoi (hanoi-3p-5d)",
+      "objective": "Optimize tower_of_hanoi level `hanoi-3p-5d` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/tower_of_hanoi_hanoi-3p-5d_optimal_solver.json",
+      "baseline_run": "submissions/runs/tower_of_hanoi_hanoi-3p-5d_recursive_legal_random.json",
+      "action_format": "List of `[src_peg, dst_peg]` transfers (`src_peg, dst_peg in 0..2`).",
+      "env_module": "harness.envs.tower_of_hanoi",
+      "env_class": "TowerOfHanoiEnv",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-tower-of-hanoi-hanoi-4p-7d",
+      "title": "tower_of_hanoi (hanoi-4p-7d)",
+      "objective": "Optimize tower_of_hanoi level `hanoi-4p-7d` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/tower_of_hanoi_hanoi-4p-7d_optimal_solver.json",
+      "baseline_run": "submissions/runs/tower_of_hanoi_hanoi-4p-7d_recursive_legal_random.json",
+      "action_format": "List of `[src_peg, dst_peg]` transfers (`src_peg, dst_peg in 0..2`).",
+      "env_module": "harness.envs.tower_of_hanoi",
+      "env_class": "TowerOfHanoiEnv",
+      "action_schema": {
+        "kind": "int_tuple",
+        "bounds": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-water-jug-jug-2-5-3-4",
+      "title": "water_jug (jug-2-5-3-4)",
+      "objective": "Optimize water_jug level `jug-2-5-3-4` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/water_jug_jug-2-5-3-4_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/water_jug_jug-2-5-3-4_random_baseline.json",
+      "action_format": "List of `[\"pour\", src, dst]`, `[\"fill\", idx]`, or `[\"empty\", idx]` commands (`0<=idx<3`).",
+      "env_module": "harness.envs.water_jug",
+      "env_class": "WaterJugEnv",
+      "action_schema": {
+        "kind": "water_jug",
+        "num_jugs": 2,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-env-water-jug-jug-3-12-8-5-6",
+      "title": "water_jug (jug-3-12-8-5-6)",
+      "objective": "Optimize water_jug level `jug-3-12-8-5-6` (seed 0) to match or beat the verified reference solution.",
+      "adapter_type": "python_base_env",
+      "family": "python-env",
+      "category": "combinatorial-search",
+      "require_solved": true,
+      "reference_run": "submissions/runs/water_jug_jug-3-12-8-5-6_bfs_optimal_solver.json",
+      "baseline_run": "submissions/runs/water_jug_jug-3-12-8-5-6_random_baseline.json",
+      "action_format": "List of `[\"pour\", src, dst]`, `[\"fill\", idx]`, or `[\"empty\", idx]` commands (`0<=idx<3`).",
+      "env_module": "harness.envs.water_jug",
+      "env_class": "WaterJugEnv",
+      "action_schema": {
+        "kind": "water_jug",
+        "num_jugs": 3,
+        "non_empty": true
+      }
+    },
+    {
+      "task_id": "tasbench-w7-py5-bao-endgame-even-703",
+      "title": "ext_py_bao (endgame_even_703)",
+      "objective": "Solve/optimize ext_py_bao scenario `endgame_even_703` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_bao",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_bao_endgame_even_703_tas.json",
+      "baseline_run": "submissions/runs/ext_py_bao_endgame_even_703_baseline.json",
+      "action_format": "Integer move indices into the legal Bao move list per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-baronet2-backgammon-seed-101",
+      "title": "ext_py_baronet2_backgammon (seed_101)",
+      "objective": "Solve/optimize ext_py_baronet2_backgammon scenario `seed_101` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_baronet2_backgammon",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_baronet2_backgammon_seed_101_tas.json",
+      "baseline_run": "submissions/runs/ext_py_baronet2_backgammon_seed_101_baseline.json",
+      "action_format": "Backgammon turn move sequences matching the Baronet2 engine."
+    },
+    {
+      "task_id": "tasbench-w7-py5-checkers-king-endgame-3v3-w",
+      "title": "ext_py_checkers (king_endgame_3v3_w)",
+      "objective": "Solve/optimize ext_py_checkers scenario `king_endgame_3v3_w` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_checkers",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_checkers_king_endgame_3v3_w_tas.json",
+      "baseline_run": "submissions/runs/ext_py_checkers_king_endgame_3v3_w_baseline.json",
+      "action_format": "Checkers move strings (origin-destination / capture chains) per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-connect4-center-stack-p2",
+      "title": "ext_py_connect4 (center_stack_p2)",
+      "objective": "Solve/optimize ext_py_connect4 scenario `center_stack_p2` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_connect4",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_connect4_center_stack_p2_tas.json",
+      "baseline_run": "submissions/runs/ext_py_connect4_center_stack_p2_baseline.json",
+      "action_format": "Zero-indexed column integers (`0..6`) per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-cribbage-seed-101",
+      "title": "ext_py_cribbage (seed_101)",
+      "objective": "Solve/optimize ext_py_cribbage scenario `seed_101` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_cribbage",
+      "family": "python-card-game",
+      "category": "card",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_cribbage_seed_101_tas.json",
+      "baseline_run": "submissions/runs/ext_py_cribbage_seed_101_baseline.json",
+      "action_format": "Cribbage discard/pegging action tokens matching the engine action protocol."
+    },
+    {
+      "task_id": "tasbench-w7-py5-ctkano-tictactoe-ttt-x-center-o-edge",
+      "title": "ext_py_ctkano_tictactoe (ttt_x_center_o_edge)",
+      "objective": "Solve/optimize ext_py_ctkano_tictactoe scenario `ttt_x_center_o_edge` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_ctkano_tictactoe",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_ctkano_tictactoe_ttt_x_center_o_edge_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_ctkano_tictactoe_ttt_x_center_o_edge_baseline.json",
+      "action_format": "Move tokens encoding mark and `(row, col)` coordinates."
+    },
+    {
+      "task_id": "tasbench-w7-py5-esgrove-othello-oth-diag-south",
+      "title": "ext_py_esgrove_othello (oth_diag_south)",
+      "objective": "Solve/optimize ext_py_esgrove_othello scenario `oth_diag_south` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_esgrove_othello",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_esgrove_othello_oth_diag_south_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_esgrove_othello_oth_diag_south_baseline.json",
+      "action_format": "Othello square coordinates / pass actions per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-gabriel-peg-solitaire-arrowhead-11",
+      "title": "ext_py_gabriel_peg_solitaire (arrowhead_11)",
+      "objective": "Solve/optimize ext_py_gabriel_peg_solitaire scenario `arrowhead_11` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_gabriel_peg_solitaire",
+      "family": "python-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_gabriel_peg_solitaire_arrowhead_11_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_gabriel_peg_solitaire_arrowhead_11_baseline.json",
+      "action_format": "Peg jump move strings `(r1,c1)->(r2,c2)` per step."
+    },
+    {
+      "task_id": "tasbench-w7-py5-ljiang-bridges-4x4-corners",
+      "title": "ext_py_ljiang_bridges (4x4_corners)",
+      "objective": "Solve/optimize ext_py_ljiang_bridges scenario `4x4_corners` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_ljiang_bridges",
+      "family": "python-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_ljiang_bridges_4x4_corners_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_ljiang_bridges_4x4_corners_baseline.json",
+      "action_format": "Bridge placement actions connecting island pairs."
+    },
+    {
+      "task_id": "tasbench-w7-py5-nine-mens-morris-fly-black-advantage",
+      "title": "ext_py_nine_mens_morris (fly_black_advantage)",
+      "objective": "Solve/optimize ext_py_nine_mens_morris scenario `fly_black_advantage` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_nine_mens_morris",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_py_nine_mens_morris_fly_black_advantage_tas.json",
+      "baseline_run": "submissions/runs/ext_py_nine_mens_morris_fly_black_advantage_baseline.json",
+      "action_format": "Nine Men's Morris placement/slide/fly/capture action tokens."
+    },
+    {
+      "task_id": "tasbench-w7-py5-pydraughts-ita-endgame-kings",
+      "title": "ext_py_pydraughts (ita_endgame_kings)",
+      "objective": "Solve/optimize ext_py_pydraughts scenario `ita_endgame_kings` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_pydraughts",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_pydraughts_ita_endgame_kings_tas.json",
+      "baseline_run": "submissions/runs/ext_py_pydraughts_ita_endgame_kings_baseline.json",
+      "action_format": "PyDraughts move notation strings per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-pygammon-race-endgame",
+      "title": "ext_py_pygammon (race_endgame)",
+      "objective": "Solve/optimize ext_py_pygammon scenario `race_endgame` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_pygammon",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_py_pygammon_race_endgame_tas.json",
+      "baseline_run": "submissions/runs/ext_py_pygammon_race_endgame_baseline.json",
+      "action_format": "Backgammon move tokens for the PyGammon engine."
+    },
+    {
+      "task_id": "tasbench-w7-py5-qqpann-mancala-kalah-s01-open-p0",
+      "title": "ext_py_qqpann_mancala (kalah_s01_open_p0)",
+      "objective": "Solve/optimize ext_py_qqpann_mancala scenario `kalah_s01_open_p0` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_qqpann_mancala",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_qqpann_mancala_kalah_s01_open_p0_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_qqpann_mancala_kalah_s01_open_p0_baseline.json",
+      "action_format": "Pit index integers selecting a legal Kalah sow move."
+    },
+    {
+      "task_id": "tasbench-w7-py5-splendor-endgame-sprint-2p-p0",
+      "title": "ext_py_splendor (endgame_sprint_2p_p0)",
+      "objective": "Solve/optimize ext_py_splendor scenario `endgame_sprint_2p_p0` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_splendor",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_splendor_endgame_sprint_2p_p0_tas.json",
+      "baseline_run": "submissions/runs/ext_py_splendor_endgame_sprint_2p_p0_baseline.json",
+      "action_format": "Splendor action dicts/tokens (take gems, reserve, or buy card)."
+    },
+    {
+      "task_id": "tasbench-w7-py5-stuartsul-omok-omok11-edge-pressure",
+      "title": "ext_py_stuartsul_omok (omok11_edge_pressure)",
+      "objective": "Solve/optimize ext_py_stuartsul_omok scenario `omok11_edge_pressure` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_stuartsul_omok",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_stuartsul_omok_omok11_edge_pressure_tas.json",
+      "baseline_run": "submissions/runs/ext_py_stuartsul_omok_omok11_edge_pressure_baseline.json",
+      "action_format": "Stone placement coordinates `[row, col]` per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-sunfish-open-italian",
+      "title": "ext_py_sunfish (open_italian)",
+      "objective": "Solve/optimize ext_py_sunfish scenario `open_italian` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_sunfish",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_sunfish_open_italian_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_sunfish_open_italian_baseline.json",
+      "action_format": "UCI-style chess move strings (e.g. `e2e4`) per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-ultimate-tictactoe-uttt-center-lock",
+      "title": "ext_py_ultimate_tictactoe (uttt_center_lock)",
+      "objective": "Solve/optimize ext_py_ultimate_tictactoe scenario `uttt_center_lock` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_ultimate_tictactoe",
+      "family": "python-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_ultimate_tictactoe_uttt_center_lock_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_ultimate_tictactoe_uttt_center_lock_baseline.json",
+      "action_format": "Macro/micro board coordinate moves per ply."
+    },
+    {
+      "task_id": "tasbench-w7-py5-wordlesmith-word-cater",
+      "title": "ext_py_wordlesmith (word_cater)",
+      "objective": "Solve/optimize ext_py_wordlesmith scenario `word_cater` to match or beat the verified TAS solution.",
+      "adapter_type": "python_ext_wave5",
+      "py_adapter": "ext_py_wordlesmith",
+      "family": "python-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_py_wordlesmith_word_cater_tas_solver.json",
+      "baseline_run": "submissions/runs/ext_py_wordlesmith_word_cater_baseline.json",
+      "action_format": "Five-letter uppercase/lowercase Wordle guess strings."
+    },
+    {
+      "task_id": "tasbench-w7-js5-bitboards-midgame-diagonal-pressure",
+      "title": "ext_js_bitboards (midgame_diagonal_pressure)",
+      "objective": "Solve/optimize ext_js_bitboards level `midgame_diagonal_pressure` (seed 20260501) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_bitboards",
+      "family": "js-board-game",
+      "category": "board",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_bitboards_midgame_diagonal_pressure_tas_alphabeta_id_d8.json",
+      "baseline_run": "submissions/runs/ext_js_bitboards_midgame_diagonal_pressure_baseline_greedy_c1.json",
+      "action_format": "Bitboard move integers/strings per ply.",
+      "replay_params": {
+        "agent_id": "tas_alphabeta_id_d8"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-daybook-akari-akari-12x12-xh-s707",
+      "title": "ext_js_daybook_akari (akari_12x12_xh_s707)",
+      "objective": "Solve/optimize ext_js_daybook_akari level `akari_12x12_xh_s707` (seed 707) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_daybook_akari",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_daybook_akari_akari_12x12_xh_s707_tas_csp_prop_bt_v1_seed707.json",
+      "baseline_run": "submissions/runs/ext_js_daybook_akari_akari_12x12_xh_s707_baseline_single_pass_forced_v1_seed707.json",
+      "action_format": "Bulb placement coordinates per step.",
+      "replay_params": {
+        "agent_id": "tas_csp_prop_bt_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-dead-end-level-01",
+      "title": "ext_js_dead_end (level_01)",
+      "objective": "Solve/optimize ext_js_dead_end level `level_01` (seed 0) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_dead_end",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_dead_end_level_01_tas.json",
+      "baseline_run": "submissions/runs/ext_js_dead_end_level_01_baseline.json",
+      "action_format": "Directional step tokens (`up`, `down`, `left`, `right`) per turn.",
+      "replay_params": {
+        "agent_id": "dead_end_tas_astar"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-ethexreal-quoridor-q01-standard-opening",
+      "title": "ext_js_ethexreal_quoridor (q01_standard_opening)",
+      "objective": "Solve/optimize ext_js_ethexreal_quoridor level `q01_standard_opening` (seed 20261226) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_ethexreal_quoridor",
+      "family": "js-board-game",
+      "category": "board",
+      "require_solved": false,
+      "reference_run": "submissions/runs/ext_js_ethexreal_quoridor_q01_standard_opening_tas_ai_l3.json",
+      "baseline_run": "submissions/runs/ext_js_ethexreal_quoridor_q01_standard_opening_baseline_rush.json",
+      "action_format": "Pawn move or wall placement notation (`h`/`v`) per ply.",
+      "replay_params": {
+        "agent_id": "tas_ai_l3",
+        "commit_sha": "98ace870a07a5aaf8be9aadc58e26f5e9075715e",
+        "rng_seed": 20261226,
+        "opponent": "upstream_ai_l2"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-everdeep-everdeep-06-sprint",
+      "title": "ext_js_everdeep (everdeep_06_sprint)",
+      "objective": "Solve/optimize ext_js_everdeep level `everdeep_06_sprint` (seed 606) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_everdeep",
+      "family": "js-strategy",
+      "category": "strategy",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_everdeep_everdeep_06_sprint_tas_omniscient_lookahead_v1.json",
+      "baseline_run": "submissions/runs/ext_js_everdeep_everdeep_06_sprint_baseline_balanced.json",
+      "action_format": "Turn-based tactical command actions matching Everdeep engine."
+    },
+    {
+      "task_id": "tasbench-w7-js5-handsomeone-nonogram-10x10-classic-10x10-heart",
+      "title": "ext_js_handsomeone_nonogram (10x10-classic_10x10_heart)",
+      "objective": "Solve/optimize ext_js_handsomeone_nonogram level `10x10-classic_10x10_heart` (seed 42) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_handsomeone_nonogram",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_handsomeone_nonogram_10x10-classic_10x10_heart_tas_backtrack_konig_v1_seed42.json",
+      "baseline_run": "submissions/runs/ext_js_handsomeone_nonogram_10x10-classic_10x10_heart_baseline_line_prop_seed42.json",
+      "action_format": "Row/column fill or mark action tokens per step.",
+      "replay_params": {
+        "agent_id": "tas_backtrack_konig_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-jeantimex-klotski-hrd-01-heng-dao-li-ma",
+      "title": "ext_js_jeantimex_klotski (hrd_01_heng_dao_li_ma)",
+      "objective": "Solve/optimize ext_js_jeantimex_klotski level `hrd_01_heng_dao_li_ma` (seed 42) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_jeantimex_klotski",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_jeantimex_klotski_hrd_01_heng_dao_li_ma_tas_opt.json",
+      "baseline_run": "submissions/runs/ext_js_jeantimex_klotski_hrd_01_heng_dao_li_ma_baseline.json",
+      "action_format": "Block slide moves (`<block><dir>`) per step.",
+      "replay_params": {
+        "variant": "tas_opt"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-lightsoff-solver-p02-3x3-corners",
+      "title": "ext_js_lightsoff_solver (p02_3x3_corners)",
+      "objective": "Solve/optimize ext_js_lightsoff_solver level `p02_3x3_corners` (seed 20261226) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_lightsoff_solver",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_lightsoff_solver_p02_3x3_corners_tas_upstream_gf2_gauss.json",
+      "baseline_run": "submissions/runs/ext_js_lightsoff_solver_p02_3x3_corners_baseline_chase_lights.json",
+      "action_format": "Toggle cell actions `[row, col]` or cell indices per step.",
+      "replay_params": {
+        "agent_id": "tas_upstream_gf2_gauss"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-mineswift-ms-int-16x16-m40-s404",
+      "title": "ext_js_mineswift (ms_int_16x16_m40_s404)",
+      "objective": "Solve/optimize ext_js_mineswift level `ms_int_16x16_m40_s404` to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_mineswift",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_mineswift_ms_int_16x16_m40_s404_tas_csp_exact_prob_v1_seed404.json",
+      "baseline_run": "submissions/runs/ext_js_mineswift_ms_int_16x16_m40_s404_baseline_local_1step_v1_seed404.json",
+      "action_format": "Cell open/flag action tokens per step."
+    },
+    {
+      "task_id": "tasbench-w7-js5-pachinko-high-gravity-fast",
+      "title": "ext_js_pachinko (high_gravity_fast)",
+      "objective": "Solve/optimize ext_js_pachinko level `high_gravity_fast` (seed 2026122603) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_pachinko",
+      "family": "js-arcade",
+      "category": "arcade",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pachinko_high_gravity_fast_tas_dial_search.json",
+      "baseline_run": "submissions/runs/ext_js_pachinko_high_gravity_fast_baseline_fixed_dial.json",
+      "action_format": "Launch power/timing action tokens per ball."
+    },
+    {
+      "task_id": "tasbench-w7-js5-pencil-puzzle-bench-mashu-6x6",
+      "title": "ext_js_pencil_puzzle_bench (mashu_6x6)",
+      "objective": "Solve/optimize ext_js_pencil_puzzle_bench level `mashu_6x6` (seed 0) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_pencil_puzzle_bench",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_pencil_puzzle_bench_mashu_6x6_tas_csp_mrv.json",
+      "baseline_run": "submissions/runs/ext_js_pencil_puzzle_bench_mashu_6x6_baseline_local_deduction.json",
+      "action_format": "Pencil-puzzle edit actions verified by `pzpr.js`.",
+      "replay_params": {
+        "agent_id": "tas_csp_mrv"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-ricochet-robots-rr-01-corner-4",
+      "title": "ext_js_ricochet_robots (rr_01_corner_4)",
+      "objective": "Solve/optimize ext_js_ricochet_robots level `rr_01_corner_4` (seed 0) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_ricochet_robots",
+      "family": "js-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_ricochet_robots_rr_01_corner_4_tas_opt_astar.json",
+      "baseline_run": "submissions/runs/ext_js_ricochet_robots_rr_01_corner_4_baseline_greedy_dfs.json",
+      "action_format": "Robot slide tokens (`<color><dir>`) per step.",
+      "replay_params": {
+        "agent_id": "tas_opt_astar"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-xiangqi-tactic-discovered-check",
+      "title": "ext_js_xiangqi (tactic_discovered_check)",
+      "objective": "Solve/optimize ext_js_xiangqi level `tactic_discovered_check` (seed 20260501) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_js_xiangqi",
+      "family": "js-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_js_xiangqi_tactic_discovered_check_tas_negascout_tt_hh_d3.json",
+      "baseline_run": "submissions/runs/ext_js_xiangqi_tactic_discovered_check_baseline_greedy_d1.json",
+      "action_format": "Xiangqi coordinate move strings per ply.",
+      "replay_params": {
+        "agent_id": "tas_negascout_tt_hh_d3"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-ladrilho-ladrilho-azul-seed-307",
+      "title": "ext_ts_ladrilho (ladrilho_azul_seed_307)",
+      "objective": "Solve/optimize ext_ts_ladrilho level `ladrilho_azul_seed_307` (seed 307) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_ts_ladrilho",
+      "family": "ts-board-game",
+      "category": "board",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_ts_ladrilho_ladrilho_azul_seed_307_tas_lookahead_bonus_v1_seed307.json",
+      "baseline_run": "submissions/runs/ext_ts_ladrilho_ladrilho_azul_seed_307_baseline_greedy_v1_seed307.json",
+      "action_format": "Azul factory/center tile draft and pattern-line placement actions.",
+      "replay_params": {
+        "agent_id": "tas_lookahead_bonus_v1"
+      }
+    },
+    {
+      "task_id": "tasbench-w7-js5-match3-cascading-match3-compact-6x6",
+      "title": "ext_ts_match3_cascading (match3_compact_6x6)",
+      "objective": "Solve/optimize ext_ts_match3_cascading level `match3_compact_6x6` (seed 2001) to match or beat the verified TAS solution.",
+      "adapter_type": "js_node_wave5",
+      "js_adapter": "ext_ts_match3_cascading",
+      "family": "ts-puzzle",
+      "category": "puzzle",
+      "require_solved": true,
+      "reference_run": "submissions/runs/ext_ts_match3_cascading_match3_compact_6x6_baseline_greedy_v1_seed2001.json",
+      "baseline_run": "submissions/runs/ext_ts_match3_cascading_match3_compact_6x6_tas_beam_cascade_v1_seed2001.json",
+      "action_format": "Swap coordinate actions `[r1, c1, r2, c2]` triggering cascading matches."
+    }
+  ]
+}

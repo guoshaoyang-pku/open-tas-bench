@@ -1,0 +1,28 @@
+--- a/mod/BossPilot/Campaign/House.cs
++++ b/mod/BossPilot/Campaign/House.cs
+@@ -65,6 +65,14 @@
+     /// <summary>Each house segment's site (x0, floor row, rooms) by segment label: kept across attempts and checkpoints.</summary>
+     public static Dictionary<string, int[]> Planned = [];
+ 
++    // Inclusive, like Protect(): the last room also owns its outer wall.
++    public static bool OverlapsColumns(int first, int last)
++    {
++        foreach (int[] h in Planned.Values)
++            if (h is { Length: 3 } && h[0] <= last && h[0] + h[2] * Pitch >= first) return true;
++        return false;
++    }
++
+     public override void Start(Player p)
+     {
+         int want = rooms;
+--- a/mod/BossPilot/Campaign/HellBridge.cs
++++ b/mod/BossPilot/Campaign/HellBridge.cs
+@@ -164,6 +164,8 @@
+             float pierScore = float.MaxValue;
+             for (int x = Math.Max(Math.Max(x0, ux - 600), Math.Min(ux, far) - 20); x <= Math.Min(Math.Min(x1, ux + 600), Math.Max(ux, far) + 20); x++)
+             {
++                // GroundY may still be the pre-build floor. Never target a shaft through protected rooms.
++                if (HouseTask.OverlapsColumns(x, x + 1)) continue;
+                 // The shaft is columns x, x+1: ground at the row under both, and from the surface down no
+                 // lava within two columns (it would pour in) and no hellstone in the underworld.
+                 // The shaft ends on ground at the row or up to 12 rows under it (a short pillar back up), or

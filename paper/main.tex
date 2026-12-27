@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage{tasbench_arxiv}
+
+\graphicspath{{figures/}}
+\paperdate{December 27, 2026}
+
+\begin{document}
+
+\maketbtitle
+  {TASBench: A Deterministic, Double-Run Verified Benchmark and Shared-Kernel Harbor Suite for Game Optimization, Autonomous Agents, and Human-in-the-Loop TAS}
+  {Shaoyang Guo}
+  {Tsinghua University; MetaCircle}
+  {%
+    \textbf{Project Page:} \href{https://guoshaoyang-pku.github.io/TASBench-site/}{\texttt{guoshaoyang-pku.github.io/TASBench-site}}
+    \quad|\quad
+    \textbf{Harbor Catalog:} \href{https://guoshaoyang-pku.github.io/TASBench-site/harbor.html}{\texttt{.../harbor.html}}\\
+    \textbf{Code Repository:} \href{https://github.com/guoshaoyang-pku/open-tas-bench}{\texttt{github.com/guoshaoyang-pku/open-tas-bench}}\\
+    \textbf{Submission Tracks:} Autonomous Agents $\cdot$ Foundation Models \& Policies $\cdot$ Human-in-the-Loop TAS%
+  }
+
+\begin{tbabstract}
+\input{sections/01_abstract}
+\end{tbabstract}
+
+\input{sections/02_intro}
+\input{sections/03_related_work}
+\input{sections/04_benchmark_taxonomy}
+\input{sections/05_harbor_architecture}
+\input{sections/06_verification_forensics}
+\input{sections/07_empirical_eval}
+\input{sections/08_community_submissions}
+\input{sections/09_limitations_conclusion}
+
+\section*{Acknowledgments}
+We thank the authors and maintainers of the 328 open-source games and libraries cataloged in TASBench, including the developers of PuzzleScript, Crisp Game Lib, Simon Tatham's Portable Puzzle Collection, and the permissive MIT and Apache-2.0 upstream engines whose deterministic implementations make reproducible game-mastery benchmarking possible.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{sections/10_appendix}
+
+\end{document}

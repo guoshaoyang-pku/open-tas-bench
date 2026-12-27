@@ -1,0 +1,38 @@
+--- a/mod/BossPilot/Bosses/SlimesEye/Planner.cs
++++ b/mod/BossPilot/Bosses/SlimesEye/Planner.cs
+@@ -175,6 +175,7 @@
+     }
+ 
+     /// <summary>Segment switch times tried for the two horizontal segments.</summary>
++    public bool AllowDrop = true;
+     public int[] SwitchTimes = [6, 15, 30];
+ 
+     private void BuildCandidates(in Body s)
+@@ -182,7 +183,7 @@
+         cands.Clear();
+         int jh = Model.JumpHeight + 1;
+         bool extra = Model.Bottles.Length > 0 || Model.Wings;
+-        bool onPlatform = s.Grounded && StandsOnPlatform(s);
++        bool onPlatform = AllowDrop && s.Grounded && StandsOnPlatform(s);
+         foreach (int t1 in SwitchTimes)
+         for (int d1 = -1; d1 <= 1; d1++)
+         for (int d2 = -1; d2 <= 1; d2++)
+--- a/mod/BossPilot/Bosses/KingSlime.cs
++++ b/mod/BossPilot/Bosses/KingSlime.cs
+@@ -82,7 +82,7 @@
+         // a teleport closes ~85 tiles, so when that jump is next and less than 90 tiles are left
+         // behind us, prefer the other side; with under 15 tiles left switch regardless.
+         int now = P.Center.X < boss.Center.X ? -1 : 1;
+-        int half = Ctx.Scenario.Arena == "flat_platforms" ? Half : 120;
++        int half = Ctx.Scenario.Arena == "sky_runway" ? 82 : Ctx.Scenario.Arena == "flat_platforms" ? Half : 120;
+         wallL = (Ctx.Site.X - half) * 16f;
+         wallR = (Ctx.Site.X + half) * 16f;
+         if (side == 0) side = now;
+@@ -95,6 +95,7 @@
+     protected override void BeginAttempt(Player p)
+     {
+         Planner.Threats.SkipNpcTypes = [NPCID.KingSlime];
++        Planner.AllowDrop = Ctx.Scenario.Arena != "sky_runway";
+         Planner.Margin = 28f; // slimes get knocked around by our shots: keep a wider berth
+         side = 0;
+     }

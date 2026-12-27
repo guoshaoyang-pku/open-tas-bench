@@ -1,0 +1,107 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>按玩法探索 · TASBench</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1116;--panel:#141c23;--fg:#eef4f6;--dim:#a5b6c3;--rule:#2a3842;--em:#7ae3ca;--accent:#71a1d9;--gold:#f8c47f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}main{width:min(94%,1320px);margin:auto;padding:22px 0 52px}
+header,nav,.line,.tools,.metrics,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 17px}header,.line,footer{justify-content:space-between}header{padding-bottom:17px;border-bottom:1px solid var(--rule)}header b{letter-spacing:.09em;font-size:13px}
+a{color:var(--em);text-decoration:none}a:hover{text-decoration:underline}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,38px);margin:24px 0 6px}h2{font-size:19px}
+p,small,footer,.muted{color:var(--dim)}nav,footer{font-size:14px}.metrics{gap:10px 30px;margin:18px 0 25px}.metrics b{font-size:22px;margin-right:6px}.metrics span{font-size:14px;color:var(--dim)}
+button,input,select{font:inherit;border:1px solid var(--rule);border-radius:7px;background:var(--panel);color:inherit;padding:7px 11px;font-size:14px;max-width:100%}button,select{cursor:pointer}
+button:hover{border-color:var(--em)}button[aria-pressed=true]{background:#15332e;color:var(--em);border-color:#32695f}
+:focus-visible{outline:2px solid var(--em);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(320px,37%) minmax(0,1fr);gap:24px;align-items:start}
+aside{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:16px;position:sticky;top:10px}
+#bars{display:grid;gap:2px;margin:10px 0}.bar{padding:8px 7px;width:100%;display:grid;grid-template-columns:151px 1fr 44px;gap:8px;align-items:center;text-align:left;border:1px solid transparent;background:none;font-size:14px}.bar b{text-align:right;font-weight:560}
+.track{display:block;height:9px;border-radius:3px;background:#273641;overflow:hidden}.track i{height:100%;display:block;background:var(--accent)}.bar[aria-pressed=true] i{background:var(--em)}
+#detail{min-width:0;scroll-margin-top:12px}#desc{margin:6px 0}#example{font-size:14px;color:var(--dim)}
+#summary{font-size:14px;margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)}
+.tools{margin:14px 0;gap:8px}#query{flex:1;min-width:140px}#shots{display:flex;overflow:auto;gap:12px;margin:14px 0;scrollbar-width:thin}#shots:empty{margin:0}
+.pick{flex:0 0 min(255px,70%);font-size:13px}.pick img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#060a0f;border-radius:7px;border:1px solid var(--rule);margin-bottom:5px}
+.scroll{overflow:auto;max-height:610px;scrollbar-width:thin;border:1px solid var(--rule);border-radius:9px}
+table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}td,th{padding:11px 12px;border-bottom:1px solid var(--rule)}
+th{text-align:right;position:sticky;top:0;background:var(--panel);color:var(--dim);font-size:13px;font-weight:500;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}td:first-child{min-width:202px;max-width:360px;overflow-wrap:anywhere}
+td:not(:first-child){white-space:nowrap}td small{display:block;font-size:12px;margin-top:3px}td:first-child a{color:var(--fg)}td a.partial{color:var(--gold)}tbody tr:hover{background:#121c25}
+#empty{padding:14px}footer{margin-top:26px;border-top:1px solid var(--rule);padding-top:15px;font-size:13px}footer p{max-width:92ch}
+@media(max-width:965px){.grid{grid-template-columns:1fr;gap:18px}aside{position:static}#bars{grid-template-columns:1fr 1fr}.bar{grid-template-columns:141px 1fr 38px}.scroll{max-height:560px}}
+@media(max-width:650px){#bars{grid-template-columns:1fr}.bar{padding:5px;font-size:13px;grid-template-columns:135px 1fr 38px}.metrics{gap:6px 16px}.metrics b{font-size:19px}.metrics span{font-size:13px}aside{padding:12px}td,th{padding:9px}td:first-child{min-width:159px}#query{flex-basis:100%}header{gap:7px}h1{margin-top:17px}}
+</style></head><body><main>
+<header><b>OPEN TAS BENCH　 /　 PLAY STYLES</b><nav><!--COLLECTION_LINK--><a href="native.html">原生回放馆</a><a href="leaderboard.html#scores">成绩表</a><a href="category-map.json">分类数据</a></nav></header>
+<h1>按玩法探索</h1>
+<p>每个环境按照主要操作和目标只归入一类。不同版本或规则可以有独立的环境编号。</p>
+<div class="metrics" id="metrics"></div>
+<div class="grid">
+<aside>
+<div class="line"><h2>类别分布</h2><select id="groupBy" aria-label="分布指标"><option value="env">环境数</option><option value="runs">记录数</option><option value="levels">关卡数</option><option value="media">有本地资料的环境</option><option value="game">有原版画面的环境</option><option value="video">有原版录像的环境</option><option value="missing">待补原版画面的环境</option></select></div>
+<div id="bars"></div>
+<div class="line"><small>条长按本列最大值缩放</small><button id="all">查看全部</button></div>
+</aside>
+<section id="detail">
+<div class="line"><h2 id="title"></h2><span class="muted" id="share"></span></div>
+<p id="desc"></p><div id="example"></div><div id="summary"></div>
+<div id="shots"></div>
+<div class="tools">
+<input type="search" id="query" aria-label="搜索本分类" placeholder="搜索环境、游戏或计分方式">
+<select id="order" aria-label="排序"><option value="featured">优先原生画面</option><option value="runs">记录最多</option><option value="levels">关卡最多</option><option value="id">名称</option></select>
+<button id="only" aria-pressed="false">仅看有媒体</button>
+</div>
+<div class="scroll" id="scroll"><table><thead><tr><th>环境与计分方式</th><th>关卡</th><th>记录</th><th>达标</th><th>本地媒体</th></tr></thead><tbody id="table"></tbody></table><p hidden id="empty">未找到对应环境。可以清空搜索词或切换到全部类别。</p></div>
+</section></div>
+<footer><p>关卡按环境编号与关卡编号的组合计数。达标按站点的通关判定统计，包括基线和求解器。原版画面统计只计入同一条榜单输入的游戏截图或录像。仅有前段画面、物理图的环境归在待补项。金色链接表示前段截图或历史摘要尚未对齐。独立试炼另列。</p><a href="coverage.json">分类覆盖统计 ↗</a><a href="native-catalog.json">媒体清单 ↗</a></footer>
+</main><script>
+'use strict';
+const groups=/*CATEGORIES*/[];
+const $=id=>document.getElementById(id),set=(k,v)=>$(k).textContent=v,el=(tag,text)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;return node};
+const fmt=n=>n.toLocaleString('zh-CN');
+const total=(items,k)=>items.reduce((s,x)=>s+x[k],0);
+const hasGame=x=>x.media.some(m=>m.coverage==='game');
+const hasVideo=x=>x.media.some(m=>m.coverage==='game'&&m.video);
+const counts=a=>({env:a.length,levels:total(a,'levels'),runs:total(a,'runs'),media:a.filter(x=>x.media.length).length,game:a.filter(hasGame).length,video:a.filter(hasVideo).length,missing:a.filter(x=>!hasGame(x)).length,clears:total(a,'clears')});
+const all={name:'全部类别',description:'点击环境名称进入该环境的完整成绩表，点击画面查看对应的真实运行。',example:'',games:groups.flatMap(g=>g.games)};
+for(const g of [...groups,all])g.s=counts(g.games);
+let current=all,only=false;
+const metric=(n,t)=>{const x=el('div');x.append(el('b',fmt(n)),el('span',t));$('metrics').append(x)};
+metric(groups.length,'类玩法');metric(all.s.env,'个环境');metric(all.s.levels,'个关卡组合');metric(all.s.runs,'条记录');metric(all.s.game,'个环境有原版画面');metric(all.s.video,'个环境有录像');
+function distribution(){
+ const field=$('groupBy').value,sorted=[...groups].sort((a,b)=>b.s[field]-a.s[field]);
+ const max=Math.max(1,...sorted.map(g=>g.s[field]));$('bars').replaceChildren();
+ for(const g of sorted){
+  const b=el('button');b.className='bar';b.dataset.group=g.name;b.setAttribute('aria-pressed',String(g===current));
+  const track=el('span'),fill=el('i');track.className='track';fill.style.width=(100*g.s[field]/max)+'%';track.append(fill);
+  b.append(el('span',g.name),track,el('b',fmt(g.s[field])));b.onclick=()=>select(g);$('bars').append(b)
+ }
+ $('all').setAttribute('aria-pressed',String(current===all));
+ set('share',(100*current.s.env/Math.max(1,all.s.env)).toFixed(1)+'% 的环境');
+}
+function view(){
+ const q=$('query').value.trim().toLowerCase(),order=$('order').value;
+ const rows=current.games.filter(g=>(!only||g.media.length)&&[g.id,...g.metrics,...g.media.map(m=>m.title)].join(' ').toLowerCase().includes(q));
+ rows.sort((a,b)=>(order==='featured'?b.media.length-a.media.length||b.runs-a.runs:order==='id'?0:b[order]-a[order])||a.id.localeCompare(b.id));
+ const s=counts(rows);
+ set('summary',fmt(s.env)+' 个环境　·　'+fmt(s.levels)+' 个关卡组合　·　'+fmt(s.runs)+' 条记录　·　'+fmt(s.clears)+' 条达标　·　'+fmt(s.game)+' 个环境有原版画面');
+ $('table').replaceChildren();$('shots').replaceChildren();$('scroll').scrollTop=0;$('empty').hidden=!!rows.length;
+ for(const g of rows){
+  const tr=el('tr'),title=el('td'),link=el('a',g.id+' ↗'),media=el('td');
+  link.href='leaderboard.html#env='+encodeURIComponent(g.id);title.append(link,el('small',g.metrics.join(' · ')));
+  for(const m of g.media){
+   const a=el('a',m.coverage==='prefix'?'前段截图':m.coverage==='diagram'?'物理图':m.video?'录像':'截图');a.href='native.html#'+m.id;a.title=m.title;if(!m.verified||m.coverage==='prefix')a.className='partial';
+   if(media.children.length)media.append(' · ');media.append(a);
+   const pick=el('a'),im=el('img');im.alt=m.title;im.src=m.image;im.loading='lazy';pick.className='pick';pick.href=a.href;
+   pick.append(im,el('span',m.title+' · '+a.textContent+' ↗'));$('shots').append(pick)
+  }
+  if(!g.media.length){media.textContent='—';media.className='muted'}
+  tr.append(title,el('td',fmt(g.levels)),el('td',fmt(g.runs)),el('td',fmt(g.clears)),media);$('table').append(tr)
+ }
+}
+function select(g,scroll=true){
+ current=g;$('query').value='';set('title',g.name);set('desc',g.description);set('example',g.example);
+ if(!$('bars').childElementCount)distribution();
+ for(const b of $('bars').children)b.setAttribute('aria-pressed',String(b.dataset.group===g.name));
+ $('all').setAttribute('aria-pressed',String(current===all));
+ set('share',(100*current.s.env/Math.max(1,all.s.env)).toFixed(1)+'% 的环境');
+ view();
+ if(scroll&&innerWidth<966)$('detail').scrollIntoView()
+}
+$('groupBy').onchange=distribution;$('query').oninput=view;$('order').onchange=view;$('all').onclick=()=>select(all);
+$('only').onclick=()=>{only=!only;$('only').setAttribute('aria-pressed',String(only));view()};select(all,false);
+</script></body></html>

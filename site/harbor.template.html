@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TASBench · Harbor v1.0 确定性任务目录</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#111827;
+  --muted:#4b5563;
+  --subtle:#6b7280;
+  --a:#0f766e;
+  --a-soft:#f0fdfa;
+  --a-line:#99f6e4;
+  --yellow:#b45309;
+  --y-soft:#fffbeb;
+  --y-line:#fde68a;
+  --edge:#e5e7eb;
+  --pane:#f8fafc;
+  --frame:#f3f4f6;
+  --bg:#ffffff;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);overflow-x:clip}
+body{font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(94%,1440px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--a)}
+a:focus-visible,input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+header,nav,.line,footer,.stats,.choices,.filters,.meta-row,.row-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+header,.line,footer{justify-content:space-between}
+header{padding:12px 0;column-gap:14px;border-bottom:1px solid var(--edge);font-size:14px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(6px)}
+.brand{display:flex;min-height:40px;align-items:center;gap:9px;font-weight:700;font-size:17px;letter-spacing:-.01em;color:var(--ink)}
+.mark{display:inline-flex;align-items:center;gap:3px}
+.mark i{width:4px;height:18px;transform:skewX(-20deg);background:var(--a)}
+.mark i:first-child{height:11px}
+.mark i:last-child{height:14px}
+nav,footer,.stats{color:var(--muted);font-size:14px}
+#nav{margin-left:auto;gap:4px 16px}
+#nav a{display:flex;align-items:center;min-height:38px;color:var(--muted)}
+#nav a:hover{color:var(--ink)}
+#nav a[aria-current="page"]{color:var(--ink);font-weight:650}
+section{margin:24px 0 34px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:650;letter-spacing:-.02em;line-height:1.3;color:var(--ink)}
+h1{font-size:clamp(22px,2.2vw,30px)}
+h2{font-size:clamp(18px,1.6vw,22px)}
+h3{font-size:15px}
+p,.sub,small{color:var(--muted)}
+small,.sub{font-size:13px}
+code{font-family:var(--mono);font-size:12.5px}
+.hero{padding-top:22px;margin-top:0}
+.intro-bar{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:8px}
+.stats{gap:8px 18px}
+.stats b{color:var(--ink);font-weight:650}
+.intro-sub{font-size:14px;color:var(--muted);max-width:92ch}
+
+.disclosure-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.disc-card{background:var(--pane);border:1px solid var(--edge);border-radius:8px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.disc-card.warn{background:var(--y-soft);border-color:var(--y-line)}
+.disc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.disc-card h3{font-size:14px;color:var(--ink)}
+.disc-card p{font-size:13px;line-height:1.55;color:var(--muted)}
+.disc-card code{background:rgba(255,255,255,.85);border:1px solid var(--edge);border-radius:4px;padding:0 5px;color:var(--ink);font-size:12px}
+
+.quick-bar{margin-top:14px;border:1px solid var(--edge);border-radius:8px;background:var(--bg);padding:12px 14px;display:grid;gap:10px}
+.quick-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.quick-head strong{font-size:13px;color:var(--ink)}
+.cmd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cmd-item{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--pane);border:1px solid var(--edge);border-radius:6px;padding:7px 10px;min-width:0}
+.cmd-text{min-width:0;flex:1}
+.cmd-label{display:block;font-size:11.5px;color:var(--subtle);margin-bottom:2px}
+.cmd-code{display:block;font-family:var(--mono);font-size:12px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.catalog-sec{border-top:1px solid var(--edge);padding-top:22px}
+.filter-stack{display:grid;gap:10px;margin-bottom:14px}
+.filter-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filter-lbl{font-size:12.5px;font-weight:600;color:var(--subtle);min-width:68px}
+.choices{gap:6px;flex:1}
+input,button,select{font:inherit;font-size:13px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);padding:6px 11px;border-radius:7px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,select:hover{border-color:#9ca3af;background:var(--pane)}
+button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:600}
+button[aria-pressed="true"] .pill-n{color:rgba(255,255,255,.8)}
+.choices button{min-height:34px;padding:4px 10px;font-size:13px}
+.pill-n{font-size:12px;color:var(--subtle);margin-left:4px}
+.filters{gap:8px;align-items:center}
+#search{flex:1 1 280px;min-width:0;min-height:38px;font-size:14px;background:var(--pane)}
+#search::placeholder{color:#6b7280}
+#sortSelect,#nativeOnly,#clearBtn{min-height:38px}
+#nativeOnly[aria-pressed="true"]{background:var(--a);border-color:var(--a);color:#fff}
+#clearBtn{color:var(--muted)}
+.status-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-bottom:12px}
+#resultCount{font-size:13px;color:var(--muted)}
+
+.task-list{border:1px solid var(--edge);border-radius:8px;overflow:hidden;background:var(--bg)}
+.list-head{display:grid;grid-template-columns:minmax(220px,2.2fr) minmax(150px,1.2fr) minmax(130px,1fr) minmax(170px,1.3fr) 180px;gap:12px;padding:9px 14px;background:var(--pane);border-bottom:1px solid var(--edge);font-size:12px;font-weight:600;color:var(--subtle)}
+.task-row{border-bottom:1px solid var(--edge)}
+.task-row:last-child{border-bottom:0}
+.task-main{display:grid;grid-template-columns:minmax(220px,2.2fr) minmax(150px,1.2fr) minmax(130px,1fr) minmax(170px,1.3fr) 180px;gap:12px;padding:11px 14px;align-items:center}
+.task-row:hover>.task-main{background:#fafcfd}
+.col-id{min-width:0;display:grid;gap:2px}
+.tid{font-family:var(--mono);font-size:12.5px;font-weight:650;color:var(--ink);overflow-wrap:anywhere}
+.ttitle{font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
+.tmeta{font-size:12px;color:var(--subtle);overflow-wrap:anywhere}
+.col-rt{display:flex;flex-wrap:wrap;gap:4px;align-items:center;min-width:0}
+.tag{display:inline-flex;align-items:center;padding:1px 7px;border-radius:4px;font-size:11.5px;font-weight:550;border:1px solid var(--edge);background:var(--pane);color:var(--muted);max-width:100%}
+.tag-portable{color:var(--a);background:var(--a-soft);border-color:var(--a-line)}
+.tag-arm64{color:var(--yellow);background:var(--y-soft);border-color:var(--y-line)}
+.tag-mono{font-family:var(--mono);font-size:11px}
+.col-score{min-width:0;display:grid;gap:2px;font-size:12.5px}
+.score-line{font-weight:600;color:var(--ink)}
+.score-sub{font-size:11.5px;color:var(--subtle);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.col-act{min-width:0;font-size:12px;color:var(--muted);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.col-ops{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;align-items:center}
+.btn-xs{padding:4px 8px;font-size:12px;border-radius:5px;min-height:29px;line-height:1.2;white-space:nowrap}
+.btn-copy{color:var(--ink);background:var(--bg)}
+.btn-copy.copied{background:var(--a);border-color:var(--a);color:#fff}
+.link-pill{display:inline-flex;align-items:center;padding:4px 8px;min-height:29px;border-radius:5px;font-size:12px;font-weight:600;color:var(--a);background:var(--a-soft);border:1px solid var(--a-line);white-space:nowrap}
+.link-pill:hover{background:#ccfbf1;color:var(--a)}
+
+.task-detail{background:var(--pane);border-top:1px solid var(--edge);padding:12px 14px;display:grid;gap:10px}
+.detail-meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted)}
+.detail-meta b{color:var(--ink)}
+.detail-cmds{display:grid;gap:8px}
+.dcmd{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--edge);border-radius:6px;padding:6px 10px;min-width:0}
+.dcmd-k{font-size:11.5px;font-weight:600;color:var(--subtle);min-width:90px;flex-shrink:0}
+.dcmd-v{font-family:var(--mono);font-size:12px;color:var(--ink);flex:1;min-width:0;overflow-x:auto;white-space:nowrap}
+.detail-links{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px}
+.detail-links a{color:var(--a);font-weight:550}
+.detail-links a:hover{text-decoration:underline}
+
+#emptyState{padding:28px 16px;text-align:center;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--edge);padding:20px 0 36px;margin-top:26px}
+footer p{max-width:86ch;font-size:13px}
+footer nav{gap:8px 16px}
+footer a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+
+@media(max-width:1120px){
+  .disclosure-grid,.cmd-grid{grid-template-columns:1fr}
+  .list-head{display:none}
+  .task-main{grid-template-columns:1fr;gap:8px;padding:12px}
+  .col-ops{justify-content:flex-start}
+}
+@media(max-width:760px){
+  body{font-size:14px}
+  main,header,footer{width:92%}
+  header{position:static}
+  #nav{margin-left:0;width:100%;gap:2px 14px}
+  .filter-lbl{min-width:100%}
+  .choices button{font-size:12px;padding:4px 8px;min-height:32px}
+  .dcmd{flex-wrap:wrap}
+  .dcmd-k{min-width:auto}
+  .dcmd-v{width:100%;flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="showcase.html"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TASBench</a>
+  <nav id="nav" aria-label="主导航">
+    <a href="showcase.html">游戏录像</a>
+    <a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a>
+    <a href="report.html">论文 (Coming)</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="intro-bar">
+      <h1>Harbor v1.0 确定性任务目录</h1>
+      <div class="stats" id="heroStats"></div>
+    </div>
+    <p class="intro-sub">TASBench 面向 AI Agent 的确定性 Harbor v1.0 基准套件：所有任务共享单一基础镜像、离线双跑 SHA-256 哈希校验，按目录上限 <code>&lt; 15 KB</code> 零重复封装。</p>
+
+    <div class="disclosure-grid" id="disclosures">
+      <div class="disc-card">
+        <div class="disc-head">
+          <h3>共享内核基础镜像</h3>
+          <span class="tag tag-portable">零拷贝 · &lt; 15 KB/任务</span>
+        </div>
+        <p>全部任务目录仅含 8 个轻量文件，<code>environment/Dockerfile</code> 统一 3 行继承 <code>tasbench-base:latest</code>，不复制任何游戏引擎或动作序列。<code>submissions/runs/</code> 默认不打入 agent 镜像以防 oracle 泄露。</p>
+      </div>
+      <div class="disc-card warn">
+        <div class="disc-head">
+          <h3>可移植性诚实说明</h3>
+          <span class="tag tag-arm64" id="portBadge">arm64 预编译标注</span>
+        </div>
+        <p id="portText"></p>
+      </div>
+      <div class="disc-card">
+        <div class="disc-head">
+          <h3>离线宿主机验证</h3>
+          <span class="tag">无需 Docker 守护进程</span>
+        </div>
+        <p>可直接运行 <code>harbor/validate_all.py</code> 完成跨 manifest 唯一性与目录结构检查，加 <code>--run-validators</code> 即可离线执行各子套件的 oracle 双跑复现与 3 项篡改负例测试。</p>
+      </div>
+    </div>
+
+    <div class="quick-bar">
+      <div class="quick-head">
+        <strong>快速启动命令（一键复制）</strong>
+        <span class="sub">详见仓库内 <code>harbor/AGENT_QUICKSTART.md</code></span>
+      </div>
+      <div class="cmd-grid" id="quickCmds"></div>
+    </div>
+  </section>
+
+  <section class="catalog-sec" id="catalog">
+    <div class="line" style="margin-bottom:14px">
+      <h2>全部 Harbor 任务</h2>
+      <span class="sub" id="manifestInfo"></span>
+    </div>
+
+    <div class="filter-stack">
+      <div class="filter-row">
+        <span class="filter-lbl">运行时</span>
+        <div class="choices" id="runtimePills" role="group" aria-label="按运行时与可移植性筛选"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-lbl">玩法分类</span>
+        <div class="choices" id="disciplinePills" role="group" aria-label="按玩法分类筛选"></div>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="搜索 task_id、游戏名、adapter_type、动作格式或目标…" aria-label="搜索 Harbor 任务" autocomplete="off">
+        <button id="nativeOnly" type="button" aria-pressed="false">仅看关联原生回放</button>
+        <select id="sortSelect" aria-label="排序方式">
+          <option value="default">默认顺序</option>
+          <option value="native">优先关联原生回放</option>
+          <option value="id">按 task_id 字母</option>
+          <option value="size">按目录体积</option>
+          <option value="score">按 Oracle 分数</option>
+        </select>
+        <button id="clearBtn" type="button">重置</button>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <span id="resultCount" role="status"></span>
+      <span class="sub">点击行内「详情」查看 <code>docker build</code> / <code>harbor run</code> / 本地离线验证命令与完整目标。</span>
+    </div>
+
+    <div class="task-list">
+      <div class="list-head" aria-hidden="true">
+        <span>任务标识 / 游戏关卡</span>
+        <span>运行时与可移植性</span>
+        <span>基线 → Oracle / 体积</span>
+        <span>动作格式摘要</span>
+        <span style="text-align:right">快捷操作</span>
+      </div>
+      <div id="taskRows"></div>
+      <p id="emptyState" hidden>没有匹配的 Harbor 任务。请调整关键词或点击「重置」。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>本页由 <code>scripts/build_harbor_page.py</code> 从仓库内全部 <code>harbor/manifest*.json</code>、<code>data/leaderboard.json</code> 与实测任务目录字节数静态生成。零外部字体与 CDN 依赖，可离线单文件打开。</p>
+  <nav>
+    <a href="harbor-index.json">harbor-index.json</a>
+    <a href="showcase.html">游戏录像馆</a>
+    <a href="native.html">逐帧回放馆</a>
+    <a href="report.html">论文 (Coming)</a>
+  </nav>
+</footer>
+
+<script>
+'use strict';
+const DATA = /*HARBOR_DATA*/null;
+const $ = id => document.getElementById(id);
+const fmt = n => Number(n).toLocaleString('zh-CN');
+const el = (tag, text, cls) => {
+  const n = document.createElement(tag);
+  if (text !== undefined && text !== null) n.textContent = String(text);
+  if (cls) n.className = cls;
+  return n;
+};
+
+function fmtScore(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return '—';
+  const num = Number(v);
+  if (Math.abs(num) >= 1000 || Number.isInteger(num)) return num.toLocaleString('zh-CN', {maximumFractionDigits: 2});
+  return num.toLocaleString('zh-CN', {maximumFractionDigits: 3});
+}
+
+function copyText(text, btn) {
+  const markDone = () => {
+    const prev = btn.dataset.origLabel || btn.textContent;
+    btn.dataset.origLabel = prev;
+    btn.textContent = '已复制';
+    btn.classList.add('copied');
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => {
+      btn.textContent = prev;
+      btn.classList.remove('copied');
+    }, 1500);
+  };
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+    navigator.clipboard.writeText(text).then(markDone).catch(() => fallbackCopy(text, markDone));
+  } else {
+    fallbackCopy(text, markDone);
+  }
+}
+
+function fallbackCopy(text, onDone) {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+  } catch (_) {}
+  onDone();
+}
+
+function localVerifyCmd(tid) {
+  return (
+    'TASBENCH_ROOT="$PWD" ' +
+    'TAS_SOLUTION=".harbor_check/' + tid + '/solution.json" ' +
+    'VERIFIER_LOG_DIR=".harbor_check/' + tid + '/logs" ' +
+    'HARBOR_TASK_JSON="$PWD/harbor/tasks/' + tid + '/tests/task.json" ' +
+    'bash -c \'bash harbor/tasks/' + tid + '/solution/solve.sh && bash harbor/tasks/' + tid + '/tests/test.sh\''
+  );
+}
+
+function harborRunCmd(tid) {
+  return 'harbor run --task harbor/tasks/' + tid;
+}
+
+const S = DATA.summary;
+
+function addStat(val, label) {
+  const sp = el('span');
+  sp.append(el('b', val), ' ' + label);
+  $('heroStats').append(sp);
+}
+addStat(fmt(S.total_tasks), '个任务');
+addStat(fmt(S.unique_games), '个游戏环境');
+addStat(S.avg_task_kb.toFixed(2) + ' KB', '平均目录体积');
+if (S.native_linked_tasks > 0) {
+  addStat(fmt(S.native_linked_tasks), '个关联原生回放');
+}
+
+const pyJsCount = (S.by_runtime_group.python || 0) + (S.by_runtime_group.nodejs || 0);
+const cSrcCount = S.c_source_compiled_tasks || 0;
+const arm64Count = S.precompiled_arm64_tasks || 0;
+$('portBadge').textContent = fmt(S.portable_tasks) + ' 可移植 · ' + fmt(arm64Count) + ' arm64';
+$('portText').textContent =
+  '跨平台 Python/Node.js 任务 ' + fmt(pyJsCount) + ' 个、可移植 C 源码现场 gcc 编译任务 ' + fmt(cSrcCount) +
+  ' 个（均支持容器内跨架构运行）；另有 ' + fmt(arm64Count) +
+  ' 个原生 C/C++ 任务调用仓内预编译 macOS arm64 二进制（Crisp C11 / Tatham C 等），跨架构 Linux 容器需重新编译对应驱动。';
+
+$('manifestInfo').textContent =
+  DATA.manifests.map(m => m.file + ' (' + m.task_count + ')').join(' + ') +
+  ' · 单目录 ' + S.min_task_kb.toFixed(2) + '–' + S.max_task_kb.toFixed(2) + ' KB';
+
+const quickDefs = [
+  ['1. 构建共享基础镜像（仅需一次）', DATA.commands.docker_build],
+  ['2. 离线结构与跨清单校验', DATA.commands.validate_all],
+  ['3. 运行单个 Harbor 任务', DATA.commands.harbor_run_example],
+];
+for (const [label, cmd] of quickDefs) {
+  const box = el('div', null, 'cmd-item');
+  const txt = el('div', null, 'cmd-text');
+  txt.append(el('span', label, 'cmd-label'), el('code', cmd, 'cmd-code'));
+  txt.title = cmd;
+  const btn = el('button', '复制', 'btn-xs btn-copy');
+  btn.type = 'button';
+  btn.setAttribute('aria-label', '复制命令：' + label);
+  btn.onclick = () => copyText(cmd, btn);
+  box.append(txt, btn);
+  $('quickCmds').append(box);
+}
+
+let activeRuntime = 'all';
+let activeDiscipline = 'all';
+let nativeOnly = false;
+const expandedSet = new Set();
+
+const runtimeButtons = new Map();
+function buildRuntimePills() {
+  const opts = [{id: 'all', label: '全部', count: S.total_tasks}, ...DATA.runtimes];
+  for (const r of opts) {
+    const b = el('button', r.label);
+    b.type = 'button';
+    b.append(el('span', fmt(r.count), 'pill-n'));
+    b.onclick = () => { activeRuntime = r.id; render(); };
+    runtimeButtons.set(r.id, b);
+    $('runtimePills').append(b);
+  }
+}
+
+const disciplineButtons = new Map();
+function buildDisciplinePills() {
+  const opts = [{id: 'all', name: '全部玩法', count: S.total_tasks}, ...DATA.disciplines];
+  for (const d of opts) {
+    const b = el('button', d.name);
+    b.type = 'button';
+    b.append(el('span', fmt(d.count), 'pill-n'));
+    b.onclick = () => { activeDiscipline = d.id; render(); };
+    disciplineButtons.set(d.id, b);
+    $('disciplinePills').append(b);
+  }
+}
+
+buildRuntimePills();
+buildDisciplinePills();
+
+if (!S.native_linked_tasks) {
+  $('nativeOnly').hidden = true;
+} else {
+  $('nativeOnly').textContent = '仅看关联原生回放 (' + fmt(S.native_linked_tasks) + ')';
+}
+
+function portabilityBadge(p) {
+  if (p === 'precompiled_arm64_binary') return el('span', 'arm64 预编译', 'tag tag-arm64');
+  if (p === 'portable_c_source_compiled') return el('span', 'C 源码可移植', 'tag tag-portable');
+  return el('span', '跨平台', 'tag tag-portable');
+}
+
+function buildDetailPanel(t) {
+  const det = el('div', null, 'task-detail');
+  const meta = el('div', null, 'detail-meta');
+  const addM = (k, v) => {
+    const sp = el('span');
+    sp.append(el('b', k + '：'), String(v));
+    meta.append(sp);
+  };
+  addM('目标', t.ob || '—');
+  addM('动作格式', t.af || '—');
+  addM('清单', t.m);
+  addM('随机种子 / 帧率', 'seed ' + t.sd + ' · ' + t.hz + ' Hz');
+  if (t.st !== null && t.st !== undefined) addM('Oracle 步数', fmt(t.st));
+  det.append(meta);
+
+  const cmds = el('div', null, 'detail-cmds');
+  const cmdSpecs = [
+    ['harbor run', harborRunCmd(t.id)],
+    ['本地离线验证', localVerifyCmd(t.id)],
+    ['构建基础镜像', DATA.commands.docker_build],
+  ];
+  for (const [k, v] of cmdSpecs) {
+    const row = el('div', null, 'dcmd');
+    row.append(el('span', k, 'dcmd-k'), el('code', v, 'dcmd-v'));
+    const cb = el('button', '复制', 'btn-xs btn-copy');
+    cb.type = 'button';
+    cb.onclick = () => copyText(v, cb);
+    row.append(cb);
+    cmds.append(row);
+  }
+  det.append(cmds);
+
+  const links = el('div', null, 'detail-links');
+  if (t.n) {
+    const nl = el('a', (t.nm ? '观看已验证原生录像' : '查看原生回放帧') + ' (native.html#' + t.n + ') ↗');
+    nl.href = 'native.html#' + encodeURIComponent(t.n);
+    links.append(nl);
+  }
+  const lb = el('a', '在成绩表查看 ' + t.g + ' ↗');
+  lb.href = 'leaderboard.html#env=' + encodeURIComponent(t.g);
+  links.append(lb);
+  det.append(links);
+  return det;
+}
+
+function buildTaskRow(t) {
+  const wrap = el('div', null, 'task-row');
+  const main = el('div', null, 'task-main');
+
+  const c1 = el('div', null, 'col-id');
+  c1.append(
+    el('span', t.id, 'tid'),
+    el('span', t.t, 'ttitle'),
+    el('span', t.g + ' / ' + t.l + ' · ' + t.dn, 'tmeta')
+  );
+
+  const c2 = el('div', null, 'col-rt');
+  c2.append(el('span', t.a, 'tag tag-mono'), portabilityBadge(t.p));
+
+  const c3 = el('div', null, 'col-score');
+  const dir = t.hib ? '↑' : '↓';
+  c3.append(
+    el('span', fmtScore(t.bs) + ' → ' + fmtScore(t.os) + ' ' + dir, 'score-line'),
+    Object.assign(el('span', t.kb.toFixed(2) + ' KB' + (t.rs ? ' · 需通关' : '') + ' · ' + t.ml, 'score-sub'), {title: t.ml})
+  );
+
+  const c4 = el('div', t.af || t.ob || '—', 'col-act');
+  c4.title = t.af || t.ob || '';
+
+  const c5 = el('div', null, 'col-ops');
+  if (t.n) {
+    const nl = el('a', t.nm ? '录像 ↗' : '回放 ↗', 'link-pill');
+    nl.href = 'native.html#' + encodeURIComponent(t.n);
+    nl.title = '跳转到已验证的原生回放页面';
+    c5.append(nl);
+  }
+  const copyBtn = el('button', '复制命令', 'btn-xs btn-copy');
+  copyBtn.type = 'button';
+  copyBtn.title = harborRunCmd(t.id);
+  copyBtn.onclick = () => copyText(harborRunCmd(t.id), copyBtn);
+
+  const detBtn = el('button', expandedSet.has(t.id) ? '收起' : '详情', 'btn-xs');
+  detBtn.type = 'button';
+  detBtn.setAttribute('aria-expanded', String(expandedSet.has(t.id)));
+  detBtn.onclick = () => {
+    const open = expandedSet.has(t.id);
+    if (open) {
+      expandedSet.delete(t.id);
+      if (wrap._det) { wrap._det.remove(); wrap._det = null; }
+      detBtn.textContent = '详情';
+      detBtn.setAttribute('aria-expanded', 'false');
+    } else {
+      expandedSet.add(t.id);
+      wrap._det = buildDetailPanel(t);
+      wrap.append(wrap._det);
+      detBtn.textContent = '收起';
+      detBtn.setAttribute('aria-expanded', 'true');
+    }
+  };
+  c5.append(copyBtn, detBtn);
+
+  main.append(c1, c2, c3, c4, c5);
+  wrap.append(main);
+  if (expandedSet.has(t.id)) {
+    wrap._det = buildDetailPanel(t);
+    wrap.append(wrap._det);
+  }
+  return wrap;
+}
+
+const searchIndex = DATA.tasks.map(t =>
+  [t.id, t.t, t.g, t.l, t.c, t.dn, t.a, t.p, t.af, t.ob, t.m].join(' ').toLowerCase()
+);
+
+function render() {
+  for (const [id, b] of runtimeButtons) b.setAttribute('aria-pressed', String(id === activeRuntime));
+  for (const [id, b] of disciplineButtons) b.setAttribute('aria-pressed', String(id === activeDiscipline));
+  $('nativeOnly').setAttribute('aria-pressed', String(nativeOnly));
+
+  const q = $('search').value.trim().toLowerCase();
+  const sortBy = $('sortSelect').value;
+
+  const matched = [];
+  for (let i = 0; i < DATA.tasks.length; i++) {
+    const t = DATA.tasks[i];
+    if (activeRuntime !== 'all' && t.rg !== activeRuntime) continue;
+    if (activeDiscipline !== 'all' && t.d !== activeDiscipline) continue;
+    if (nativeOnly && !t.n) continue;
+    if (q && !searchIndex[i].includes(q)) continue;
+    matched.push(t);
+  }
+
+  if (sortBy === 'native') {
+    matched.sort((a, b) => (b.nm || 0) - (a.nm || 0) || (b.n ? 1 : 0) - (a.n ? 1 : 0) || a.id.localeCompare(b.id));
+  } else if (sortBy === 'id') {
+    matched.sort((a, b) => a.id.localeCompare(b.id));
+  } else if (sortBy === 'size') {
+    matched.sort((a, b) => b.kb - a.kb || a.id.localeCompare(b.id));
+  } else if (sortBy === 'score') {
+    matched.sort((a, b) => (Number(b.os) || 0) - (Number(a.os) || 0) || a.id.localeCompare(b.id));
+  }
+
+  const frag = document.createDocumentFragment();
+  for (const t of matched) frag.append(buildTaskRow(t));
+  $('taskRows').replaceChildren(frag);
+  $('emptyState').hidden = matched.length > 0;
+
+  const portCount = matched.filter(t => t.p !== 'precompiled_arm64_binary').length;
+  const linkCount = matched.filter(t => t.n).length;
+  $('resultCount').textContent =
+    '显示 ' + fmt(matched.length) + ' / ' + fmt(S.total_tasks) + ' 个任务 · ' +
+    fmt(portCount) + ' 个跨平台/源码可移植 · ' + fmt(linkCount) + ' 个关联原生回放';
+}
+
+$('search').oninput = render;
+$('sortSelect').onchange = render;
+$('nativeOnly').onclick = () => { nativeOnly = !nativeOnly; render(); };
+$('clearBtn').onclick = () => {
+  activeRuntime = 'all';
+  activeDiscipline = 'all';
+  nativeOnly = false;
+  $('search').value = '';
+  $('sortSelect').value = 'default';
+  render();
+  $('search').focus();
+};
+
+render();
+</script>
+</body>
+</html>
