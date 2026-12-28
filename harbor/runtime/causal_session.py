@@ -15,13 +15,35 @@ Implements the interactive "enhanced ARC-AGI" evaluation protocol:
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
+import importlib
 import json
+import sys
 import time
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
+
+
+def _json_safe(value: Any) -> Any:
+    """Convert nested Python objects (e.g. tuples/sets) into detached JSON-safe values."""
+    if value is None or isinstance(value, (bool, int, float, str)):
+        return value
+    if isinstance(value, dict):
+        return {str(k): _json_safe(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_json_safe(v) for v in value]
+    if isinstance(value, (set, frozenset)):
+        return sorted((_json_safe(v) for v in value), key=lambda x: json.dumps(x, sort_keys=True))
+    return str(value)
+
+
+def _ensure_repo_on_path(repo_root: Path) -> None:
+    root_str = str(repo_root.resolve())
+    if root_str not in sys.path:
+        sys.path.insert(0, root_str)
 
 
 class CausalAdapter(ABC):
@@ -31,6 +53,7 @@ class CausalAdapter(ABC):
     level_id: str
     rng_seed: int
     tick_rate_hz: float
+    higher_is_better: bool = True
 
     @abstractmethod
     def reset(self) -> dict[str, Any]:
@@ -59,6 +82,10 @@ class CausalAdapter(ABC):
     @abstractmethod
     def state_hash(self) -> str:
         """Return deterministic SHA-256 digest of the current state."""
+
+    def export_actions(self, timed_log: list[dict[str, Any]]) -> list[Any]:
+        """Format recorded actions for `export_receipt()['actions']` (Harbor-compatible)."""
+        return json.loads(json.dumps(timed_log))
 
 
 class PvZRhythmCausalAdapter(CausalAdapter):
@@ -170,6 +197,133 @@ class PvZRhythmCausalAdapter(CausalAdapter):
         return f"sha256:{self._env.state_digest()}"
 
 
+class BaseEnvCausalAdapter(CausalAdapter):
+    """Causal history-only wrapper around any `harness.runner.BaseEnv` subclass.
+
+    Enables pause-and-plan causal evaluation across all `python_base_env` Harbor v1.0
+    tasks without exposing RNG internals, future state, or `submissions/runs/`.
+    Supports optional `default_action` for sparse macros on real-time tick envs and
+    validates every planned action batch against `action_schema` before stepping.
+    """
+
+    def __init__(
+        self,
+        env_module: str,
+        env_class: str,
+        level_id: str,
+        rng_seed: int,
+        *,
+        action_schema: dict[str, Any] | None = None,
+        default_action: Any = None,
+        repo_root: Path | None = None,
+    ) -> None:
+        resolved_root = repo_root.resolve() if repo_root is not None else Path(__file__).resolve().parents[2]
+        _ensure_repo_on_path(resolved_root)
+        mod = importlib.import_module(env_module)
+        env_cls = getattr(mod, env_class)
+
+        self._env_module = env_module
+        self._env_class = env_class
+        self._env_cls = env_cls
+        self._repo_root = resolved_root
+        self.action_schema = json.loads(json.dumps(action_schema)) if action_schema is not None else None
+        self.default_action = default_action
+
+        self._env = env_cls()
+        self.game_id = str(self._env.game_id)
+        self.level_id = str(level_id)
+        self.rng_seed = int(rng_seed)
+        self.tick_rate_hz = float(self._env.tick_rate_hz)
+        self.higher_is_better = bool(getattr(self._env, "higher_is_better", True))
+
+        self._tick: int = 0
+        self._done: bool = False
+        self._last_obs: Any = None
+        self._last_info: dict[str, Any] = {}
+        self._executed_actions: list[Any] = []
+
+    def _causal_obs(self) -> dict[str, Any]:
+        return {
+            "tick": int(self._tick),
+            "obs": _json_safe(self._last_obs),
+            "score": float(self._env.score()),
+            "done": bool(self._done),
+            "info": _json_safe(self._last_info),
+        }
+
+    def reset(self) -> dict[str, Any]:
+        self._env = self._env_cls()
+        self._last_obs = self._env.reset(seed=self.rng_seed, level_id=self.level_id)
+        self._tick = 0
+        self._done = False
+        self._last_info = {}
+        self._executed_actions = []
+        return self._causal_obs()
+
+    def current_tick(self) -> int:
+        return int(self._tick)
+
+    def is_done(self) -> bool:
+        return bool(self._done)
+
+    def step_to(
+        self,
+        timed_actions: list[dict[str, Any]],
+        pause_at_tick: int,
+    ) -> list[dict[str, Any]]:
+        by_tick: dict[int, Any] = {}
+        for item in timed_actions:
+            tk = int(item["tick"])
+            if tk in by_tick:
+                raise ValueError(f"Duplicate action at tick {tk} for {self.game_id}/{self.level_id}")
+            by_tick[tk] = item["action"]
+
+        planned: list[Any] = []
+        for tk in range(self._tick, pause_at_tick):
+            if tk in by_tick:
+                planned.append(by_tick[tk])
+            elif self.default_action is not None:
+                planned.append(self.default_action)
+            else:
+                raise ValueError(
+                    f"Missing action for tick {tk} in [{self._tick}, {pause_at_tick}); "
+                    "provide one action per tick or configure default_action."
+                )
+
+        if self.action_schema is not None and planned:
+            from harbor.runtime.evaluator import validate_actions_schema
+
+            schema_check = dict(self.action_schema)
+            schema_check["non_empty"] = False
+            validate_actions_schema(planned, schema_check)
+
+        snapshots: list[dict[str, Any]] = []
+        for act in planned:
+            if self._done:
+                break
+            obs, _reward, done, info = self._env.step(act)
+            self._tick += 1
+            self._last_obs = obs
+            self._done = bool(done)
+            self._last_info = info if isinstance(info, dict) else {"value": info}
+            self._executed_actions.append(act)
+            snapshots.append(self._causal_obs())
+
+        if not snapshots:
+            snapshots.append(self._causal_obs())
+        return snapshots
+
+    def score(self) -> float:
+        return float(self._env.score())
+
+    def state_hash(self) -> str:
+        return str(self._env.state_hash())
+
+    def export_actions(self, timed_log: list[dict[str, Any]]) -> list[Any]:
+        del timed_log
+        return json.loads(json.dumps(self._executed_actions))
+
+
 @dataclass
 class AttemptSummary:
     attempt_index: int
@@ -252,25 +406,36 @@ class CausalPausePlanSession:
         self._max_observed_tick = max(self._max_observed_tick, self.adapter.current_tick())
         return json.loads(json.dumps(snaps[-1]))
 
+    def _is_better_score(
+        self, candidate: float, best: float | None, *, allow_equal: bool = False
+    ) -> bool:
+        if best is None:
+            return True
+        higher_is_better = bool(getattr(self.adapter, "higher_is_better", True))
+        if higher_is_better:
+            return candidate >= best if allow_equal else candidate > best
+        return candidate <= best if allow_equal else candidate < best
+
     def _record_current_attempt(self) -> AttemptSummary:
         elapsed = max(0.0, time.monotonic() - self._attempt_start_wall)
         score = float(self.adapter.score())
         digest = str(self.adapter.state_hash())
+        exported = self.adapter.export_actions(self._timed_log)
         summary = AttemptSummary(
             attempt_index=self._retry_count,
             ticks_elapsed=self.adapter.current_tick(),
             score=score,
             wall_time_sec=round(elapsed, 6),
             pause_count=self._pause_count,
-            action_count=len(self._timed_log),
+            action_count=len(exported),
             determinism_hash=digest,
             done=self.adapter.is_done(),
         )
         self._attempts.append(summary)
         self._prior_wall_time_sec += elapsed
-        if self._best_score is None or score > self._best_score:
+        if self._is_better_score(score, self._best_score, allow_equal=False):
             self._best_score = score
-            self._best_actions = json.loads(json.dumps(self._timed_log))
+            self._best_actions = exported
             self._best_hash = digest
         return summary
 
@@ -294,9 +459,10 @@ class CausalPausePlanSession:
         """Export a Harbor-compatible solution + causal pause-and-plan audit receipt."""
         cur_score = float(self.adapter.score())
         cur_hash = str(self.adapter.state_hash())
-        use_current = self._best_score is None or cur_score >= self._best_score
+        cur_actions = self.adapter.export_actions(self._timed_log)
+        use_current = self._is_better_score(cur_score, self._best_score, allow_equal=True)
         best_score = cur_score if use_current else float(self._best_score)
-        best_actions = self._timed_log if use_current else self._best_actions
+        best_actions = cur_actions if use_current else self._best_actions
         best_hash = cur_hash if use_current else self._best_hash
 
         payload_digest = hashlib.sha256(
@@ -328,14 +494,89 @@ class CausalPausePlanSession:
         }
 
 
-def main() -> int:
-    ap = None
-    import argparse
+def load_causal_session_from_task(
+    task_json_path: str | Path,
+    *,
+    repo_root: Path | None = None,
+    seed_modifiable: bool = False,
+    max_retries: int | None = None,
+    default_action: Any = None,
+) -> CausalPausePlanSession:
+    """Instantiate a causal pause-and-plan session from an agent-facing `environment/task.json`.
 
+    Supports all `python_base_env` Harbor tasks and `pvz_rhythm_micro` (`python_micro`).
+    Never reads `submissions/runs/` or verifier-only reference fields.
+    """
+    path = Path(task_json_path).resolve()
+    task = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(task, dict):
+        raise ValueError(f"Expected JSON object in {path}")
+    for forbidden in ("actions", "reference_run_file", "reference_determinism_hash"):
+        if forbidden in task:
+            raise ValueError(
+                f"Anti-leakage violation: {path} contains verifier-only key {forbidden!r}; "
+                "pass agent-facing environment/task.json."
+            )
+
+    adapter_type = str(task.get("adapter_type") or "")
+    level_id = str(task["level_id"])
+    rng_seed = int(task["rng_seed"])
+
+    adapter: CausalAdapter
+    if adapter_type == "python_base_env":
+        adapter = BaseEnvCausalAdapter(
+            env_module=str(task["env_module"]),
+            env_class=str(task["env_class"]),
+            level_id=level_id,
+            rng_seed=rng_seed,
+            action_schema=task.get("action_schema"),
+            default_action=default_action,
+            repo_root=repo_root,
+        )
+    elif adapter_type == "python_micro" and task.get("micro_handler") == "pvz_rhythm_micro":
+        resolved_root = repo_root.resolve() if repo_root is not None else Path(__file__).resolve().parents[2]
+        _ensure_repo_on_path(resolved_root)
+        adapter = PvZRhythmCausalAdapter(level_id=level_id, rng_seed=rng_seed)
+    else:
+        raise ValueError(
+            f"Unsupported causal adapter_type={adapter_type!r} "
+            f"(micro_handler={task.get('micro_handler')!r}) in {path}"
+        )
+
+    return CausalPausePlanSession(
+        adapter=adapter,
+        seed_modifiable=seed_modifiable,
+        max_retries=max_retries,
+    )
+
+
+def main() -> int:
     ap = argparse.ArgumentParser(description="Inspect causal pause-and-plan session contract.")
+    ap.add_argument(
+        "--task-json",
+        default=None,
+        help="Optional path to agent-facing harbor/tasks/<task_id>/environment/task.json.",
+    )
     ap.add_argument("--level-id", default="pe_p6_cycle")
     ap.add_argument("--pause-tick", type=int, default=600)
     args = ap.parse_args()
+
+    if args.task_json is not None:
+        sess = load_causal_session_from_task(args.task_json, seed_modifiable=False)
+        initial = sess.get_history()[0]
+        print(
+            json.dumps(
+                {
+                    "game_id": sess.adapter.game_id,
+                    "level_id": sess.adapter.level_id,
+                    "tick": initial["tick"],
+                    "higher_is_better": getattr(sess.adapter, "higher_is_better", True),
+                    "seed_locked": not sess.seed_modifiable,
+                },
+                ensure_ascii=False,
+            )
+        )
+        return 0
 
     adapter = PvZRhythmCausalAdapter(level_id=args.level_id, rng_seed=42)
     sess = CausalPausePlanSession(adapter=adapter, seed_modifiable=False)
